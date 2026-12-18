@@ -5,7 +5,80 @@ section{padding:48px 0 56px}h2{font-size:clamp(38px,3.5vw,54px);margin:0;letter-
 @media(max-width:1000px){.links{gap:16px}.wrap{width:91%}.grid{grid-template-columns:repeat(2,1fr)}.intro p{width:85%}.brand span{display:none}.art{right:-9%}}
 @media(max-width:740px){nav{height:auto;flex-wrap:wrap;padding:15px 0 12px;gap:13px}.links{width:100%;font-size:14px;gap:5px}.gh{position:absolute;top:15px;right:5%;font-size:14px}.inside{display:block}.intro{width:100%;padding:38px 0 0}.intro p{width:100%;font-size:17px}.art{position:relative;height:290px;width:110%;right:5%}small{font-size:10px;letter-spacing:1px}h1{font-size:clamp(56px,14.5vw,78px)}.grid,.resource{grid-template-columns:1fr}.resource{gap:12px}.filters button{font-size:13px;padding:9px 12px}.row{margin-bottom:22px}section{padding:34px 0}.wrap{width:89%}.pause{bottom:12px}}
 </style>
-<header><nav class=wrap><a class=brand href="#"><img src="anrgLogo.png" alt="ANRG" width="80" height="66"><span><b>USC</b> Viterbi</span></a><div class=links><a href="#projects">Projects</a><a href="#benchmarks">Benchmarks</a><a href="#publications">Publications</a><a href="#about">About</a><a class=gh href="https://github.com/ANRGUSC"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .6a11.6 11.6 0 0 0-3.67 22.61c.58.1.79-.25.79-.56v-2.16c-3.22.7-3.9-1.37-3.9-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.06-.72.08-.71.08-.71 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.57-.29-5.28-1.28-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.3-.52-1.48.11-3.07 0 0 .97-.31 3.19 1.19a11 11 0 0 1 5.8 0c2.21-1.5 3.18-1.19 3.18-1.19.64 1.59.24 2.77.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.46-2.71 5.43-5.3 5.72.42.36.79 1.06.79 2.15v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .6Z"/></svg>GitHub</a></div></nav></header>
+<!-- ANRG research sites default to light. Reuse this key across anrgusc.github.io. -->
+<script>
+(() => {
+  const key = 'anrg-research-theme';
+  const root = document.documentElement;
+  function apply(dark) {
+    root.toggleAttribute('data-dark', dark);
+    const button = document.getElementById('theme-toggle');
+    if (button) {
+      button.setAttribute('aria-pressed', String(dark));
+      button.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
+    }
+  }
+  function restore() {
+    try { apply(localStorage.getItem(key) === 'dark'); }
+    catch { apply(root.hasAttribute('data-dark')); }
+  }
+  restore();
+  window.addEventListener('storage', e => {
+    if (e.key === key || e.key === null) restore();
+  });
+  window.addEventListener('pageshow', e => { if (e.persisted) restore(); });
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(root.hasAttribute('data-dark'));
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      const dark = !root.hasAttribute('data-dark');
+      apply(dark);
+      try { localStorage.setItem(key, dark ? 'dark' : 'light'); }
+      catch { /* The toggle still works without storage. */ }
+    });
+  });
+})();
+</script>
+<style>
+#theme-toggle{display:inline-grid;place-items:center;flex:none;width:38px;height:38px;padding:0;border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 26%,transparent);border-radius:50%;cursor:pointer;background:transparent;color:inherit}
+#theme-toggle:hover{background:#8882}
+#theme-toggle:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+#theme-toggle svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#theme-toggle .sun,[data-dark] #theme-toggle .moon{display:none}
+[data-dark] #theme-toggle .sun{display:block}
+html[data-dark]{color-scheme:dark;background:#14161b}
+
+.nav-tools{display:flex;align-items:center;gap:10px}
+@media(max-width:740px){
+ nav .nav-tools{position:absolute;right:5%;top:13px;gap:8px}
+ nav .nav-tools .gh{position:static}
+}
+@media(max-width:390px){nav .brand span{display:none}}
+[data-dark] body{--r:#ff8999;--blue:#95c4ff;--b:#404650;--line:#404650;background:#14161b;color:#f6f4f2}
+[data-dark] .brand img{background:#fff;border-radius:6px}
+[data-dark] .brand span{color:var(--r);border-color:#626671}
+[data-dark] :is(.hero,.band,.wash){background:#1d2027}
+[data-dark] :is(p,.sort,time,.by,.source,aside small,.book em,.availability label){color:#c4c8d1}
+[data-dark] :is(.gh,.actions a,label,button,input,select,.datasets summary){color:#f5f5f7;background:#252933;border-color:#545966}
+[data-dark] input::placeholder{color:#b9bfcc}
+[data-dark] label input{background:transparent}
+[data-dark] select{appearance:auto;padding-right:5px}
+[data-dark] :is(.citation strong,.book p){color:#e2e3eb}
+[data-dark] :is(.project a.asset,.actions a:hover,.gh:hover,button:hover){color:var(--r)}
+[data-dark] :is(.cta,.actions .primary){background:#a5102c;color:white}
+[data-dark] :is(.cta,.actions .primary):hover{background:#c02240;color:white}
+[data-dark] .filters button[aria-pressed=true]{background:#edeef1;color:#16191e;border-color:#edeef1}
+[data-dark] .L,[data-dark] .top svg{background:#482832;color:#ffacb6}
+[data-dark] .R,[data-dark] .meta i{background:#233953;color:#accfff}
+[data-dark] .G{background:#3d2d53;color:#dbbcff}
+[data-dark] .M{background:#183f39;color:#98ebcf}
+[data-dark] :is(.story a,aside a){color:var(--blue)}
+[data-dark] .art{background-image:radial-gradient(#484950 .85px,transparent 1px)}
+[data-dark] .resource{border-color:var(--b)}
+</style>
+<header><nav class=wrap><a class=brand href="#"><img src="anrgLogo.png" alt="ANRG" width="80" height="66"><span><b>USC</b> Viterbi</span></a><div class=links><a href="#projects">Projects</a><a href="#benchmarks">Benchmarks</a><a href="#publications">Publications</a><a href="#about">About</a><div class="nav-tools"><a class=gh href="https://github.com/ANRGUSC"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .6a11.6 11.6 0 0 0-3.67 22.61c.58.1.79-.25.79-.56v-2.16c-3.22.7-3.9-1.37-3.9-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.06-.72.08-.71.08-.71 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.57-.29-5.28-1.28-5.28-5.73 0-1.27.45-2.3 1.2-3.11-.12-.3-.52-1.48.11-3.07 0 0 .97-.31 3.19 1.19a11 11 0 0 1 5.8 0c2.21-1.5 3.18-1.19 3.18-1.19.64 1.59.24 2.77.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.46-2.71 5.43-5.3 5.72.42.36.79 1.06.79 2.15v3.19c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .6Z"/></svg>GitHub</a><button id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+<svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
+<svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button></div></div></nav></header>
 <main><div class=hero><div class="wrap inside"><div class=intro><small>Autonomous Networks Research Group</small><h1>Formal<br>Verification<span>.</span></h1><p>We build open-source tools for Lean proofs and temporal model checking across software, hardware, and distributed systems.</p><a class=cta href="#projects">Explore projects</a></div><div class=art><canvas aria-label="Rotating wireframe trefoil knot. Drag horizontally to rotate."></canvas></div><button class=pause aria-label="Pause rotation">Ⅱ</button></div></div>
 <section class=wrap id=projects><div class=row><h2>Projects</h2><div class=filters></div></div><div class=grid></div></section>
 <div class=band><section class=wrap id=benchmarks><h2>Benchmarks & examples</h2>
