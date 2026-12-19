@@ -16,3 +16,7 @@ The Autonomous Networks Research Group at USC Viterbi builds open-source tools f
 ## Site development
 
 Run `python3 -m http.server 8000` in the repository root and open http://localhost:8000/. Edit `index.html` for the research sections and `main.js` for the project directory and visualization. GitHub Pages serves the root of `main` directly.
+
+## Contributing
+
+We welcome contributions, including AI-assisted work. See [CONTRIBUTING.md](CONTRIBUTING.md) for project-specific starting points and review guidelines.
