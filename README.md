@@ -17,6 +17,14 @@ The Autonomous Networks Research Group at USC Viterbi builds open-source tools f
 | Systems and contracts | [Kafka through Envoy](https://github.com/ANRGUSC/kafka-envoy-mc) · [Soroban escrow](https://github.com/ANRGUSC/sdde) · [Stellar Smart Contract Benchmark](https://github.com/ANRGUSC/stellar-smartcontract-benchmark) |
 | Mathematical case studies | [Metropolis escape](https://github.com/ANRGUSC/metropolis-escape-proofs) · [Markov block hierarchy](https://github.com/ANRGUSC/markov-block-hierarchy-proof-atlas) · [Restless matchings](https://github.com/ANRGUSC/restless-matchings) |
 
+## Recent highlights
+
+- [Adaptive explicit–symbolic checking](https://github.com/ANRGUSC/stateright-tl/tree/research/adaptive-smt/integration/adaptive-smt) — Research prototype comparing explicit BFS, incremental SMT and an automatic backend race on bounded components from Malachite, Raft and TCP Reno. The relative performance depends on the input domain, bounds and component; no whole-protocol claim.
+- [Rattle and HTTP/1.1](https://anrgusc.github.io/stateright-frontends/rattle/case-studies/rattle-http1/) — A loopback study demonstrates why verified protocol-engine functions do not by themselves establish end-to-end communication behavior. A separate model-checking and integration evaluation confirms the distinction.
+- [Property Scout 2.1](https://github.com/ANRGUSC/property-scout/blob/main/docs/extended.md) — Check branching-time recovery questions for explicitly approved finite models and compare the same hypotheses across revisions. Results remain scoped to the model and assumptions.
+- [Where did the carry go?](https://anrgusc.github.io/verilog2lean/) — Interactive Verilog2Lean tutorial comparing lint, SMT model checking and mathematical theorem proving through a two-bit adder. Shows how to state the intended arithmetic and compose checked claims.
+- [Wasm2Lean development evidence](https://github.com/ANRGUSC/wasm2lean/blob/main/docs/ADOPTION.md) — A normalized build of uutils cat has a conditional startup-to-normal-return theorem relating input bytes to output bytes; the independent replay passed. Whole-guest unconditional correctness and production release remain open.
+
 ## Site development
 
 Run `python3 -m http.server 8000` in the repository root and open http://localhost:8000/. Edit `index.html` for the research sections and `main.js` for the project directory and visualization. GitHub Pages serves the root of `main` directly.
