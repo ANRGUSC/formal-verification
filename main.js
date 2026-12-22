@@ -5,7 +5,7 @@ const data = [
   ["Wasm2Lean", 1, "Lift WebAssembly bytes into Lean equations and check that they describe execution under the project’s Wasm semantics.", "M12 2 21 7V17L12 22 3 17V7Z M3 7 12 12 21 7M12 12V22M8 5 16.5 9.5"],
   ["RV2Lean", 1, "Prove properties of linked RV32IM and RV32IMC functions against their exact instruction bytes in Lean 4.", "M5 5H19V19H5Z M9 9H15V15H9Z M9 2V5M15 2V5M9 19V22M15 19V22M2 9H5M2 15H5M19 9H22M19 15H22"],
   ["AnTT2Lean", 1, "Translate checked AnTT exports into Lean 4 and distinguish translated declarations from theorems proved in Lean.", "M2 4H9V13H2Z M15 11H22V20H15Z M12 5H19V8M5 16V19H12"],
-  ["Rattle2Rust", 4, "Translate Rattle programs into Rust for embedded RISC-V targets and study how their contracts carry over.", "M3 6H16L12 2M16 6L12 10M21 18H8L12 14M8 18L12 22", null],
+  ["Rattle2Rust", 4, "Rattle-to-Rust translation for embedded RISC-V, with Lean proofs and RV32 machine-code evidence for an ESP32-C3 energy-meter demonstration.", "M3 6H16L12 2M16 6L12 10M21 18H8L12 14M8 18L12 22", "rattle2rust"],
   ["rattlec", 2, "Run a subset of Rattle with runtime contract checks and explore finite models with Stateright.", "M3 4H21V20H3Z M7 9L10 12L7 15M13 15H17"],
   ["Property Scout", 2, "Check requirements and branching-time recovery in finite models, replay counterexamples and track evidence across revisions.", "M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15 22 22M7 10 9 12 13 8"],
   ["Kafka through Envoy", 2, "Model Kafka client retries under routing failures and compare recovery strategies with live broker experiments.", "M3 3H9V9H3Z M15 15H21V21H15Z M6 9V18H12M9 6H18V12", "kafka-envoy-mc"],
