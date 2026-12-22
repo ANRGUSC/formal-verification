@@ -6,8 +6,8 @@ const data = [
   ["rattlec", 2, "Run a subset of Rattle with runtime contract checks and explore finite models with Stateright.", "M3 4H21V20H3Z M7 9L10 12L7 15M13 15H17"],
   ["Verilog2Lean", 1, "Translate Verilog and SystemVerilog circuits into executable Lean models and prove properties of their outputs.", "M2 17H7V7H13V17H19V7H22"],
   ["Stateright-TL", 2, "Check safety and liveness in finite Rust models with LTL, CTL, CTL* and fairness assumptions.", "M10 6 5 15M14 6 19 15M8 18H16 M15 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0M8 18a3 3 0 1 1-6 0 3 3 0 1 1 6 0M22 18a3 3 0 1 1-6 0 3 3 0 1 1 6 0"],
-  ["Stateright Frontends", 2, "Explore finite models written in Go, C, C++, Java, Python, JavaScript, TypeScript or Rattle and replay counterexamples.", "M7 6 1 12 7 18M17 6 23 12 17 18M14 3 10 21"],
-  ["Property Scout", 2, "Check requirements against finite models, replay counterexamples and track evidence across revisions.", "M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15 22 22M7 10 9 12 13 8"],
+  ["Stateright Frontends", 2, "Explore finite models written in Go, C, C++, Java, Python, JavaScript, TypeScript or Rattle; replay counterexamples with either checker.", "M7 6 1 12 7 18M17 6 23 12 17 18M14 3 10 21"],
+  ["Property Scout", 2, "Check requirements and branching-time recovery in finite models, replay counterexamples and track evidence across revisions.", "M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15 22 22M7 10 9 12 13 8"],
   ["Kafka through Envoy", 2, "Model Kafka client retries under routing failures and compare recovery strategies with live broker experiments.", "M3 3H9V9H3Z M15 15H21V21H15Z M6 9V18H12M9 6H18V12", "kafka-envoy-mc"],
   ["Python-Lean", 1, "Translate Python programs into Lean and study which properties carry over to the implementation.", "M9 3Q5 3 5 7V9L2 12 5 15V17Q5 21 9 21M15 3Q19 3 19 7V9L22 12 19 15V17Q19 21 15 21"],
   ["ESP-NOW Protocols", 4, "Explore Rust protocol implementations for ESP32-C3 devices alongside simulations and verification evidence.", "M2 8Q12 0 22 8M5 12Q12 6 19 12M8 16Q12 12 16 16M11 20H13", "espnow-protocols-rust"],
@@ -17,6 +17,11 @@ const data = [
   ["Stellar Smart Contract Benchmark", 1, "Browse a preliminary catalog of Soroban contracts for verification experiments on WebAssembly.", "M4 3H20V21H4Z M8 8H16M8 12H16M8 16H13", "stellar-smartcontract-benchmark"],
   ["Identify Protocol Theorems", 3, "Trace protocol requirements to code and rank candidate theorems with explicit assumptions and proof strategies.", "M4 21V3M4 4H19L15 9L19 14H4"],
   ["Fast Lean Prove", 3, "Guide a coding agent through Lean proofs by reusing checked lemmas and separating independent proof obligations.", "M13 2L4 14H11L10 22L20 9H13Z"],
+  ["Soroban Escrow",2,"Compare settlement and progress in two finite dual-deposit escrow designs using Stateright-TL and Lean.","M4 7H20V18H4Z M8 7V4H16V7 M8 12H16","sdde"],
+  ["Lean Engineering Study",3,"Study Lean adoption in engineering research with clean-room checks and replication artifacts.","M4 3H20V21H4Z M8 15V18M12 11V18M16 7V18","lean-engineering-study"],
+  ["Metropolis Escape",3,"Explore machine-checked Lean proofs for mathematical results on Metropolis escape.","M4 19V5H20 M6 17L11 12L15 14L20 7","metropolis-escape-proofs"],
+  ["Markov Block Hierarchy",3,"Explore the paper’s claims and Lean proof dependencies through the Proof Rosetta reader.","M4 5H9V10H4Z M15 5H20V10H15Z M9 15H15V20H9Z M9 8H15M7 10L12 15M17 10L12 15","markov-block-hierarchy-proof-atlas"],
+  ["Restless Matchings",3,"Read Lean proof evidence and the manuscript on dynamic-oracle regret and efficient approximation.","M4 5H9V9H4Z M15 5H20V9H15Z M4 15H9V19H4Z M15 15H20V19H15Z M9 7L15 17M9 17L15 7","restless-matchings"],
 ]
 const labels = ['All projects', 'Lean', 'Model checking', 'Formalization', 'Embedded']
 const select = s => document.querySelector(s)
