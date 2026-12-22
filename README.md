@@ -7,7 +7,7 @@ The Autonomous Networks Research Group at USC Viterbi builds open-source tools f
 | Research area | Projects |
 | --- | --- |
 | Lean 4 for software | [RV2Lean](https://github.com/ANRGUSC/rv2lean) · [Wasm2Lean](https://github.com/ANRGUSC/wasm2lean) · [python-lean](https://github.com/ANRGUSC/python-lean) |
-| Rattle and AnTT | Rattle2Rust (private) · [AnTT2Lean](https://github.com/ANRGUSC/antt2lean) · [rattlec](https://github.com/ANRGUSC/rattlec) |
+| Rattle and AnTT | [Rattle2Rust](https://github.com/ANRGUSC/rattle2rust) · [AnTT2Lean](https://github.com/ANRGUSC/antt2lean) · [rattlec](https://github.com/ANRGUSC/rattlec) |
 | Hardware verification | [Verilog2Lean](https://github.com/ANRGUSC/verilog2lean) |
 | Temporal model checking | [stateright-tl](https://github.com/ANRGUSC/stateright-tl) · [stateright-frontends](https://github.com/ANRGUSC/stateright-frontends) |
 | Requirements and evidence | [property-scout](https://github.com/ANRGUSC/property-scout) |
@@ -19,6 +19,7 @@ The Autonomous Networks Research Group at USC Viterbi builds open-source tools f
 
 ## Recent highlights
 
+- [Rattle2Rust: ESP32-C3 energy meter](https://github.com/ANRGUSC/rattle2rust/tree/main/programs/energy-meter) — Rattle2Rust is now public under BSD 3-Clause. Its flagship ESP32-C3 energy meter connects Rattle contracts to Rust and checked RV32 machine-code evidence, with QEMU validation and explicitly documented hardware assumptions.
 - [Adaptive explicit–symbolic checking](https://github.com/ANRGUSC/stateright-tl/tree/research/adaptive-smt/integration/adaptive-smt) — Research prototype comparing explicit BFS, incremental SMT and an automatic backend race on bounded components from Malachite, Raft and TCP Reno. The relative performance depends on the input domain, bounds and component; no whole-protocol claim.
 - [Rattle and HTTP/1.1](https://anrgusc.github.io/stateright-frontends/rattle/case-studies/rattle-http1/) — A loopback study demonstrates why verified protocol-engine functions do not by themselves establish end-to-end communication behavior. A separate model-checking and integration evaluation confirms the distinction.
 - [Property Scout 2.1](https://github.com/ANRGUSC/property-scout/blob/main/docs/extended.md) — Check branching-time recovery questions for explicitly approved finite models and compare the same hypotheses across revisions. Results remain scoped to the model and assumptions.
