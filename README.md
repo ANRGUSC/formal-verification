@@ -6,7 +6,7 @@ The Autonomous Networks Research Group at USC Viterbi builds open-source tools f
 
 | Research area | Projects |
 | --- | --- |
-| Lean 4 for software | [RV2Lean](https://github.com/ANRGUSC/rv2lean) · [Wasm2Lean](https://github.com/ANRGUSC/wasm2lean) · [python-lean](https://github.com/ANRGUSC/python-lean) |
+| Lean 4 for software | [RV2Lean](https://github.com/ANRGUSC/rv2lean) · [ARM2Lean](https://github.com/ANRGUSC/arm2lean) (new) · [Wasm2Lean](https://github.com/ANRGUSC/wasm2lean) · [python-lean](https://github.com/ANRGUSC/python-lean) |
 | Rattle and AnTT | [Rattle2Rust](https://github.com/ANRGUSC/rattle2rust) · [AnTT2Lean](https://github.com/ANRGUSC/antt2lean) · [rattlec](https://github.com/ANRGUSC/rattlec) |
 | Hardware verification | [Verilog2Lean](https://github.com/ANRGUSC/verilog2lean) |
 | Temporal model checking | [stateright-tl](https://github.com/ANRGUSC/stateright-tl) · [stateright-frontends](https://github.com/ANRGUSC/stateright-frontends) |
@@ -18,6 +18,8 @@ The Autonomous Networks Research Group at USC Viterbi builds open-source tools f
 | Mathematical case studies | [Metropolis escape](https://github.com/ANRGUSC/metropolis-escape-proofs) · [Markov block hierarchy](https://github.com/ANRGUSC/markov-block-hierarchy-proof-atlas) · [Restless matchings](https://github.com/ANRGUSC/restless-matchings) |
 
 ## Recent highlights
+
+- [ARM2Lean: new ARM64 verification project](https://github.com/ANRGUSC/arm2lean) — Launched December 23, 2026, to verify compiled AArch64 functions in Lean 4 and connect selected machine-level proofs with RV2Lean. Initial expression checks, instruction-level proofs and a loop proof have documented scope and assumptions.
 
 - [Rattle2Rust: ESP32-C3 energy meter](https://github.com/ANRGUSC/rattle2rust/tree/main/programs/energy-meter) — Rattle2Rust is now public under BSD 3-Clause. Its flagship ESP32-C3 energy meter connects Rattle contracts to Rust and checked RV32 machine-code evidence, with QEMU validation and explicitly documented hardware assumptions.
 - [Adaptive explicit–symbolic checking](https://github.com/ANRGUSC/stateright-tl/tree/research/adaptive-smt/integration/adaptive-smt) — Research prototype comparing explicit BFS, incremental SMT and an automatic backend race on bounded components from Malachite, Raft and TCP Reno. The relative performance depends on the input domain, bounds and component; no whole-protocol claim.
