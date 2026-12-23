@@ -35,3 +35,7 @@ Run `python3 -m http.server 8000` in the repository root and open http://localho
 ## Contributing
 
 We welcome contributions, including AI-assisted work. See [CONTRIBUTING.md](CONTRIBUTING.md) for project-specific starting points and review guidelines.
+
+## License
+
+The [BSD 3-Clause License](LICENSE) covers the original website code only. Publications, text, images, logos, and linked projects retain their own terms.
