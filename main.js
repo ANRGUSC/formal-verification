@@ -4,6 +4,7 @@ const data = [
   ["Stateright Frontends", 2, "Explore finite models written in Go, C, C++, Java, Python, JavaScript, TypeScript or Rattle; replay counterexamples with either checker.", "M7 6 1 12 7 18M17 6 23 12 17 18M14 3 10 21"],
   ["Wasm2Lean", 1, "Lift WebAssembly bytes into Lean equations and check that they describe execution under the project’s Wasm semantics.", "M12 2 21 7V17L12 22 3 17V7Z M3 7 12 12 21 7M12 12V22M8 5 16.5 9.5"],
   ["RV2Lean", 1, "Prove properties of linked RV32IM and RV32IMC functions against their exact instruction bytes in Lean 4.", "M5 5H19V19H5Z M9 9H15V15H9Z M9 2V5M15 2V5M9 19V22M15 19V22M2 9H5M2 15H5M19 9H22M19 15H22"],
+  ["ARM2Lean", 1, "New project for Lean 4 verification of compiled AArch64 (ARM64) functions, with early cross-architecture proofs linking ARM64 and RV32IM implementations.", "M5 5H19V19H5Z M9 15V9H15V15M9 12H15M9 2V5M15 2V5M9 19V22M15 19V22M2 9H5M2 15H5M19 9H22M19 15H22", "arm2lean"],
   ["AnTT2Lean", 1, "Translate checked AnTT exports into Lean 4 and distinguish translated declarations from theorems proved in Lean.", "M2 4H9V13H2Z M15 11H22V20H15Z M12 5H19V8M5 16V19H12"],
   ["Rattle2Rust", 4, "Rattle-to-Rust translation for embedded RISC-V, with Lean proofs and RV32 machine-code evidence for an ESP32-C3 energy-meter demonstration.", "M3 6H16L12 2M16 6L12 10M21 18H8L12 14M8 18L12 22", "rattle2rust"],
   ["rattlec", 2, "Run a subset of Rattle with runtime contract checks and explore finite models with Stateright.", "M3 4H21V20H3Z M7 9L10 12L7 15M13 15H17"],
