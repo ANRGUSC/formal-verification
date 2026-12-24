@@ -17,3 +17,13 @@ A living research and engineering checklist. Items are proposals or outstanding 
 - [ ] Broaden loop-equivalence and Rust property-proof coverage toward 100% of the frozen eligible corpus. Report denominators, explicit assumptions, and independent hold-out results; keep runtime-test agreement separate from kernel-checked proofs.
 - [ ] Rerun the frozen Rust, WASI, property and other regression suites on the integrated revision; document reproducible proof artifacts and remaining unsupported semantics.
 - [ ] Release version 0.3 with a clean-install end-to-end workflow and a reviewed proof/evidence ledger.
+
+## Stateright-TL
+
+- [ ] Review and integrate [PR #6](https://github.com/ANRGUSC/stateright-tl/pull/6), providing Lasso as an optional LTL backend alongside the Lean-verified serial Rust kernel. Reconcile the branches and retain comparable correctness evidence and CI.
+- [ ] Add an opt-in multiple-witness diagnostic mode for authorized functional-correctness testing. Preserve the default single-verdict workflow, group redundant observations for review, and evaluate usefulness on controlled benign fixtures.
+- [ ] Continue scoped branching-time certification ([PR #9](https://github.com/ANRGUSC/stateright-tl/pull/9)) and review upstream synchronization ([PR #10](https://github.com/ANRGUSC/stateright-tl/pull/10)) after exact-head CI.
+
+## Stateright Frontends
+
+- [ ] Adopt the reviewed Stateright-TL engine updates in the packaged Frontends release, with cross-language compatibility checks and reproducible installation evidence.
