@@ -27,3 +27,11 @@ A living research and engineering checklist. Items are proposals or outstanding 
 ## Stateright Frontends
 
 - [ ] Adopt the reviewed Stateright-TL engine updates in the packaged Frontends release, with cross-language compatibility checks and reproducible installation evidence.
+
+## RV2Lean
+
+- [ ] Review [PR #25](https://github.com/ANRGUSC/rv2lean/pull/25) and consolidate reviewed `multi-agent` improvements into main after combined CI and proof-scope review.
+- [ ] Improve automatic exact-byte functional correctness proof coverage on a frozen held-out corpus, with explicit entry conditions and restricted/conditional obligations reported separately.
+- [ ] Extend compositional proofs from individual compiled routines to meaningful application-level functional guarantees, with independently replayable evidence on authorized firmware examples.
+- [ ] Triage the open issue backlog; reconcile the reviewed certificate semantics and documentation with the published claims.
+- [ ] Freeze reproducible CC2Lean/NFM evaluation results, including exact artifacts, distinct benchmark cohorts, assumptions, proof counts and independent replay. Preserve the validated release baseline.
