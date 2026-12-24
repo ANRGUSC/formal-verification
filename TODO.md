@@ -60,7 +60,14 @@ A living research and engineering checklist. Items are proposals or outstanding 
 - [ ] Extend verified genuine compiler-output coverage across the frozen 100-program cohort, explicitly accounting for unsupported cases and separate normalization, translation and executable-property proof coverage.
 - [ ] Carry the verified functional-contract workflow to ARM64 and other CC2Lean backends where supported, and document a clean-install cross-platform demonstration and its limits.
 
-## Property Scout — Evaluation before expansion
+## Property Scout — Specification discovery as the lead verification stage
+
+**Vision:** Given a software design and its intended functional behavior, produce a thoughtful, comprehensive, traceable set of questions and candidate specifications. Property Scout should lead the verification workflow, connecting human-reviewed requirements to appropriate Stateright-TL/Frontends checks (invariants, LTL, CTL and CTL*) and Lean proof obligations (functional contracts, refinement and composition). Aim toward 99.99% coverage of an independently adjudicated, explicit reference set of relevant requirements; completeness for arbitrary unknown requirements cannot be established by a percentage alone. Current v2.3/v2.4 results are not yet strong evidence that this ambition has been achieved.
+
+- [ ] Reassess the design against the full property-specification literature, especially [Dwyer, Avrunin and Corbett, ICSE 1999](https://matthewbdwyer.github.io/psp/papers.html), and complementary work on requirements elicitation. Document what the existing pattern library covers and what it misses, including branching-time, functional and compositional mathematical guarantees.
+- [ ] Review Scott's iterative functional-correctness investigation process with him and compare its requirements-review and evidence-adjudication stages to Property Scout. Incorporate validated lessons for benign requirements elicitation and human-supervised diagnosis on authorized examples; keep findings tied to reviewed intended behavior.
+- [ ] Study Specular's current specification workflow and evaluate which ideas complement Property Scout, using equivalent inputs, resource budgets and independent reviewers.
+- [ ] Design a unified property inventory with rationale, source requirement, applicability, assumptions, appropriate verification method and evidence status. Distinguish semantic duplicates, relevant unverified properties, unsupported properties and verified results. Use independent reviewers to evaluate completeness and relevance on representative held-out systems.
 
 - [ ] Review draft [PR #9](https://github.com/ANRGUSC/property-scout/pull/9), resolve distribution CI, and assess the trade-off between improved transfer and decreased reference-property recall before release.
 - [ ] Independently compare Scout-assisted property specification against direct agent-assisted specification on a frozen, benign held-out requirements benchmark. Measure reference coverage, precision, reviewability, actual end-to-end effort and cost on matched inputs and budgets.
