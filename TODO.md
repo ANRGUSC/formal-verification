@@ -52,3 +52,10 @@ A living research and engineering checklist. Items are proposals or outstanding 
 - [ ] Prove complete ordinary compiled C/Rust functions against AAPCS functional contracts, with exact linked ELF identity and independent reference validation on a frozen held-out corpus.
 - [ ] Develop compositional application-level verification over benign embedded examples, with explicit memory/peripheral, interrupt and exception abstractions; start with emulated STM32-class workloads.
 - [ ] Extend Thumb-2 and additional Cortex-M architectural profiles; apply the unified CC2Lean scorecard and provide a reproducible clean-install release.
+
+## Rattle2Rust
+
+- [ ] Review [PR #14](https://github.com/ANRGUSC/rattle2rust/pull/14) and resolve the evaluation CI blocker in [PR #15](https://github.com/ANRGUSC/rattle2rust/pull/15). Preserve the frozen 80/20 split and distinguish synthetic scalar ports from actual upstream MIR artifacts.
+- [ ] Complete one end-to-end certified annotated Rattle application, linking the original AnTT contract, actual compiler-emitted MIR, generated Rust, and exact compiled ELF with a compositional Lean theorem and independent emulator replay.
+- [ ] Extend verified genuine compiler-output coverage across the frozen 100-program cohort, explicitly accounting for unsupported cases and separate normalization, translation and executable-property proof coverage.
+- [ ] Carry the verified functional-contract workflow to ARM64 and other CC2Lean backends where supported, and document a clean-install cross-platform demonstration and its limits.
