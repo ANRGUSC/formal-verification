@@ -35,3 +35,9 @@ A living research and engineering checklist. Items are proposals or outstanding 
 - [ ] Extend compositional proofs from individual compiled routines to meaningful application-level functional guarantees, with independently replayable evidence on authorized firmware examples.
 - [ ] Triage the open issue backlog; reconcile the reviewed certificate semantics and documentation with the published claims.
 - [ ] Freeze reproducible CC2Lean/NFM evaluation results, including exact artifacts, distinct benchmark cohorts, assumptions, proof counts and independent replay. Preserve the validated release baseline.
+
+## ARM2Lean
+
+- [ ] Extend the AArch64 executable model and automatic proof generator beyond small leaf-register functions to ordinary memory operations, structured control flow and function-call/return contracts; document ISA and ABI semantics and assumptions.
+- [ ] Independently evaluate automatic proof coverage on a frozen held-out set of compiled C/Rust applications and Rattle adapters. Compare functional contracts across ARM64 and RV32 under matched assumptions; report concrete replay and Lean proof evidence separately.
+- [ ] Deliver a clean-install release and representative ARM Linux workflow, including a reproducible hosted ARM64 test and clear RK3588 applicability boundaries.
