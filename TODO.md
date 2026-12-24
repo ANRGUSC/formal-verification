@@ -59,3 +59,11 @@ A living research and engineering checklist. Items are proposals or outstanding 
 - [ ] Complete one end-to-end certified annotated Rattle application, linking the original AnTT contract, actual compiler-emitted MIR, generated Rust, and exact compiled ELF with a compositional Lean theorem and independent emulator replay.
 - [ ] Extend verified genuine compiler-output coverage across the frozen 100-program cohort, explicitly accounting for unsupported cases and separate normalization, translation and executable-property proof coverage.
 - [ ] Carry the verified functional-contract workflow to ARM64 and other CC2Lean backends where supported, and document a clean-install cross-platform demonstration and its limits.
+
+## Property Scout — Evaluation before expansion
+
+- [ ] Review draft [PR #9](https://github.com/ANRGUSC/property-scout/pull/9), resolve distribution CI, and assess the trade-off between improved transfer and decreased reference-property recall before release.
+- [ ] Independently compare Scout-assisted property specification against direct agent-assisted specification on a frozen, benign held-out requirements benchmark. Measure reference coverage, precision, reviewability, actual end-to-end effort and cost on matched inputs and budgets.
+- [ ] Evaluate whether Scout adds incremental value to Stateright Frontends and Specular's current workflow in the planned controlled study. Keep evaluation results separate from implementation claims.
+- [ ] Review [Scott's issue #2](https://github.com/ANRGUSC/property-scout/issues/2) for functional-correctness specification needs; prioritize additional scope only if controlled evidence supports it.
+- [ ] Make an explicit continue/refocus/park decision based on demonstrated value. Avoid a large new expansion campaign until the evidence is convincing.
