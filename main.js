@@ -1,6 +1,6 @@
 const data = [
   ["Verilog2Lean", 1, "Translate Verilog and SystemVerilog circuits into executable Lean models and prove properties of their outputs.", "M2 17H7V7H13V17H19V7H22"],
-  ["Stateright-TL", 2, "Check safety and liveness in finite Rust models with LTL, CTL, CTL* and fairness assumptions.", "M10 6 5 15M14 6 19 15M8 18H16 M15 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0M8 18a3 3 0 1 1-6 0 3 3 0 1 1 6 0M22 18a3 3 0 1 1-6 0 3 3 0 1 1 6 0"],
+  ["Stateright-TL", 2, "Check LTL with a Lean-verified serial Rust kernel for weak and strong fairness. Also supports CTL and CTL*.", "M10 6 5 15M14 6 19 15M8 18H16 M15 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0M8 18a3 3 0 1 1-6 0 3 3 0 1 1 6 0M22 18a3 3 0 1 1-6 0 3 3 0 1 1 6 0"],
   ["Stateright Frontends", 2, "Explore finite models written in Go, C, C++, Java, Python, JavaScript, TypeScript or Rattle; replay counterexamples with either checker.", "M7 6 1 12 7 18M17 6 23 12 17 18M14 3 10 21"],
   ["Wasm2Lean", 1, "Lift WebAssembly bytes into Lean equations and check that they describe execution under the project’s Wasm semantics.", "M12 2 21 7V17L12 22 3 17V7Z M3 7 12 12 21 7M12 12V22M8 5 16.5 9.5"],
   ["RV2Lean", 1, "Prove properties of linked RV32IM and RV32IMC functions against their exact instruction bytes in Lean 4.", "M5 5H19V19H5Z M9 9H15V15H9Z M9 2V5M15 2V5M9 19V22M15 19V22M2 9H5M2 15H5M19 9H22M19 15H22"],
