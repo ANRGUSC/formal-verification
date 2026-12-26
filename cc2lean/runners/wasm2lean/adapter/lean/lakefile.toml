@@ -1,0 +1,13 @@
+name = "cc2row"
+[[require]]
+name = "wasm2lean"
+path = "../../../wasm2lean/lean"
+[[lean_lib]]
+name = "CC2Lean"
+[[lean_lib]]
+name = "Contracts"
+[[lean_lib]]
+name = "Goal"
+[[lean_exe]]
+name = "replay"
+root = "Replay"

@@ -1,0 +1,14 @@
+name = "cohort"
+defaultTargets = ["replay"]
+[[require]]
+name = "rv2lean"
+path = "../../tool"
+[[lean_lib]]
+name = "CC2Lean"
+[[lean_exe]]
+name = "replay"
+root = "Replay"
+supportInterpreter = true
+[[lean_exe]]
+name = "step"
+root = "Step"

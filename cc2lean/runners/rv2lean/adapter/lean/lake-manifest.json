@@ -1,0 +1,14 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"type": "path",
+   "scope": "",
+   "name": "rv2lean",
+   "manifestFile": "lake-manifest.json",
+   "inherited": false,
+   "dir": "../../tool",
+   "copy": false,
+   "configFile": "lakefile.toml"}],
+ "name": "cohort",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

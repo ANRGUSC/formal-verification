@@ -1,0 +1,3 @@
+#!/bin/sh
+# the 6 GB limit of the scorecard, for every Lean process the tool starts
+exec "${REAL_LEAN:-/home/claude/tools/lean-4.37.1-linux/bin}/lean" -M 6144 "$@"
