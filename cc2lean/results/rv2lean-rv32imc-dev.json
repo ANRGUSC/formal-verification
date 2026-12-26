@@ -3,9 +3,9 @@
  "tool": "RV2Lean",
  "profile": "RV32IMC",
  "side": "development",
- "commit": "84b898be0731384caf8db1ebc9f0971cce67344d",
- "command": "sh rv/adapter/run.sh",
- "evidence": "https://github.com/ANRGUSC/formal-verification/tree/91ec8b79678f3f65d1cf1607b7543b7c1f059dd9/cc2lean/runners/rv2lean",
+ "commit": "25b713979ca9b8a48ecc9f6e2d73815f7601da2d",
+ "command": "bin/rv2lean image.elf out.lean --state-only --reached --symbol cc2lean_<id>, then 200 samples against Unicorn",
+ "evidence": "https://github.com/ANRGUSC/rv2lean/pull/39#issuecomment-8092881092",
  "forms": {
   "total": 75,
   "modelled": 74,
@@ -20,11 +20,11 @@
    "label": "inconclusive"
   },
   "D02": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
-   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000058",
-   "label": "unsupported"
+   "cause": "imports now. The command that proves a contract is not merged yet",
+   "label": "inconclusive"
   },
   "D03": {
    "import": true,
@@ -55,18 +55,18 @@
    "label": "inconclusive"
   },
   "D07": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
-   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x1000024c",
-   "label": "unsupported"
+   "cause": "imports now. The command that proves a contract is not merged yet",
+   "label": "inconclusive"
   },
   "D08": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
-   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000414",
-   "label": "unsupported"
+   "cause": "imports now. The command that proves a contract is not merged yet",
+   "label": "inconclusive"
   },
   "D09": {
    "import": true,
@@ -90,39 +90,39 @@
    "label": "inconclusive"
   },
   "D12": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
    "cause": "documented input breaks the contract on the final file in Unicorn: {\"a\": [-2, 300]} with requirement 1; import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000aaa",
    "label": "contradicted"
   },
   "D13": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
    "cause": "documented input breaks the contract on the final file in Unicorn: array head with 65534 members; import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000aaa",
    "label": "contradicted"
   },
   "D14": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
    "cause": "documented input breaks the contract on the final file in Unicorn: {_ 1:5, -2^64:0, 2:7}, label 2; import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000aaa",
    "label": "contradicted"
   },
   "D15": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
    "cause": "documented input breaks the contract on the final file in Unicorn: nb = 0: the manual promises EINVAL; import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000102",
    "label": "contradicted"
   },
   "D16": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
-   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x1000017c",
-   "label": "unsupported"
+   "cause": "imports now. The command that proves a contract is not merged yet",
+   "label": "inconclusive"
   },
   "D17": {
    "import": true,
@@ -132,18 +132,18 @@
    "label": "inconclusive"
   },
   "D18": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
-   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000046",
-   "label": "unsupported"
+   "cause": "imports now. The command that proves a contract is not merged yet",
+   "label": "inconclusive"
   },
   "D19": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
-   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000046",
-   "label": "unsupported"
+   "cause": "imports now. The command that proves a contract is not merged yet",
+   "label": "inconclusive"
   },
   "D20": {
    "import": true,
@@ -153,18 +153,18 @@
    "label": "inconclusive"
   },
   "D21": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
-   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000046",
-   "label": "unsupported"
+   "cause": "imports now. The command that proves a contract is not merged yet",
+   "label": "inconclusive"
   },
   "D22": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
-   "cause": "import refused, the dense span holds unreached code that the importer refuses (trap instruction or call out of the span): illegal or unsupported instruction at 0x10000094",
-   "label": "unsupported"
+   "cause": "imports now. The command that proves a contract is not merged yet",
+   "label": "inconclusive"
   },
   "D23": {
    "import": true,
@@ -174,11 +174,11 @@
    "label": "inconclusive"
   },
   "D24": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
-   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000046",
-   "label": "unsupported"
+   "cause": "imports now. The command that proves a contract is not merged yet",
+   "label": "inconclusive"
   },
   "D25": {
    "import": true,
@@ -188,32 +188,32 @@
    "label": "inconclusive"
   },
   "D26": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
-   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x1000011e",
-   "label": "unsupported"
+   "cause": "imports now. The command that proves a contract is not merged yet",
+   "label": "inconclusive"
   },
   "D27": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
-   "cause": "import refused, the dense span holds unreached code that the importer refuses (trap instruction or call out of the span): invalid target at 0x1000019e",
-   "label": "unsupported"
+   "cause": "imports now. The command that proves a contract is not merged yet",
+   "label": "inconclusive"
   },
   "D28": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
-   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000058",
-   "label": "unsupported"
+   "cause": "imports now. The command that proves a contract is not merged yet",
+   "label": "inconclusive"
   },
   "D29": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
-   "cause": "import refused, the dense span holds unreached code that the importer refuses (trap instruction or call out of the span): illegal or unsupported instruction at 0x10000068",
-   "label": "unsupported"
+   "cause": "imports now. The command that proves a contract is not merged yet",
+   "label": "inconclusive"
   },
   "D30": {
    "import": true,
@@ -230,11 +230,11 @@
    "label": "inconclusive"
   },
   "D32": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
-   "cause": "import refused, the dense span holds unreached code that the importer refuses (trap instruction or call out of the span): unsupported indirect transfer at 0x10000248",
-   "label": "unsupported"
+   "cause": "imports now. The command that proves a contract is not merged yet",
+   "label": "inconclusive"
   },
   "D33": {
    "import": true,
@@ -244,11 +244,11 @@
    "label": "inconclusive"
   },
   "D34": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
-   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x1000017c",
-   "label": "unsupported"
+   "cause": "imports now. The command that proves a contract is not merged yet",
+   "label": "inconclusive"
   },
   "D35": {
    "import": true,
@@ -342,18 +342,18 @@
    "label": "inconclusive"
   },
   "D48": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
-   "cause": "import refused, direct tail call by AUIPC/JALR through t1 is taken for an indirect jump: unsupported indirect transfer at 0x10000162",
-   "label": "unsupported"
+   "cause": "imports now. The command that proves a contract is not merged yet",
+   "label": "inconclusive"
   },
   "D49": {
-   "import": false,
-   "agree": 0,
+   "import": true,
+   "agree": 200,
    "admitted": 0,
-   "cause": "import refused, direct tail call by AUIPC/JALR through t1 is taken for an indirect jump: unsupported indirect transfer at 0x10000080",
-   "label": "unsupported"
+   "cause": "imports now. The command that proves a contract is not merged yet",
+   "label": "inconclusive"
   },
   "D50": {
    "import": true,
@@ -364,6 +364,7 @@
   }
  },
  "notes": [
-  "the five contradicted functions are shown by a run on which code and documentation differ, confirmed by the reference. There is no Lean proof of the failure"
+  "the five contradicted functions are shown by a run on which code and documentation differ, confirmed by the reference. There is no Lean proof of the failure",
+  "measures 2 and 3 were run at 06859be, with the same import code, by the author and by a separate reviewer. Measures 1, 4 and 6 are from the earlier run at 84b898b. The command that proves a contract is not merged yet, so measure 4 will change"
  ]
 }
