@@ -3,9 +3,9 @@
  "tool": "CortexM2Lean",
  "profile": "ARMv7-M",
  "side": "development",
- "commit": "9946482cdcea793c64e6bfb3e7e3d9691c7cc4c2",
+ "commit": "1eed4e668e421843065d77713a660f65aa2d8741",
  "command": "python3 bench/run.py; python3 bench/prove.py; python3 bench/scorecard.py",
- "evidence": "https://github.com/ANRGUSC/cortexm2lean/blob/9946482cdcea793c64e6bfb3e7e3d9691c7cc4c2/docs/scorecard.md",
+ "evidence": "https://github.com/ANRGUSC/cortexm2lean/blob/1eed4e668e421843065d77713a660f65aa2d8741/docs/scorecard.md",
  "forms": {
   "total": 225,
   "modelled": 225,
@@ -22,9 +22,9 @@
   "D02": {
    "import": true,
    "agree": 200,
-   "label": "inconclusive",
-   "admitted": 0,
-   "cause": "access that could not be placed"
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D03": {
    "import": true,
@@ -38,7 +38,7 @@
    "agree": 200,
    "label": "inconclusive",
    "admitted": 0,
-   "cause": "time limit"
+   "cause": "memory limit"
   },
   "D05": {
    "import": true,
@@ -50,16 +50,16 @@
   "D06": {
    "import": true,
    "agree": 200,
-   "label": "inconclusive",
-   "admitted": 0,
-   "cause": "contract goal not solved"
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D07": {
    "import": true,
    "agree": 200,
    "label": "inconclusive",
    "admitted": 0,
-   "cause": "time limit"
+   "cause": "region content not solved"
   },
   "D08": {
    "import": true,
@@ -94,35 +94,35 @@
    "agree": 200,
    "label": "contradicted",
    "admitted": 0,
-   "cause": "the original code breaks its documentation on an intended input. The Lean proof of the failure ran out of memory or time"
+   "cause": "the original code breaks its documentation on an intended input. The Lean proof of the failure ended at the memory limit"
   },
   "D13": {
    "import": true,
    "agree": 200,
    "label": "contradicted",
    "admitted": 0,
-   "cause": "an input on which the code breaks its documentation"
+   "cause": "an input on which the code breaks its documentation, with a Lean proof"
   },
   "D14": {
    "import": true,
    "agree": 200,
    "label": "contradicted",
    "admitted": 0,
-   "cause": "the original code breaks its documentation on an intended input. The Lean proof of the failure ran out of memory or time"
+   "cause": "the original code breaks its documentation on an intended input. The Lean proof of the failure ended at the memory limit"
   },
   "D15": {
    "import": true,
    "agree": 200,
    "label": "contradicted",
    "admitted": 0,
-   "cause": "the original code breaks its documentation on an intended input. The Lean proof of the failure ran out of memory or time"
+   "cause": "the original code breaks its documentation on an intended input. The Lean proof of the failure ended at the memory limit"
   },
   "D16": {
    "import": true,
    "agree": 200,
    "label": "inconclusive",
    "admitted": 0,
-   "cause": "load from a table at an unknown index"
+   "cause": "contract goal not solved"
   },
   "D17": {
    "import": true,
@@ -136,14 +136,14 @@
    "agree": 200,
    "label": "inconclusive",
    "admitted": 0,
-   "cause": "memory bound not proved"
+   "cause": "region content not solved"
   },
   "D19": {
    "import": true,
    "agree": 200,
    "label": "inconclusive",
    "admitted": 0,
-   "cause": "no output"
+   "cause": "contract goal not solved"
   },
   "D20": {
    "import": true,
@@ -178,14 +178,14 @@
    "agree": 200,
    "label": "inconclusive",
    "admitted": 0,
-   "cause": "access that could not be placed"
+   "cause": "time limit"
   },
   "D25": {
    "import": true,
    "agree": 200,
    "label": "inconclusive",
    "admitted": 0,
-   "cause": "load from a table at an unknown index"
+   "cause": "contract goal not solved"
   },
   "D26": {
    "import": true,
@@ -206,7 +206,7 @@
    "agree": 200,
    "label": "inconclusive",
    "admitted": 0,
-   "cause": "access that could not be placed"
+   "cause": "contract goal not solved"
   },
   "D29": {
    "import": true,
@@ -218,9 +218,9 @@
   "D30": {
    "import": true,
    "agree": 200,
-   "label": "inconclusive",
-   "admitted": 0,
-   "cause": "contract goal not solved"
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D31": {
    "import": true,
@@ -248,21 +248,21 @@
    "agree": 200,
    "label": "inconclusive",
    "admitted": 0,
-   "cause": "a proof step failed"
+   "cause": "contract goal not solved"
   },
   "D35": {
    "import": true,
    "agree": 200,
    "label": "contradicted",
    "admitted": 0,
-   "cause": "an input on which the code breaks its documentation"
+   "cause": "an input on which the code breaks its documentation, with a Lean proof"
   },
   "D36": {
    "import": true,
    "agree": 200,
-   "label": "inconclusive",
-   "admitted": 0,
-   "cause": "contract goal not solved"
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D37": {
    "import": true,
@@ -304,7 +304,7 @@
    "agree": 200,
    "label": "inconclusive",
    "admitted": 0,
-   "cause": "memory limit"
+   "cause": "time limit"
   },
   "D43": {
    "import": true,
@@ -344,9 +344,9 @@
   "D48": {
    "import": true,
    "agree": 200,
-   "label": "inconclusive",
-   "admitted": 0,
-   "cause": "time limit"
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D49": {
    "import": true,
@@ -358,9 +358,9 @@
   "D50": {
    "import": true,
    "agree": 200,
-   "label": "inconclusive",
-   "admitted": 0,
-   "cause": "contract goal not solved"
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   }
  },
  "programs": {
@@ -391,7 +391,7 @@
   }
  },
  "notes": [
-  "measures 4 and 6 ran with 60 seconds or less instead of 300 for 22 of the unproved functions, so more may close",
-  "of the five contradicted functions, D13 and D35 have a Lean proof of the failure. For D12, D14 and D15 that proof ran out of memory or time, and the label rests on the cohort's reference run. The tool's own page lists those three as inconclusive"
+  "of the five contradicted functions, D13 and D35 have a Lean proof of the failure. For D12, D14 and D15 that proof ran out of memory or time, and the label rests on the cohort's reference run. The tool's own page lists those three as inconclusive",
+  "a separate process judges each finished theorem: its exact statement, its axioms and a second kernel check. No proved row needs the start value of a writable global"
  ]
 }

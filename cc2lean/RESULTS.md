@@ -8,8 +8,8 @@
 
 | Tool | Profile | 1 Instruction semantics | 2 Exact-byte import | 3 Reference agreement | 4 Checked properties | 5 Complete guarantees | 6 Proof admission |
 |---|---|---|---|---|---|---|---|
-| [CortexM2Lean](https://github.com/ANRGUSC/cortexm2lean/blob/9946482cdcea793c64e6bfb3e7e3d9691c7cc4c2/docs/scorecard.md) | ARMv6-M | 82/82 (100.0%) | 50/50 (100.0%) | 50/50 (100.0%) | 18/50 (36.0%) | automatic 0/5 (0.0%), assisted 2/5 (40.0%) | 3600/10000 (36.0%) |
-| [CortexM2Lean](https://github.com/ANRGUSC/cortexm2lean/blob/9946482cdcea793c64e6bfb3e7e3d9691c7cc4c2/docs/scorecard.md) | ARMv7-M | 225/225 (100.0%) | 50/50 (100.0%) | 50/50 (100.0%) | 22/50 (44.0%) | automatic 0/5 (0.0%), assisted 3/5 (60.0%) | 4400/10000 (44.0%) |
+| [CortexM2Lean](https://github.com/ANRGUSC/cortexm2lean/blob/1eed4e668e421843065d77713a660f65aa2d8741/docs/scorecard.md) | ARMv6-M | 82/82 (100.0%) | 50/50 (100.0%) | 50/50 (100.0%) | 23/50 (46.0%) | automatic 0/5 (0.0%), assisted 2/5 (40.0%) | 4600/10000 (46.0%) |
+| [CortexM2Lean](https://github.com/ANRGUSC/cortexm2lean/blob/1eed4e668e421843065d77713a660f65aa2d8741/docs/scorecard.md) | ARMv7-M | 225/225 (100.0%) | 50/50 (100.0%) | 50/50 (100.0%) | 28/50 (56.0%) | automatic 0/5 (0.0%), assisted 3/5 (60.0%) | 5600/10000 (56.0%) |
 | [RV2Lean](https://github.com/ANRGUSC/rv2lean/pull/40) | RV32IMC | 74/75 (98.7%) | 50/50 (100.0%) | 50/50 (100.0%) | 23/50 (46.0%) | not measured | 4600/10000 (46.0%) |
 | [Wasm2Lean](https://github.com/ANRGUSC/formal-verification/tree/91ec8b79678f3f65d1cf1607b7543b7c1f059dd9/cc2lean/runners/wasm2lean) | Wasm core 1.0 | 172/172 (100.0%) | 50/50 (100.0%) | 50/50 (100.0%) | 0/50 (0.0%) | not measured | 0/10000 (0.0%) |
 
@@ -17,17 +17,17 @@ Labels behind measure 4:
 
 | Tool | Profile | unconditional | restricted | conditional | contradicted | unsupported | inconclusive |
 |---|---|---|---|---|---|---|---|
-| CortexM2Lean | ARMv6-M | 18 | 0 | 0 | 5 | 0 | 27 |
-| CortexM2Lean | ARMv7-M | 22 | 0 | 0 | 5 | 0 | 23 |
+| CortexM2Lean | ARMv6-M | 23 | 0 | 0 | 5 | 0 | 22 |
+| CortexM2Lean | ARMv7-M | 28 | 0 | 0 | 5 | 0 | 17 |
 | RV2Lean | RV32IMC | 23 | 0 | 0 | 5 | 0 | 22 |
 | Wasm2Lean | Wasm core 1.0 | 0 | 0 | 0 | 5 | 0 | 45 |
 
 Notes:
 
-- CortexM2Lean, ARMv6-M: measures 4 and 6 ran with 60 seconds or less instead of 300 for 27 of the unproved functions, so more may close.
 - CortexM2Lean, ARMv6-M: of the five contradicted functions, D13 and D35 have a Lean proof of the failure. For D12, D14 and D15 that proof ran out of memory or time, and the label rests on the cohort's reference run. The tool's own page lists those three as inconclusive.
-- CortexM2Lean, ARMv7-M: measures 4 and 6 ran with 60 seconds or less instead of 300 for 22 of the unproved functions, so more may close.
+- CortexM2Lean, ARMv6-M: a separate process judges each finished theorem: its exact statement, its axioms and a second kernel check. No proved row needs the start value of a writable global.
 - CortexM2Lean, ARMv7-M: of the five contradicted functions, D13 and D35 have a Lean proof of the failure. For D12, D14 and D15 that proof ran out of memory or time, and the label rests on the cohort's reference run. The tool's own page lists those three as inconclusive.
+- CortexM2Lean, ARMv7-M: a separate process judges each finished theorem: its exact statement, its axioms and a second kernel check. No proved row needs the start value of a writable global.
 - RV2Lean, RV32IMC: the five contradicted functions are shown by a run on which code and documentation differ, confirmed by the reference. There is no Lean proof of the failure.
 - RV2Lean, RV32IMC: measures 2 and 3 were run at 06859be by the author and by a separate reviewer (pull request 39). Measures 4 and 6 are from the contract prover at 0555ab1. A separate agent rebuilt 5 of the 23 proofs, checked the bytes and statements of all 23 and tried 13 false claims, which were all refused.
 - RV2Lean, RV32IMC: the prover trusts the contract file: one written to deceive it, with macros of its own, got a false claim accepted in that review. The 50 frozen contracts define no macros.
