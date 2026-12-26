@@ -30,11 +30,11 @@ def check(p, d):
 def row(d):
     F = list(d.get('functions', {}).values()); P = list(d.get('programs', {}).values()); f = d.get('forms'); n = 'not measured'
     return [f"[{d['tool']}]({d['evidence']})", d['profile'],
-            pct(f['validated'], f['total']) if f else n,
+            pct(f['validated'], f['total']) + (f", {f['modelled'] - f['validated']} more modelled only" if f['modelled'] > f['validated'] else '') if f else n,
             pct(sum(x['import'] for x in F), 50) if F else n,
             pct(sum(x.get('agree', 0) == 200 for x in F), 50) if F and 'agree' in F[0] else n,
             pct(sum(x['label'] == 'unconditional' for x in F), 50) if F and 'label' in F[0] else n,
-            pct(sum(x['label'] == 'unconditional' for x in P), 5) + (f", {sum(x['label'] == 'unconditional' and x.get('assisted', False) for x in P)} assisted" if P else '') if P else n,
+            f"automatic {pct(sum(x['label'] == 'unconditional' and not x.get('assisted', False) for x in P), 5)}, assisted {pct(sum(x['label'] == 'unconditional' and x.get('assisted', False) for x in P), 5)}" if P else n,
             pct(sum(x['admitted'] for x in F), 10000) if F and 'admitted' in F[0] else n]
 def case(d):
     """A case study is a table of its own, outside the six measures."""
@@ -58,7 +58,12 @@ def main():
             o += [f"| {d['tool']} | {d['profile']} | " + ' | '.join(str(sum(x['label'] == l for x in d['functions'].values())) for l in LABELS) + ' |' for d in L] + ['']
         N = [f"- {d['tool']}, {d['profile']}: {n}." for d in R for n in d.get('notes', [])]
         if N: o += ['Notes:', ''] + N + ['']
-    o += ['**Ceilings:** on the development side 45 of 50 functions and 4 of 5 programs, on the held-out side 47 of 50 and 4 of 5. The original code of the others contradicts its own documentation.', '']
+    o += ['**How to read it**', '',
+          '- **Ceilings:** a tool that makes no mistake reaches 45 of 50 functions on the development side and 47 of 50 on the held-out side. The original code of the others contradicts its own documentation. One program on each side does so too, which leaves 4 of 5. On ARMv6-M the development side leaves 3 of 5, because one more frozen program is ARMv7-M code.',
+          '- **Samples:** the inputs on which the original code breaks its documentation are left out of the 200 samples, so measures 3 and 6 do not show them. Measure 4 does.',
+          '- **Assumed by every unconditional proof:** for machine code the calling convention, a valid stack and return address, and valid memory as the contract names it. For Wasm the instance, its memory and its imports.',
+          '- **Outside every theorem:** the compiler and the operating system or board, concurrency, and whether the model of the instructions is right. Measures 1 and 3 test that last point.',
+          '- **Measure 5:** automatic proofs come from the tool alone, assisted ones were written by an agent with the tool.', '']
     for p in sorted((H / 'case-studies').glob('*.json')): o += case(json.loads(p.read_text()))
     (H / 'RESULTS.md').write_text('\n'.join(o)); print('\n'.join(o))
 if __name__ == '__main__': main()

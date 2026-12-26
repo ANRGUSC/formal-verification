@@ -364,6 +364,7 @@
   }
  },
  "notes": [
-  "the five contradicted functions are shown by a run on which code and documentation differ, confirmed by the reference. There is no Lean proof of the failure"
+  "the five contradicted functions are shown by a run on which code and documentation differ, confirmed by the reference. There is no Lean proof of the failure",
+  "35 functions were not attempted, because the measured version makes no functional summary of a loop. That version also has no command that takes a contract: the hub's runner tried one fixed proof script on the other functions, so part of the 0 may lie in the runner"
  ]
 }

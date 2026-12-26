@@ -125,7 +125,7 @@
    "import": true,
    "agree": 200,
    "admitted": 0,
-   "cause": "documented input breaks the contract on the final file in Unicorn: {\"a\": [-2, 300]} with requirement 1; import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000aaa",
+   "cause": "documented input breaks the contract on the final file in Unicorn: {\"a\": [-2, 300]} with requirement 1",
    "label": "contradicted",
    "seconds": 300.2
   },
@@ -133,7 +133,7 @@
    "import": true,
    "agree": 200,
    "admitted": 0,
-   "cause": "documented input breaks the contract on the final file in Unicorn: array head with 65534 members; import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000aaa",
+   "cause": "documented input breaks the contract on the final file in Unicorn: array head with 65534 members",
    "label": "contradicted",
    "seconds": 2.3
   },
@@ -141,7 +141,7 @@
    "import": true,
    "agree": 200,
    "admitted": 0,
-   "cause": "documented input breaks the contract on the final file in Unicorn: {_ 1:5, -2^64:0, 2:7}, label 2; import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000aaa",
+   "cause": "documented input breaks the contract on the final file in Unicorn: {_ 1:5, -2^64:0, 2:7}, label 2",
    "label": "contradicted",
    "seconds": 300.1
   },
@@ -149,7 +149,7 @@
    "import": true,
    "agree": 200,
    "admitted": 0,
-   "cause": "documented input breaks the contract on the final file in Unicorn: nb = 0: the manual promises EINVAL; import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000102",
+   "cause": "documented input breaks the contract on the final file in Unicorn: nb = 0: the manual promises EINVAL",
    "label": "contradicted",
    "seconds": 39.6
   },
@@ -484,6 +484,7 @@
  },
  "notes": [
   "the five contradicted functions are shown by a run on which code and documentation differ, confirmed by the reference. There is no Lean proof of the failure",
-  "measures 2 and 3 were run at 06859be by the author and by a separate reviewer. Measures 4 and 6 are from the contract prover at 0555ab1. A separate agent rebuilt 5 of the 23 proofs, checked the bytes and statements of all 23 and tried 13 false claims, which were all refused"
+  "measures 2 and 3 were run at 06859be by the author and by a separate reviewer (pull request 39). Measures 4 and 6 are from the contract prover at 0555ab1. A separate agent rebuilt 5 of the 23 proofs, checked the bytes and statements of all 23 and tried 13 false claims, which were all refused",
+  "the prover trusts the contract file: one written to deceive it, with macros of its own, got a false claim accepted in that review. The 50 frozen contracts define no macros"
  ]
 }

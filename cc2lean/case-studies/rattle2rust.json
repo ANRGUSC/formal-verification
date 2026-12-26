@@ -17,7 +17,7 @@
      null
     ],
     [
-     "Machine code agrees with the emulator on 96 inputs each",
+     "Machine code, run in an emulator, gives the expected result on 96 inputs each",
      [
       80,
       80

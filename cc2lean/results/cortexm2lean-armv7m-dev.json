@@ -92,9 +92,9 @@
   "D12": {
    "import": true,
    "agree": 200,
-   "label": "inconclusive",
+   "label": "contradicted",
    "admitted": 0,
-   "cause": "no output"
+   "cause": "the original code breaks its documentation on an intended input. The Lean proof of the failure ran out of memory or time"
   },
   "D13": {
    "import": true,
@@ -106,16 +106,16 @@
   "D14": {
    "import": true,
    "agree": 200,
-   "label": "inconclusive",
+   "label": "contradicted",
    "admitted": 0,
-   "cause": "no output"
+   "cause": "the original code breaks its documentation on an intended input. The Lean proof of the failure ran out of memory or time"
   },
   "D15": {
    "import": true,
    "agree": 200,
-   "label": "inconclusive",
+   "label": "contradicted",
    "admitted": 0,
-   "cause": "no output"
+   "cause": "the original code breaks its documentation on an intended input. The Lean proof of the failure ran out of memory or time"
   },
   "D16": {
    "import": true,
@@ -392,6 +392,6 @@
  },
  "notes": [
   "measures 4 and 6 ran with 60 seconds or less instead of 300 for 22 of the unproved functions, so more may close",
-  "a function counts as contradicted only with a Lean proof of the failure. D12, D14 and D15 also contradict their documentation, but that proof ran out of memory or time"
+  "of the five contradicted functions, D13 and D35 have a Lean proof of the failure. For D12, D14 and D15 that proof ran out of memory or time, and the label rests on the cohort's reference run. The tool's own page lists those three as inconclusive"
  ]
 }
