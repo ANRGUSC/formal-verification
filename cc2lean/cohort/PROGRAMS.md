@@ -18,6 +18,6 @@ Eligible sbase tools have at most 150 non-empty lines and use only arguments, st
 One agent built the programs and contracts, and a second one reviewed them. Every shared program ran 50 inputs natively, under QEMU and under Node's WASI with equal results. The Cortex-M examples ran in Unicorn.
 
 ## Rules
-- The contract follows the documentation. PD3 breaks its manual on some non-ASCII input. `deviates` marks those inputs. A proof that needs `deviates = false` is labelled **Restricted**, so the ceiling for complete guarantees is 4 of 5 on RV32, A64 and Wasm, and 4 of 5 on Cortex-M. The same ceilings hold on the held-out side.
+- The contract follows the documentation. One contract marks the inputs on which program and documentation differ. A proof that leaves them out is labelled **Restricted**, so the ceiling for complete guarantees is 4 of 5 on RV32, A64 and Wasm, and 4 of 5 on Cortex-M. The same ceilings hold on the held-out side.
 - Host assumption: writes succeed and are complete, and a read can return fewer bytes than asked.
 - `check_program.py` rebuilds nothing by itself. `build.py` makes the final files byte for byte with clang and lld 18, and `fetch_sources.sh` gets the pinned sources.

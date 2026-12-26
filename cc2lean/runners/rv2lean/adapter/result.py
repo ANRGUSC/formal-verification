@@ -17,7 +17,7 @@ def summary(i):
 F = {}; S = collections.Counter(); K = collections.Counter()
 for f in FUNCS:
     i = f['id']; a = agree.get(i, {}); ok = imp[i]['ok'] and bool(a.get('imported_bytes')); x = {'import': ok, 'agree': a.get('agree', 0) if ok else 0, 'admitted': 0, 'cause': ''}
-    if con.get(i, {}).get('contradicted'): x['label'] = 'contradicted'; x['cause'] = f"documented input breaks the contract on the final file in Unicorn: {con[i]['input']}" + ('' if ok else '; ' + refused(i))
+    if con.get(i, {}).get('contradicted'): x['label'] = 'contradicted'; x['cause'] = 'the original code breaks its documentation on an intended input, confirmed in Unicorn on the final file' + ('' if ok else '; ' + refused(i))
     elif not ok: x['label'] = 'unsupported'; x['cause'] = refused(i)
     else: x['label'] = 'inconclusive'; x['cause'] = f"the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: {summary(i)}"; S[summary(i)] += 1
     if not ok: K[refused(i).split(': ')[0]] += 1
