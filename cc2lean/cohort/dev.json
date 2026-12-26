@@ -1,0 +1,824 @@
+{
+ "cohort": "cc2lean-shared-v1",
+ "side": "dev",
+ "seed": "cc2lean-shared-v1",
+ "projects": {
+  "base64ct": {
+   "url": "https://github.com/RustCrypto/formats",
+   "commit": "5c1cd0e4565d18f5dec08143a086a9011a97f390",
+   "excluded": {
+    "Rust-only type in signature": 57,
+    "over 40 lines": 4,
+    "test or CPU-specific": 13,
+    "generic": 2
+   },
+   "eligible": 6
+  },
+  "byteorder": {
+   "url": "https://github.com/BurntSushi/byteorder",
+   "commit": "26fab7072f690578170fec7dc1563d8a7b0e15a6",
+   "excluded": {
+    "generic": 1,
+    "Rust-only type in signature": 19,
+    "floating point signature": 4,
+    "test or CPU-specific": 8
+   },
+   "eligible": 37
+  },
+  "chrono": {
+   "url": "https://github.com/chronotope/chrono",
+   "commit": "e7742ad343abc486d11655b2b8e1a6520e6e82ec",
+   "excluded": {
+    "Rust-only type in signature": 786,
+    "generic": 140,
+    "test or CPU-specific": 218,
+    "test or CPU-specific file": 4,
+    "over 40 lines": 25,
+    "floating point signature": 2
+   },
+   "eligible": 7
+  },
+  "fastrand": {
+   "url": "https://github.com/smol-rs/fastrand",
+   "commit": "3ec0158cfee9bba43dccd3132fa07f1388f6b6cd",
+   "excluded": {
+    "Rust-only type in signature": 21,
+    "generic": 10,
+    "floating point signature": 8,
+    "test or CPU-specific": 3,
+    "over 40 lines": 1
+   },
+   "eligible": 11
+  },
+  "heatshrink": {
+   "url": "https://github.com/atomicobject/heatshrink",
+   "commit": "7d419e1fa4830d0b919b9b6a91fe2fb786cf3280",
+   "excluded": {
+    "over 40 lines": 5
+   },
+   "eligible": 35
+  },
+  "inih": {
+   "url": "https://github.com/benhoyt/inih",
+   "commit": "523093ea012a3591550a676f9d811557a1243ee0",
+   "excluded": {
+    "over 40 lines": 1,
+    "function pointer in signature": 4
+   },
+   "eligible": 5
+  },
+  "ipnet": {
+   "url": "https://github.com/krisprice/ipnet",
+   "commit": "cbf2cda5d652f2478f7e97b4870faba4a3be0f79",
+   "excluded": {
+    "Rust-only type in signature": 156,
+    "test or CPU-specific": 24,
+    "generic": 11,
+    "over 40 lines": 2
+   },
+   "eligible": 0
+  },
+  "jansson": {
+   "url": "https://github.com/akheron/jansson",
+   "commit": "f45949628af4dedf148f3d806407f44eb17d8872",
+   "excluded": {
+    "over 40 lines": 33,
+    "floating point signature": 10,
+    "function pointer in signature": 9,
+    "variadic": 14,
+    "under 3 lines": 7
+   },
+   "eligible": 188
+  },
+  "libcanard": {
+   "url": "https://github.com/OpenCyphal/libcanard",
+   "commit": "ca285a4426ac51ad96fad2b64e9db52ba36bfee5",
+   "excluded": {
+    "function pointer in signature": 6,
+    "under 3 lines": 10,
+    "over 40 lines": 11
+   },
+   "eligible": 94
+  },
+  "libmodbus": {
+   "url": "https://github.com/stephane/libmodbus",
+   "commit": "a9b025d12289855490b10d77461c99e001abfc0f",
+   "excluded": {
+    "over 40 lines": 31,
+    "variadic": 1,
+    "floating point signature": 10,
+    "function pointer in signature": 1
+   },
+   "eligible": 77
+  },
+  "lwrb": {
+   "url": "https://github.com/MaJerle/lwrb",
+   "commit": "d962f5199329971ee36fbd97a50ec68817ed172c",
+   "excluded": {
+    "function pointer in signature": 1,
+    "over 40 lines": 3
+   },
+   "eligible": 19
+  },
+  "qcbor": {
+   "url": "https://github.com/laurencelundblade/QCBOR",
+   "commit": "d38b27141766c17f1a2e85747277d5c9af578452",
+   "excluded": {
+    "floating point signature": 48,
+    "over 40 lines": 43,
+    "function pointer in signature": 4
+   },
+   "eligible": 468
+  },
+  "sds": {
+   "url": "https://github.com/antirez/sds",
+   "commit": "5347739b1581fcba74fd5cab1fc21d2aef317d71",
+   "excluded": {
+    "over 40 lines": 6,
+    "variadic": 2,
+    "under 3 lines": 3
+   },
+   "eligible": 38
+  },
+  "siphasher": {
+   "url": "https://github.com/jedisct1/rust-siphash",
+   "commit": "d03763fe8a45a5e7653df673398376174a2ffe5f",
+   "excluded": {
+    "Rust-only type in signature": 121,
+    "generic": 5,
+    "test or CPU-specific file": 1,
+    "test or CPU-specific": 6
+   },
+   "eligible": 1
+  },
+  "utf8proc": {
+   "url": "https://github.com/JuliaStrings/utf8proc",
+   "commit": "f72a4023617e2d879f2ca93086fd02bc7e3149fe",
+   "excluded": {
+    "over 40 lines": 5,
+    "function pointer in signature": 1
+   },
+   "eligible": 32
+  },
+  "uzlib": {
+   "url": "https://github.com/pfalcon/uzlib",
+   "commit": "6d60d651a4499a64f2e5b21b4cc08d98cb84b5c1",
+   "excluded": {
+    "over 40 lines": 6
+   },
+   "eligible": 24
+  }
+ },
+ "functions": [
+  {
+   "id": "D01",
+   "project": "jansson",
+   "lang": "c",
+   "file": "src/hashtable_seed.c",
+   "name": "json_object_seed",
+   "lines": [
+    199,
+    218
+   ],
+   "signature": "void json_object_seed(size_t seed)",
+   "source_sha256": "d2a12217ca81b0db01aed1cce04a30d99013364445812ac3c3e04b9ccee488a4"
+  },
+  {
+   "id": "D02",
+   "project": "libcanard",
+   "lang": "c",
+   "file": "libcanard/canard.c",
+   "name": "canard_refcount_dec",
+   "lines": [
+    388,
+    401
+   ],
+   "signature": "void canard_refcount_dec(canard_t* const self, const canard_bytes_t obj)",
+   "source_sha256": "ad5ad6236a3db89a72fb8796f8732a32ac9bb6579fbf934df9581f657a943c6b"
+  },
+  {
+   "id": "D03",
+   "project": "qcbor",
+   "lang": "c",
+   "file": "inc/qcbor/qcbor_decode.h",
+   "name": "QCBORDecode_IsNotWellFormedError",
+   "lines": [
+    1673,
+    1682
+   ],
+   "signature": "static inline bool QCBORDecode_IsNotWellFormedError(const QCBORError uErr)",
+   "source_sha256": "260ee199f26fc89c838025b4cdbe7bdf23928632b5997b9dcdb45a3533b78839"
+  },
+  {
+   "id": "D04",
+   "project": "heatshrink",
+   "lang": "c",
+   "file": "heatshrink_decoder.c",
+   "name": "heatshrink_decoder_reset",
+   "lines": [
+    80,
+    92
+   ],
+   "signature": "void heatshrink_decoder_reset(heatshrink_decoder *hsd)",
+   "source_sha256": "2a216c1ac555ce65cc2dae68ca427a4e30cf4f2dd4c3c19c185afbb52f635b53"
+  },
+  {
+   "id": "D05",
+   "project": "qcbor",
+   "lang": "c",
+   "file": "src/qcbor_decode.c",
+   "name": "StringAllocator_Reallocate",
+   "lines": [
+    617,
+    624
+   ],
+   "signature": "static UsefulBuf StringAllocator_Reallocate(const QCBORInternalAllocator *pMe, const void *pMem, size_t uSize)",
+   "source_sha256": "5b9131f6d26690bd90d425a589d73d8eea1b17c47bf590ea8964900b135b675c"
+  },
+  {
+   "id": "D06",
+   "project": "libmodbus",
+   "lang": "c",
+   "file": "src/modbus-data.c",
+   "name": "modbus_get_byte_from_bits",
+   "lines": [
+    61,
+    76
+   ],
+   "signature": "uint8_t modbus_get_byte_from_bits(const uint8_t *src, int idx, unsigned int nb_bits)",
+   "source_sha256": "bed879af37bf2b7c04e370ef4c2b0eaff09b1477dc923b1a0d22c4e26f39b96e"
+  },
+  {
+   "id": "D07",
+   "project": "jansson",
+   "lang": "c",
+   "file": "src/value.c",
+   "name": "json_array_clear",
+   "lines": [
+    624,
+    637
+   ],
+   "signature": "int json_array_clear(json_t *json)",
+   "source_sha256": "239ab9708630e789b5d5b0ea5cb0bd77a5ff879d7e567e500725f7edb356707e"
+  },
+  {
+   "id": "D08",
+   "project": "qcbor",
+   "lang": "c",
+   "file": "src/qcbor_decode.c",
+   "name": "QCBORDecode_Finish",
+   "lines": [
+    2883,
+    2894
+   ],
+   "signature": "QCBORError QCBORDecode_Finish(QCBORDecodeContext *pMe)",
+   "source_sha256": "894451892c7a10660f2075d2a380de0aaee0ea361a500571edad29ed88cb06d2"
+  },
+  {
+   "id": "D09",
+   "project": "uzlib",
+   "lang": "c",
+   "file": "src/tinflate.c",
+   "name": "uzlib_uncompress_init",
+   "lines": [
+    552,
+    562
+   ],
+   "signature": "void uzlib_uncompress_init(TINF_DATA *d, void *dict, unsigned int dictLen)",
+   "source_sha256": "a4c6c809a952a02edbd313477ab997ef9168b48247308381ffaae16bcdd1a892"
+  },
+  {
+   "id": "D10",
+   "project": "qcbor",
+   "lang": "c",
+   "file": "src/qcbor_encode.c",
+   "name": "QCBOREncode_Private_CheckDecreaseNesting",
+   "lines": [
+    825,
+    857
+   ],
+   "signature": "static bool QCBOREncode_Private_CheckDecreaseNesting(QCBOREncodeContext *pMe, const uint8_t uMajorType)",
+   "source_sha256": "2b052ac27f11b54c737b3a1309125384a5d4d5fa97958f22e5b8b80221661c58"
+  },
+  {
+   "id": "D11",
+   "project": "libmodbus",
+   "lang": "c",
+   "file": "src/modbus-tcp.c",
+   "name": "_modbus_tcp_check_integrity",
+   "lines": [
+    195,
+    198
+   ],
+   "signature": "static int _modbus_tcp_check_integrity(modbus_t *ctx, uint8_t *msg, const int msg_length)",
+   "source_sha256": "afd52500edeba614590552d65dcc84c9148cf907ae4a3cd25fd706a7231be9ff"
+  },
+  {
+   "id": "D12",
+   "project": "qcbor",
+   "lang": "c",
+   "file": "src/qcbor_decode.c",
+   "name": "QCBORDecode_GetDecimalFractionInMapSZ",
+   "lines": [
+    7083,
+    7106
+   ],
+   "signature": "void QCBORDecode_GetDecimalFractionInMapSZ(QCBORDecodeContext *pMe, const char *szLabel, const uint8_t uTagRequirement, int64_t *pnMantissa, int64_t *pnExponent)",
+   "source_sha256": "61455764a336a6470f836f49a9555e70fcd156fc6efc1c0caa4954c35f19acd9"
+  },
+  {
+   "id": "D13",
+   "project": "qcbor",
+   "lang": "c",
+   "file": "inc/qcbor/qcbor_spiffy_decode.h",
+   "name": "QCBORDecode_GetTextString",
+   "lines": [
+    2570,
+    2582
+   ],
+   "signature": "static inline void QCBORDecode_GetTextString(QCBORDecodeContext *pMe, UsefulBufC *pValue)",
+   "source_sha256": "c929736f35bf9ea92569e9f6bd2c1e16c60a1a61ad4fb5b1771378230fd8ad32"
+  },
+  {
+   "id": "D14",
+   "project": "qcbor",
+   "lang": "c",
+   "file": "inc/qcbor/qcbor_spiffy_decode.h",
+   "name": "QCBORDecode_GetUInt64ConvertInMapN",
+   "lines": [
+    2193,
+    2205
+   ],
+   "signature": "static inline void QCBORDecode_GetUInt64ConvertInMapN(QCBORDecodeContext *pMe, const int64_t nLabel, const uint32_t uConvertTypes, uint64_t *puValue)",
+   "source_sha256": "57e0cf58fac1e615fedce83f28de90e33c4759c48ad9e095cfc199e994de98ac"
+  },
+  {
+   "id": "D15",
+   "project": "libmodbus",
+   "lang": "c",
+   "file": "src/modbus.c",
+   "name": "modbus_read_input_registers",
+   "lines": [
+    1621,
+    1644
+   ],
+   "signature": "int modbus_read_input_registers(modbus_t *ctx, int addr, int nb, uint16_t *dest)",
+   "source_sha256": "76c296e557cba6090b091959b2befa8b322ddea5958797b16d0e2a0345bc6bff"
+  },
+  {
+   "id": "D16",
+   "project": "sds",
+   "lang": "c",
+   "file": "sds.c",
+   "name": "sdsjoinsds",
+   "lines": [
+    1120,
+    1129
+   ],
+   "signature": "sds sdsjoinsds(sds *argv, int argc, const char *sep, size_t seplen)",
+   "source_sha256": "088d4127dd1d3ab2fefa9ea72234fad2473288f81d8ba54f50b037399c71acc0"
+  },
+  {
+   "id": "D17",
+   "project": "utf8proc",
+   "lang": "c",
+   "file": "utf8proc.c",
+   "name": "grapheme_break_simple",
+   "lines": [
+    261,
+    289
+   ],
+   "signature": "static utf8proc_bool grapheme_break_simple(int lbc, int tbc)",
+   "source_sha256": "be04714b80ae3719678037615a80fb0228d17b0fc1916ff03909c3e4248bf191"
+  },
+  {
+   "id": "D18",
+   "project": "jansson",
+   "lang": "c",
+   "file": "src/value.c",
+   "name": "json_delete",
+   "lines": [
+    1010,
+    1035
+   ],
+   "signature": "void json_delete(json_t *json)",
+   "source_sha256": "735993ff17f4df5db8ba7ac648e60754ad8d04aca705e4e7673a37826bc16ed3"
+  },
+  {
+   "id": "D19",
+   "project": "jansson",
+   "lang": "c",
+   "file": "src/memory.c",
+   "name": "jsonp_realloc",
+   "lines": [
+    39,
+    62
+   ],
+   "signature": "void *jsonp_realloc(void *ptr, size_t originalSize, size_t newSize)",
+   "source_sha256": "d6a1b4d614220b6a9153cdb428bc1b2988476a3970ca92844473d049ef089fbf"
+  },
+  {
+   "id": "D20",
+   "project": "heatshrink",
+   "lang": "c",
+   "file": "heatshrink_encoder.c",
+   "name": "get_input_buffer_size",
+   "lines": [
+    392,
+    395
+   ],
+   "signature": "static uint16_t get_input_buffer_size(heatshrink_encoder *hse)",
+   "source_sha256": "7712b90165a6c5c0b53aa31d3e02c29ec76506a35b8984b670d4cbc4a8f6174f"
+  },
+  {
+   "id": "D21",
+   "project": "jansson",
+   "lang": "c",
+   "file": "src/value.c",
+   "name": "json_delete_array",
+   "lines": [
+    468,
+    476
+   ],
+   "signature": "static void json_delete_array(json_array_t *array)",
+   "source_sha256": "746d40887afb76b43742ce258305d807be4a9e0837f6883914b289d3520fcbcb"
+  },
+  {
+   "id": "D22",
+   "project": "jansson",
+   "lang": "c",
+   "file": "src/error.c",
+   "name": "jsonp_error_init",
+   "lines": [
+    4,
+    15
+   ],
+   "signature": "void jsonp_error_init(json_error_t *error, const char *source)",
+   "source_sha256": "ebcbf2cbde5af1f15930a60aed2373b789a3e19e15fdb740bda5e35a67a5ebb7"
+  },
+  {
+   "id": "D23",
+   "project": "utf8proc",
+   "lang": "c",
+   "file": "utf8proc.c",
+   "name": "utf8proc_errmsg",
+   "lines": [
+    107,
+    122
+   ],
+   "signature": "UTF8PROC_DLLEXPORT const char *utf8proc_errmsg(utf8proc_ssize_t errcode)",
+   "source_sha256": "f6133d567b0c1b38511e43ef5787b0c7f0500faf91195166e3cc37a2f36a625c"
+  },
+  {
+   "id": "D24",
+   "project": "jansson",
+   "lang": "c",
+   "file": "src/load.c",
+   "name": "parse_json",
+   "lines": [
+    857,
+    890
+   ],
+   "signature": "static json_t *parse_json(lex_t *lex, size_t flags, json_error_t *error)",
+   "source_sha256": "b7afe900f743b87514fb7f081b2a477e9d3aafbe7b53f6b063e97f770184baf9"
+  },
+  {
+   "id": "D25",
+   "project": "utf8proc",
+   "lang": "c",
+   "file": "utf8proc.c",
+   "name": "utf8proc_charwidth",
+   "lines": [
+    424,
+    426
+   ],
+   "signature": "UTF8PROC_DLLEXPORT int utf8proc_charwidth(utf8proc_int32_t c)",
+   "source_sha256": "88b7c2b62d220090f4b05d5fad28252a167c38d9286e5fad2923dd9ecda9091c"
+  },
+  {
+   "id": "D26",
+   "project": "libcanard",
+   "lang": "c",
+   "file": "libcanard/canard.c",
+   "name": "tx_transfer_new",
+   "lines": [
+    431,
+    459
+   ],
+   "signature": "static tx_transfer_t* tx_transfer_new(canard_t* const self, const canard_us_t deadline, const uint32_t can_id_template, const bool fd, void* const user_context)",
+   "source_sha256": "167c4bb29b338a9446174b19ef819bfd16b1861a84c3f499d25dd674bc510b9d"
+  },
+  {
+   "id": "D27",
+   "project": "libmodbus",
+   "lang": "c",
+   "file": "src/modbus-tcp.c",
+   "name": "_modbus_tcp_pi_free",
+   "lines": [
+    919,
+    929
+   ],
+   "signature": "static void _modbus_tcp_pi_free(modbus_t *ctx)",
+   "source_sha256": "f7315cab50e5c43348c83f602ae934e9167e04b5c7dbb042fd7f01ebce1b3531"
+  },
+  {
+   "id": "D28",
+   "project": "libcanard",
+   "lang": "c",
+   "file": "libcanard/canard.c",
+   "name": "canard_poll",
+   "lines": [
+    2042,
+    2072
+   ],
+   "signature": "void canard_poll(canard_t* const self, const uint_least8_t tx_ready_iface_bitmap)",
+   "source_sha256": "f40027d4cf164bb4d12f37b0db380bb15c7985974f98d142aba4a61444c52f8a"
+  },
+  {
+   "id": "D29",
+   "project": "libmodbus",
+   "lang": "c",
+   "file": "src/modbus-tcp.c",
+   "name": "_modbus_tcp_close",
+   "lines": [
+    524,
+    531
+   ],
+   "signature": "static void _modbus_tcp_close(modbus_t *ctx)",
+   "source_sha256": "e8be7e8af3a16895d5a96b1404ae6c7873f962abc73580846cf07fe71cba46bc"
+  },
+  {
+   "id": "D30",
+   "project": "libcanard",
+   "lang": "c",
+   "file": "libcanard/canard.c",
+   "name": "crc_add_byte",
+   "lines": [
+    193,
+    196
+   ],
+   "signature": "static uint16_t crc_add_byte(const uint16_t crc, const byte_t byte)",
+   "source_sha256": "729ac093ae36568d3bcd42f0944b3929b805b37390d0a8d07f6493139951f647"
+  },
+  {
+   "id": "D31",
+   "project": "utf8proc",
+   "lang": "c",
+   "file": "utf8proc.c",
+   "name": "utf8proc_category_string",
+   "lines": [
+    436,
+    439
+   ],
+   "signature": "UTF8PROC_DLLEXPORT const char *utf8proc_category_string(utf8proc_int32_t c)",
+   "source_sha256": "c1db0c4c4ff9304e388cd2a3089c6935b7875d53e99237dfc06e38c9d8380bd3"
+  },
+  {
+   "id": "D32",
+   "project": "libmodbus",
+   "lang": "c",
+   "file": "src/modbus-rtu.c",
+   "name": "_modbus_rtu_pre_check_confirmation",
+   "lines": [
+    353,
+    372
+   ],
+   "signature": "static int _modbus_rtu_pre_check_confirmation(modbus_t *ctx, const uint8_t *req, const uint8_t *rsp, int rsp_length)",
+   "source_sha256": "a5c7f771ee951a232fa479facdd2d5cf18c4c6a88b0ef42395b492fa7c8a131a"
+  },
+  {
+   "id": "D33",
+   "project": "libcanard",
+   "lang": "c",
+   "file": "libcanard/canard.c",
+   "name": "rx_route",
+   "lines": [
+    1597,
+    1604
+   ],
+   "signature": "static canard_subscription_t* rx_route(const canard_t* const self, const frame_t* const fr)",
+   "source_sha256": "765dfb371cdaa8592ad2f9d6807a3f791bfd92f8580bf4381e9edc97f3504293"
+  },
+  {
+   "id": "D34",
+   "project": "sds",
+   "lang": "c",
+   "file": "sds.c",
+   "name": "sdsdup",
+   "lines": [
+    160,
+    162
+   ],
+   "signature": "sds sdsdup(const sds s)",
+   "source_sha256": "d144a6f044473a9ca063c6c90da172539ffc170005af551a5a16904211e3943d"
+  },
+  {
+   "id": "D35",
+   "project": "libmodbus",
+   "lang": "c",
+   "file": "src/modbus.c",
+   "name": "modbus_set_error_recovery",
+   "lines": [
+    2020,
+    2030
+   ],
+   "signature": "int modbus_set_error_recovery(modbus_t *ctx, modbus_error_recovery_mode error_recovery)",
+   "source_sha256": "d45c18afb36021bccbef74e468d783fcaf1ef987223f952b6ed187473dbca634"
+  },
+  {
+   "id": "D36",
+   "project": "chrono",
+   "lang": "rust",
+   "file": "src/naive/date/mod.rs",
+   "name": "div_mod_floor",
+   "lines": [
+    2507,
+    2509
+   ],
+   "signature": "const fn div_mod_floor(val: i32, div: i32) -> (i32, i32)",
+   "source_sha256": "3417ac0de8a920da6f4512c7c1e7bd5d82f7e55b6f86cc97a417615e7efd6d50"
+  },
+  {
+   "id": "D37",
+   "project": "fastrand",
+   "lang": "rust",
+   "file": "src/lib.rs",
+   "name": "mul_high_u32",
+   "lines": [
+    238,
+    240
+   ],
+   "signature": "fn mul_high_u32(a: u32, b: u32) -> u32",
+   "source_sha256": "1d8fe6c77098e345fbd8a2d4fad190d7e371606ba40c83935eb4121aa0388738"
+  },
+  {
+   "id": "D38",
+   "project": "base64ct",
+   "lang": "rust",
+   "file": "base64ct/src/encoding.rs",
+   "name": "encoded_len_inner",
+   "lines": [
+    364,
+    377
+   ],
+   "signature": "const fn encoded_len_inner(n: usize, padded: bool) -> Option<usize>",
+   "source_sha256": "106f2e742e30f0e53844d95002d455b1ddc3e590eb662269ae6bebd39763448b"
+  },
+  {
+   "id": "D39",
+   "project": "byteorder",
+   "lang": "rust",
+   "file": "src/lib.rs",
+   "name": "BigEndian::write_u16",
+   "lines": [
+    1945,
+    1947
+   ],
+   "signature": "fn write_u16(buf: &mut [u8], n: u16)",
+   "source_sha256": "7ef4e973f6526ac9c229cff53456778c92835a1c85b5434a7459e3940899db28"
+  },
+  {
+   "id": "D40",
+   "project": "base64ct",
+   "lang": "rust",
+   "file": "base64ct/src/alphabet/shacrypt.rs",
+   "name": "Base64ShaCrypt::decode_3bytes",
+   "lines": [
+    39,
+    53
+   ],
+   "signature": "fn decode_3bytes(src: &[u8], dst: &mut [u8]) -> i16",
+   "source_sha256": "08d83800e7d733b78c7dc26649e2d49efb9c55efee9c4b2ba6d76eb3ddfcedf0"
+  },
+  {
+   "id": "D41",
+   "project": "byteorder",
+   "lang": "rust",
+   "file": "src/lib.rs",
+   "name": "LittleEndian::from_slice_u16",
+   "lines": [
+    2205,
+    2211
+   ],
+   "signature": "fn from_slice_u16(numbers: &mut [u16])",
+   "source_sha256": "1d51f06aa41b25f3730db9dd644dc93935c7eaa8c9e4d46d3fa4929677f0ab87"
+  },
+  {
+   "id": "D42",
+   "project": "byteorder",
+   "lang": "rust",
+   "file": "src/lib.rs",
+   "name": "BigEndian::read_u16_into",
+   "lines": [
+    1993,
+    1995
+   ],
+   "signature": "fn read_u16_into(src: &[u8], dst: &mut [u16])",
+   "source_sha256": "ce66bced96a848fe70c01467b662e07c292d5ac44e5f09ccc1dc8e0f97a2e2b6"
+  },
+  {
+   "id": "D43",
+   "project": "byteorder",
+   "lang": "rust",
+   "file": "src/lib.rs",
+   "name": "BigEndian::read_u64",
+   "lines": [
+    1917,
+    1919
+   ],
+   "signature": "fn read_u64(buf: &[u8]) -> u64",
+   "source_sha256": "a21e658cdd26bb242420940dcf9fb938c0beff3e1436261fbebd4757b8cd9cb4"
+  },
+  {
+   "id": "D44",
+   "project": "byteorder",
+   "lang": "rust",
+   "file": "src/lib.rs",
+   "name": "unextend_sign",
+   "lines": [
+    100,
+    103
+   ],
+   "signature": "fn unextend_sign(val: i64, nbytes: usize) -> u64",
+   "source_sha256": "9ac133b3565871bfe849c17ba5a912d2064e698b93adbc074c385365434d7008"
+  },
+  {
+   "id": "D45",
+   "project": "fastrand",
+   "lang": "rust",
+   "file": "src/global_rng.rs",
+   "name": "alphabetic",
+   "lines": [
+    84,
+    86
+   ],
+   "signature": "pub fn alphabetic() -> char",
+   "source_sha256": "3ce17df7246fef7b9e0285e0fdce5c17314877f5748504264745193e391f28e1"
+  },
+  {
+   "id": "D46",
+   "project": "base64ct",
+   "lang": "rust",
+   "file": "base64ct/src/alphabet/shacrypt.rs",
+   "name": "Base64ShaCrypt::encode_3bytes",
+   "lines": [
+    56,
+    68
+   ],
+   "signature": "fn encode_3bytes(src: &[u8], dst: &mut [u8])",
+   "source_sha256": "ed13006d9c47fa2d07f109f40340e30c8814680391605345a2baad2ef2689b22"
+  },
+  {
+   "id": "D47",
+   "project": "fastrand",
+   "lang": "rust",
+   "file": "src/global_rng.rs",
+   "name": "bool",
+   "lines": [
+    78,
+    80
+   ],
+   "signature": "pub fn bool() -> bool",
+   "source_sha256": "6efab77bfb57552c8195997983c50fcc9dfbb6f8413bcdd95715bf6b518afde7"
+  },
+  {
+   "id": "D48",
+   "project": "byteorder",
+   "lang": "rust",
+   "file": "src/lib.rs",
+   "name": "LittleEndian::write_uint",
+   "lines": [
+    2145,
+    2152
+   ],
+   "signature": "fn write_uint(buf: &mut [u8], n: u64, nbytes: usize)",
+   "source_sha256": "dc31a25cf9423c68fb3619290b975e798eb00fdc345047af09c64582a75fd4fd"
+  },
+  {
+   "id": "D49",
+   "project": "byteorder",
+   "lang": "rust",
+   "file": "src/lib.rs",
+   "name": "LittleEndian::read_uint",
+   "lines": [
+    2109,
+    2114
+   ],
+   "signature": "fn read_uint(buf: &[u8], nbytes: usize) -> u64",
+   "source_sha256": "ad617bd99e094a65bd5a5eb3ca13af68d628b885568e4349736f2de3f4461cb8"
+  },
+  {
+   "id": "D50",
+   "project": "chrono",
+   "lang": "rust",
+   "file": "src/offset/local/tz_info/rule.rs",
+   "name": "is_leap_year",
+   "lines": [
+    764,
+    766
+   ],
+   "signature": "pub(crate) const fn is_leap_year(year: i32) -> bool",
+   "source_sha256": "3ce1cd6d3f620631580c2cd5e0837d03c15b859994a1c86c4f794461aade7a9e"
+  }
+ ]
+}
