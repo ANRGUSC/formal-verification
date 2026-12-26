@@ -37,3 +37,30 @@ Notes:
 Not run yet. It opens once, after all four tools are frozen by commit.
 
 **Ceilings:** on the development side 45 of 50 functions and 4 of 5 programs, on the held-out side 47 of 50 and 4 of 5. The original code of the others contradicts its own documentation.
+
+## Case study: Rattle2Rust
+
+The path from a Rattle program to RISC-V machine code, on a frozen roster of 100 small programs from six fields. It is a chain through a source language, so its rows are not comparable with the rows above. The 20 held-out programs were seen before by the project: they are held out for this round only.
+
+**[Source to machine code (RV32)](https://github.com/ANRGUSC/rattle2rust/blob/2b83cf04183e5098bbe6b19065f26552867218a4/contracts/campaign6-evaluation/README.md)**
+
+| Step | Development | Held out, seen before |
+|---|---|---|
+| Parsed, exported and compiled | 80/80 (100.0%) | not run yet |
+| Machine code agrees with the emulator on 96 inputs each | 80/80 (100.0%) | not run yet |
+| Source always finishes, kernel proof | 47/80 (58.8%) | not run yet |
+| Machine code matches its expression, kernel proof | 59/80 (73.8%) | not run yet |
+| Expressions equal, kernel proof | 37/80 (46.2%) | not run yet |
+| Whole chain in one kernel theorem | 24/80 (30.0%) | not run yet |
+
+Only the last line is a complete proof. The parser and exporter of the source are trusted. The 20 held-out programs have not been run through this chain yet.
+
+**[The compiler's own intermediate code](https://github.com/ANRGUSC/rattle2rust/blob/2b83cf04183e5098bbe6b19065f26552867218a4/contracts/campaign7-mir-evaluation/README.md)**
+
+| Step | Development | Held out, seen before |
+|---|---|---|
+| Function found in the compiler's output | 67/80 (83.8%) | 17/20 (85.0%) |
+| Accepted by the importer | 10/80 (12.5%) | 0/20 (0.0%) |
+| Normal form proved equal, kernel proof | 10/80 (12.5%) | 0/20 (0.0%) |
+
+A proof about the normal form says nothing yet about the program's purpose or its machine code. 16 programs share one module that the original compiler rejects, and they count as failures.

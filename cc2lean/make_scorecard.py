@@ -36,6 +36,14 @@ def row(d):
             pct(sum(x['label'] == 'unconditional' for x in F), 50) if F and 'label' in F[0] else n,
             pct(sum(x['label'] == 'unconditional' for x in P), 5) + (f", {sum(x['label'] == 'unconditional' and x.get('assisted', False) for x in P)} assisted" if P else '') if P else n,
             pct(sum(x['admitted'] for x in F), 10000) if F and 'admitted' in F[0] else n]
+def case(d):
+    """A case study is a table of its own, outside the six measures."""
+    o = [f"## Case study: {d['tool']}", '', d['about'], '']
+    for c in d['chains']:
+        for w, *x in c['rows']: assert all(y is None or 0 <= y[0] <= y[1] and y[1] == n for y, n in zip(x, (80, 20))), w
+        o += [f"**[{c['name']}]({c['evidence']})**", '', '| Step | Development | Held out, seen before |', '|---|---|---|']
+        o += [f"| {w} | " + ' | '.join(pct(*y) if y else 'not run yet' for y in x) + ' |' for w, *x in c['rows']] + ['', c['note'] + '.', '']
+    return o
 def main():
     D = [check(p, json.loads(p.read_text())) for p in sorted((H / 'results').glob('*.json'))]
     o = ['# CC2Lean results', '', '*In progress: rows appear as each tool reports.*', '', '*Made by `make_scorecard.py` from the files in `results/`. The rules are in [SCORECARD.md](SCORECARD.md). Measures and tools are never averaged.*', '']
@@ -51,5 +59,6 @@ def main():
         N = [f"- {d['tool']}, {d['profile']}: {n}." for d in R for n in d.get('notes', [])]
         if N: o += ['Notes:', ''] + N + ['']
     o += ['**Ceilings:** on the development side 45 of 50 functions and 4 of 5 programs, on the held-out side 47 of 50 and 4 of 5. The original code of the others contradicts its own documentation.', '']
+    for p in sorted((H / 'case-studies').glob('*.json')): o += case(json.loads(p.read_text()))
     (H / 'RESULTS.md').write_text('\n'.join(o)); print('\n'.join(o))
 if __name__ == '__main__': main()

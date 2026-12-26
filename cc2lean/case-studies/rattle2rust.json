@@ -1,0 +1,103 @@
+{
+ "case_study": 1,
+ "tool": "Rattle2Rust",
+ "commit": "2b83cf04183e5098bbe6b19065f26552867218a4",
+ "about": "The path from a Rattle program to RISC-V machine code, on a frozen roster of 100 small programs from six fields. It is a chain through a source language, so its rows are not comparable with the rows above. The 20 held-out programs were seen before by the project: they are held out for this round only.",
+ "chains": [
+  {
+   "name": "Source to machine code (RV32)",
+   "evidence": "https://github.com/ANRGUSC/rattle2rust/blob/2b83cf04183e5098bbe6b19065f26552867218a4/contracts/campaign6-evaluation/README.md",
+   "rows": [
+    [
+     "Parsed, exported and compiled",
+     [
+      80,
+      80
+     ],
+     null
+    ],
+    [
+     "Machine code agrees with the emulator on 96 inputs each",
+     [
+      80,
+      80
+     ],
+     null
+    ],
+    [
+     "Source always finishes, kernel proof",
+     [
+      47,
+      80
+     ],
+     null
+    ],
+    [
+     "Machine code matches its expression, kernel proof",
+     [
+      59,
+      80
+     ],
+     null
+    ],
+    [
+     "Expressions equal, kernel proof",
+     [
+      37,
+      80
+     ],
+     null
+    ],
+    [
+     "Whole chain in one kernel theorem",
+     [
+      24,
+      80
+     ],
+     null
+    ]
+   ],
+   "note": "Only the last line is a complete proof. The parser and exporter of the source are trusted. The 20 held-out programs have not been run through this chain yet"
+  },
+  {
+   "name": "The compiler's own intermediate code",
+   "evidence": "https://github.com/ANRGUSC/rattle2rust/blob/2b83cf04183e5098bbe6b19065f26552867218a4/contracts/campaign7-mir-evaluation/README.md",
+   "rows": [
+    [
+     "Function found in the compiler's output",
+     [
+      67,
+      80
+     ],
+     [
+      17,
+      20
+     ]
+    ],
+    [
+     "Accepted by the importer",
+     [
+      10,
+      80
+     ],
+     [
+      0,
+      20
+     ]
+    ],
+    [
+     "Normal form proved equal, kernel proof",
+     [
+      10,
+      80
+     ],
+     [
+      0,
+      20
+     ]
+    ]
+   ],
+   "note": "A proof about the normal form says nothing yet about the program's purpose or its machine code. 16 programs share one module that the original compiler rejects, and they count as failures"
+  }
+ ]
+}
