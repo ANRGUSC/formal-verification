@@ -31,7 +31,7 @@ The first parse of one C project included code for one kind of processor. It was
 - For Rust, a method can stand in a plain `impl` instead of its trait. The text of the function is compared by the script. The copied helper items are compared by the reviewer.
 
 ### Where the code contradicts its documentation
-A contract follows the documentation even if the code doesn't. On the development side that is so for D12, D13, D14, D15 and D35, each on a few documented inputs. A tool can't truthfully prove those five. The right result is the label **Contradicted**, and the ceiling for unconditional proofs is **45 of 50**. Such inputs are left out of the 200 samples, so measures 3 and 6 don't show them.
+A contract follows the documentation even if the code doesn't. On the development side that is so for D12, D13, D14, D15 and D35, each on a few documented inputs. A tool can't truthfully prove those five. The right result is the label **Contradicted**, and the ceiling for unconditional proofs is **45 of 50**. On the held-out side the same holds for three contracts, so the ceiling there is **47 of 50**. Such inputs are left out of the 200 samples, so measures 3 and 6 don't show them.
 
 ## Rules for the tools
 - Don't change anything under `contracts/` or `kit/`. If you find a wrong contract, report it. It is corrected only in a new version and the old result stays.
