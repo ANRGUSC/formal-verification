@@ -3,9 +3,9 @@
  "tool": "CortexM2Lean",
  "profile": "ARMv7-M",
  "side": "development",
- "commit": "6c2e8443462cbe640eb26b172b1ae41b912266a2",
- "command": "python3 bench/run.py; python3 tests/machine/coverage.py",
- "evidence": "https://github.com/ANRGUSC/cortexm2lean/tree/6c2e8443462cbe640eb26b172b1ae41b912266a2/evidence",
+ "commit": "9946482cdcea793c64e6bfb3e7e3d9691c7cc4c2",
+ "command": "python3 bench/run.py; python3 bench/prove.py; python3 bench/scorecard.py",
+ "evidence": "https://github.com/ANRGUSC/cortexm2lean/blob/9946482cdcea793c64e6bfb3e7e3d9691c7cc4c2/docs/scorecard.md",
  "forms": {
   "total": 225,
   "modelled": 225,
@@ -14,203 +14,384 @@
  "functions": {
   "D01": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "no rule for an instruction"
   },
   "D02": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "access that could not be placed"
   },
   "D03": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D04": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "time limit"
   },
   "D05": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D06": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "contract goal not solved"
   },
   "D07": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "time limit"
   },
   "D08": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D09": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D10": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D11": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D12": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "no output"
   },
   "D13": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "contradicted",
+   "admitted": 0,
+   "cause": "an input on which the code breaks its documentation"
   },
   "D14": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "no output"
   },
   "D15": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "no output"
   },
   "D16": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "load from a table at an unknown index"
   },
   "D17": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D18": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "memory bound not proved"
   },
   "D19": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "no output"
   },
   "D20": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D21": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "memory bound not proved"
   },
   "D22": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "access that could not be placed"
   },
   "D23": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D24": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "access that could not be placed"
   },
   "D25": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "load from a table at an unknown index"
   },
   "D26": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D27": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D28": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "access that could not be placed"
   },
   "D29": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D30": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "contract goal not solved"
   },
   "D31": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "load from a table at an unknown index"
   },
   "D32": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D33": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "memory bound not proved"
   },
   "D34": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "a proof step failed"
   },
   "D35": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "contradicted",
+   "admitted": 0,
+   "cause": "an input on which the code breaks its documentation"
   },
   "D36": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "contract goal not solved"
   },
   "D37": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D38": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D39": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D40": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "contract goal not solved"
   },
   "D41": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D42": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "memory limit"
   },
   "D43": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D44": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D45": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "load from a table at an unknown index"
   },
   "D46": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D47": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D48": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "time limit"
   },
   "D49": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "unconditional",
+   "admitted": 200,
+   "cause": ""
   },
   "D50": {
    "import": true,
-   "agree": 200
+   "agree": 200,
+   "label": "inconclusive",
+   "admitted": 0,
+   "cause": "contract goal not solved"
   }
- }
+ },
+ "programs": {
+  "PD1": {
+   "label": "unconditional",
+   "assisted": true,
+   "cause": ""
+  },
+  "PD2": {
+   "label": "inconclusive",
+   "assisted": false,
+   "cause": "no proof"
+  },
+  "PD3": {
+   "label": "inconclusive",
+   "assisted": false,
+   "cause": "no proof"
+  },
+  "CD1": {
+   "label": "unconditional",
+   "assisted": true,
+   "cause": ""
+  },
+  "CD2": {
+   "label": "unconditional",
+   "assisted": true,
+   "cause": ""
+  }
+ },
+ "notes": [
+  "measures 4 and 6 ran with 60 seconds or less instead of 300 for 22 of the unproved functions, so more may close",
+  "a function counts as contradicted only with a Lean proof of the failure. D12, D14 and D15 also contradict their documentation, but that proof ran out of memory or time"
+ ]
 }

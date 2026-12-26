@@ -362,5 +362,8 @@
    "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: none, the generator fails at Lean memory limit of 6 GB",
    "label": "inconclusive"
   }
- }
+ },
+ "notes": [
+  "the five contradicted functions are shown by a run on which code and documentation differ, confirmed by the reference. There is no Lean proof of the failure"
+ ]
 }

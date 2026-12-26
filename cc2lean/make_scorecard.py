@@ -48,6 +48,8 @@ def main():
         if L:
             o += ['Labels behind measure 4:', '', '| Tool | Profile | ' + ' | '.join(LABELS) + ' |', '|' + '---|' * (2 + len(LABELS))]
             o += [f"| {d['tool']} | {d['profile']} | " + ' | '.join(str(sum(x['label'] == l for x in d['functions'].values())) for l in LABELS) + ' |' for d in L] + ['']
+        N = [f"- {d['tool']}, {d['profile']}: {n}." for d in R for n in d.get('notes', [])]
+        if N: o += ['Notes:', ''] + N + ['']
     o += ['**Ceilings:** on the development side 45 of 50 functions and 4 of 5 programs, on the held-out side 47 of 50 and 4 of 5. The original code of the others contradicts its own documentation.', '']
     (H / 'RESULTS.md').write_text('\n'.join(o)); print('\n'.join(o))
 if __name__ == '__main__': main()
