@@ -8,6 +8,7 @@
 
 | Tool | Profile | 1 Instruction semantics | 2 Exact-byte import | 3 Reference agreement | 4 Checked properties | 5 Complete guarantees | 6 Proof admission |
 |---|---|---|---|---|---|---|---|
+| [ARM2Lean](https://github.com/ANRGUSC/arm2lean/blob/e3fd631c0663705336f1d26e6a128611a899e85e/docs/cohort.md) | A64 | not measured | 50/50 (100.0%) | 50/50 (100.0%) | not measured | not measured | not measured |
 | [CortexM2Lean](https://github.com/ANRGUSC/cortexm2lean/blob/1eed4e668e421843065d77713a660f65aa2d8741/docs/scorecard.md) | ARMv6-M | 82/82 (100.0%) | 50/50 (100.0%) | 50/50 (100.0%) | 23/50 (46.0%) | automatic 0/5 (0.0%), assisted 2/5 (40.0%) | 4600/10000 (46.0%) |
 | [CortexM2Lean](https://github.com/ANRGUSC/cortexm2lean/blob/1eed4e668e421843065d77713a660f65aa2d8741/docs/scorecard.md) | ARMv7-M | 225/225 (100.0%) | 50/50 (100.0%) | 50/50 (100.0%) | 28/50 (56.0%) | automatic 0/5 (0.0%), assisted 3/5 (60.0%) | 5600/10000 (56.0%) |
 | [RV2Lean](https://github.com/ANRGUSC/rv2lean/pull/40) | RV32IMC | 74/75 (98.7%) | 50/50 (100.0%) | 50/50 (100.0%) | 23/50 (46.0%) | not measured | 4600/10000 (46.0%) |
@@ -24,6 +25,7 @@ Labels behind measure 4:
 
 Notes:
 
+- ARM2Lean, A64: a separate reviewer rebuilt 8 of the 50 functions and ran them again. The machine code has no floating point: C is built with general registers only and Rust for the softfloat target.
 - CortexM2Lean, ARMv6-M: of the five contradicted functions, D13 and D35 have a Lean proof of the failure. For D12, D14 and D15 that proof ran out of memory or time, and the label rests on the cohort's reference run. The tool's own page lists those three as inconclusive.
 - CortexM2Lean, ARMv6-M: a separate process judges each finished theorem: its exact statement, its axioms and a second kernel check. No proved row needs the start value of a writable global.
 - CortexM2Lean, ARMv7-M: of the five contradicted functions, D13 and D35 have a Lean proof of the failure. For D12, D14 and D15 that proof ran out of memory or time, and the label rests on the cohort's reference run. The tool's own page lists those three as inconclusive.

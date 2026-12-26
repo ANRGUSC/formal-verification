@@ -1,0 +1,214 @@
+{
+ "scorecard": 1,
+ "tool": "ARM2Lean",
+ "profile": "A64",
+ "side": "development",
+ "commit": "e3fd631c0663705336f1d26e6a128611a899e85e",
+ "command": "python3 bench/run.py",
+ "evidence": "https://github.com/ANRGUSC/arm2lean/blob/e3fd631c0663705336f1d26e6a128611a899e85e/docs/cohort.md",
+ "notes": [
+  "a separate reviewer rebuilt 8 of the 50 functions and ran them again. The machine code has no floating point: C is built with general registers only and Rust for the softfloat target"
+ ],
+ "functions": {
+  "D01": {
+   "import": true,
+   "agree": 200
+  },
+  "D02": {
+   "import": true,
+   "agree": 200
+  },
+  "D03": {
+   "import": true,
+   "agree": 200
+  },
+  "D04": {
+   "import": true,
+   "agree": 200
+  },
+  "D05": {
+   "import": true,
+   "agree": 200
+  },
+  "D06": {
+   "import": true,
+   "agree": 200
+  },
+  "D07": {
+   "import": true,
+   "agree": 200
+  },
+  "D08": {
+   "import": true,
+   "agree": 200
+  },
+  "D09": {
+   "import": true,
+   "agree": 200
+  },
+  "D10": {
+   "import": true,
+   "agree": 200
+  },
+  "D11": {
+   "import": true,
+   "agree": 200
+  },
+  "D12": {
+   "import": true,
+   "agree": 200
+  },
+  "D13": {
+   "import": true,
+   "agree": 200
+  },
+  "D14": {
+   "import": true,
+   "agree": 200
+  },
+  "D15": {
+   "import": true,
+   "agree": 200
+  },
+  "D16": {
+   "import": true,
+   "agree": 200
+  },
+  "D17": {
+   "import": true,
+   "agree": 200
+  },
+  "D18": {
+   "import": true,
+   "agree": 200
+  },
+  "D19": {
+   "import": true,
+   "agree": 200
+  },
+  "D20": {
+   "import": true,
+   "agree": 200
+  },
+  "D21": {
+   "import": true,
+   "agree": 200
+  },
+  "D22": {
+   "import": true,
+   "agree": 200
+  },
+  "D23": {
+   "import": true,
+   "agree": 200
+  },
+  "D24": {
+   "import": true,
+   "agree": 200
+  },
+  "D25": {
+   "import": true,
+   "agree": 200
+  },
+  "D26": {
+   "import": true,
+   "agree": 200
+  },
+  "D27": {
+   "import": true,
+   "agree": 200
+  },
+  "D28": {
+   "import": true,
+   "agree": 200
+  },
+  "D29": {
+   "import": true,
+   "agree": 200
+  },
+  "D30": {
+   "import": true,
+   "agree": 200
+  },
+  "D31": {
+   "import": true,
+   "agree": 200
+  },
+  "D32": {
+   "import": true,
+   "agree": 200
+  },
+  "D33": {
+   "import": true,
+   "agree": 200
+  },
+  "D34": {
+   "import": true,
+   "agree": 200
+  },
+  "D35": {
+   "import": true,
+   "agree": 200
+  },
+  "D36": {
+   "import": true,
+   "agree": 200
+  },
+  "D37": {
+   "import": true,
+   "agree": 200
+  },
+  "D38": {
+   "import": true,
+   "agree": 200
+  },
+  "D39": {
+   "import": true,
+   "agree": 200
+  },
+  "D40": {
+   "import": true,
+   "agree": 200
+  },
+  "D41": {
+   "import": true,
+   "agree": 200
+  },
+  "D42": {
+   "import": true,
+   "agree": 200
+  },
+  "D43": {
+   "import": true,
+   "agree": 200
+  },
+  "D44": {
+   "import": true,
+   "agree": 200
+  },
+  "D45": {
+   "import": true,
+   "agree": 200
+  },
+  "D46": {
+   "import": true,
+   "agree": 200
+  },
+  "D47": {
+   "import": true,
+   "agree": 200
+  },
+  "D48": {
+   "import": true,
+   "agree": 200
+  },
+  "D49": {
+   "import": true,
+   "agree": 200
+  },
+  "D50": {
+   "import": true,
+   "agree": 200
+  }
+ }
+}
