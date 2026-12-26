@@ -1,0 +1,42 @@
+% NASA Formal Methods 2027, regular paper. DRAFT, not submitted.
+% Sources for every number: README.md in this folder.
+\documentclass[runningheads]{llncs}
+\usepackage[T1]{fontenc}
+\begin{document}
+
+\title{RV2Lean: Kernel-Checked Summaries of RISC-V Binaries, Tested on Unseen Projects}
+\titlerunning{RV2Lean: Kernel-Checked Summaries of RISC-V Binaries}
+% To confirm: author list, order and e-mail addresses.
+\author{Bhaskar Krishnamachari}
+\institute{University of Southern California, Los Angeles, CA, USA}
+\maketitle
+
+\begin{abstract}
+A proof about source code does not by itself cover the machine code that runs.
+RV2Lean takes a function from a linked RV32IM or RV32IMC binary and generates a
+summary in Lean~4, with a kernel-checked proof that the exact instruction bytes
+implement it. For every input that meets the generated entry conditions, the
+proof shows that the function returns, and with which result and memory. It
+rests on a model of the processor and on a loader that places the bytes in
+memory, but not on the compiler. Whether the summary meets the function's
+specification remains a separate proof.
+
+We tested RV2Lean once on 300 small C functions from ten projects that played no
+part in its development, with five targets fixed beforehand. The test did not
+pass. RV2Lean summarized 262 functions (87.3\%), against 246 for our earlier
+method and a target of 93\%. Only 197 (65.7\%) have a summary that explicitly
+excludes no path, against a target of 70\%. Both targets for input coverage
+stayed undecided, because 63 functions could not be measured. The fifth was met:
+no unsafe state that we could decide satisfied a summary's entry conditions. Of
+the 38 functions with no summary, 37 returned on none of the sampled inputs that
+our proof search starts from.
+
+We studied six claims about three ESP32-C3 applications, and none is fully
+proved. Three depend on open assumptions, two cover only some paths, and one is
+false in our storage model, which does not show that it fails on a device.
+
+\keywords{Binary verification \and RISC-V \and Lean \and Proof-producing
+decompilation \and Firmware}
+\end{abstract}
+
+\end{document}
