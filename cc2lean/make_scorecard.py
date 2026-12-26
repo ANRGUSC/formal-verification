@@ -1,0 +1,53 @@
+#!/usr/bin/env python3
+"""Build RESULTS.md from results/*.json. Counts stay apart: nothing is averaged across measures or tools."""
+import json, pathlib, re, sys
+H = pathlib.Path(__file__).resolve().parent
+FORMS = {'RV32IMC': 75, 'A64': 281, 'ARMv6-M': 82, 'ARMv7-M': 225, 'Wasm core 1.0': 172}
+LABELS = ['unconditional', 'restricted', 'conditional', 'contradicted', 'unsupported', 'inconclusive']
+def pct(a, b): return f'{a}/{b} ({100 * a / b:.1f}%)'
+def check(p, d):
+    def need(ok, why):
+        if not ok: sys.exit(f'{p.name}: {why}')
+    need(d.get('scorecard') == 1, 'scorecard must be 1'); need(re.fullmatch('[0-9a-f]{40}', d['commit']), 'commit must be 40 hex digits')
+    need(d['side'] in ('development', 'held-out'), 'side'); need(d['profile'] in FORMS, 'profile')
+    c = 'D' if d['side'] == 'development' else 'H'
+    if 'forms' in d:
+        f = d['forms']; need(f['total'] == FORMS[d['profile']], 'forms.total'); need(0 <= f['validated'] <= f['modelled'] <= f['total'], 'forms counts')
+    if 'functions' in d:
+        F = d['functions']; need(sorted(F) == [f'{c}{i:02}' for i in range(1, 51)], 'functions must hold all 50 ids')
+        for k, x in F.items():
+            need(x.get('label') in (None, *LABELS), k + ' label')
+            need(0 <= x.get('agree', 0) <= 200 and 0 <= x.get('admitted', 0) <= 200, k + ' counts')
+            need(x.get('import') or not x.get('agree'), k + ' agrees without import')
+            need(x.get('label') not in LABELS[3:] or x.get('cause'), k + ' needs a cause')
+            need(x.get('label') != 'unconditional' or x.get('admitted', 200) == 200, k + ' unconditional but not all admitted')
+        for m in ('label', 'admitted'): need(len({m in x for x in F.values()}) == 1, m + ' is given for some functions only')
+    if 'programs' in d:
+        P = d['programs']; w = [f'P{c}{i}' for i in range(1, 6)] if not d['profile'].startswith('ARM') else [f'P{c}1', f'P{c}2', f'P{c}3', f'C{c}1', f'C{c}2']
+        need(sorted(P) == sorted(w), 'programs must be ' + ', '.join(w))
+        for k, x in P.items(): need(x['label'] in LABELS and (x['label'] not in LABELS[3:] or x.get('cause')), k)
+    return d
+def row(d):
+    F = list(d.get('functions', {}).values()); P = list(d.get('programs', {}).values()); f = d.get('forms'); n = 'not measured'
+    return [f"[{d['tool']}]({d['evidence']})", d['profile'],
+            pct(f['validated'], f['total']) if f else n,
+            pct(sum(x['import'] for x in F), 50) if F else n,
+            pct(sum(x.get('agree', 0) == 200 for x in F), 50) if F and 'agree' in F[0] else n,
+            pct(sum(x['label'] == 'unconditional' for x in F), 50) if F and 'label' in F[0] else n,
+            pct(sum(x['label'] == 'unconditional' for x in P), 5) + (f", {sum(x['label'] == 'unconditional' and x.get('assisted', False) for x in P)} assisted" if P else '') if P else n,
+            pct(sum(x['admitted'] for x in F), 10000) if F and 'admitted' in F[0] else n]
+def main():
+    D = [check(p, json.loads(p.read_text())) for p in sorted((H / 'results').glob('*.json'))]
+    o = ['# CC2Lean results', '', '*In progress: rows appear as each tool reports.*', '', '*Made by `make_scorecard.py` from the files in `results/`. The rules are in [SCORECARD.md](SCORECARD.md). Measures and tools are never averaged.*', '']
+    for s in ('development', 'held-out'):
+        R = [d for d in D if d['side'] == s]; o += [f'## {s.capitalize()} side', '']
+        if not R: o += ['Not run yet. It opens once, after all four tools are frozen by commit.' if s == 'held-out' else 'No results yet.', '']; continue
+        o += ['| Tool | Profile | 1 Instruction semantics | 2 Exact-byte import | 3 Reference agreement | 4 Checked properties | 5 Complete guarantees | 6 Proof admission |', '|' + '---|' * 8]
+        o += ['| ' + ' | '.join(row(d)) + ' |' for d in R] + ['']
+        L = [d for d in R if d.get('functions') and 'label' in next(iter(d['functions'].values()))]
+        if L:
+            o += ['Labels behind measure 4:', '', '| Tool | Profile | ' + ' | '.join(LABELS) + ' |', '|' + '---|' * (2 + len(LABELS))]
+            o += [f"| {d['tool']} | {d['profile']} | " + ' | '.join(str(sum(x['label'] == l for x in d['functions'].values())) for l in LABELS) + ' |' for d in L] + ['']
+    o += ['**Ceilings:** on the development side 45 of 50 functions and 4 of 5 programs, on the held-out side 47 of 50 and 4 of 5. The original code of the others contradicts its own documentation.', '']
+    (H / 'RESULTS.md').write_text('\n'.join(o)); print('\n'.join(o))
+if __name__ == '__main__': main()
