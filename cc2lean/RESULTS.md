@@ -12,7 +12,7 @@
 | [CortexM2Lean](https://github.com/ANRGUSC/cortexm2lean/blob/1eed4e668e421843065d77713a660f65aa2d8741/docs/scorecard.md) | ARMv6-M | 82/82 (100.0%) | 50/50 (100.0%) | 50/50 (100.0%) | 23/50 (46.0%) | automatic 0/5 (0.0%), assisted 2/5 (40.0%) | 4600/10000 (46.0%) |
 | [CortexM2Lean](https://github.com/ANRGUSC/cortexm2lean/blob/1eed4e668e421843065d77713a660f65aa2d8741/docs/scorecard.md) | ARMv7-M | 225/225 (100.0%) | 50/50 (100.0%) | 50/50 (100.0%) | 28/50 (56.0%) | automatic 0/5 (0.0%), assisted 3/5 (60.0%) | 5600/10000 (56.0%) |
 | [RV2Lean](https://github.com/ANRGUSC/rv2lean/pull/40) | RV32IMC | 74/75 (98.7%) | 50/50 (100.0%) | 50/50 (100.0%) | 23/50 (46.0%) | not measured | 4600/10000 (46.0%) |
-| [Wasm2Lean](https://github.com/ANRGUSC/formal-verification/tree/91ec8b79678f3f65d1cf1607b7543b7c1f059dd9/cc2lean/runners/wasm2lean) | Wasm core 1.0 | 172/172 (100.0%) | 50/50 (100.0%) | 50/50 (100.0%) | 0/50 (0.0%) | not measured | 0/10000 (0.0%) |
+| [Wasm2Lean](https://github.com/ANRGUSC/wasm2lean/blob/cd6b4510d1ea3a59ec2ab8a7826ffed5949e2c5f/bench/contracts/wasm-dev.json) | Wasm core 1.0 | 172/172 (100.0%) | 50/50 (100.0%) | 49/50 (98.0%) | 24/50 (48.0%) | not measured | 4800/10000 (48.0%) |
 
 Labels behind measure 4:
 
@@ -21,7 +21,7 @@ Labels behind measure 4:
 | CortexM2Lean | ARMv6-M | 23 | 0 | 0 | 5 | 0 | 22 |
 | CortexM2Lean | ARMv7-M | 28 | 0 | 0 | 5 | 0 | 17 |
 | RV2Lean | RV32IMC | 23 | 0 | 0 | 5 | 0 | 22 |
-| Wasm2Lean | Wasm core 1.0 | 0 | 0 | 0 | 5 | 0 | 45 |
+| Wasm2Lean | Wasm core 1.0 | 24 | 0 | 6 | 5 | 0 | 15 |
 
 Notes:
 
@@ -33,8 +33,10 @@ Notes:
 - RV2Lean, RV32IMC: the five contradicted functions are shown by a run on which code and documentation differ, confirmed by the reference. There is no Lean proof of the failure.
 - RV2Lean, RV32IMC: measures 2 and 3 were run at 06859be by the author and by a separate reviewer (pull request 39). Measures 4 and 6 are from the contract prover at 0555ab1. A separate agent rebuilt 5 of the 23 proofs, checked the bytes and statements of all 23 and tried 13 false claims, which were all refused.
 - RV2Lean, RV32IMC: the prover trusts the contract file: one written to deceive it, with macros of its own, got a false claim accepted in that review. The 50 frozen contracts define no macros.
+- Wasm2Lean, Wasm core 1.0: measured with `wasm2lean prove contract`, once, with 5 minutes and 6 GB for each function, including the separate check of the theorem. The agreement with Node comes from commit 7b068c6 of the same tool, and the instruction forms from commit 66fc594.
+- Wasm2Lean, Wasm core 1.0: on 11 of the 200 samples of D24 the interpreter of the model ran out of memory and gave no answer, so that function does not count in measure 3.
+- Wasm2Lean, Wasm core 1.0: the six conditional functions need start values that an earlier call or the host can change, mostly constant tables, because Wasm has no read-only memory.
 - Wasm2Lean, Wasm core 1.0: the five contradicted functions are shown by a run on which code and documentation differ, confirmed by the reference. There is no Lean proof of the failure.
-- Wasm2Lean, Wasm core 1.0: 35 functions were not attempted, because the measured version makes no functional summary of a loop. That version also has no command that takes a contract: the hub's runner tried one fixed proof script on the other functions, so part of the 0 may lie in the runner.
 
 ## Held-out side
 
@@ -52,25 +54,13 @@ Not run yet. It opens once, after all four tools are frozen by commit.
 
 The path from a Rattle program to RISC-V machine code, on a frozen roster of 100 small programs from six fields. It is a chain through a source language, so its rows are not comparable with the rows above. The 20 held-out programs were seen before by the project: they are held out for this round only.
 
-**[Source to machine code (RV32)](https://github.com/ANRGUSC/rattle2rust/blob/2b83cf04183e5098bbe6b19065f26552867218a4/contracts/campaign6-evaluation/README.md)**
+**[From the Rattle source or the compiler's own intermediate code (MIR) to machine code (RV32)](https://github.com/ANRGUSC/rattle2rust/blob/9f1fdd52f7c5facdb425a18e2b31e96677fa091f/docs/CAMPAIGN8.md)**
 
 | Step | Development | Held out, seen before |
 |---|---|---|
-| Parsed, exported and compiled | 80/80 (100.0%) | not run yet |
-| Machine code, run in an emulator, gives the expected result on 96 inputs each | 80/80 (100.0%) | not run yet |
-| Source always finishes, kernel proof | 47/80 (58.8%) | not run yet |
-| Machine code matches its expression, kernel proof | 59/80 (73.8%) | not run yet |
-| Expressions equal, kernel proof | 37/80 (46.2%) | not run yet |
-| Whole chain in one kernel theorem | 24/80 (30.0%) | not run yet |
+| The real compiler's MIR is imported, and its normal form proved equal | 79/80 (98.8%) | 20/20 (100.0%) |
+| Machine code equals that MIR for all inputs, kernel proof | 79/80 (98.8%) | 20/20 (100.0%) |
+| Machine code equals the project's own reading of the source for all inputs, kernel proof | 80/80 (100.0%) | 20/20 (100.0%) |
+| Machine code meets the written contract for all inputs, kernel proof | 80/80 (100.0%) | 20/20 (100.0%) |
 
-Only the last line is a complete proof. The parser and exporter of the source are trusted. The 20 held-out programs have not been run through this chain yet.
-
-**[The compiler's own intermediate code](https://github.com/ANRGUSC/rattle2rust/blob/2b83cf04183e5098bbe6b19065f26552867218a4/contracts/campaign7-mir-evaluation/README.md)**
-
-| Step | Development | Held out, seen before |
-|---|---|---|
-| Function found in the compiler's output | 67/80 (83.8%) | 17/20 (85.0%) |
-| Accepted by the importer | 10/80 (12.5%) | 0/20 (0.0%) |
-| Normal form proved equal, kernel proof | 10/80 (12.5%) | 0/20 (0.0%) |
-
-A proof about the normal form says nothing yet about the program's purpose or its machine code. 16 programs share one module that the original compiler rejects, and they count as failures.
+The provers were frozen at db6db8c before the one run on the held-out programs. The compiler rejects the one missing program. The contracts are full formulas for the result, written by hand by the project, and some of them read much like the program. The programs are small, without loops or memory, so this is no estimate for other people's code. Z3 had passed the held-out contracts in an earlier campaign.

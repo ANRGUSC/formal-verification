@@ -1,103 +1,59 @@
 {
  "case_study": 1,
  "tool": "Rattle2Rust",
- "commit": "2b83cf04183e5098bbe6b19065f26552867218a4",
+ "commit": "9f1fdd52f7c5facdb425a18e2b31e96677fa091f",
  "about": "The path from a Rattle program to RISC-V machine code, on a frozen roster of 100 small programs from six fields. It is a chain through a source language, so its rows are not comparable with the rows above. The 20 held-out programs were seen before by the project: they are held out for this round only.",
  "chains": [
   {
-   "name": "Source to machine code (RV32)",
-   "evidence": "https://github.com/ANRGUSC/rattle2rust/blob/2b83cf04183e5098bbe6b19065f26552867218a4/contracts/campaign6-evaluation/README.md",
+   "name": "From the Rattle source or the compiler's own intermediate code (MIR) to machine code (RV32)",
+   "evidence": "https://github.com/ANRGUSC/rattle2rust/blob/9f1fdd52f7c5facdb425a18e2b31e96677fa091f/docs/CAMPAIGN8.md",
    "rows": [
     [
-     "Parsed, exported and compiled",
+     "The real compiler's MIR is imported, and its normal form proved equal",
+     [
+      79,
+      80
+     ],
+     [
+      20,
+      20
+     ]
+    ],
+    [
+     "Machine code equals that MIR for all inputs, kernel proof",
+     [
+      79,
+      80
+     ],
+     [
+      20,
+      20
+     ]
+    ],
+    [
+     "Machine code equals the project's own reading of the source for all inputs, kernel proof",
      [
       80,
       80
      ],
-     null
+     [
+      20,
+      20
+     ]
     ],
     [
-     "Machine code, run in an emulator, gives the expected result on 96 inputs each",
+     "Machine code meets the written contract for all inputs, kernel proof",
      [
       80,
       80
      ],
-     null
-    ],
-    [
-     "Source always finishes, kernel proof",
      [
-      47,
-      80
-     ],
-     null
-    ],
-    [
-     "Machine code matches its expression, kernel proof",
-     [
-      59,
-      80
-     ],
-     null
-    ],
-    [
-     "Expressions equal, kernel proof",
-     [
-      37,
-      80
-     ],
-     null
-    ],
-    [
-     "Whole chain in one kernel theorem",
-     [
-      24,
-      80
-     ],
-     null
-    ]
-   ],
-   "note": "Only the last line is a complete proof. The parser and exporter of the source are trusted. The 20 held-out programs have not been run through this chain yet"
-  },
-  {
-   "name": "The compiler's own intermediate code",
-   "evidence": "https://github.com/ANRGUSC/rattle2rust/blob/2b83cf04183e5098bbe6b19065f26552867218a4/contracts/campaign7-mir-evaluation/README.md",
-   "rows": [
-    [
-     "Function found in the compiler's output",
-     [
-      67,
-      80
-     ],
-     [
-      17,
-      20
-     ]
-    ],
-    [
-     "Accepted by the importer",
-     [
-      10,
-      80
-     ],
-     [
-      0,
-      20
-     ]
-    ],
-    [
-     "Normal form proved equal, kernel proof",
-     [
-      10,
-      80
-     ],
-     [
-      0,
+      20,
       20
      ]
     ]
    ],
-   "note": "A proof about the normal form says nothing yet about the program's purpose or its machine code. 16 programs share one module that the original compiler rejects, and they count as failures"
+   "note": "The provers were frozen at db6db8c before the one run on the held-out programs. The compiler rejects the one missing program. The contracts are full formulas for the result, written by hand by the project, and some of them read much like the program. The programs are small, without loops or memory, so this is no estimate for other people's code. Z3 had passed the held-out contracts in an earlier campaign"
   }
  ]
 }

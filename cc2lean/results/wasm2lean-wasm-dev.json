@@ -3,9 +3,9 @@
  "tool": "Wasm2Lean",
  "profile": "Wasm core 1.0",
  "side": "development",
- "commit": "66fc594eb2ce67761d768ffbf2a7af372fe88558",
- "command": "sh wasm/adapter/reproduce.sh",
- "evidence": "https://github.com/ANRGUSC/formal-verification/tree/91ec8b79678f3f65d1cf1607b7543b7c1f059dd9/cc2lean/runners/wasm2lean",
+ "commit": "69f617baf270960caa9d7dabf2e6032a2b556238",
+ "command": "python3 bench/contracts/run.py; python3 bench/contracts/search.py",
+ "evidence": "https://github.com/ANRGUSC/wasm2lean/blob/cd6b4510d1ea3a59ec2ab8a7826ffed5949e2c5f/bench/contracts/wasm-dev.json",
  "forms": {
   "total": 172,
   "modelled": 172,
@@ -17,354 +17,406 @@
    "agree": 200,
    "admitted": 0,
    "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "cause": "time limit",
+   "seconds": 300.1
   },
   "D02": {
    "import": true,
    "agree": 200,
    "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "label": "conditional",
+   "cause": "only while the start values that the theorem names are in place",
+   "seconds": 71.2
   },
   "D03": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "summary derived, but the kernel ran out of memory on the arithmetic step to the contract"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 1.9
   },
   "D04": {
    "import": true,
    "agree": 200,
    "admitted": 0,
    "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "cause": "time limit",
+   "seconds": 283.2
   },
   "D05": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 2.5
   },
   "D06": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 106.4
   },
   "D07": {
    "import": true,
    "agree": 200,
    "admitted": 0,
    "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "cause": "too many splits",
+   "seconds": 4.4
   },
   "D08": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 11.7
   },
   "D09": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 2.8
   },
   "D10": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 32.7
   },
   "D11": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 2.1
   },
   "D12": {
    "import": true,
    "agree": 200,
    "admitted": 0,
    "label": "contradicted",
-   "cause": "the original code breaks its documentation on an intended input, confirmed in V8 and in the model"
+   "cause": "the original code breaks its documentation on an intended input",
+   "seconds": 300.0
   },
   "D13": {
    "import": true,
    "agree": 200,
    "admitted": 0,
    "label": "contradicted",
-   "cause": "the original code breaks its documentation on an intended input, confirmed in V8 and in the model"
+   "cause": "the original code breaks its documentation on an intended input",
+   "seconds": 300.1
   },
   "D14": {
    "import": true,
    "agree": 200,
    "admitted": 0,
    "label": "contradicted",
-   "cause": "the original code breaks its documentation on an intended input, confirmed in V8 and in the model"
+   "cause": "the original code breaks its documentation on an intended input",
+   "seconds": 300.0
   },
   "D15": {
    "import": true,
    "agree": 200,
    "admitted": 0,
    "label": "contradicted",
-   "cause": "the original code breaks its documentation on an intended input, confirmed in V8 and in the model"
+   "cause": "the original code breaks its documentation on an intended input",
+   "seconds": 34.4
   },
   "D16": {
    "import": true,
    "agree": 200,
    "admitted": 0,
    "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "cause": "a case stays open",
+   "seconds": 12.1
   },
   "D17": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "summary or equations derived, but the fixed script (simp, omega, grind) did not close the step to the contract"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 78.9
   },
   "D18": {
    "import": true,
    "agree": 200,
    "admitted": 0,
    "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "cause": "too many splits",
+   "seconds": 13.4
   },
   "D19": {
    "import": true,
    "agree": 200,
    "admitted": 0,
    "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "cause": "memory limit",
+   "seconds": 243.3
   },
   "D20": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 2.3
   },
   "D21": {
    "import": true,
    "agree": 200,
    "admitted": 0,
    "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "cause": "too many splits",
+   "seconds": 4.7
   },
   "D22": {
    "import": true,
    "agree": 200,
    "admitted": 0,
    "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "cause": "time limit",
+   "seconds": 300.1
   },
   "D23": {
    "import": true,
    "agree": 200,
    "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "label": "conditional",
+   "cause": "only while the start values that the theorem names are in place",
+   "seconds": 7.7
   },
   "D24": {
    "import": true,
-   "agree": 200,
+   "agree": 189,
    "admitted": 0,
    "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "cause": "time limit",
+   "seconds": 300.1
   },
   "D25": {
    "import": true,
    "agree": 200,
    "admitted": 0,
    "label": "inconclusive",
-   "cause": "summary or equations derived, but the fixed script (simp, omega, grind) did not close the step to the contract"
+   "cause": "time limit",
+   "seconds": 284.0
   },
   "D26": {
    "import": true,
    "agree": 200,
    "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "label": "conditional",
+   "cause": "only while the start values that the theorem names are in place",
+   "seconds": 10.8
   },
   "D27": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 3.0
   },
   "D28": {
    "import": true,
    "agree": 200,
    "admitted": 0,
    "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "cause": "too many splits",
+   "seconds": 15.5
   },
   "D29": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 3.5
   },
   "D30": {
    "import": true,
    "agree": 200,
    "admitted": 0,
    "label": "inconclusive",
-   "cause": "summary or equations derived, but the fixed script (simp, omega, grind) did not close the step to the contract"
+   "cause": "time limit",
+   "seconds": 284.6
   },
   "D31": {
    "import": true,
    "agree": 200,
    "admitted": 0,
    "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "cause": "time limit",
+   "seconds": 288.5
   },
   "D32": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "summary or equations derived, but the fixed script (simp, omega, grind) did not close the step to the contract"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 134.8
   },
   "D33": {
    "import": true,
    "agree": 200,
    "admitted": 0,
    "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "cause": "the proof fails",
+   "seconds": 295.3
   },
   "D34": {
    "import": true,
    "agree": 200,
    "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "label": "conditional",
+   "cause": "only while the start values that the theorem names are in place",
+   "seconds": 177.2
   },
   "D35": {
    "import": true,
    "agree": 200,
    "admitted": 0,
    "label": "contradicted",
-   "cause": "the original code breaks its documentation on an intended input, confirmed in V8 and in the model"
+   "cause": "the original code breaks its documentation on an intended input",
+   "seconds": 0.9
   },
   "D36": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 32.9
   },
   "D37": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "summary or equations derived, but the fixed script (simp, omega, grind) did not close the step to the contract"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 2.1
   },
   "D38": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "summary or equations derived, but the fixed script (simp, omega, grind) did not close the step to the contract"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 10.4
   },
   "D39": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 3.5
   },
   "D40": {
    "import": true,
    "agree": 200,
    "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "label": "conditional",
+   "cause": "only while the start values that the theorem names are in place",
+   "seconds": 14.7
   },
   "D41": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 7.9
   },
   "D42": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 23.9
   },
   "D43": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 3.7
   },
   "D44": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "summary or equations derived, but the fixed script (simp, omega, grind) did not close the step to the contract"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 1.9
   },
   "D45": {
    "import": true,
    "agree": 200,
    "admitted": 0,
    "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "cause": "time limit",
+   "seconds": 300.0
   },
   "D46": {
    "import": true,
    "agree": 200,
    "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "label": "conditional",
+   "cause": "only while the start values that the theorem names are in place",
+   "seconds": 5.4
   },
   "D47": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "summary or equations derived, but the fixed script (simp, omega, grind) did not close the step to the contract"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 7.8
   },
   "D48": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 6.7
   },
   "D49": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 3.6
   },
   "D50": {
    "import": true,
    "agree": 200,
-   "admitted": 0,
-   "label": "inconclusive",
-   "cause": "summary or equations derived, but the fixed script (simp, omega, grind) did not close the step to the contract"
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 3.5
   }
  },
  "notes": [
-  "the five contradicted functions are shown by a run on which code and documentation differ, confirmed by the reference. There is no Lean proof of the failure",
-  "35 functions were not attempted, because the measured version makes no functional summary of a loop. That version also has no command that takes a contract: the hub's runner tried one fixed proof script on the other functions, so part of the 0 may lie in the runner"
+  "measured with `wasm2lean prove contract`, once, with 5 minutes and 6 GB for each function, including the separate check of the theorem. The agreement with Node comes from commit 7b068c6 of the same tool, and the instruction forms from commit 66fc594",
+  "on 11 of the 200 samples of D24 the interpreter of the model ran out of memory and gave no answer, so that function does not count in measure 3",
+  "the six conditional functions need start values that an earlier call or the host can change, mostly constant tables, because Wasm has no read-only memory",
+  "the five contradicted functions are shown by a run on which code and documentation differ, confirmed by the reference. There is no Lean proof of the failure"
  ]
 }
