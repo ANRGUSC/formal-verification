@@ -1,0 +1,366 @@
+{
+ "scorecard": 1,
+ "tool": "Wasm2Lean",
+ "profile": "Wasm core 1.0",
+ "side": "development",
+ "commit": "66fc594eb2ce67761d768ffbf2a7af372fe88558",
+ "command": "sh wasm/adapter/reproduce.sh",
+ "evidence": "https://github.com/ANRGUSC/formal-verification/tree/91ec8b79678f3f65d1cf1607b7543b7c1f059dd9/cc2lean/runners/wasm2lean",
+ "forms": {
+  "total": 172,
+  "modelled": 172,
+  "validated": 172
+ },
+ "functions": {
+  "D01": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D02": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D03": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "summary derived, but the kernel ran out of memory on the arithmetic step to the contract"
+  },
+  "D04": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D05": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D06": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D07": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D08": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D09": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D10": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D11": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D12": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "contradicted",
+   "cause": "the original code breaks its documentation on an intended input, confirmed in V8 and in the model"
+  },
+  "D13": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "contradicted",
+   "cause": "the original code breaks its documentation on an intended input, confirmed in V8 and in the model"
+  },
+  "D14": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "contradicted",
+   "cause": "the original code breaks its documentation on an intended input, confirmed in V8 and in the model"
+  },
+  "D15": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "contradicted",
+   "cause": "the original code breaks its documentation on an intended input, confirmed in V8 and in the model"
+  },
+  "D16": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D17": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "summary or equations derived, but the fixed script (simp, omega, grind) did not close the step to the contract"
+  },
+  "D18": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D19": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D20": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D21": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D22": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D23": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D24": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D25": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "summary or equations derived, but the fixed script (simp, omega, grind) did not close the step to the contract"
+  },
+  "D26": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D27": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D28": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D29": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D30": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "summary or equations derived, but the fixed script (simp, omega, grind) did not close the step to the contract"
+  },
+  "D31": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D32": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "summary or equations derived, but the fixed script (simp, omega, grind) did not close the step to the contract"
+  },
+  "D33": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D34": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D35": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "contradicted",
+   "cause": "the original code breaks its documentation on an intended input, confirmed in V8 and in the model"
+  },
+  "D36": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D37": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "summary or equations derived, but the fixed script (simp, omega, grind) did not close the step to the contract"
+  },
+  "D38": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "summary or equations derived, but the fixed script (simp, omega, grind) did not close the step to the contract"
+  },
+  "D39": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D40": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D41": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D42": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D43": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D44": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "summary or equations derived, but the fixed script (simp, omega, grind) did not close the step to the contract"
+  },
+  "D45": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D46": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D47": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "summary or equations derived, but the fixed script (simp, omega, grind) did not close the step to the contract"
+  },
+  "D48": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D49": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "not attempted: the entry or a callee has a loop, and the tool's functional summaries cover loop-free code only"
+  },
+  "D50": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "summary or equations derived, but the fixed script (simp, omega, grind) did not close the step to the contract"
+  }
+ }
+}

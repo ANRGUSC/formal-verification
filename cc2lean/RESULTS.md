@@ -10,6 +10,15 @@
 |---|---|---|---|---|---|---|---|
 | [CortexM2Lean](https://github.com/ANRGUSC/cortexm2lean/tree/6c2e8443462cbe640eb26b172b1ae41b912266a2/evidence) | ARMv6-M | 82/82 (100.0%) | 50/50 (100.0%) | 50/50 (100.0%) | not measured | not measured | not measured |
 | [CortexM2Lean](https://github.com/ANRGUSC/cortexm2lean/tree/6c2e8443462cbe640eb26b172b1ae41b912266a2/evidence) | ARMv7-M | 225/225 (100.0%) | 50/50 (100.0%) | 50/50 (100.0%) | not measured | not measured | not measured |
+| [RV2Lean](https://github.com/ANRGUSC/formal-verification/tree/91ec8b79678f3f65d1cf1607b7543b7c1f059dd9/cc2lean/runners/rv2lean) | RV32IMC | 74/75 (98.7%) | 29/50 (58.0%) | 29/50 (58.0%) | 0/50 (0.0%) | not measured | 0/10000 (0.0%) |
+| [Wasm2Lean](https://github.com/ANRGUSC/formal-verification/tree/91ec8b79678f3f65d1cf1607b7543b7c1f059dd9/cc2lean/runners/wasm2lean) | Wasm core 1.0 | 172/172 (100.0%) | 50/50 (100.0%) | 50/50 (100.0%) | 0/50 (0.0%) | not measured | 0/10000 (0.0%) |
+
+Labels behind measure 4:
+
+| Tool | Profile | unconditional | restricted | conditional | contradicted | unsupported | inconclusive |
+|---|---|---|---|---|---|---|---|
+| RV2Lean | RV32IMC | 0 | 0 | 0 | 5 | 17 | 28 |
+| Wasm2Lean | Wasm core 1.0 | 0 | 0 | 0 | 5 | 0 | 45 |
 
 ## Held-out side
 

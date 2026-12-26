@@ -1,0 +1,366 @@
+{
+ "scorecard": 1,
+ "tool": "RV2Lean",
+ "profile": "RV32IMC",
+ "side": "development",
+ "commit": "84b898be0731384caf8db1ebc9f0971cce67344d",
+ "command": "sh rv/adapter/run.sh",
+ "evidence": "https://github.com/ANRGUSC/formal-verification/tree/91ec8b79678f3f65d1cf1607b7543b7c1f059dd9/cc2lean/runners/rv2lean",
+ "forms": {
+  "total": 75,
+  "modelled": 74,
+  "validated": 74
+ },
+ "functions": {
+  "D01": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: no summary, only the state theorem",
+   "label": "inconclusive"
+  },
+  "D02": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000058",
+   "label": "unsupported"
+  },
+  "D03": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: total scalar summary for return address 0, which is not the contract",
+   "label": "inconclusive"
+  },
+  "D04": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: only a guarded summary (no termination proof)",
+   "label": "inconclusive"
+  },
+  "D05": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: only a guarded summary (no termination proof)",
+   "label": "inconclusive"
+  },
+  "D06": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: only a guarded summary (no termination proof)",
+   "label": "inconclusive"
+  },
+  "D07": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x1000024c",
+   "label": "unsupported"
+  },
+  "D08": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000414",
+   "label": "unsupported"
+  },
+  "D09": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: only a guarded summary (no termination proof)",
+   "label": "inconclusive"
+  },
+  "D10": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: only a guarded summary (no termination proof)",
+   "label": "inconclusive"
+  },
+  "D11": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: only a guarded summary (no termination proof)",
+   "label": "inconclusive"
+  },
+  "D12": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "documented input breaks the contract on the final file in Unicorn: {\"a\": [-2, 300]} with requirement 1; import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000aaa",
+   "label": "contradicted"
+  },
+  "D13": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "documented input breaks the contract on the final file in Unicorn: array head with 65534 members; import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000aaa",
+   "label": "contradicted"
+  },
+  "D14": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "documented input breaks the contract on the final file in Unicorn: {_ 1:5, -2^64:0, 2:7}, label 2; import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000aaa",
+   "label": "contradicted"
+  },
+  "D15": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "documented input breaks the contract on the final file in Unicorn: nb = 0: the manual promises EINVAL; import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000102",
+   "label": "contradicted"
+  },
+  "D16": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x1000017c",
+   "label": "unsupported"
+  },
+  "D17": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: only a guarded summary (no termination proof)",
+   "label": "inconclusive"
+  },
+  "D18": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000046",
+   "label": "unsupported"
+  },
+  "D19": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000046",
+   "label": "unsupported"
+  },
+  "D20": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: only a guarded summary (no termination proof)",
+   "label": "inconclusive"
+  },
+  "D21": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000046",
+   "label": "unsupported"
+  },
+  "D22": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "import refused, the dense span holds unreached code that the importer refuses (trap instruction or call out of the span): illegal or unsupported instruction at 0x10000094",
+   "label": "unsupported"
+  },
+  "D23": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: no summary, only the state theorem",
+   "label": "inconclusive"
+  },
+  "D24": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000046",
+   "label": "unsupported"
+  },
+  "D25": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: total transform summary for return address 0, which is not the contract",
+   "label": "inconclusive"
+  },
+  "D26": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x1000011e",
+   "label": "unsupported"
+  },
+  "D27": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "import refused, the dense span holds unreached code that the importer refuses (trap instruction or call out of the span): invalid target at 0x1000019e",
+   "label": "unsupported"
+  },
+  "D28": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x10000058",
+   "label": "unsupported"
+  },
+  "D29": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "import refused, the dense span holds unreached code that the importer refuses (trap instruction or call out of the span): illegal or unsupported instruction at 0x10000068",
+   "label": "unsupported"
+  },
+  "D30": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: none, the generator fails at Lean recursion limit",
+   "label": "inconclusive"
+  },
+  "D31": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: only a guarded summary (no termination proof)",
+   "label": "inconclusive"
+  },
+  "D32": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "import refused, the dense span holds unreached code that the importer refuses (trap instruction or call out of the span): unsupported indirect transfer at 0x10000248",
+   "label": "unsupported"
+  },
+  "D33": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: no summary, only the state theorem",
+   "label": "inconclusive"
+  },
+  "D34": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "import refused, indirect call or jump in reached code (RV32IMC import takes direct calls only): unsupported indirect transfer at 0x1000017c",
+   "label": "unsupported"
+  },
+  "D35": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "documented input breaks the contract on the final file in Unicorn: negative mode: the manual promises EINVAL",
+   "label": "contradicted"
+  },
+  "D36": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: no summary, only the state theorem",
+   "label": "inconclusive"
+  },
+  "D37": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: total scalar summary for return address 0, which is not the contract",
+   "label": "inconclusive"
+  },
+  "D38": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: none, the generator fails at Lean memory limit of 6 GB",
+   "label": "inconclusive"
+  },
+  "D39": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: no summary, only the state theorem",
+   "label": "inconclusive"
+  },
+  "D40": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: no summary, only the state theorem",
+   "label": "inconclusive"
+  },
+  "D41": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: no summary, only the state theorem",
+   "label": "inconclusive"
+  },
+  "D42": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: no summary, only the state theorem",
+   "label": "inconclusive"
+  },
+  "D43": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: no summary, only the state theorem",
+   "label": "inconclusive"
+  },
+  "D44": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: total scalar summary for return address 0, which is not the contract",
+   "label": "inconclusive"
+  },
+  "D45": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: no summary, only the state theorem",
+   "label": "inconclusive"
+  },
+  "D46": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: no summary, only the state theorem",
+   "label": "inconclusive"
+  },
+  "D47": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: only a guarded summary (no termination proof)",
+   "label": "inconclusive"
+  },
+  "D48": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "import refused, direct tail call by AUIPC/JALR through t1 is taken for an indirect jump: unsupported indirect transfer at 0x10000162",
+   "label": "unsupported"
+  },
+  "D49": {
+   "import": false,
+   "agree": 0,
+   "admitted": 0,
+   "cause": "import refused, direct tail call by AUIPC/JALR through t1 is taken for an indirect jump: unsupported indirect transfer at 0x10000080",
+   "label": "unsupported"
+  },
+  "D50": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "cause": "the property command can't state this contract (one scalar relation of a0 to a0-a2 or a constant); summary: none, the generator fails at Lean memory limit of 6 GB",
+   "label": "inconclusive"
+  }
+ }
+}
