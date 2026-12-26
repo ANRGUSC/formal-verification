@@ -11,7 +11,7 @@ shared CC2Lean held-out set has not been run. The author list is still to be con
 
 ## Where each number comes from
 
-All paths are in [RV2Lean at `4873a14`](https://github.com/ANRGUSC/rv2lean/tree/4873a1412404832b015c86d8c90998af4fbff1a3).
+All paths are in [RV2Lean at `aca16e7`](https://github.com/ANRGUSC/rv2lean/tree/aca16e7df69195cbed4f26090906fcfdfcd0e0fb).
 
 | Claim | Source |
 |---|---|
@@ -19,13 +19,14 @@ All paths are in [RV2Lean at `4873a14`](https://github.com/ANRGUSC/rv2lean/tree/
 | 262 and 246 summarized, 197 without excluded paths, 38 without a summary | `benchmarks/corpus/wide-r2-candidate.csv` and `wide-r2-baseline.csv`, seed 10, counted again for this draft |
 | 63 not measured, no unsafe state admitted | The same files. 6,723 unsafe states were decided and 73 were not |
 | 37 of the 38 return on no sampled input | `benchmarks/corpus/R2-RESULTS.md`, read from the table after the result was known |
-| Six firmware claims: 3 conditional, 2 path-restricted, 1 disproved in the model | `evaluation/nfm2027/manifest.json`, freeze of source `3a1cbb4` |
+| Six firmware claims: 3 conditional, 2 path-restricted, 1 disproved in the model | `evaluation/nfm2027/manifest.json`, final record of source `60aa379` |
 | What a proof covers and assumes | `README.md`, `benchmarks/corpus/WIDER.md` and `evaluation/nfm2027/statements.json` |
 
 "Summary" in the abstract is what RV2Lean calls a closed summary. "Earlier method" is the adaptive certificate.
 
 ## Before submitting
 
-- The frozen NFM record is being refreshed. Compare the firmware line with the new manifest.
+- The final NFM record matches every number in the abstract. Its second replay on GitHub was still running on
+  December 26, so check that it passed.
 - The ten-project test ran once, so its numbers don't change.
 - The paper should also report the earlier test on five projects, which missed its pass mark (48.8% against 50%).
