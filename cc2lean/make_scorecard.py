@@ -49,7 +49,7 @@ def main():
     o = ['# CC2Lean results', '', '*In progress: rows appear as each tool reports.*', '', '*Made by `make_scorecard.py` from the files in `results/`. The rules are in [SCORECARD.md](SCORECARD.md). Measures and tools are never averaged.*', '']
     for s in ('development', 'held-out'):
         R = [d for d in D if d['side'] == s]; o += [f'## {s.capitalize()} side', '']
-        if not R: o += ['Not run yet. It opens once, after all four tools are frozen by commit.' if s == 'held-out' else 'No results yet.', '']; continue
+        if not R: o += ['The run is being prepared for the three finished tools. The rule said to wait for all four, and the maintainer changed that on December 26, 2026: ARM2Lean gets its own run once it is frozen. See [the plan](HELD_OUT_RUN.md).' if s == 'held-out' else 'No results yet.', '']; continue
         o += ['| Tool | Profile | 1 Instruction semantics | 2 Exact-byte import | 3 Reference agreement | 4 Checked properties | 5 Complete guarantees | 6 Proof admission |', '|' + '---|' * 8]
         o += ['| ' + ' | '.join(row(d)) + ' |' for d in R] + ['']
         L = [d for d in R if d.get('functions') and 'label' in next(iter(d['functions'].values()))]

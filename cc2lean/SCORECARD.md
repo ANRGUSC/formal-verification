@@ -10,6 +10,7 @@ One row per platform (RV2Lean, ARM2Lean, CortexM2Lean, Wasm2Lean) and cohort. Si
 - **Program cohort (measure 5):** 5 development and 5 held-out programs per platform, named in the manifest, because WASI programs and firmware can't be identical. Cortex-M includes one peripheral and one interrupt example.
 - **Older cohorts:** existing frozen sets stay as their own labelled rows. The Rattle2Rust case study is a separate row, and its 20 held-out programs are marked "seen before".
 - **One look:** the held-out set opens only after all four tools are frozen by commit. The first result stands. Later gains go in a new row marked "after disclosure".
+  - *Changed on December 26, 2026, by the maintainer, before the set was opened:* the three finished tools run first, and ARM2Lean runs once it is frozen. See [HELD_OUT_RUN.md](HELD_OUT_RUN.md).
 
 ## Denominators
 Everything selected stays in. Functions that fail to compile, import, fit in memory or finish count as failures, listed by cause.

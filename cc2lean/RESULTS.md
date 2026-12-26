@@ -39,7 +39,7 @@ Notes:
 
 ## Held-out side
 
-Not run yet. It opens once, after all four tools are frozen by commit.
+The run is being prepared for the three finished tools. The rule said to wait for all four, and the maintainer changed that on December 26, 2026: ARM2Lean gets its own run once it is frozen. See [the plan](HELD_OUT_RUN.md).
 
 **How to read it**
 
