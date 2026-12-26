@@ -11,7 +11,7 @@
 | [ARM2Lean](https://github.com/ANRGUSC/arm2lean/blob/e3fd631c0663705336f1d26e6a128611a899e85e/docs/cohort.md) | A64 | not measured | 50/50 (100.0%) | 50/50 (100.0%) | not measured | not measured | not measured |
 | [CortexM2Lean](https://github.com/ANRGUSC/cortexm2lean/blob/1eed4e668e421843065d77713a660f65aa2d8741/docs/scorecard.md) | ARMv6-M | 82/82 (100.0%) | 50/50 (100.0%) | 50/50 (100.0%) | 23/50 (46.0%) | automatic 0/5 (0.0%), assisted 2/5 (40.0%) | 4600/10000 (46.0%) |
 | [CortexM2Lean](https://github.com/ANRGUSC/cortexm2lean/blob/1eed4e668e421843065d77713a660f65aa2d8741/docs/scorecard.md) | ARMv7-M | 225/225 (100.0%) | 50/50 (100.0%) | 50/50 (100.0%) | 28/50 (56.0%) | automatic 0/5 (0.0%), assisted 3/5 (60.0%) | 5600/10000 (56.0%) |
-| [RV2Lean](https://github.com/ANRGUSC/rv2lean/pull/40) | RV32IMC | 74/75 (98.7%) | 50/50 (100.0%) | 50/50 (100.0%) | 23/50 (46.0%) | not measured | 4600/10000 (46.0%) |
+| [RV2Lean](https://github.com/ANRGUSC/rv2lean/blob/e8e9d940d1e1dd5c8b863dad40a9537c031c586f/benchmarks/contracts/rv2lean-rv32imc-dev.json) | RV32IMC | 74/75 (98.7%) | 50/50 (100.0%) | 50/50 (100.0%) | 27/50 (54.0%) | not measured | 5400/10000 (54.0%) |
 | [Wasm2Lean](https://github.com/ANRGUSC/wasm2lean/blob/cd6b4510d1ea3a59ec2ab8a7826ffed5949e2c5f/bench/contracts/wasm-dev.json) | Wasm core 1.0 | 172/172 (100.0%) | 50/50 (100.0%) | 49/50 (98.0%) | 24/50 (48.0%) | not measured | 4800/10000 (48.0%) |
 
 Labels behind measure 4:
@@ -20,7 +20,7 @@ Labels behind measure 4:
 |---|---|---|---|---|---|---|---|
 | CortexM2Lean | ARMv6-M | 23 | 0 | 0 | 5 | 0 | 22 |
 | CortexM2Lean | ARMv7-M | 28 | 0 | 0 | 5 | 0 | 17 |
-| RV2Lean | RV32IMC | 23 | 0 | 0 | 5 | 0 | 22 |
+| RV2Lean | RV32IMC | 27 | 0 | 0 | 5 | 0 | 18 |
 | Wasm2Lean | Wasm core 1.0 | 24 | 0 | 6 | 5 | 0 | 15 |
 
 Notes:
@@ -30,9 +30,8 @@ Notes:
 - CortexM2Lean, ARMv6-M: a separate process judges each finished theorem: its exact statement, its axioms and a second kernel check. No proved row needs the start value of a writable global.
 - CortexM2Lean, ARMv7-M: of the five contradicted functions, D13 and D35 have a Lean proof of the failure. For D12, D14 and D15 that proof ran out of memory or time, and the label rests on the cohort's reference run. The tool's own page lists those three as inconclusive.
 - CortexM2Lean, ARMv7-M: a separate process judges each finished theorem: its exact statement, its axioms and a second kernel check. No proved row needs the start value of a writable global.
-- RV2Lean, RV32IMC: the five contradicted functions are shown by a run on which code and documentation differ, confirmed by the reference. There is no Lean proof of the failure.
-- RV2Lean, RV32IMC: measures 2 and 3 were run at 06859be by the author and by a separate reviewer (pull request 39). Measures 4 and 6 are from the contract prover at 0555ab1. A separate agent rebuilt 5 of the 23 proofs, checked the bytes and statements of all 23 and tried 13 false claims, which were all refused.
-- RV2Lean, RV32IMC: the prover trusts the contract file: one written to deceive it, with macros of its own, got a false claim accepted in that review. The 50 frozen contracts define no macros.
+- RV2Lean, RV32IMC: one command built, imported, compared and proved all 50 at one commit. A separate process judged each finished theorem: its exact statement, its axioms and a second kernel check.
+- RV2Lean, RV32IMC: of the five contradicted functions, the tool's own search found D12, D15 and D35. For D13 and D14 the label rests on the cohort's reference run, and the tool's own page lists those two as inconclusive. There is no Lean proof of the failure.
 - Wasm2Lean, Wasm core 1.0: measured with `wasm2lean prove contract`, once, with 5 minutes and 6 GB for each function, including the separate check of the theorem. The agreement with Node comes from commit 7b068c6 of the same tool, and the instruction forms from commit 66fc594.
 - Wasm2Lean, Wasm core 1.0: on 11 of the 200 samples of D24 the interpreter of the model ran out of memory and gave no answer, so that function does not count in measure 3.
 - Wasm2Lean, Wasm core 1.0: the six conditional functions need start values that an earlier call or the host can change, mostly constant tables, because Wasm has no read-only memory.
