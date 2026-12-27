@@ -134,6 +134,58 @@ class DevelopmentCheck(unittest.TestCase):
         with self.assertRaises(gate.Hold):
             project()
 
+    def test_vector_cap(self):
+        for n in (80, 81):
+            self.coverage['per_form']['0'] = n
+            self.coverage.update(cases=280*64+n, agree=280*64+n)
+            if n == 80:
+                self.verify()
+            else:
+                with self.assertRaisesRegex(gate.Hold, 'form coverage'):
+                    self.verify()
+
+    def test_declined_import_needs_elf(self):
+        run = self.replay['functions']['D01']
+        run.update({'import': False, 'agree': 0})
+        self.replay['totals'].update(measure2_import=49, measure3_agree=49, samples_agree=9800)
+        proof = self.proofs['functions']['D01']
+        for field in ('claim', 'axioms', 'callable', 'writable_data', 'bytes_checked'):
+            del proof[field]
+        proof.update(label='unsupported', cause='synthetic refusal')
+        self.candidate['functions']['D01'].update({'import': False, 'agree': 0,
+            'label': 'unsupported', 'admitted': 0, 'cause': proof['cause']})
+        self.proofs['totals'].update(measure4_unconditional=49, measure6_samples_accepted=9800,
+                                     labels={'unconditional': 49, 'unsupported': 1})
+        self.verify()
+        del run['elf_sha256']
+        with self.assertRaisesRegex(gate.Hold, 'replay ELF'):
+            self.verify()
+
+    def test_proof_fields(self):
+        proof = self.proofs['functions']['D01']
+        run = self.replay['functions']['D01']
+        image = {k: proof[k] for k in ('elf_sha256', 'samples_sha256', 'contract_sha256')}
+
+        def project():
+            return gate.project(run, proof, image, self.version, set())
+
+        proof['claim'] = 'meets any data'
+        with self.assertRaisesRegex(gate.Hold, 'proof scope'):
+            project()
+        proof['writable_data'] = True
+        self.assertEqual(project()['admitted'], 200)
+        for field in ('claim', 'axioms', 'callable'):
+            del proof[field]
+        for label in ('unsupported', 'inconclusive'):
+            proof.update(label=label, cause='synthetic')
+            self.assertEqual(project()['admitted'], 0)
+            for key, value in [('claim', 'meets'), ('axioms', [])]:
+                with self.subTest(label=label, key=key), patch.dict(proof, {key: value}), self.assertRaises(gate.Hold):
+                    project()
+        for witness in (True, False):
+            proof['callable'] = witness
+            self.assertEqual(project()['admitted'], 0)
+
     def test_conditional(self):
         proof = self.proofs['functions']['D01']
         proof.update(label='conditional', writable_data=True, cause='start values of globals')

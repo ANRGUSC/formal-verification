@@ -86,8 +86,9 @@ def vectors(repo, coverage):
     forms = read(repo / 'tests/machine/a64-base-integer.json')['forms']
     counts = coverage['per_form']
     n = hub.FORMS['A64']
+    # The frozen scorecard minimum is 64. ARM tests/machine/vectors.py stops at 80.
     need(len(forms) == len(counts) == n and set(counts) == {f['id'] for f in forms}
-         and all(type(x) is int and x >= 64 for x in counts.values()), 'form coverage')
+         and all(type(x) is int and 64 <= x <= 80 for x in counts.values()), 'form coverage')
     fields(coverage, dict(profile='a64-base-integer', forms=n, validated=n,
                           cases=sum(counts.values()), agree=sum(counts.values()),
                           decoder_differences=0, reference='unicorn 2.1, Cortex-A72'),
@@ -113,8 +114,7 @@ def project(run, proof, image, version, gaps):
                        contract_sha256=image['contract_sha256'],
                        signature_sha256=proof['signature_sha256']), gaps, 'replay inputs')
     need(re.fullmatch('[0-9a-f]{64}', proof['signature_sha256']), 'signature digest')
-    if run['import'] or 'elf_sha256' in run:
-        match(run['elf_sha256'], image['elf_sha256'], 'imported ELF')
+    match(run.get('elf_sha256'), image['elf_sha256'], 'replay ELF')
     if run['import']:
         need(run['entry_witness'] is True, 'entry witness')
     label = proof['label']
@@ -124,18 +124,26 @@ def project(run, proof, image, version, gaps):
     need(label != 'restricted' and (label == 'contradicted' or 'input' not in proof),
          'unsupported evidence')
     need('admitted' not in proof and 'assisted' not in proof, 'unexpected proof fields')
+    if label in ('unsupported', 'inconclusive'):
+        # An inconclusive proof can retain the result of a witness attempt.
+        need('claim' not in proof and 'axioms' not in proof and
+             ('callable' not in proof or
+              (label == 'inconclusive' and type(proof['callable']) is bool)),
+             'unexpected proof fields')
     if label in ('unconditional', 'conditional', 'contradicted'):
         need(isinstance(proof['axioms'], list) and set(proof['axioms']) <= set(AXIOMS),
              'proof axioms')
         need(type(run['bytes']) is int and run['bytes'] > 0, 'byte count')
         match(proof['bytes_checked'], run['bytes'], 'checked bytes')
         if label == 'contradicted':
-            need(proof['claim'] == 'fails' and proof['input'] == 'found', 'failed claim')
+            need(proof['claim'] == 'fails' and proof['input'] == 'found'
+                 and 'callable' not in proof, 'failed claim')
             cause = FIXED
         else:
             need(proof['callable'] is True and proof['claim'] in ('meets', 'meets any data')
-                 and type(proof['writable_data']) is bool and
-                 (label == 'conditional') == (proof['claim'] == 'meets' and proof['writable_data']),
+                 and type(proof['writable_data']) is bool
+                 and (proof['claim'] != 'meets any data' or proof['writable_data'])
+                 and (label == 'conditional') == (proof['claim'] == 'meets' and proof['writable_data']),
                  'proof scope or witness')
     return {'import': run['import'], 'agree': run['agree'], 'label': label,
             'cause': cause, 'admitted': 200 if label == 'unconditional' else 0}
