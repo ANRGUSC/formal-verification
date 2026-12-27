@@ -75,6 +75,25 @@ class ScorecardTest(unittest.TestCase):
             with self.subTest(value=malformed), self.assertRaisesRegex(SystemExit, 'import'):
                 check(ROOT, d)
 
+    def test_proof_requires_import_even_without_admission_counts(self):
+        for label in ('unconditional', 'restricted', 'conditional'):
+            d = development()
+            for x in d['functions'].values():
+                x['label'] = label
+            d['functions']['D50'].update({'import': False, 'agree': 0})
+            with self.subTest(label=label), self.assertRaisesRegex(SystemExit, 'D50.*import'):
+                check(ROOT, d)
+
+    def test_admission_requires_import_even_without_labels(self):
+        d = development()
+        for x in d['functions'].values():
+            x['admitted'] = 0
+        d['functions']['D01'] = {'import': False, 'admitted': 0, 'agree': 0}
+        self.assertEqual(row(check(ROOT, d))[5::2], ['not measured', '0/10000 (0.0%)'])
+        d['functions']['D01']['admitted'] = 1
+        with self.assertRaisesRegex(SystemExit, 'D01.*import'):
+            check(ROOT, d)
+
     def test_measurements_are_integer_counts(self):
         for field in ('agree', 'admitted'):
             for bad in (True, 200.0, 0.5, '200', None, -1, 201):
