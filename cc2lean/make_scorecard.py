@@ -66,8 +66,21 @@ def totals(t):
     o += ['', 'Labels behind measure 4:', '', '| Tool | Profile | ' + ' | '.join(LABELS) + ' | contradicted, found by the tool |', '|' + '---|' * (3 + len(LABELS))]
     o += [f"| {r['tool']} | {r['profile']} | " + ' | '.join(str(r['labels'][l]) for l in LABELS) + f" | {r['contradicted_by_tool']} |" for r in t['rows']]
     return o + [''] + ['- ' + n for n in t['notes']] + ['']
+
+
+def load_result(p):
+    """Reject ambiguous result objects before computing any measures."""
+    def unique(pairs):
+        record = dict(pairs)
+        if len(record) != len(pairs):
+            sys.exit(f'{p.name}: duplicate JSON key')
+        return record
+
+    return check(p, json.loads(p.read_text(), object_pairs_hook=unique))
+
+
 def main():
-    D = [check(p, json.loads(p.read_text())) for p in sorted((H / 'results').glob('*.json'))]
+    D = [load_result(p) for p in sorted((H / 'results').glob('*.json'))]
     o = ['# CC2Lean results', '', '*In progress: rows appear as each tool reports.*', '', '*Made by `make_scorecard.py` from the files in `results/`. The rules are in [SCORECARD.md](SCORECARD.md). Measures and tools are never averaged.*', '']
     for s in ('development', 'held-out'):
         R = [d for d in D if d['side'] == s]; o += [f'## {s.capitalize()} side', '']
