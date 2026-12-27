@@ -147,6 +147,7 @@ class DevelopmentCheck(unittest.TestCase):
     def test_declined_import_needs_elf(self):
         run = self.replay['functions']['D01']
         run.update({'import': False, 'agree': 0})
+        del run['bytes']  # A declined import need not have reached the byte check.
         self.replay['totals'].update(measure2_import=49, measure3_agree=49, samples_agree=9800)
         proof = self.proofs['functions']['D01']
         for field in ('claim', 'axioms', 'callable', 'writable_data', 'bytes_checked'):
@@ -160,6 +161,27 @@ class DevelopmentCheck(unittest.TestCase):
         del run['elf_sha256']
         with self.assertRaisesRegex(gate.Hold, 'replay ELF'):
             self.verify()
+
+    def test_import_requires_bytes_even_without_proof(self):
+        run = self.replay['functions']['D01']
+        proof = self.proofs['functions']['D01']
+        for field in ('claim', 'axioms', 'callable', 'writable_data', 'bytes_checked'):
+            del proof[field]
+        for label in ('unsupported', 'inconclusive'):
+            proof.update(label=label, cause='synthetic refusal')
+            self.candidate['functions']['D01'].update(
+                label=label, admitted=0, cause=proof['cause'])
+            self.proofs['totals'].update(measure4_unconditional=49,
+                measure6_samples_accepted=9800, labels={'unconditional': 49, label: 1})
+            self.verify()
+            for value in (0, -1, True, 4.0, '4', None):
+                with self.subTest(label=label, value=value), patch.dict(run, bytes=value):
+                    with self.assertRaisesRegex(gate.Hold, 'byte count'):
+                        self.verify()
+            with patch.dict(run):
+                del run['bytes']
+                with self.assertRaisesRegex(gate.Hold, 'byte count'):
+                    self.verify()
 
     def test_proof_fields(self):
         proof = self.proofs['functions']['D01']
