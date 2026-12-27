@@ -27,6 +27,9 @@ def check(p, d):
             need(x.get('import') or not x.get('agree'), k + ' agrees without import')
             need(x['import'] or x.get('label') not in ('unconditional', 'restricted', 'conditional'), k + ' proof without import')
             need(x['import'] or not x.get('admitted'), k + ' admitted without import')
+            # Successful replay alone cannot establish proof admission (measure 6).
+            if d['side'] == 'development' and x.get('label') in ('unsupported', 'inconclusive'):
+                need(not x.get('admitted'), k + ' admitted without a proving theorem')
             need(x.get('label') not in LABELS[3:] or x.get('cause'), k + ' needs a cause')
             need(x.get('label') != 'unconditional' or x.get('admitted', 200) == 200, k + ' unconditional but not all admitted')
         for m in ('agree', 'label', 'admitted'): need(len({m in x for x in F.values()}) == 1, m + ' is given for some functions only')
