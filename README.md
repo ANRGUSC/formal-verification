@@ -4,9 +4,11 @@
 
 The Autonomous Networks Research Group at USC Viterbi builds open-source tools for machine-checked proofs and temporal model checking.
 
+[How the tools fit together and what each proof assumes](ARCHITECTURE.md)
+
 | Research area | Projects |
 | --- | --- |
-| Lean 4 for software | [RV2Lean](https://github.com/ANRGUSC/rv2lean) · [ARM2Lean](https://github.com/ANRGUSC/arm2lean) (new) · [Wasm2Lean](https://github.com/ANRGUSC/wasm2lean) · [python-lean](https://github.com/ANRGUSC/python-lean) |
+| Lean 4 for software | [RV2Lean](https://github.com/ANRGUSC/rv2lean) · [ARM2Lean](https://github.com/ANRGUSC/arm2lean) · [CortexM2Lean](https://github.com/ANRGUSC/cortexm2lean) · [Wasm2Lean](https://github.com/ANRGUSC/wasm2lean) · [python-lean](https://github.com/ANRGUSC/python-lean) |
 | Rattle and AnTT | [Rattle2Rust](https://github.com/ANRGUSC/rattle2rust) · [AnTT2Lean](https://github.com/ANRGUSC/antt2lean) · [rattlec](https://github.com/ANRGUSC/rattlec) |
 | Hardware verification | [Verilog2Lean](https://github.com/ANRGUSC/verilog2lean) |
 | Temporal model checking | [stateright-tl](https://github.com/ANRGUSC/stateright-tl) · [stateright-frontends](https://github.com/ANRGUSC/stateright-frontends) |
