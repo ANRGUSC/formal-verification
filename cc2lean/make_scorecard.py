@@ -31,7 +31,9 @@ def check(p, d):
     if 'programs' in d:
         P = d['programs']; w = [f'P{c}{i}' for i in range(1, 6)] if not d['profile'].startswith('ARM') else [f'P{c}1', f'P{c}2', f'P{c}3', f'C{c}1', f'C{c}2']
         need(sorted(P) == sorted(w), 'programs must be ' + ', '.join(w))
-        for k, x in P.items(): need(x['label'] in LABELS and (x['label'] not in LABELS[3:] or x.get('cause')), k)
+        for k, x in P.items():
+            need(x['label'] in LABELS and (x['label'] not in LABELS[3:] or x.get('cause')), k)
+            need('assisted' not in x or type(x['assisted']) is bool, k + ' assisted must be a boolean')
     return d
 def row(d):
     F = list(d.get('functions', {}).values()); P = list(d.get('programs', {}).values()); f = d.get('forms'); n = 'not measured'

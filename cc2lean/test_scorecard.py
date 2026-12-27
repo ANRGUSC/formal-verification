@@ -85,6 +85,26 @@ class ScorecardTest(unittest.TestCase):
                 with self.subTest(field=field, value=bad), self.assertRaisesRegex(SystemExit, 'counts'):
                     check(ROOT, d)
 
+    def test_program_assistance_must_be_boolean_when_present(self):
+        d = development()
+        d['programs'] = {f'PD{i}': {'label': 'unconditional'} for i in range(1, 6)}
+        for bad in (0, 1, 2, -1, 0.5, 'false', None):
+            d['programs']['PD5']['assisted'] = bad
+            with self.subTest(value=bad), self.assertRaisesRegex(SystemExit, 'PD5.*assisted'):
+                check(ROOT, d)
+
+    def test_program_counts_separate_assisted_from_automatic(self):
+        d = development()
+        d['profile'] = 'ARMv7-M'
+        d['programs'] = {
+            'PD1': {'label': 'unconditional'},
+            'PD2': {'label': 'unconditional', 'assisted': False},
+            'PD3': {'label': 'unconditional', 'assisted': True},
+            'CD1': {'label': 'conditional', 'assisted': True},
+            'CD2': {'label': 'unsupported', 'cause': 'example'},
+        }
+        self.assertEqual(row(check(ROOT, d))[6], 'automatic 2/5 (40.0%), assisted 1/5 (20.0%)')
+
     def test_form_counts_are_integers(self):
         for key, value in [('validated', False), ('modelled', 1.5), ('total', 281.0)]:
             d = development()
