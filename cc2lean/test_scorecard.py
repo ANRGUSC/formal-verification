@@ -119,6 +119,38 @@ class ScorecardTest(unittest.TestCase):
         with self.assertRaisesRegex(SystemExit, 'D01.*import'):
             check(ROOT, d)
 
+    def test_replay_without_a_proving_theorem_cannot_admit_samples(self):
+        for label in ('unsupported', 'inconclusive'):
+            d = development()
+            for x in d['functions'].values():
+                x.update(label=label, cause='synthetic refusal')
+            self.assertEqual(row(check(ROOT, d))[7], 'not measured')
+            for x in d['functions'].values():
+                x['admitted'] = 0
+            self.assertEqual(row(check(ROOT, d))[4:6], ['50/50 (100.0%)', '0/50 (0.0%)'])
+            self.assertEqual(row(d)[7], '0/10000 (0.0%)')
+            with TemporaryDirectory() as tmp:
+                path = Path(tmp) / 'synthetic-dev.json'
+                for identifier, count in (('D01', 1), ('D50', 200)):
+                    with self.subTest(label=label, identifier=identifier, count=count):
+                        d['functions'][identifier]['admitted'] = count
+                        path.write_text(json.dumps(d))
+                        with self.assertRaisesRegex(SystemExit, identifier + ' admitted without a proving theorem'):
+                            load_result(path)
+                        d['functions'][identifier]['admitted'] = 0
+
+    def test_mixed_proof_admissions_keep_the_full_denominator(self):
+        d = development()
+        for x in d['functions'].values():
+            x.update(label='unsupported', cause='synthetic refusal', admitted=0)
+        for i, (label, admitted) in enumerate([
+                ('unconditional', 200), ('restricted', 100), ('conditional', 0)], 1):
+            d['functions'][f'D{i:02}'] = {'import': True, 'agree': 200,
+                                          'label': label, 'admitted': admitted}
+        scores = row(check(ROOT, d))
+        self.assertEqual(scores[5], '1/50 (2.0%)')
+        self.assertEqual(scores[7], '300/10000 (3.0%)')
+
     def test_measurements_are_integer_counts(self):
         for field in ('agree', 'admitted'):
             for bad in (True, 200.0, 0.5, '200', None, -1, 201):
