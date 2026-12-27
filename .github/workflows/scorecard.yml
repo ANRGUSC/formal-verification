@@ -4,6 +4,8 @@ on:
     paths:
       - 'cc2lean/make_scorecard.py'
       - 'cc2lean/test_scorecard.py'
+      - 'cc2lean/check_arm_dev.py'
+      - 'cc2lean/test_check_arm_dev.py'
       - 'cc2lean/results/*-dev.json'
       - '.github/workflows/scorecard.yml'
   push:
@@ -11,6 +13,8 @@ on:
     paths:
       - 'cc2lean/make_scorecard.py'
       - 'cc2lean/test_scorecard.py'
+      - 'cc2lean/check_arm_dev.py'
+      - 'cc2lean/test_check_arm_dev.py'
       - 'cc2lean/results/*-dev.json'
       - '.github/workflows/scorecard.yml'
 permissions:
@@ -27,5 +31,8 @@ jobs:
           sparse-checkout: |
             /cc2lean/make_scorecard.py
             /cc2lean/test_scorecard.py
+            /cc2lean/check_arm_dev.py
+            /cc2lean/test_check_arm_dev.py
             /cc2lean/results/*-dev.json
       - run: python3 -B -m unittest discover -s cc2lean -p test_scorecard.py -v
+      - run: python3 -B -m unittest discover -s cc2lean -p test_check_arm_dev.py -v
