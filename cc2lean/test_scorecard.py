@@ -19,12 +19,18 @@ def development():
 class ScorecardTest(unittest.TestCase):
     def test_public_development(self):
         paths = sorted((ROOT / 'results').glob('*-dev.json'))
-        self.assertTrue(paths)
+        profiles = []
         for path in paths:
             with self.subTest(path=path.name):
                 d = json.loads(path.read_text())
                 self.assertEqual(d['side'], 'development')
                 self.assertEqual(len(row(check(path, d))), 8)
+                profiles.append((d['tool'], d['profile']))
+        self.assertCountEqual(profiles, [
+            ('ARM2Lean', 'A64'), ('RV2Lean', 'RV32IMC'),
+            ('CortexM2Lean', 'ARMv6-M'), ('CortexM2Lean', 'ARMv7-M'),
+            ('Wasm2Lean', 'Wasm core 1.0'),
+        ])
 
     def test_wholly_absent_is_unmeasured(self):
         d = development()
@@ -38,6 +44,21 @@ class ScorecardTest(unittest.TestCase):
             del d['functions'][identifier]['agree']
             with self.subTest(identifier=identifier), self.assertRaisesRegex(SystemExit, 'agree'):
                 check(ROOT, d)
+
+    def test_null_label_is_not_a_measured_failure(self):
+        for nulls in (1, 50):
+            d = development()
+            for i, x in enumerate(d['functions'].values()):
+                x['label'] = None if i < nulls else 'conditional'
+            with self.subTest(nulls=nulls), self.assertRaisesRegex(SystemExit, 'label'):
+                check(ROOT, d)
+
+    def test_label_column_absent_or_measured(self):
+        d = development()
+        self.assertEqual(row(check(ROOT, d))[5], 'not measured')
+        for x in d['functions'].values():
+            x['label'] = 'conditional'
+        self.assertEqual(row(check(ROOT, d))[5], '0/50 (0.0%)')
 
     def test_real_zero_and_partial_count(self):
         d = development()

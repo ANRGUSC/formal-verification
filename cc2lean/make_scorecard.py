@@ -18,7 +18,7 @@ def check(p, d):
     if 'functions' in d:
         F = d['functions']; need(sorted(F) == [f'{c}{i:02}' for i in range(1, 51)], 'functions must hold all 50 ids')
         for k, x in F.items():
-            need(x.get('label') in (None, *LABELS), k + ' label')
+            need('label' not in x or x['label'] in LABELS, k + ' label')
             need(type(x.get('import')) is bool, k + ' import must be a boolean')
             for field in ('agree', 'admitted'):
                 if field in x:
