@@ -1,0 +1,12 @@
+{"about": "One run of three frozen tools on December 26 and 27, 2026, by [this plan](HELD_OUT_RUN.md). **Totals only, until ARM2Lean is frozen and has had its own run.** The rule said to wait for all four tools, and the maintainer changed that before the set was opened.",
+ "rows": [
+ {"tool": "CortexM2Lean", "profile": "ARMv6-M", "commit": "1eed4e668e421843065d77713a660f65aa2d8741", "import": 47, "agree": 47, "admitted": 3000, "labels": {"unconditional": 15, "restricted": 0, "conditional": 0, "contradicted": 3, "unsupported": 3, "inconclusive": 29}, "contradicted_by_tool": 1},
+ {"tool": "CortexM2Lean", "profile": "ARMv7-M", "commit": "1eed4e668e421843065d77713a660f65aa2d8741", "import": 47, "agree": 47, "admitted": 2800, "labels": {"unconditional": 14, "restricted": 0, "conditional": 0, "contradicted": 3, "unsupported": 3, "inconclusive": 30}, "contradicted_by_tool": 1},
+ {"tool": "RV2Lean", "profile": "RV32IMC", "commit": "d4218554fa150cd6d740fee6b43aa74bf2c6045b", "import": 47, "agree": 47, "admitted": 2000, "labels": {"unconditional": 10, "restricted": 0, "conditional": 0, "contradicted": 3, "unsupported": 3, "inconclusive": 34}, "contradicted_by_tool": 3},
+ {"tool": "Wasm2Lean", "profile": "Wasm core 1.0", "commit": "cd6b4510d1ea3a59ec2ab8a7826ffed5949e2c5f", "import": 47, "agree": 47, "admitted": 1800, "labels": {"unconditional": 9, "restricted": 0, "conditional": 2, "contradicted": 3, "unsupported": 3, "inconclusive": 33}, "contradicted_by_tool": 3}],
+ "notes": [
+ "**Much lower than on the development side.** There the same tools proved 23, 28, 27 and 24 of 50. They were tuned on those functions, so the held-out numbers are the better estimate for new code.",
+ "The original code of three functions breaks its own documentation. The label is given as on the development side, also where the tool did not find it itself. The last column says how many it found.",
+ "Three functions could not be built or imported by any of the three tools. They count as failures.",
+ "Nothing was run twice, and no file of a tool was changed. Later gains go in a new row marked \"after disclosure\".",
+ "Every proof was judged by a separate process and uses standard axioms only. AI-reviewed. No person has checked the contracts or proofs."]}

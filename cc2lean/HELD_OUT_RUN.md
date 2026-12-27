@@ -27,3 +27,6 @@ The limits are those of the scorecard: 5 minutes and 6 GB for each function, two
 3. **A failure of the machine doesn't count as a try.** That is a stopped or restarted computer, a full disk, a project source that can't be downloaded, or a missing compiler. The run goes on only for functions that have no row yet, with the same commit, and this page says how many.
 4. **No file of a tool is changed after the set is opened.** If a tool's own command can't handle the set at all, its functions without a row count as failures.
 5. **Contradicted:** where the original code breaks its own documentation, the label is given as on the development side, also when the tool doesn't find it. A count found by the tool itself is shown beside it.
+
+## After the run
+*Added on December 27, 2026.* The three tools ran one after the other, from December 26, 23:03 UTC to December 27, 02:16 UTC. The computer didn't stop, no function was run twice, and no file of a tool was changed. The totals are in [RESULTS.md](RESULTS.md).

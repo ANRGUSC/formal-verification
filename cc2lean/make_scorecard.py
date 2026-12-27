@@ -44,12 +44,23 @@ def case(d):
         o += [f"**[{c['name']}]({c['evidence']})**", '', '| Step | Development | Held out, seen before |', '|---|---|---|']
         o += [f"| {w} | " + ' | '.join(pct(*y) if y else 'not run yet' for y in x) + ' |' for w, *x in c['rows']] + ['', c['note'] + '.', '']
     return o
+def totals(t):
+    """The held-out side while one tool is not frozen: counts only, no function by its id."""
+    o = [t['about'], '', '| Tool | Profile | 2 Exact-byte import | 3 Reference agreement | 4 Checked properties | 6 Proof admission |', '|' + '---|' * 6]
+    for r in t['rows']:
+        assert sum(r['labels'].values()) == 50 and set(r['labels']) == set(LABELS), r['tool']
+        o += [f"| {r['tool']} | {r['profile']} | " + ' | '.join((pct(r['import'], 50), pct(r['agree'], 50), pct(r['labels']['unconditional'], 50), pct(r['admitted'], 10000))) + ' |']
+    o += ['', 'Labels behind measure 4:', '', '| Tool | Profile | ' + ' | '.join(LABELS) + ' | contradicted, found by the tool |', '|' + '---|' * (3 + len(LABELS))]
+    o += [f"| {r['tool']} | {r['profile']} | " + ' | '.join(str(r['labels'][l]) for l in LABELS) + f" | {r['contradicted_by_tool']} |" for r in t['rows']]
+    return o + [''] + ['- ' + n for n in t['notes']] + ['']
 def main():
     D = [check(p, json.loads(p.read_text())) for p in sorted((H / 'results').glob('*.json'))]
     o = ['# CC2Lean results', '', '*In progress: rows appear as each tool reports.*', '', '*Made by `make_scorecard.py` from the files in `results/`. The rules are in [SCORECARD.md](SCORECARD.md). Measures and tools are never averaged.*', '']
     for s in ('development', 'held-out'):
         R = [d for d in D if d['side'] == s]; o += [f'## {s.capitalize()} side', '']
-        if not R: o += ['The run is being prepared for the three finished tools. The rule said to wait for all four, and the maintainer changed that on December 26, 2026: ARM2Lean gets its own run once it is frozen. See [the plan](HELD_OUT_RUN.md).' if s == 'held-out' else 'No results yet.', '']; continue
+        T = H / 'held-out-totals.json'
+        if s == 'held-out' and T.exists(): o += totals(json.loads(T.read_text()))
+        if not R: o += [] if T.exists() and s == 'held-out' else ['No results yet.', '']; continue
         o += ['| Tool | Profile | 1 Instruction semantics | 2 Exact-byte import | 3 Reference agreement | 4 Checked properties | 5 Complete guarantees | 6 Proof admission |', '|' + '---|' * 8]
         o += ['| ' + ' | '.join(row(d)) + ' |' for d in R] + ['']
         L = [d for d in R if d.get('functions') and 'label' in next(iter(d['functions'].values()))]

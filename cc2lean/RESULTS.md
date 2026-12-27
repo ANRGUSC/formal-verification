@@ -39,7 +39,29 @@ Notes:
 
 ## Held-out side
 
-The run is being prepared for the three finished tools. The rule said to wait for all four, and the maintainer changed that on December 26, 2026: ARM2Lean gets its own run once it is frozen. See [the plan](HELD_OUT_RUN.md).
+One run of three frozen tools on December 26 and 27, 2026, by [this plan](HELD_OUT_RUN.md). **Totals only, until ARM2Lean is frozen and has had its own run.** The rule said to wait for all four tools, and the maintainer changed that before the set was opened.
+
+| Tool | Profile | 2 Exact-byte import | 3 Reference agreement | 4 Checked properties | 6 Proof admission |
+|---|---|---|---|---|---|
+| CortexM2Lean | ARMv6-M | 47/50 (94.0%) | 47/50 (94.0%) | 15/50 (30.0%) | 3000/10000 (30.0%) |
+| CortexM2Lean | ARMv7-M | 47/50 (94.0%) | 47/50 (94.0%) | 14/50 (28.0%) | 2800/10000 (28.0%) |
+| RV2Lean | RV32IMC | 47/50 (94.0%) | 47/50 (94.0%) | 10/50 (20.0%) | 2000/10000 (20.0%) |
+| Wasm2Lean | Wasm core 1.0 | 47/50 (94.0%) | 47/50 (94.0%) | 9/50 (18.0%) | 1800/10000 (18.0%) |
+
+Labels behind measure 4:
+
+| Tool | Profile | unconditional | restricted | conditional | contradicted | unsupported | inconclusive | contradicted, found by the tool |
+|---|---|---|---|---|---|---|---|---|
+| CortexM2Lean | ARMv6-M | 15 | 0 | 0 | 3 | 3 | 29 | 1 |
+| CortexM2Lean | ARMv7-M | 14 | 0 | 0 | 3 | 3 | 30 | 1 |
+| RV2Lean | RV32IMC | 10 | 0 | 0 | 3 | 3 | 34 | 3 |
+| Wasm2Lean | Wasm core 1.0 | 9 | 0 | 2 | 3 | 3 | 33 | 3 |
+
+- **Much lower than on the development side.** There the same tools proved 23, 28, 27 and 24 of 50. They were tuned on those functions, so the held-out numbers are the better estimate for new code.
+- The original code of three functions breaks its own documentation. The label is given as on the development side, also where the tool did not find it itself. The last column says how many it found.
+- Three functions could not be built or imported by any of the three tools. They count as failures.
+- Nothing was run twice, and no file of a tool was changed. Later gains go in a new row marked "after disclosure".
+- Every proof was judged by a separate process and uses standard axioms only. AI-reviewed. No person has checked the contracts or proofs.
 
 **How to read it**
 
