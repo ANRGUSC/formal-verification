@@ -27,6 +27,9 @@ def check(p, d):
             need(x.get('import') or not x.get('agree'), k + ' agrees without import')
             need(x['import'] or x.get('label') not in ('unconditional', 'restricted', 'conditional'), k + ' proof without import')
             need(x['import'] or not x.get('admitted'), k + ' admitted without import')
+            # Successful replay alone cannot establish proof admission (measure 6).
+            if d['side'] == 'development' and x.get('label') in ('unsupported', 'inconclusive'):
+                need(not x.get('admitted'), k + ' admitted without a proving theorem')
             need(x.get('label') not in LABELS[3:] or x.get('cause'), k + ' needs a cause')
             need(x.get('label') != 'unconditional' or x.get('admitted', 200) == 200, k + ' unconditional but not all admitted')
         for m in ('agree', 'label', 'admitted'): need(len({m in x for x in F.values()}) == 1, m + ' is given for some functions only')
@@ -66,8 +69,21 @@ def totals(t):
     o += ['', 'Labels behind measure 4:', '', '| Tool | Profile | ' + ' | '.join(LABELS) + ' | contradicted, found by the tool |', '|' + '---|' * (3 + len(LABELS))]
     o += [f"| {r['tool']} | {r['profile']} | " + ' | '.join(str(r['labels'][l]) for l in LABELS) + f" | {r['contradicted_by_tool']} |" for r in t['rows']]
     return o + [''] + ['- ' + n for n in t['notes']] + ['']
+
+
+def load_result(p):
+    """Reject ambiguous result objects before computing any measures."""
+    def unique(pairs):
+        record = dict(pairs)
+        if len(record) != len(pairs):
+            sys.exit(f'{p.name}: duplicate JSON key')
+        return record
+
+    return check(p, json.loads(p.read_text(), object_pairs_hook=unique))
+
+
 def main():
-    D = [check(p, json.loads(p.read_text())) for p in sorted((H / 'results').glob('*.json'))]
+    D = [load_result(p) for p in sorted((H / 'results').glob('*.json'))]
     o = ['# CC2Lean results', '', '*In progress: rows appear as each tool reports.*', '', '*Made by `make_scorecard.py` from the files in `results/`. The rules are in [SCORECARD.md](SCORECARD.md). Measures and tools are never averaged.*', '']
     for s in ('development', 'held-out'):
         R = [d for d in D if d['side'] == s]; o += [f'## {s.capitalize()} side', '']

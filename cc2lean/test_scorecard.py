@@ -1,9 +1,10 @@
 """Exercise public development rows and synthetic records only."""
 import json
 from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 
-from make_scorecard import check, row
+from make_scorecard import check, load_result, row
 
 
 ROOT = Path(__file__).resolve().parent
@@ -22,7 +23,7 @@ class ScorecardTest(unittest.TestCase):
         profiles = []
         for path in paths:
             with self.subTest(path=path.name):
-                d = json.loads(path.read_text())
+                d = load_result(path)
                 self.assertEqual(d['side'], 'development')
                 self.assertEqual(len(row(check(path, d))), 8)
                 profiles.append((d['tool'], d['profile']))
@@ -31,6 +32,30 @@ class ScorecardTest(unittest.TestCase):
             ('CortexM2Lean', 'ARMv6-M'), ('CortexM2Lean', 'ARMv7-M'),
             ('Wasm2Lean', 'Wasm core 1.0'),
         ])
+
+    def test_duplicate_json_keys_rejected_before_scoring(self):
+        d = development()
+        d['programs'] = {f'PD{i}': {'label': 'unconditional', 'assisted': False}
+                         for i in range(1, 6)}
+        raw = json.dumps(d)
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'synthetic-dev.json'
+            path.write_text(raw)
+            self.assertEqual(load_result(path), d)
+            path.write_text(raw.replace('"agree": 200', '"agree": 201', 1))
+            with self.assertRaisesRegex(SystemExit, 'D01 counts agree'):
+                load_result(path)
+            for original, duplicate in (
+                ('"scorecard": 1', '"scorecard": 1, "scorecard": 1'),
+                ('"agree": 200', '"agree": 0, "agree": 200'),
+                ('"agree": 200', '"agree": 200, "agree": 0'),
+                ('"assisted": false', '"assisted": true, "assisted": false'),
+                ('"assisted": false', r'"assisted": false, "\u0061ssisted": true'),
+            ):
+                with self.subTest(duplicate=duplicate):
+                    path.write_text(raw.replace(original, duplicate, 1))
+                    with self.assertRaisesRegex(SystemExit, 'synthetic-dev.*duplicate JSON key'):
+                        load_result(path)
 
     def test_wholly_absent_is_unmeasured(self):
         d = development()
@@ -93,6 +118,38 @@ class ScorecardTest(unittest.TestCase):
         d['functions']['D01']['admitted'] = 1
         with self.assertRaisesRegex(SystemExit, 'D01.*import'):
             check(ROOT, d)
+
+    def test_replay_without_a_proving_theorem_cannot_admit_samples(self):
+        for label in ('unsupported', 'inconclusive'):
+            d = development()
+            for x in d['functions'].values():
+                x.update(label=label, cause='synthetic refusal')
+            self.assertEqual(row(check(ROOT, d))[7], 'not measured')
+            for x in d['functions'].values():
+                x['admitted'] = 0
+            self.assertEqual(row(check(ROOT, d))[4:6], ['50/50 (100.0%)', '0/50 (0.0%)'])
+            self.assertEqual(row(d)[7], '0/10000 (0.0%)')
+            with TemporaryDirectory() as tmp:
+                path = Path(tmp) / 'synthetic-dev.json'
+                for identifier, count in (('D01', 1), ('D50', 200)):
+                    with self.subTest(label=label, identifier=identifier, count=count):
+                        d['functions'][identifier]['admitted'] = count
+                        path.write_text(json.dumps(d))
+                        with self.assertRaisesRegex(SystemExit, identifier + ' admitted without a proving theorem'):
+                            load_result(path)
+                        d['functions'][identifier]['admitted'] = 0
+
+    def test_mixed_proof_admissions_keep_the_full_denominator(self):
+        d = development()
+        for x in d['functions'].values():
+            x.update(label='unsupported', cause='synthetic refusal', admitted=0)
+        for i, (label, admitted) in enumerate([
+                ('unconditional', 200), ('restricted', 100), ('conditional', 0)], 1):
+            d['functions'][f'D{i:02}'] = {'import': True, 'agree': 200,
+                                          'label': label, 'admitted': admitted}
+        scores = row(check(ROOT, d))
+        self.assertEqual(scores[5], '1/50 (2.0%)')
+        self.assertEqual(scores[7], '300/10000 (3.0%)')
 
     def test_measurements_are_integer_counts(self):
         for field in ('agree', 'admitted'):
