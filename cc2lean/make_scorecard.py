@@ -35,6 +35,9 @@ def check(p, d):
         need(sorted(P) == sorted(w), 'programs must be ' + ', '.join(w))
         for k, x in P.items():
             need(x['label'] in LABELS and (x['label'] not in LABELS[3:] or x.get('cause')), k)
+            # An absent flag must never silently award automatic development credit.
+            if d['side'] == 'development' and x['label'] == 'unconditional':
+                need('assisted' in x, k + ' assisted is required for measure 5 credit')
             need('assisted' not in x or type(x['assisted']) is bool, k + ' assisted must be a boolean')
     return d
 def row(d):

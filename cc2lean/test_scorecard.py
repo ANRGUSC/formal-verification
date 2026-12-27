@@ -104,19 +104,48 @@ class ScorecardTest(unittest.TestCase):
                 with self.subTest(field=field, value=bad), self.assertRaisesRegex(SystemExit, 'counts'):
                     check(ROOT, d)
 
+    def test_program_assistance_required_for_credit(self):
+        for profile in ('A64', 'RV32IMC', 'Wasm core 1.0', 'ARMv6-M', 'ARMv7-M'):
+            d = development()
+            d['profile'] = profile
+            cortex = profile in ('ARMv6-M', 'ARMv7-M')
+            ids = ['PD1', 'PD2', 'PD3'] + (['CD1', 'CD2'] if cortex else ['PD4', 'PD5'])
+            d['programs'] = {k: {'label': 'unconditional', 'assisted': False} for k in ids}
+            with self.subTest(profile=profile):
+                self.assertEqual(row(check(ROOT, d))[6], 'automatic 5/5 (100.0%), assisted 0/5 (0.0%)')
+                for k in ids:
+                    del d['programs'][k]['assisted']
+                    with self.assertRaisesRegex(SystemExit, k + '.*assisted'):
+                        check(ROOT, d)
+                    d['programs'][k]['assisted'] = False
+                last = d['programs'].pop(ids[-1])
+                with self.assertRaisesRegex(SystemExit, 'programs must be'):
+                    check(ROOT, d)
+                d['programs']['PD5' if cortex else 'CD2'] = last
+                with self.assertRaisesRegex(SystemExit, 'programs must be'):
+                    check(ROOT, d)
+
+    def test_program_assistance_optional_without_credit(self):
+        d = development()
+        labels = ('conditional', 'restricted', 'contradicted', 'unsupported', 'inconclusive')
+        d['programs'] = {f'PD{i}': {'label': label, 'cause': 'example'}
+                         for i, label in enumerate(labels, 1)}
+        self.assertEqual(row(check(ROOT, d))[6], 'automatic 0/5 (0.0%), assisted 0/5 (0.0%)')
+
     def test_program_assistance_must_be_boolean_when_present(self):
         d = development()
-        d['programs'] = {f'PD{i}': {'label': 'unconditional'} for i in range(1, 6)}
-        for bad in (0, 1, 2, -1, 0.5, 'false', None):
-            d['programs']['PD5']['assisted'] = bad
-            with self.subTest(value=bad), self.assertRaisesRegex(SystemExit, 'PD5.*assisted'):
-                check(ROOT, d)
+        d['programs'] = {f'PD{i}': {'label': 'conditional'} for i in range(1, 6)}
+        for label in ('unconditional', 'conditional'):
+            for bad in (0, 1, 2, -1, 0.5, 'false', None):
+                d['programs']['PD5'] = {'label': label, 'assisted': bad}
+                with self.subTest(label=label, value=bad), self.assertRaisesRegex(SystemExit, 'PD5.*assisted'):
+                    check(ROOT, d)
 
     def test_program_counts_separate_assisted_from_automatic(self):
         d = development()
         d['profile'] = 'ARMv7-M'
         d['programs'] = {
-            'PD1': {'label': 'unconditional'},
+            'PD1': {'label': 'unconditional', 'assisted': False},
             'PD2': {'label': 'unconditional', 'assisted': False},
             'PD3': {'label': 'unconditional', 'assisted': True},
             'CD1': {'label': 'conditional', 'assisted': True},
