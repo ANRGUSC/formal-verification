@@ -12,16 +12,22 @@ def check(p, d):
     need(d['side'] in ('development', 'held-out'), 'side'); need(d['profile'] in FORMS, 'profile')
     c = 'D' if d['side'] == 'development' else 'H'
     if 'forms' in d:
-        f = d['forms']; need(f['total'] == FORMS[d['profile']], 'forms.total'); need(0 <= f['validated'] <= f['modelled'] <= f['total'], 'forms counts')
+        f = d['forms']
+        need(all(type(f.get(k)) is int for k in ('total', 'modelled', 'validated')), 'forms counts')
+        need(f['total'] == FORMS[d['profile']], 'forms.total'); need(0 <= f['validated'] <= f['modelled'] <= f['total'], 'forms counts')
     if 'functions' in d:
         F = d['functions']; need(sorted(F) == [f'{c}{i:02}' for i in range(1, 51)], 'functions must hold all 50 ids')
         for k, x in F.items():
             need(x.get('label') in (None, *LABELS), k + ' label')
-            need(0 <= x.get('agree', 0) <= 200 and 0 <= x.get('admitted', 0) <= 200, k + ' counts')
+            need(type(x.get('import')) is bool, k + ' import must be a boolean')
+            for field in ('agree', 'admitted'):
+                if field in x:
+                    value = x[field]
+                    need(type(value) is int and 0 <= value <= 200, k + ' counts ' + field)
             need(x.get('import') or not x.get('agree'), k + ' agrees without import')
             need(x.get('label') not in LABELS[3:] or x.get('cause'), k + ' needs a cause')
             need(x.get('label') != 'unconditional' or x.get('admitted', 200) == 200, k + ' unconditional but not all admitted')
-        for m in ('label', 'admitted'): need(len({m in x for x in F.values()}) == 1, m + ' is given for some functions only')
+        for m in ('agree', 'label', 'admitted'): need(len({m in x for x in F.values()}) == 1, m + ' is given for some functions only')
     if 'programs' in d:
         P = d['programs']; w = [f'P{c}{i}' for i in range(1, 6)] if not d['profile'].startswith('ARM') else [f'P{c}1', f'P{c}2', f'P{c}3', f'C{c}1', f'C{c}2']
         need(sorted(P) == sorted(w), 'programs must be ' + ', '.join(w))
