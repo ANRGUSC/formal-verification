@@ -1,9 +1,10 @@
 """Exercise public development rows and synthetic records only."""
 import json
 from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 
-from make_scorecard import check, row
+from make_scorecard import check, load_result, row
 
 
 ROOT = Path(__file__).resolve().parent
@@ -22,7 +23,7 @@ class ScorecardTest(unittest.TestCase):
         profiles = []
         for path in paths:
             with self.subTest(path=path.name):
-                d = json.loads(path.read_text())
+                d = load_result(path)
                 self.assertEqual(d['side'], 'development')
                 self.assertEqual(len(row(check(path, d))), 8)
                 profiles.append((d['tool'], d['profile']))
@@ -31,6 +32,30 @@ class ScorecardTest(unittest.TestCase):
             ('CortexM2Lean', 'ARMv6-M'), ('CortexM2Lean', 'ARMv7-M'),
             ('Wasm2Lean', 'Wasm core 1.0'),
         ])
+
+    def test_duplicate_json_keys_rejected_before_scoring(self):
+        d = development()
+        d['programs'] = {f'PD{i}': {'label': 'unconditional', 'assisted': False}
+                         for i in range(1, 6)}
+        raw = json.dumps(d)
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'synthetic-dev.json'
+            path.write_text(raw)
+            self.assertEqual(load_result(path), d)
+            path.write_text(raw.replace('"agree": 200', '"agree": 201', 1))
+            with self.assertRaisesRegex(SystemExit, 'D01 counts agree'):
+                load_result(path)
+            for original, duplicate in (
+                ('"scorecard": 1', '"scorecard": 1, "scorecard": 1'),
+                ('"agree": 200', '"agree": 0, "agree": 200'),
+                ('"agree": 200', '"agree": 200, "agree": 0'),
+                ('"assisted": false', '"assisted": true, "assisted": false'),
+                ('"assisted": false', r'"assisted": false, "\u0061ssisted": true'),
+            ):
+                with self.subTest(duplicate=duplicate):
+                    path.write_text(raw.replace(original, duplicate, 1))
+                    with self.assertRaisesRegex(SystemExit, 'synthetic-dev.*duplicate JSON key'):
+                        load_result(path)
 
     def test_wholly_absent_is_unmeasured(self):
         d = development()
