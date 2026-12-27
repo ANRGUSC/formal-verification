@@ -1,0 +1,24 @@
+name: Architecture guide
+on:
+  pull_request:
+    paths: ['ARCHITECTURE.md', 'check_architecture.py', 'index.html', 'README.md', '.github/workflows/architecture.yml']
+  push:
+    branches: [multi-agent, docs/verification-boundaries]
+    paths: ['ARCHITECTURE.md', 'check_architecture.py', 'index.html', 'README.md', '.github/workflows/architecture.yml']
+permissions:
+  contents: read
+jobs:
+  guide:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /ARCHITECTURE.md
+            /check_architecture.py
+            /index.html
+            /README.md
+      - run: python3 -I check_architecture.py
