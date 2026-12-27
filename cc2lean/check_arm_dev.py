@@ -115,9 +115,13 @@ def project(run, proof, image, version, gaps):
                        signature_sha256=proof['signature_sha256']), gaps, 'replay inputs')
     need(re.fullmatch('[0-9a-f]{64}', proof['signature_sha256']), 'signature digest')
     match(run.get('elf_sha256'), image['elf_sha256'], 'replay ELF')
+    label = proof['label']
+    checked_proof = label in ('unconditional', 'conditional', 'contradicted')
+    # Import and replay can earn credit even when the prover declines.
+    if run['import'] or checked_proof:
+        need(type(run.get('bytes')) is int and run['bytes'] > 0, 'byte count')
     if run['import']:
         need(run['entry_witness'] is True, 'entry witness')
-    label = proof['label']
     cause = proof.get('cause', '')
     need(isinstance(cause, str) and (label in ('unconditional', 'contradicted') or cause.strip()),
          'missing cause')
@@ -130,10 +134,9 @@ def project(run, proof, image, version, gaps):
              ('callable' not in proof or
               (label == 'inconclusive' and type(proof['callable']) is bool)),
              'unexpected proof fields')
-    if label in ('unconditional', 'conditional', 'contradicted'):
+    if checked_proof:
         need(isinstance(proof['axioms'], list) and set(proof['axioms']) <= set(AXIOMS),
              'proof axioms')
-        need(type(run['bytes']) is int and run['bytes'] > 0, 'byte count')
         match(proof['bytes_checked'], run['bytes'], 'checked bytes')
         if label == 'contradicted':
             need(proof['claim'] == 'fails' and proof['input'] == 'found'
