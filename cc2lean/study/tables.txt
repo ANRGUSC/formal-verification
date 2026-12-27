@@ -1,0 +1,97 @@
+Held-out totals only | import | agree | full | restricted | conditional | contradicted | unsupported | unresolved | tool-found
+ARMv6-M | 47 | 47 | 15 | 0 | 0 | 3 | 3 | 29 | 1
+ARMv7-M | 47 | 47 | 14 | 0 | 0 | 3 | 3 | 30 | 1
+RV32IMC | 47 | 47 | 10 | 0 | 0 | 3 | 3 | 34 | 3
+Wasm core 1.0 | 47 | 47 | 9 | 0 | 2 | 3 | 3 | 33 | 3
+Development | import | agree | full | restricted | conditional | contradicted | unsupported | inconclusive
+M6 | 50 | 50 | 23 | 0 | 0 | 5 | 0 | 22
+M7 | 50 | 50 | 28 | 0 | 0 | 5 | 0 | 17
+RV | 50 | 50 | 27 | 0 | 0 | 5 | 0 | 18
+W | 50 | 49 | 24 | 0 | 6 | 5 | 0 | 15
+A64 | 50 | 50 | unscored
+Subgroup | n | M6 | M7 | RV | W | all
+all | 50 | 23 | 28 | 27 | 24 | 19
+base64ct | 3 | 1 | 2 | 2 | 1 | 0 | omit | 47 | 22 | 26 | 25 | 23 | 19
+byteorder | 7 | 5 | 6 | 6 | 7 | 5 | omit | 43 | 18 | 22 | 21 | 17 | 14
+chrono | 2 | 1 | 2 | 2 | 2 | 1 | omit | 48 | 22 | 26 | 25 | 22 | 18
+fastrand | 3 | 1 | 2 | 1 | 2 | 1 | omit | 47 | 22 | 26 | 26 | 22 | 18
+heatshrink | 2 | 1 | 1 | 1 | 1 | 1 | omit | 48 | 22 | 27 | 26 | 23 | 18
+inih | 0 | 0 | 0 | 0 | 0 | 0 | omit | 50 | 23 | 28 | 27 | 24 | 19
+ipnet | 0 | 0 | 0 | 0 | 0 | 0 | omit | 50 | 23 | 28 | 27 | 24 | 19
+jansson | 7 | 0 | 0 | 1 | 0 | 0 | omit | 43 | 23 | 28 | 26 | 24 | 19
+libcanard | 5 | 2 | 3 | 2 | 0 | 0 | omit | 45 | 21 | 25 | 25 | 24 | 19
+libmodbus | 7 | 5 | 5 | 5 | 5 | 5 | omit | 43 | 18 | 23 | 22 | 19 | 14
+lwrb | 0 | 0 | 0 | 0 | 0 | 0 | omit | 50 | 23 | 28 | 27 | 24 | 19
+qcbor | 7 | 4 | 4 | 4 | 4 | 4 | omit | 43 | 19 | 24 | 23 | 20 | 15
+sds | 2 | 0 | 0 | 0 | 0 | 0 | omit | 48 | 23 | 28 | 27 | 24 | 19
+siphasher | 0 | 0 | 0 | 0 | 0 | 0 | omit | 50 | 23 | 28 | 27 | 24 | 19
+utf8proc | 4 | 2 | 2 | 2 | 1 | 1 | omit | 46 | 21 | 26 | 25 | 23 | 18
+uzlib | 1 | 1 | 1 | 1 | 1 | 1 | omit | 49 | 22 | 27 | 26 | 23 | 18
+Equal-weight project mean (nonempty) 0.3819444444444444
+omit top three jointly | 29 | 9 | 13 | 12 | 8 | 5
+c | 35 | 15 | 16 | 16 | 12 | 12
+rust | 15 | 8 | 12 | 11 | 12 | 7
+loop_token | 6 | 2 | 2 | 3 | 2 | 2
+arrow_or_bracket | 29 | 14 | 16 | 14 | 12 | 11
+call_like | 38 | 12 | 17 | 17 | 15 | 10
+Source lines min/median/max 3 11.0 34
+3-5 | 15 | 8 | 10 | 9 | 10 | 7
+6-10 | 9 | 5 | 6 | 5 | 6 | 5
+11-20 | 17 | 7 | 9 | 10 | 6 | 5
+21-40 | 9 | 3 | 3 | 3 | 2 | 2
+Joint pattern M6 M7 RV W (1=full)
+0000 20 D04 D07 D12 D13 D14 D15 D16 D18 D19 D21 D22 D24 D25 D28 D31 D33 D34 D35 D40 D45
+0010 1 D01
+0011 1 D42
+0101 2 D47 D48
+0110 1 D02
+0111 2 D36 D38
+1100 1 D30
+1110 3 D23 D26 D46
+1111 19 D03 D05 D06 D08 D09 D10 D11 D17 D20 D27 D29 D32 D37 D39 D41 D43 D44 D49 D50
+full | 23 | 28 | 27 | 24
+start data | 0 | 0 | 0 | 6
+contradiction | 5 | 5 | 5 | 5
+time | 4 | 2 | 4 | 8
+space | 2 | 1 | 1 | 1
+instruction | 0 | 1 | 0 | 0
+address or bound | 7 | 5 | 9 | 0
+region contents | 2 | 2 | 0 | 0
+step or split cap | 0 | 0 | 3 | 4
+residual goal | 7 | 6 | 1 | 2
+Four manifests agree on source, shim, contract and sample hashes for 50
+RV old adapter vs scored ELF matches 0
+RV success frame range 0 144
+RV over 300s ['D12', 'D14', 'D15', 'D19', 'D24', 'D34', 'D40', 'D45', 'D47', 'D48'] max 447.2 max among full 145.8
+W over 300s ['D01', 'D13', 'D22', 'D24'] max 300.1 max among full 134.8
+D48 RV {'build': 0.4, 'import': 2.2, 'prove': 300.1, 'load': 1.4, 'compare': 0.7, 'search': 85.8}
+M6 max proof, check, peak MB, count >6144, max sum of published stages for full
+285.9 61.4 6146 3 254.1
+M7 max proof, check, peak MB, count >6144, max sum of published stages for full
+285.8 40.2 6146 2 160.3
+Arm instruction counts and proof seconds for differing full labels
+D02 (214, 79.8, 'memory limit') (179, 123.8, '')
+D36 (274, 285.7, 'time limit') (58, 3.9, '')
+D38 (238, 91.8, 'contract goal not solved') (34, 13.8, '')
+D47 (187, 285.8, 'time limit') (38, 66.0, '')
+D48 (391, 22.0, 'contract goal not solved') (308, 19.3, '')
+D43 bytes checked 614 398
+Arm instructions M6>M7 across dev 46
+Earlier Wasm full 0
+old Wasm: not attempted | 35 | 16 | 19 | 20 | 16 | 13
+new Wasm full: D05 D06 D08 D09 D10 D11 D20 D27 D29 D36 D39 D41 D42 D43 D48 D49
+old Wasm: summary | 10 | 7 | 9 | 7 | 8 | 6
+new Wasm full: D03 D17 D32 D37 D38 D44 D47 D50
+old Wasm: the original | 5 | 0 | 0 | 0 | 0 | 0
+new Wasm full:
+Wasm admission sensitivity (development, 50 functions, fixed records)
+Rule | Wasm | joint | Wasm with no private ranges | joint with no private ranges
+no named start values | 13 | 12 | 11 | 10
+  Wasm additions: D03 D05 D06 D09 D10 D17 D27 D37 D38 D39 D43 D44 D50
+  Joint additions: D03 D05 D06 D09 D10 D17 D27 D37 D39 D43 D44 D50
+stack allowed | 24 | 19 | 12 | 10
+  Wasm additions: D08 D11 D20 D29 D32 D36 D41 D42 D47 D48 D49
+  Joint additions: D08 D11 D20 D29 D32 D41 D49
+stack and data allowed | 30 | 22 | 15 | 12
+  Wasm additions: D02 D23 D26 D34 D40 D46
+  Joint additions: D23 D26 D46
