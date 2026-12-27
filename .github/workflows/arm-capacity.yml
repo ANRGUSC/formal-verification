@@ -122,3 +122,108 @@ jobs:
           PY
           python3 -I capacity.py
           echo 'Host snapshot and tool checks only. No benchmark or input validation.'
+      - name: Rehearse two synthetic slots and failure handling
+        shell: bash
+        run: |
+          cd "$RUNNER_TEMP"
+          python3 -I - <<'PY'
+          """Synthetic Linux worker checks only. No input files or external commands."""
+          from concurrent.futures import ThreadPoolExecutor
+          import json
+          import os
+          import resource
+          import signal
+          import subprocess
+          import sys
+          import time
+
+          LIMIT = 6144 * 2**20
+          WALL = 300
+
+          WORKER = """
+          import json, os, resource, sys, time
+          cores, limit, mode = sys.argv[1:]
+          os.sched_setaffinity(0, set(map(int, cores.split(','))))
+          resource.setrlimit(resource.RLIMIT_AS, (int(limit), int(limit)))
+          start = time.monotonic()
+          print(json.dumps([sorted(os.sched_getaffinity(0)),
+                            resource.getrlimit(resource.RLIMIT_AS), start]), flush=True)
+          if mode == 'stall':
+              time.sleep(10)
+          if mode == 'fail':
+              sys.exit(7)
+          time.sleep(0.5)
+          print(json.dumps(time.monotonic()), flush=True)
+          """
+
+
+          def require(ok, why):
+              if not ok:
+                  raise SystemExit(why)
+
+
+          def launch(pair, mode, budget):
+              started = time.monotonic()
+              proc = subprocess.Popen(
+                  [sys.executable, '-I', '-c', WORKER, ','.join(map(str, pair)), str(LIMIT), mode],
+                  stdout=subprocess.PIPE, text=True, start_new_session=True)
+              return proc, started, started + budget
+
+
+          def stop(proc):
+              if proc.poll() is None:
+                  os.killpg(proc.pid, signal.SIGKILL)
+              proc.wait()
+
+
+          def collect(job):
+              proc, start, deadline = job
+              timed_out = False
+              try:
+                  output, _ = proc.communicate(timeout=max(0, deadline - time.monotonic()))
+              except subprocess.TimeoutExpired:
+                  timed_out = True
+                  stop(proc)
+                  output, _ = proc.communicate()
+              return dict(exit=proc.returncode, timeout=timed_out, budget_s=deadline-start,
+                          observations=[json.loads(line) for line in output.splitlines()])
+
+
+          def rehearse(cpus):
+              require(len(cpus) == 4, 'Need exactly four allowed CPUs')
+              pairs = [sorted(cpus)[:2], sorted(cpus)[2:]]
+              jobs = []
+              try:
+                  for pair in pairs:
+                      jobs.append(launch(pair, 'pass', WALL))
+                  with ThreadPoolExecutor(max_workers=2) as pool:
+                      results = list(pool.map(collect, jobs))
+                  print(json.dumps(results), flush=True)
+                  spans = []
+                  for pair, job, result in zip(pairs, jobs, results, strict=True):
+                      require(result['exit'] == 0 and not result['timeout'], 'Worker failed')
+                      (actual, limits, begin), end = result['observations']
+                      require(actual == pair and limits == [LIMIT, LIMIT], 'Incorrect worker limits')
+                      require(job[1] <= begin < end <= job[2], 'Outside worker deadline')
+                      spans.append((begin, end))
+                  overlap = min(end for _, end in spans) - max(begin for begin, _ in spans)
+                  require(overlap > 0, 'Workers did not overlap')
+                  print(f'Observed concurrent lifetime {overlap:.3f}s')
+                  # Separate negative controls use the same supervisor with a shorter deadline.
+                  for mode, budget, expected in [('fail', WALL, 7), ('stall', 2, -signal.SIGKILL)]:
+                      jobs.append(launch(pairs[0], mode, budget))
+                      row = collect(jobs[-1])
+                      print(mode, json.dumps(row))
+                      require(row['exit'] == expected and row['timeout'] == (mode == 'stall'),
+                              'Lost failure or timeout status')
+                      require(len(row['observations']) == 1 and
+                              row['observations'][0][:2] == [pairs[0], [LIMIT, LIMIT]],
+                              'Missing partial worker observation')
+              finally:
+                  for proc, _, _ in jobs:
+                      stop(proc)
+
+
+          if __name__ == '__main__':
+              rehearse(os.sched_getaffinity(0))
+          PY
