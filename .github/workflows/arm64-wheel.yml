@@ -1,0 +1,40 @@
+name: ARM64 clean install
+on:
+  push:
+    branches: [checks/arm64-wheel]
+
+permissions:
+  contents: read
+
+jobs:
+  wheel:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          repository: ANRGUSC/arm2lean
+          ref: 8a95f11427fcb82809409e9ffaedae5e39c0c84b
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/campaign/
+            !/bench/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prepare the pinned Lean toolchain and Python build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y elan
+          elan toolchain install "$(cat lean-toolchain)"
+          python -m pip install 'setuptools>=64' wheel
+      - name: Verify the installed wheel on ARM64
+        run: |
+          test "$(git rev-parse HEAD)" = 8a95f11427fcb82809409e9ffaedae5e39c0c84b
+          git rev-parse HEAD
+          uname -m
+          out=$(mktemp -d)
+          python -m pip wheel --no-build-isolation --no-deps --wheel-dir "$out" .
+          python tests/install/clean.py "$out"/arm2lean-*.whl --require-arm64
