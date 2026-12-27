@@ -1,0 +1,77 @@
+"""Exercise public development rows and synthetic records only."""
+import json
+from pathlib import Path
+import unittest
+
+from make_scorecard import check, row
+
+
+ROOT = Path(__file__).resolve().parent
+
+
+def development():
+    return dict(scorecard=1, commit='1' * 40, profile='A64', tool='example',
+                evidence='example.md', side='development',
+                functions={f'D{i:02}': {'import': True, 'agree': 200}
+                           for i in range(1, 51)})
+
+
+class ScorecardTest(unittest.TestCase):
+    def test_public_development(self):
+        paths = sorted((ROOT / 'results').glob('*-dev.json'))
+        self.assertTrue(paths)
+        for path in paths:
+            with self.subTest(path=path.name):
+                d = json.loads(path.read_text())
+                self.assertEqual(d['side'], 'development')
+                self.assertEqual(len(row(check(path, d))), 8)
+
+    def test_wholly_absent_is_unmeasured(self):
+        d = development()
+        for x in d['functions'].values():
+            del x['agree']
+        self.assertEqual(row(check(ROOT, d))[4:6], ['not measured'] * 2)
+
+    def test_partial_agreement_rejected_in_both_orders(self):
+        for identifier in ('D01', 'D50'):
+            d = development()
+            del d['functions'][identifier]['agree']
+            with self.subTest(identifier=identifier), self.assertRaisesRegex(SystemExit, 'agree'):
+                check(ROOT, d)
+
+    def test_real_zero_and_partial_count(self):
+        d = development()
+        d['functions']['D01'] = {'import': False, 'agree': 0}
+        d['functions']['D02']['agree'] = 199
+        self.assertEqual(row(check(ROOT, d))[3:5], ['49/50 (98.0%)', '48/50 (96.0%)'])
+
+    def test_import_is_required_and_boolean(self):
+        for malformed in (None, 0, 1, 2, 'false'):
+            d = development()
+            d['functions']['D50'] = {'agree': 0}
+            if malformed is not None:
+                d['functions']['D50']['import'] = malformed
+            with self.subTest(value=malformed), self.assertRaisesRegex(SystemExit, 'import'):
+                check(ROOT, d)
+
+    def test_measurements_are_integer_counts(self):
+        for field in ('agree', 'admitted'):
+            for bad in (True, 200.0, 0.5, '200', None, -1, 201):
+                d = development()
+                for x in d['functions'].values():
+                    x.update(label='conditional', admitted=100)
+                d['functions']['D07'][field] = bad
+                with self.subTest(field=field, value=bad), self.assertRaisesRegex(SystemExit, 'counts'):
+                    check(ROOT, d)
+
+    def test_form_counts_are_integers(self):
+        for key, value in [('validated', False), ('modelled', 1.5), ('total', 281.0)]:
+            d = development()
+            d['forms'] = {'validated': 0, 'modelled': 1, 'total': 281}
+            d['forms'][key] = value
+            with self.subTest(field=key), self.assertRaisesRegex(SystemExit, 'forms'):
+                check(ROOT, d)
+
+
+if __name__ == '__main__':
+    unittest.main()

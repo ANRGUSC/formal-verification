@@ -1,0 +1,31 @@
+name: Development scorecard
+on:
+  pull_request:
+    paths:
+      - 'cc2lean/make_scorecard.py'
+      - 'cc2lean/test_scorecard.py'
+      - 'cc2lean/results/*-dev.json'
+      - '.github/workflows/scorecard.yml'
+  push:
+    branches: [multi-agent]
+    paths:
+      - 'cc2lean/make_scorecard.py'
+      - 'cc2lean/test_scorecard.py'
+      - 'cc2lean/results/*-dev.json'
+      - '.github/workflows/scorecard.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /cc2lean/make_scorecard.py
+            /cc2lean/test_scorecard.py
+            /cc2lean/results/*-dev.json
+      - run: python3 -B -m unittest discover -s cc2lean -p test_scorecard.py -v
