@@ -116,3 +116,14 @@ D32 libmodbus ['global 0 (the stack pointer) has its start value 66640; every fu
 D41 byteorder ['global 0 (the stack pointer) has its start value 66928; every function of the module puts it back before it returns, but a call that traps may not'] [[66864, 66928]]
 D46 base64ct ['the data segments are in memory as in the file, which an earlier call or the host can change'] []
 D49 byteorder ['global 0 (the stack pointer) has its start value 66704; every function of the module puts it back before it returns, but a call that traps may not'] [[66696, 66704]]
+Development, recorded stack policy. Minimum permitted depth below named SP | count so far | additions
+0 10 D03 D05 D06 D09 D17 D37 D39 D43 D44 D50
+8 11 D49
+64 12 D41
+80 14 D11 D20
+65552 15 D29
+65616 16 D32
+66072 17 D08
+No finite depth qualifies: D10 D27
+Readiness on normal return, assuming the generator path and no interference
+No data premise 19 empty private exceptions with data D23 D46 unresolved D26

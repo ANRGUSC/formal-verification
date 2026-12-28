@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 import study
 import premises
+import intervals
 import sources
 
 
@@ -36,6 +37,27 @@ class Study(unittest.TestCase):
         rules, common, empty = premises.compute(study.ROOT / 'results')
         self.assertEqual([len(ids & common) for ids in rules.values()], [12,19,22])
         self.assertEqual([len(ids & common & empty) for ids in rules.values()], [10,10,12])
+
+    def test_depth_steps(self):
+        steps, simple, data, unresolved = intervals.compute()
+        self.assertEqual(len(steps[0]), 10)
+        self.assertEqual({k:v for k,v in steps.items() if k != 0},
+                         {8:['D49'], 64:['D41'], 80:['D11','D20'],
+                          65552:['D29'], 65616:['D32'], 66072:['D08'],
+                          None:['D10','D27']})
+        self.assertEqual((len(simple),data,unresolved), (19,{'D23','D46'},{'D26'}))
+
+    def test_half_open_intervals(self):
+        row = json.loads((study.HERE/'wasm-dev.json').read_bytes())['functions']['D11']
+        self.assertEqual(intervals.depth(row), 80)
+        row['written'] = [[66559,66561]]
+        self.assertIsNone(intervals.depth(row))
+        row['written'] = [[66559,66560]]
+        self.assertEqual(intervals.depth(row), 1)
+        row['premises'] = []
+        self.assertIsNone(intervals.depth(row))
+        row['written'] = []
+        self.assertEqual(intervals.depth(row), 0)
 
     def test_join_rejects_changed_contract(self):
         real = study.read

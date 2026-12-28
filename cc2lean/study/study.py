@@ -9,6 +9,7 @@ import re
 from statistics import median
 import premises
 import reuse
+import intervals
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -199,6 +200,7 @@ def run(out):
     print('Admission matches 200 times full status on all 200 rows')
     premises.main()
     reuse.report()
+    intervals.report()
     if out:
         out.mkdir(parents=True,exist_ok=True)
         for name,records in [('matrix',result),('diagnoses',details)]:
