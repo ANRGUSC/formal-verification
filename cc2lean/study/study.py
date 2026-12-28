@@ -8,6 +8,7 @@ from pathlib import Path
 import re
 from statistics import median
 import premises
+import reuse
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -192,7 +193,12 @@ def run(out):
         sel = {i for i in IDS if old[i]['cause'].startswith(group)}
         table('old Wasm: '+group,sel)
         print('new Wasm full:', *sorted(sel & sets['W']))
+    for p, rows in scored.items():
+        require(all(d['admitted'] == (200 if d['label'] == FULL else 0)
+                    for d in rows.values()), p + ' admission')
+    print('Admission matches 200 times full status on all 200 rows')
     premises.main()
+    reuse.report()
     if out:
         out.mkdir(parents=True,exist_ok=True)
         for name,records in [('matrix',result),('diagnoses',details)]:

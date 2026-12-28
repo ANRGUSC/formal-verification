@@ -26,5 +26,7 @@ fi
     python3 bench/test_contract.py -v \
         ContractProver.test_true_contract \
         ContractProver.test_static_counter \
+        ContractProver.test_stack_pointer \
+        ContractProver.test_not_a_stack_pointer \
         ContractProver.test_redefined_commands
 )

@@ -84,6 +84,7 @@ old Wasm: summary | 10 | 7 | 9 | 7 | 8 | 6
 new Wasm full: D03 D17 D32 D37 D38 D44 D47 D50
 old Wasm: the original | 5 | 0 | 0 | 0 | 0 | 0
 new Wasm full:
+Admission matches 200 times full status on all 200 rows
 Wasm admission sensitivity (development, 50 functions, fixed records)
 Rule | Wasm | joint | Wasm with no private ranges | joint with no private ranges
 no named start values | 13 | 12 | 11 | 10
@@ -95,3 +96,23 @@ stack allowed | 24 | 19 | 12 | 10
 stack and data allowed | 30 | 22 | 15 | 12
   Wasm additions: D02 D23 D26 D34 D40 D46
   Joint additions: D23 D26 D46
+Stack, data allowed | W | joint | W empty | joint empty | joint outside three projects | joint IDs
+0 0 | 13 | 12 | 11 | 10 | 4 | D03 D05 D06 D09 D10 D17 D27 D37 D39 D43 D44 D50
+1 0 | 24 | 19 | 12 | 10 | 5 | D03 D05 D06 D08 D09 D10 D11 D17 D20 D27 D29 D32 D37 D39 D41 D43 D44 D49 D50
+0 1 | 17 | 14 | 14 | 12 | 6 | D03 D05 D06 D09 D10 D17 D23 D27 D37 D39 D43 D44 D46 D50
+1 1 | 30 | 22 | 15 | 12 | 8 | D03 D05 D06 D08 D09 D10 D11 D17 D20 D23 D26 D27 D29 D32 D37 D39 D41 D43 D44 D46 D49 D50
+Joint gains from stack exemption by project [('byteorder', 2), ('heatshrink', 1), ('libmodbus', 3), ('qcbor', 1)]
+Joint losses when excluding private exceptions D08 D10 D11 D20 D27 D29 D32 D41 D49
+Among them, rows with no named start values D10 D27
+D08 qcbor ['global 0 (the stack pointer) has its start value 67104; every function of the module puts it back before it returns, but a call that traps may not'] [[1032, 1044], [1048, 1568], [67096, 67104]]
+D10 qcbor [] [[1024, 1336]]
+D11 libmodbus ['global 0 (the stack pointer) has its start value 66560; every function of the module puts it back before it returns, but a call that traps may not'] [[66480, 66500], [66508, 66560]]
+D20 heatshrink ['global 0 (the stack pointer) has its start value 66560; every function of the module puts it back before it returns, but a call that traps may not'] [[66480, 66508], [66512, 66532], [66536, 66560]]
+D23 utf8proc ['the data segments are in memory as in the file, which an earlier call or the host can change'] []
+D26 libcanard ['global 0 (the stack pointer) has its start value 67136; every function of the module puts it back before it returns, but a call that traps may not', 'the data segments are in memory as in the file, which an earlier call or the host can change'] [[1032, 1596], [67120, 67136]]
+D27 libmodbus [] [[1024, 1028], [1040, 1048], [1132, 1136]]
+D29 libmodbus ['global 0 (the stack pointer) has its start value 66576; every function of the module puts it back before it returns, but a call that traps may not'] [[1024, 1036], [66464, 66484], [66496, 66576]]
+D32 libmodbus ['global 0 (the stack pointer) has its start value 66640; every function of the module puts it back before it returns, but a call that traps may not'] [[1024, 1028], [1036, 1040], [1080, 1092], [66620, 66632]]
+D41 byteorder ['global 0 (the stack pointer) has its start value 66928; every function of the module puts it back before it returns, but a call that traps may not'] [[66864, 66928]]
+D46 base64ct ['the data segments are in memory as in the file, which an earlier call or the host can change'] []
+D49 byteorder ['global 0 (the stack pointer) has its start value 66704; every function of the module puts it back before it returns, but a call that traps may not'] [[66696, 66704]]

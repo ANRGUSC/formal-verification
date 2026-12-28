@@ -1,0 +1,41 @@
+; A per-address consequence of the Wasm2Lean Holds frame.
+; A is an arbitrary active data address whose required byte has value initial.
+; inRegion abstracts membership of A in the union of all caller regions.
+; inPrivate abstracts membership of A in the union of private exceptions.
+; All region starts are >= hb (Placed.low), hence inRegion implies A >= hb.
+; The last assertion asks whether a named global, size or this byte can change.
+(set-logic QF_LIA)
+(declare-const A Int)
+(declare-const hb Int)
+(declare-const inRegion Bool)
+(declare-const inPrivate Bool)
+(declare-const initial Int)
+(declare-const before Int)
+(declare-const after Int)
+(declare-const size0 Int)
+(declare-const size1 Int)
+(declare-const g0 Int)
+(declare-const g1 Int)
+(assert (and (<= 0 A) (< A size0) (<= 0 hb) (<= hb size0) (<= size0 4294967296)))
+(assert (and (<= 0 before) (< before 256) (<= 0 after) (< after 256)))
+(assert (= before initial))
+(assert (=> inRegion (<= hb A)))
+(assert (=> inPrivate (< A hb)))
+(assert (=> (and (not inRegion) (not inPrivate)) (= after before)))
+(assert (= g1 g0))
+(assert (= size1 size0))
+(assert (or (distinct g1 g0) (distinct size1 size0) (distinct after initial)))
+; Both sufficient conditions, then omit one at a time as negative controls.
+(push)
+(assert (< A hb))
+(assert (not inPrivate))
+(check-sat)
+(pop)
+(push)
+(assert (< A hb))
+(check-sat)
+(pop)
+(push)
+(assert (not inPrivate))
+(check-sat)
+(pop)
