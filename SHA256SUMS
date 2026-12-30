@@ -1,0 +1,7 @@
+f914d9601c28c6f9d612369749ae65a84934cb30e65518381f455aa5d07e08be  ./ORIGINAL-SHA256.txt
+e407178e7574ae428f5f9c8b6006de266acc922aa4b99306495b8f600bc7e37c  ./README.md
+dd9c4e371bf94363d25c57057280fb03f8d8e23994eef763b7bb5b6414a7f4c0  ./cc2lean/cohort/dev.json
+29d8d2571b408b2fab601a02667203933c406a41186f2c31d4e86611bfc1a4b7  ./cc2lean/results/cortexm2lean-armv6m-dev.json
+172462942dda91c24d77aab4ebc12a8c8fa0adde382ee207b1fe83c05b65ba64  ./cc2lean/results/cortexm2lean-armv7m-dev.json
+b1db65c7519c2811b256adcc911341f3bf2fd918b644696ca232faac9154905d  ./cc2lean/results/rv2lean-rv32imc-dev.json
+6061b5801bf01e6f152e057fe8a9525183394b64e2448807b711da0bfbde1ab0  ./cc2lean/results/wasm2lean-wasm-dev.json

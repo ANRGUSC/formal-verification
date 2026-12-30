@@ -1,0 +1,5 @@
+dd9c4e371bf94363d25c57057280fb03f8d8e23994eef763b7bb5b6414a7f4c0  cc2lean/cohort/dev.json
+ab425e45e9ac76e3c706950f931c231faad7fd5182c2f6c51d7f1c769dac14a5  cc2lean/results/cortexm2lean-armv6m-dev.json
+932f77395ac3dd50a7d9d972fcb0376c78110ebeb122382b86597ffbd057fc8c  cc2lean/results/cortexm2lean-armv7m-dev.json
+df42588a8700850eeb199c04a06a077c2693eff5e7dfb5d94ec1ac9ef948065a  cc2lean/results/rv2lean-rv32imc-dev.json
+62b02925abe90d42cf74f75930dc05756db2a9ecf9cad508aa9c90ceb594f344  cc2lean/results/wasm2lean-wasm-dev.json

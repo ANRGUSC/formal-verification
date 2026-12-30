@@ -1,0 +1,419 @@
+{
+ "scorecard": 1,
+ "tool": "RV2Lean",
+ "profile": "RV32IMC",
+ "side": "development",
+ "commit": "d4218554fa150cd6d740fee6b43aa74bf2c6045b",
+ "command": "python3 benchmarks/contracts/run.py COHORT --out DIR --row ROW.json",
+ "forms": {
+  "total": 75,
+  "modelled": 74,
+  "validated": 74
+ },
+ "functions": {
+  "D01": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 126.9
+  },
+  "D02": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 120.6
+  },
+  "D03": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 7.9
+  },
+  "D04": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "symbolic run: more than 400000 symbolic steps",
+   "seconds": 172.7
+  },
+  "D05": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 10.8
+  },
+  "D06": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 15.8
+  },
+  "D07": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "symbolic run: an address is not in a region, the frame or the data of the file",
+   "seconds": 194.8
+  },
+  "D08": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 86.7
+  },
+  "D09": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 17.1
+  },
+  "D10": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 48.9
+  },
+  "D11": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 11.6
+  },
+  "D12": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "contradicted",
+   "cause": "the original code breaks its documentation on an intended input",
+   "seconds": 431.8
+  },
+  "D13": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "contradicted",
+   "cause": "the original code breaks its documentation on an intended input",
+   "seconds": 126.1
+  },
+  "D14": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "contradicted",
+   "cause": "the original code breaks its documentation on an intended input",
+   "seconds": 447.2
+  },
+  "D15": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "contradicted",
+   "cause": "the original code breaks its documentation on an intended input",
+   "seconds": 363.4
+  },
+  "D16": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "symbolic run: an address is not in a region, the frame or the data of the file",
+   "seconds": 104.5
+  },
+  "D17": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 59.0
+  },
+  "D18": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "symbolic run: no small range for a value that is used as an address or a bound",
+   "seconds": 122.8
+  },
+  "D19": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "symbolic run: more than 400000 symbolic steps",
+   "seconds": 304.7
+  },
+  "D20": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 14.4
+  },
+  "D21": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "symbolic run: an address is not in a region, the frame or the data of the file",
+   "seconds": 117.7
+  },
+  "D22": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "symbolic run: the length of a region is not derived",
+   "seconds": 105.7
+  },
+  "D23": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 44.0
+  },
+  "D24": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "symbolic run: more than 400000 symbolic steps",
+   "seconds": 400.2
+  },
+  "D25": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "symbolic run: no small range for a value that is used as an address or a bound",
+   "seconds": 97.8
+  },
+  "D26": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 102.3
+  },
+  "D27": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 13.2
+  },
+  "D28": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "symbolic run: the length of a region is not derived",
+   "seconds": 139.7
+  },
+  "D29": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 15.3
+  },
+  "D30": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "proof: an arithmetic goal at the end of a path stays open",
+   "seconds": 129.4
+  },
+  "D31": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "symbolic run: no small range for a value that is used as an address or a bound",
+   "seconds": 103.5
+  },
+  "D32": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 17.2
+  },
+  "D33": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "symbolic run: the length of a region is not derived",
+   "seconds": 115.2
+  },
+  "D34": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "proof: time limit",
+   "seconds": 393.2
+  },
+  "D35": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "contradicted",
+   "cause": "the original code breaks its documentation on an intended input",
+   "seconds": 9.9
+  },
+  "D36": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 145.8
+  },
+  "D37": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 9.5
+  },
+  "D38": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 18.4
+  },
+  "D39": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 14.6
+  },
+  "D40": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "proof: memory limit of 6 GB",
+   "seconds": 345.3
+  },
+  "D41": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 47.7
+  },
+  "D42": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 86.9
+  },
+  "D43": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 16.6
+  },
+  "D44": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 9.8
+  },
+  "D45": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "symbolic run: time limit",
+   "seconds": 391.2
+  },
+  "D46": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 19.3
+  },
+  "D47": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "proof: time limit",
+   "seconds": 389.4
+  },
+  "D48": {
+   "import": true,
+   "agree": 200,
+   "admitted": 0,
+   "label": "inconclusive",
+   "cause": "symbolic run: time limit",
+   "seconds": 390.6
+  },
+  "D49": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 14.0
+  },
+  "D50": {
+   "import": true,
+   "agree": 200,
+   "admitted": 200,
+   "label": "unconditional",
+   "cause": "",
+   "seconds": 34.5
+  }
+ },
+ "notes": [
+  "one command built, imported, compared and proved all 50 at one commit. A separate process judged each finished theorem: its exact statement, its axioms and a second kernel check",
+  "of the five contradicted functions, the tool's own search found D12, D15 and D35. For D13 and D14 the label rests on the cohort's reference run, and the tool's own page lists those two as inconclusive. There is no Lean proof of the failure"
+ ]
+}
