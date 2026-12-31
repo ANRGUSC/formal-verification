@@ -1,0 +1,77 @@
+{
+ "label": "unconditional",
+ "sha256": "6e26fbe00a003ff6c131949fd2e71d007171e46f29ca7c08f7cc6d8949a37697",
+ "seconds": 2.7,
+ "cpu": 2.9,
+ "rss_mb": 1933.8828125,
+ "premises": [],
+ "written": [
+  [
+   1024,
+   1028
+  ],
+  [
+   1040,
+   1048
+  ],
+  [
+   1132,
+   1136
+  ]
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "all_lengths": false,
+ "stages": {
+  "prove": 1.5,
+  "check": 1.2,
+  "prepare": 0.4
+ },
+ "together": 3.1,
+ "peak_mb": 1933.8828125,
+ "check_clock": "inside the limit",
+ "id": "D27",
+ "cause": "",
+ "commit": "374c81d8931b256a9b201a253b492ef0a8c2cd66",
+ "limit": 300,
+ "hosted": {
+  "id": "D27",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "374c81d8931b256a9b201a253b492ef0a8c2cd66",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 2.7,
+  "judge_seconds": null,
+  "peak_mb": 1934,
+  "image_sha256": "6e26fbe00a003ff6c131949fd2e71d007171e46f29ca7c08f7cc6d8949a37697",
+  "wall_seconds": 3.3,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [], data segments: false",
+   "[1 lines with terms left out]",
+   "note time condNorm 94 ms",
+   "note time splitGoal 51 ms",
+   "note time leaf 171 ms",
+   "note time condNorm 43 ms",
+   "note time leaf 94 ms",
+   "note time condNorm 43 ms",
+   "note time leaf 97 ms",
+   "note time leaf 75 ms",
+   "note time condNorm 44 ms",
+   "note time leaf 96 ms",
+   "note time leaf 76 ms",
+   "note time leaf 76 ms",
+   "note time leaf 60 ms",
+   "note time finish 756 ms"
+  ]
+ }
+}

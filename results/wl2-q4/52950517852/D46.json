@@ -1,0 +1,66 @@
+{
+ "label": "start-data",
+ "sha256": "a305974a9ebdcd5243f7bbac827515ea38c48303983066478551c66a892ca0b3",
+ "seconds": 4.8,
+ "cpu": 6.6,
+ "rss_mb": 2119.12890625,
+ "premises": [
+  "the data segments are in memory as in the file, which an earlier call or the host can change"
+ ],
+ "written": [],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "all_lengths": false,
+ "stages": {
+  "prove": 2.3,
+  "check": 2.6,
+  "prepare": 0.2
+ },
+ "together": 5.1,
+ "peak_mb": 2119.12890625,
+ "check_clock": "inside the limit",
+ "id": "D46",
+ "cause": "",
+ "commit": "374c81d8931b256a9b201a253b492ef0a8c2cd66",
+ "limit": 300,
+ "hosted": {
+  "id": "D46",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "374c81d8931b256a9b201a253b492ef0a8c2cd66",
+  "label": "start-data",
+  "judge": "accepted",
+  "seconds": 4.8,
+  "judge_seconds": null,
+  "peak_mb": 2119,
+  "image_sha256": "a305974a9ebdcd5243f7bbac827515ea38c48303983066478551c66a892ca0b3",
+  "wall_seconds": 5.3,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [], data segments: true",
+   "[1 lines with terms left out]",
+   "note any contents of the data segments: leaves 4, only steer: false",
+   "[1 lines with terms left out]",
+   "note time simpTarget 41 ms",
+   "note enum: 1 bytes, [2] parts, 64 cases",
+   "[37 lines with terms left out]",
+   "note enum: 2 bytes, [2, 2] parts, 64 cases",
+   "[52 lines with terms left out]",
+   "note enum: 2 bytes, [2, 2] parts, 64 cases",
+   "[52 lines with terms left out]",
+   "note enum: 1 bytes, [2] parts, 64 cases",
+   "[40 lines with terms left out]",
+   "note time splitGoal 282 ms",
+   "note time leaf 345 ms",
+   "note time finish 409 ms"
+  ]
+ }
+}
