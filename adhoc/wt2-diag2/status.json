@@ -1,0 +1,32 @@
+{
+ "name": "wt2-diag2",
+ "tool": "wasm2lean",
+ "tool_commit": "0e04a20dc0a7943ac74e27583f259584059fb21f",
+ "script": "scratch/diag.sh",
+ "stage": "script",
+ "args": [
+  "D25",
+  "100"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 100.4,
+ "lines_total": 10,
+ "output_bytes_total": 508,
+ "memory_limit_mb": 6144,
+ "peak_mb": 477,
+ "cgroup_peak_mb": 583,
+ "oom_kills": 0,
+ "lines_left_out": 8,
+ "lines_published": 3,
+ "files": [],
+ "files_skipped": [],
+ "run_id": 53006653745,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53006653745",
+ "runner_result": "success"
+}
