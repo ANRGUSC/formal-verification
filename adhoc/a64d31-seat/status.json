@@ -1,0 +1,38 @@
+{
+ "name": "a64d31-seat",
+ "tool": "arm2lean",
+ "tool_commit": "e936c9fc4ff9c8838990d3db8a21ef688c0c4040",
+ "script": "scratch/ex.sh",
+ "stage": "script",
+ "args": [
+  "seat_zone",
+  "valve_frame"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 427.9,
+ "lines_total": 5,
+ "output_bytes_total": 225,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3791,
+ "cgroup_peak_mb": 5105,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 4,
+ "files": [
+  "errors.txt",
+  "seat_zone.out",
+  "seat_zone.short",
+  "valve_frame.out",
+  "valve_frame.short"
+ ],
+ "files_skipped": [],
+ "run_id": 53037054968,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53037054968",
+ "runner_result": "success"
+}

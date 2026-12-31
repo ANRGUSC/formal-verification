@@ -1,0 +1,4 @@
+/tmp/adhoc-valve_frame/Proof/Image_fails.lean:10:75: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 285.8, "peak_mb": 5278, "label": "inconclusive", "cause": "time limit", "elf_sha256": "69697ce2a9efc43bdd723fa77a73fe34f6d4e6af4272354e3cf3332c73313beb", "bytes_checked": 176501, "prover_sha256": "33674f924e9ed14b9c4f782c8f65971c1fb7a2870cae6385f25c59d329a6ce83", "prover_commit": "0d0f48d6ea1528b84897083a25d671171ff11da0", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b

@@ -1,0 +1,51 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat a0
+post goal case refine_2
+bounds: 6 facts, lower #[1411204], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat a0
+post goal case refine_2
+271717 cut: 1 values of tables
+271833 cut: values [11, 0, 24, 8, 20, 22, 21, 12]
+cut: an input outside of numbers
+272848 cut: 0 values of tables
+bounds: 6 facts, lower #[1411204], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+274580 cut: 0 values of tables
+cut: maximum recursion depth has been reached
+bounds: 6 facts, lower #[], upper #[4294967295, 1411203], of (BitVec.setWidth 64 x0).toNat
+cut: maximum recursion depth has been reached
+post: `simp` failed: maximum number of steps exceeded
+with loop summaries, since: `simp` failed: maximum number of steps exceeded
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat a0
+post goal case refine_2
+bounds: 6 facts, lower #[1411204], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+cut: an input outside of numbers
+470832 cut: 0 values of tables
+bounds: 6 facts, lower #[1411204], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+472701 cut: 0 values of tables
+post: `simp` failed: maximum number of steps exceeded
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat a0
+post goal case refine_2
+483779 cut: 1 values of tables
+483879 cut: values [11, 0, 24, 8, 20, 22, 21, 12]
+cut: maximum recursion depth has been reached
+bounds: 6 facts, lower #[], upper #[4294967295, 1411203], of (BitVec.setWidth 64 x0).toNat
+cut: maximum recursion depth has been reached
