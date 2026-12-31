@@ -1,0 +1,12 @@
+
+/tmp/tmp.DpSItQL3JH/m_end_bad/Proof/Image_fails.lean:10:73: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 75.7, "peak_mb": 1576, "label": "inconclusive", "cause": "time limit", "elf_sha256": "27f6bc6bb515a06d3ce6a17a034dad06ee50859efe3454da4f40fbddf6218528", "bytes_checked": 36, "prover_sha256": "5c7adbe07cb843759878f93e2b8a38cf0ed1bf6f466c9ab9a89e72e064c0846b", "prover_commit": "b4b5c40b34d4e5cd9afd08c70ab55ab1c815ef44", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 90, "memory_mb": 6144}} /tmp/tmp.DpSItQL3JH/m_end_bad/Proof/Image_meets.lean
+---- trace
+loop 268435456: no summary: a condition that gives no bound: ¬249#32 =
+loop 268435456: a way through: #[¬249#32 = BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 24 u1 ++ x0 + 4294967294#32))], contents [Arm64.Prove.Mm.base fS,
+loop 268435456: a way through: #[¬246#32 = BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 24 u1 ++ x0 + 4294967293#32))], contents [Arm64.Prove.Mm.base fS,
+loop 268435456: no summary with a counter in memory: no bound
+loop 268435456: no summary: a condition that gives no bound: ¬246#32 =
+loop 268435456: a way through: #[¬243#32 = BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 24 u1 ++ x0 + 4294967292#32))], contents [Arm64.Prove.Mm.base fS,

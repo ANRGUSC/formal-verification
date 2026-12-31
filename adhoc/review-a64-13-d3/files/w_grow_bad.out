@@ -1,0 +1,34 @@
+hE : E.Ok image [(b, 8192), (a0, 1)]
+right✝ : BitVec.toNat a0 + 1 < 2 ^ 64
+h✝¹⁴ : ¬254#32 = BitVec.setWidth 32 x0
+h✝¹³ : ¬253#32 = BitVec.setWidth 32 x0
+h✝¹² : ¬252#32 = BitVec.setWidth 32 x0
+h✝¹¹ : ¬251#32 = BitVec.setWidth 32 x0
+h✝¹⁰ : ¬250#32 = BitVec.setWidth 32 x0
+h✝⁹ : ¬249#32 = BitVec.setWidth 32 x0
+h✝⁸ : ¬248#32 = BitVec.setWidth 32 x0
+h✝⁷ : ¬247#32 = BitVec.setWidth 32 x0
+h✝⁶ : ¬246#32 = BitVec.setWidth 32 x0
+h✝⁵ : ¬245#32 = BitVec.setWidth 32 x0
+h✝⁴ : ¬244#32 = BitVec.setWidth 32 x0
+h✝³ : ¬243#32 = BitVec.setWidth 32 x0
+h✝² : ¬242#32 = BitVec.setWidth 32 x0
+h✝¹ : ¬241#32 = BitVec.setWidth 32 x0
+h✝ : ¬240#32 = BitVec.setWidth 32 x0
+h : 239#32 = BitVec.setWidth 32 x0
+⊢ 0 = 268435456 * (255 - x0.toNat)
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmp.DpSItQL3JH/w_grow_bad/Proof/Image_fails.lean:10:74: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 9.9, "peak_mb": 1648, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "d5fc400d0573954135dd9e03c9890931a6b110a340cc4e90d24328657371bb05", "bytes_checked": 48, "prover_sha256": "5c7adbe07cb843759878f93e2b8a38cf0ed1bf6f466c9ab9a89e72e064c0846b", "prover_commit": "b4b5c40b34d4e5cd9afd08c70ab55ab1c815ef44", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 90, "memory_mb": 6144}} /tmp/tmp.DpSItQL3JH/w_grow_bad/Proof/Image_meets.lean
+---- trace
+loop 268435472: no summary: a loop reads what it stores
+loop 268435472: a way through: #[¬253#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base fS,
+loop 268435472: a way through: #[¬252#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base fS,
+loop 268435472: counter in memory, steps #[some { width := 32, by_ := 268435456, free := false }, some { width := 64, by_ := 0, free := false },
+with loop summaries, since: a loop with a summary
+loop 268435472: a way through: #[¬254#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base fS, Arm64.Prove.Mm.wr 0 Size.b (254#64) (Arm64.Prove.Mm.base fun j => [255#8].getD j 0)]
+without counters in memory, since: not solved: case refine_2
+with loop summaries, since: not solved: case refine_2
