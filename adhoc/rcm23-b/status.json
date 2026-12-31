@@ -1,0 +1,39 @@
+{
+ "name": "rcm23-b",
+ "tool": "cortexm2lean",
+ "tool_commit": "fa7420f19a83577c170e5e1276a91b0cb50b07ac",
+ "script": "scratch/rcm23/run.sh",
+ "stage": "script",
+ "args": [
+  "band_ok",
+  "band_w_nostore",
+  "band_w_value",
+  "band_w_place"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 9.7,
+ "lines_total": 4,
+ "output_bytes_total": 145,
+ "memory_limit_mb": 6144,
+ "peak_mb": 85,
+ "cgroup_peak_mb": 144,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 4,
+ "files": [
+  "band_ok.txt",
+  "band_w_nostore.txt",
+  "band_w_place.txt",
+  "band_w_value.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52971121369,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52971121369",
+ "runner_result": "success"
+}
