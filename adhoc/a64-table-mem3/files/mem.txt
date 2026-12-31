@@ -1,0 +1,46 @@
+at 0 s 0 MB log 0 lines kernel 0  last 
+at 2 s 314 MB log 0 lines kernel 0  last 
+at 4 s 1555 MB log 45 lines kernel 0  last 
+at 6 s 1624 MB log 45 lines kernel 0  last 
+at 8 s 1593 MB log 54 lines kernel 6 kernel 6 ms largest entry last 
+at 10 s 1604 MB log 55 lines kernel 6 kernel 6 ms largest entry last 
+at 12 s 1849 MB log 355 lines kernel 19 kernel 103 ms largest entry last 
+at 14 s 1800 MB log 981 lines kernel 54 kernel 10 ms largest entry last bounds 13 facts lower #[1114112] upper #[4294967295 42949672
+at 16 s 1798 MB log 1351 lines kernel 55 kernel 1 ms path last path theorem added
+at 18 s 1807 MB log 1351 lines kernel 55 kernel 1 ms path last path theorem added
+at 20 s 1820 MB log 1351 lines kernel 55 kernel 1 ms path last path theorem added
+at 22 s 1815 MB log 1353 lines kernel 55 kernel 1 ms path last path theorem added
+at 24 s 1812 MB log 1640 lines kernel 55 kernel 1 ms path last path theorem added
+at 26 s 1785 MB log 1949 lines kernel 56 kernel 0 ms packed last tt block first entries of 4352 blocks
+at 28 s 2012 MB log 1951 lines kernel 58 kernel 330 ms packed last tt block first entries of 4352 blocks
+at 30 s 2028 MB log 1951 lines kernel 58 kernel 330 ms packed last tt block first entries of 4352 blocks
+at 32 s 1984 MB log 1951 lines kernel 58 kernel 330 ms packed last tt block first entries of 4352 blocks
+at 34 s 2007 MB log 1951 lines kernel 58 kernel 330 ms packed last tt block first entries of 4352 blocks
+at 36 s 1980 MB log 1951 lines kernel 58 kernel 330 ms packed last tt block first entries of 4352 blocks
+at 38 s 1980 MB log 1952 lines kernel 58 kernel 330 ms packed last tt block values of 47360 entries
+at 41 s 2064 MB log 1961 lines kernel 66 kernel 195 ms planes last tt block tables
+at 43 s 2062 MB log 1970 lines kernel 75 kernel 223 ms planes last tt block tables
+at 45 s 2059 MB log 1980 lines kernel 85 kernel 223 ms planes last tt block tables
+at 47 s 2086 MB log 1991 lines kernel 96 kernel 164 ms planes last tt block tables
+at 49 s 2075 MB log 2001 lines kernel 106 kernel 180 ms planes last tt block tables
+at 51 s 2061 MB log 2010 lines kernel 115 kernel 235 ms planes last tt block tables
+at 53 s 2109 MB log 2020 lines kernel 125 kernel 234 ms planes last tt block tables
+at 55 s 2141 MB log 2032 lines kernel 137 kernel 168 ms planes last tt block tables
+at 57 s 2249 MB log 2047 lines kernel 152 kernel 35 ms blocks last tt block planes checked
+at 59 s 2214 MB log 2120 lines kernel 221 kernel 9 ms node last tt block rule
+at 61 s 2213 MB log 2271 lines kernel 372 kernel 14 ms node last tt block rule
+at 63 s 2216 MB log 2419 lines kernel 520 kernel 16 ms node last tt block rule
+at 65 s 2217 MB log 2547 lines kernel 648 kernel 14 ms node last tt block rule
+at 67 s 2220 MB log 2672 lines kernel 773 kernel 14 ms node last tt block rule
+at 69 s 2236 MB log 2796 lines kernel 898 kernel 13 ms node last tt block rule
+at 71 s 2253 MB log 2931 lines kernel 1032 kernel 12 ms node last tt block rule
+at 73 s 2271 MB log 3051 lines kernel 1152 kernel 11 ms node last tt block rule
+at 75 s 2286 MB log 3053 lines kernel 1154 kernel 301 ms node last tt block rule
+at 77 s 2370 MB log 3062 lines kernel 1159 kernel 78 ms goal by truth table last path parts shared
+at 79 s 2925 MB log 3062 lines kernel 1159 kernel 78 ms goal by truth table last path parts shared
+at 81 s 3434 MB log 3062 lines kernel 1159 kernel 78 ms goal by truth table last path parts shared
+at 83 s 3926 MB log 3062 lines kernel 1159 kernel 78 ms goal by truth table last path parts shared
+at 85 s 4442 MB log 3062 lines kernel 1159 kernel 78 ms goal by truth table last path parts shared
+at 87 s 4962 MB log 3062 lines kernel 1159 kernel 78 ms goal by truth table last path parts shared
+at 89 s 5401 MB log 3062 lines kernel 1159 kernel 78 ms goal by truth table last path parts shared
+at 91 s 5891 MB log 3062 lines kernel 1159 kernel 78 ms goal by truth table last path parts shared
