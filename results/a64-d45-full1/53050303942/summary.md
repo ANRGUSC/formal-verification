@@ -1,0 +1,56 @@
+# a64-d45-full1
+
+arm2lean a64 at `7358784477ea805e74eec8fb9049b0049996f15b`, [run 53050303942](https://github.com/ANRGUSC/formal-verification/actions/runs/53050303942). Hosted times are from another CPU than the local scorecard runs.
+
+| id | label | judge | seconds | judge s | peak MB | cause |
+|---|---|---|---|---|---|---|
+| D01 | no row | | | | | the setup or the driver failed |
+| D02 | no row | | | | | the setup or the driver failed |
+| D03 | no row | | | | | the setup or the driver failed |
+| D04 | no row | | | | | the setup or the driver failed |
+| D05 | no row | | | | | the setup or the driver failed |
+| D06 | no row | | | | | the setup or the driver failed |
+| D07 | no row | | | | | the setup or the driver failed |
+| D08 | no row | | | | | the setup or the driver failed |
+| D09 | no row | | | | | the setup or the driver failed |
+| D10 | no row | | | | | the setup or the driver failed |
+| D11 | no row | | | | | the setup or the driver failed |
+| D12 | no row | | | | | the setup or the driver failed |
+| D13 | no row | | | | | the setup or the driver failed |
+| D14 | no row | | | | | the setup or the driver failed |
+| D15 | no row | | | | | the setup or the driver failed |
+| D16 | no row | | | | | the setup or the driver failed |
+| D17 | no row | | | | | the setup or the driver failed |
+| D18 | no row | | | | | the setup or the driver failed |
+| D19 | no row | | | | | the setup or the driver failed |
+| D20 | no row | | | | | the setup or the driver failed |
+| D21 | no row | | | | | the setup or the driver failed |
+| D22 | no row | | | | | the setup or the driver failed |
+| D23 | no row | | | | | the setup or the driver failed |
+| D24 | no row | | | | | the setup or the driver failed |
+| D25 | no row | | | | | the setup or the driver failed |
+| D26 | no row | | | | | the setup or the driver failed |
+| D27 | no row | | | | | the setup or the driver failed |
+| D28 | no row | | | | | the setup or the driver failed |
+| D29 | no row | | | | | the setup or the driver failed |
+| D30 | no row | | | | | the setup or the driver failed |
+| D31 | no row | | | | | the setup or the driver failed |
+| D32 | no row | | | | | the setup or the driver failed |
+| D33 | no row | | | | | the setup or the driver failed |
+| D34 | no row | | | | | the setup or the driver failed |
+| D35 | no row | | | | | the setup or the driver failed |
+| D36 | no row | | | | | the setup or the driver failed |
+| D37 | no row | | | | | the setup or the driver failed |
+| D38 | no row | | | | | the setup or the driver failed |
+| D39 | no row | | | | | the setup or the driver failed |
+| D40 | no row | | | | | the setup or the driver failed |
+| D41 | no row | | | | | the setup or the driver failed |
+| D42 | no row | | | | | the setup or the driver failed |
+| D43 | no row | | | | | the setup or the driver failed |
+| D44 | no row | | | | | the setup or the driver failed |
+| D45 | no row | | | | | the setup or the driver failed |
+| D46 | no row | | | | | the setup or the driver failed |
+| D47 | no row | | | | | the setup or the driver failed |
+| D48 | no row | | | | | the setup or the driver failed |
+| D49 | no row | | | | | the setup or the driver failed |
+| D50 | no row | | | | | the setup or the driver failed |
