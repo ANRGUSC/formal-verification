@@ -17,7 +17,10 @@ for k in 1 2 3 4 5 6; do
   python3 ci/collect.py "$1" "$dir" "$GITHUB_RUN_ID"
   g add -A; g diff --cached --quiet && exit 0
   g commit -q -m "Rows of run $GITHUB_RUN_ID"
-  g push -q origin "HEAD:refs/heads/$branch" && exit 0
+  if g push -q origin "HEAD:refs/heads/$branch"; then
+    ! grep -rl '| no row |' "$dir"/results/*/"$GITHUB_RUN_ID"/summary.md || { echo "::error::rows are missing"; exit 1; }
+    exit 0
+  fi
   sleep $((RANDOM % 8 + 3))      # another run pushed first
 done
 exit 1
