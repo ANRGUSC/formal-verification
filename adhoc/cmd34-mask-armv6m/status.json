@@ -1,0 +1,38 @@
+{
+ "name": "cmd34-mask-armv6m",
+ "tool": "cortexm2lean",
+ "tool_commit": "017250e55b5870ef44942117aeec7f216a10b8b4",
+ "script": "scratch/cm-d34/diag.sh",
+ "stage": "script",
+ "args": [
+  "armv6m",
+  "D34",
+  "450",
+  "CMSUMM=1",
+  "CMADMIT=1",
+  "MeetsContract"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 301.0,
+ "lines_total": 25,
+ "output_bytes_total": 1578,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2475,
+ "cgroup_peak_mb": 2895,
+ "oom_kills": 0,
+ "lines_left_out": 24,
+ "lines_published": 3,
+ "files": [
+  "diag.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53045398910,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53045398910",
+ "runner_result": "success"
+}
