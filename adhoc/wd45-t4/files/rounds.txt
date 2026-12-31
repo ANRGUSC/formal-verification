@@ -1,0 +1,13 @@
+note time hyps 73
+note time hyps 49
+note time hyps 41
+note time hyps 48
+note terms that grow with every round: now by rounds
+note time hyps 41
+note no proof by rounds: needs a start value: the data segments
+note time hyps 47
+note terms that grow with every round: now by rounds
+note time hyps 41
+note a table of 52
+note a return
+note no proof by rounds: unknown free variable `_fvar.12300`

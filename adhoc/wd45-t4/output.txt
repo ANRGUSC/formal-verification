@@ -1,0 +1,14 @@
+[1 lines with terms left out]
+0.0 time hyps 73 
+0.1 time hyps 49 
+0.3 time hyps 41 
+0.3 time hyps 48 
+4.6 terms that grow with every round: now by rounds
+4.7 time hyps 41 
+4.9 no proof by rounds: needs a start value: the data segments
+5.2 time hyps 47 
+9.5 terms that grow with every round: now by rounds
+9.5 time hyps 41 
+9.7 a table of 52 
+9.7 a return
+9.7 no proof by rounds: unknown free variable 
