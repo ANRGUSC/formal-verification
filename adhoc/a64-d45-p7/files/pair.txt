@@ -1,0 +1,7 @@
+model name	: Intel(R) Xeon(R) 6975P-C
+base 8fd8150 build 0
+head ce4ebee build 0
+base D34 start-data  177.7 s 4687 MB, check 42.9 s
+head D34 start-data  182.3 s 4672 MB, check 44.1 s
+base D34 start-data  182.1 s 4676 MB, check 43.4 s
+head D34 start-data  186.9 s 4669 MB, check 44.3 s

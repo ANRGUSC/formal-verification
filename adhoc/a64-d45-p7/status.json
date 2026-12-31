@@ -1,0 +1,35 @@
+{
+ "name": "a64-d45-p7",
+ "tool": "arm2lean",
+ "tool_commit": "2ac2277c0e7f02860c171fffff002619d7b48840",
+ "script": "scratch/pair.sh",
+ "stage": "script",
+ "args": [
+  "8fd8150f9a83560f7fb0c2bb20de9fb9376511da",
+  "ce4ebeecd0cb50dd93e70350f2fba071371ac035",
+  "D34"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 1014.5,
+ "lines_total": 7,
+ "output_bytes_total": 284,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3205,
+ "cgroup_peak_mb": 4789,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 7,
+ "files": [
+  "pair.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53052786036,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53052786036",
+ "runner_result": "success"
+}
