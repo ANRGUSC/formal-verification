@@ -1,0 +1,3 @@
+build 0
+[2 lines with terms left out]
+seek exit 1

@@ -1,0 +1,53 @@
+Build completed successfully (23 jobs).
+{
+ "id": "stamp",
+ "elf_sha256": "275f09cee972303b3974476aa3ef8d845f4872dac8f318b1edc3a0c6638db8d3",
+ "label": "inconclusive",
+ "cause": "proof: time limit",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 1350,
+  "omega": 253,
+  "omega_ms": 1048,
+  "paths": 1,
+  "steps": 37,
+  "written": []
+ },
+ "run": null,
+ "seconds": 200.1
+}
+
+== json
+{
+ "id": "stamp",
+ "elf_sha256": "275f09cee972303b3974476aa3ef8d845f4872dac8f318b1edc3a0c6638db8d3",
+ "label": "inconclusive",
+ "cause": "proof: time limit",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 1350,
+  "omega": 253,
+  "omega_ms": 1048,
+  "paths": 1,
+  "steps": 37,
+  "written": []
+ },
+ "run": null,
+ "seconds": 200.1
+}
+== trace Probe
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":3,"loops":3,"ms":1391,"omega":253,"omega_ms":1083,"paths":1,"steps":37,"written":[]}
+[RV2Lean.loop] loop at 131242: a store met recorded values: the run with summaries first is asked for
+[RV2Lean.loop] the run with summaries first starts
+[RV2Lean.loop] loop at 131226: literal count 39, long
+[RV2Lean.loop] loop at 131278: literal count 39, long
+TProbestamp.lean:24:8: warning: declaration uses `sorry`
+== trace Meets

@@ -1,0 +1,49 @@
+Build completed successfully (23 jobs).
+{
+ "id": "seek",
+ "elf_sha256": "716ac2b35fc5602aa51964e4fe00edcf6ad240a11caa03a44528446ae6ea1c92",
+ "label": "inconclusive",
+ "cause": "proof: time limit",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 84,
+  "omega": 30,
+  "omega_ms": 71,
+  "paths": 1,
+  "steps": 12,
+  "written": []
+ },
+ "run": null,
+ "seconds": 200.2
+}
+
+== json
+{
+ "id": "seek",
+ "elf_sha256": "716ac2b35fc5602aa51964e4fe00edcf6ad240a11caa03a44528446ae6ea1c92",
+ "label": "inconclusive",
+ "cause": "proof: time limit",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 84,
+  "omega": 30,
+  "omega_ms": 71,
+  "paths": 1,
+  "steps": 12,
+  "written": []
+ },
+ "run": null,
+ "seconds": 200.2
+}
+== trace Probe
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":1,"loops":1,"ms":86,"omega":30,"omega_ms":71,"paths":1,"steps":12,"written":[]}
+TProbeseek.lean:24:8: warning: declaration uses `sorry`
+== trace Meets
