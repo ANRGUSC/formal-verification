@@ -1,0 +1,14 @@
+{
+ "tool": "wasm2lean",
+ "commit": "8c1cdfaaba9b5ab888130440289f4e6d8fe231c5",
+ "script": "scratch/own.sh",
+ "args": [
+  "bench/contracts/example-stages",
+  "cells",
+  "Touch",
+  "Near",
+  "Cell"
+ ],
+ "build": true,
+ "minutes": 20
+}
