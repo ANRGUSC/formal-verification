@@ -1,0 +1,31 @@
+{
+ "name": "a64d31-ctl-head",
+ "tool": "arm2lean",
+ "tool_commit": "86619774f9caa3a843d2a4837d744cba7348a9cf",
+ "script": "scratch/ctl.sh",
+ "stage": "script",
+ "args": [],
+ "build": false,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 553.0,
+ "lines_total": 10,
+ "output_bytes_total": 700,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3968,
+ "cgroup_peak_mb": 4859,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 10,
+ "files": [
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53029236921,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53029236921",
+ "runner_result": "success"
+}
