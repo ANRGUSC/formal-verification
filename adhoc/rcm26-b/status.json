@@ -1,0 +1,36 @@
+{
+ "name": "rcm26-b",
+ "tool": "cortexm2lean",
+ "tool_commit": "4d80b5cea738343851c6abd364ef48456bdf9c8b",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "fills40_value_bad",
+  "mix_ok",
+  "mix_swap_bad",
+  "mix_short_bad"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 59.2,
+ "lines_total": 1,
+ "output_bytes_total": 38,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2315,
+ "cgroup_peak_mb": 2386,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 1,
+ "files": [
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52967554394,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52967554394",
+ "runner_result": "success"
+}

@@ -1,0 +1,8 @@
+fills40_value_bad armv7m contradicted  5.4 1645 ['Classical.choice', 'Quot.sound', 'propext']
+mix_ok armv7m unconditional  7.6 1631 ['Classical.choice', 'Quot.sound', 'propext'] loops: 3 summaries
+mix_swap_bad armv7m inconclusive contract goal not solved 6.6 1631 
+mix_short_bad armv7m inconclusive memory bound not proved 1.6 1537 
+fills40_value_bad armv6m contradicted  5.7 1648 ['Classical.choice', 'Quot.sound', 'propext']
+mix_ok armv6m unconditional  7.7 1643 ['Classical.choice', 'Quot.sound', 'propext'] loops: 3 summaries
+mix_swap_bad armv6m inconclusive contract goal not solved 6.9 1645 
+mix_short_bad armv6m inconclusive memory bound not proved 1.5 1537 
