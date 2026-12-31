@@ -1,0 +1,20 @@
+{
+ "tool": "arm2lean",
+ "commit": "571bcdd4c379b43add53795c6418a692cb6dc489",
+ "script": "scratch/run.sh",
+ "args": [
+  "300",
+  "cube_few",
+  "hash_few",
+  "part_few",
+  "turn_few",
+  "cube_long",
+  "cube_start",
+  "hash_long",
+  "hash_start",
+  "part_start",
+  "turn_start"
+ ],
+ "build": true,
+ "minutes": 45
+}
