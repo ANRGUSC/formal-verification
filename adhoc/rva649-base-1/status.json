@@ -1,0 +1,33 @@
+{
+ "name": "rva649-base-1",
+ "tool": "arm2lean",
+ "tool_commit": "5dd0156d4eff4d4fb8da0fed856ba90d6d5392f9",
+ "script": "scratch/review-a64-9/run.sh",
+ "stage": "script",
+ "args": [
+  "functions"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 70.1,
+ "lines_total": 16,
+ "output_bytes_total": 4036,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2325,
+ "cgroup_peak_mb": 2381,
+ "oom_kills": 0,
+ "lines_left_out": 16,
+ "lines_published": 1,
+ "files": [
+  "probes.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53005301968,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53005301968",
+ "runner_result": "success"
+}
