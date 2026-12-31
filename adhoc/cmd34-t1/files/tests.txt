@@ -1,0 +1,45 @@
+test_contract_that_changes_the_language (tests.test_prove.Prove.test_contract_that_changes_the_language)
+Contract files that replace the words of the theorem file. Each of them made a tool that reads Lean's own output say `proved`. ... ok
+test_contract_that_defines_the_class_itself (tests.test_prove.Prove.test_contract_that_defines_the_class_itself)
+A contract file that puts its own `MeetsContractStartData` before the library's and turns the kernel check into `trivial`. ... ok
+test_counters_that_miss_their_end (tests.test_prove.Prove.test_counters_that_miss_their_end)
+A loop that moves a counter in memory until it meets a value has a summary only if the counter gets there. ... ok
+test_facts_without_variables (tests.test_prove.Prove.test_facts_without_variables) ... ok
+test_failed_compile_leaves_nothing (tests.test_prove.Prove.test_failed_compile_leaves_nothing) ... ok
+test_image_without_usable_start_data (tests.test_prove.Prove.test_image_without_usable_start_data)
+An ELF whose writable sections give no list of start data is still an image (here with a thread-local section that no code names). ... ok
+test_long_counterexample (tests.test_prove.Prove.test_long_counterexample)
+A false contract whose shortest counterexample runs for some 2600 steps: the sum of 300 bytes need not fit into 16 bits. The run ... ok
+test_long_tables (tests.test_prove.Prove.test_long_tables)
+Tables at an index of 13 bits. A contract that is wrong for one row of seats, one wrong entry of a table, and code that reads one ... ok
+test_memory_limit (tests.test_prove.Prove.test_memory_limit) ... ok
+test_proof_and_witness (tests.test_prove.Prove.test_proof_and_witness) ... ok
+test_start_data (tests.test_prove.Prove.test_start_data)
+The class `start-data` is one statement: the claim for any data plus the premise that the generated list of every writable section ... ok
+test_start_data_in_a_row (tests.test_prove.Prove.test_start_data_in_a_row)
+The row driver, bench/prove.py, on a cohort of one function that is written here: `crossing_time` adds a global with a start value to ... ok
+test_start_data_is_every_writable_section (tests.test_prove.Prove.test_start_data_is_every_writable_section)
+The second reader refuses an image text whose `startData` is not exactly the writable sections of the ELF. ... ok
+test_start_data_with_a_given_witness (tests.test_prove.Prove.test_start_data_with_a_given_witness)
+An input that the caller names instead of one that Lean looks for: the witness beside the start data is then a term written by the ... ok
+test_start_data_with_a_given_witness_on_it (tests.test_prove.Prove.test_start_data_with_a_given_witness_on_it)
+A given input whose return address lies in start data that the function never reaches: it fits beside the image as `Callable` sees ... ok
+test_start_data_with_bytes_outside_the_sections (tests.test_prove.Prove.test_start_data_with_bytes_outside_the_sections)
+`ramp_state` reaches two objects in two sections, three bytes apart, and the importer joins them into one range. Those three bytes are ... ok
+test_start_values_of_globals (tests.test_prove.Prove.test_start_values_of_globals)
+`once_at_start` returns a global that it then changes: proved from the start data of the image only (scorecard v1.1; the label was ... ok
+test_theorem_about_nothing (tests.test_prove.Prove.test_theorem_about_nothing) ... ok
+test_wrong_attempt (tests.test_prove.Prove.test_wrong_attempt)
+Contract files that make an attempt prove a claim that belongs to the other one. Each is a real theorem, and neither gives a label: ... ok
+test_byte_check (tests.test_cohort.ImporterTests.test_byte_check) ... ok
+test_reach (tests.test_cohort.ImporterTests.test_reach) ... ok
+test_refusals (tests.test_cohort.ImporterTests.test_refusals) ... ok
+test_numbers_of_the_page (tests.test_scorecard.Scorecard.test_numbers_of_the_page)
+Counted here again, straight from the evidence. ... ok
+test_one_version (tests.test_scorecard.Scorecard.test_one_version) ... ok
+test_pages_match_the_evidence (tests.test_scorecard.Scorecard.test_pages_match_the_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 394.439s
+
+OK

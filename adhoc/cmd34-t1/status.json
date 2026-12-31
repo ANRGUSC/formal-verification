@@ -1,0 +1,32 @@
+{
+ "name": "cmd34-t1",
+ "tool": "cortexm2lean",
+ "tool_commit": "2533ac83420e9cecadc5709901bb37e79d70c1e8",
+ "script": "scratch/cm-d34/tests.sh",
+ "stage": "script",
+ "args": [],
+ "build": false,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 458.2,
+ "lines_total": 28,
+ "output_bytes_total": 2189,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4649,
+ "cgroup_peak_mb": 5039,
+ "oom_kills": 0,
+ "lines_left_out": 25,
+ "lines_published": 4,
+ "files": [
+  "build.txt",
+  "tests.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53052580684,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53052580684",
+ "runner_result": "success"
+}

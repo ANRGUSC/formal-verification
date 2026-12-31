@@ -1,0 +1,4 @@
+build exit 0
+[25 lines with terms left out]
+Ran 25 tests in 394.439s
+OK
