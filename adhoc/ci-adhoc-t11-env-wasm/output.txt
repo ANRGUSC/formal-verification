@@ -1,0 +1,7 @@
+lean exit status 0
+cohort folder set yes
+given inputs set yes
+images folder set yes
+image files 50
+compiled lean files 60
+processors 2
