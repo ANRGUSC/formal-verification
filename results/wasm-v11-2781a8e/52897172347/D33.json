@@ -1,0 +1,44 @@
+{
+ "label": "inconclusive",
+ "sha256": "435136764799bd5387e2d0aa96850926e96c05f90649a3580201bf5f73fbf053",
+ "seconds": 262.5,
+ "cpu": 262.6,
+ "rss_mb": 3808.6640625,
+ "stages": {
+  "prove": 262.5,
+  "search": 33.6,
+  "prepare": 0.3
+ },
+ "together": 296.4,
+ "peak_mb": 3808.6640625,
+ "check_clock": "inside the limit",
+ "id": "D33",
+ "cause": "the proof fails",
+ "commit": "2781a8ed6d4400ada03bbbfff79e528684908faa",
+ "limit": 300,
+ "search": {
+  "tested": 440000,
+  "intended": 91324,
+  "cause": "no counterexample"
+ },
+ "hosted": {
+  "id": "D33",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "2781a8ed6d4400ada03bbbfff79e528684908faa",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 262.5,
+  "judge_seconds": null,
+  "peak_mb": 3809,
+  "image_sha256": "435136764799bd5387e2d0aa96850926e96c05f90649a3580201bf5f73fbf053",
+  "wall_seconds": 296.6,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": [
+   "-- lean.log",
+   "Proof.lean:110: error: `simp` failed: maximum number of steps exceeded",
+   "Proof.lean:112: error: [text left out]"
+  ]
+ }
+}

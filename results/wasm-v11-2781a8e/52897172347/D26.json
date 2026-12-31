@@ -1,0 +1,78 @@
+{
+ "label": "start-data",
+ "sha256": "3ff72ffbf41432db744ece3ec759df2ce58a440065b2b4e3c6cb5d09795aa8b5",
+ "seconds": 10.3,
+ "cpu": 12.0,
+ "rss_mb": 2389.046875,
+ "premises": [
+  "global 0 (the stack pointer) has its start value 67136; every function of the module puts it back before it returns, but a call that traps may not",
+  "the data segments are in memory as in the file, which an earlier call or the host can change"
+ ],
+ "written": [
+  [
+   1032,
+   1596
+  ],
+  [
+   67120,
+   67136
+  ]
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "stages": {
+  "prove": 5.6,
+  "check": 4.7,
+  "prepare": 0.4
+ },
+ "together": 10.7,
+ "peak_mb": 2389.046875,
+ "check_clock": "inside the limit",
+ "id": "D26",
+ "cause": "",
+ "commit": "2781a8ed6d4400ada03bbbfff79e528684908faa",
+ "limit": 300,
+ "hosted": {
+  "id": "D26",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "2781a8ed6d4400ada03bbbfff79e528684908faa",
+  "label": "start-data",
+  "judge": "accepted",
+  "seconds": 10.3,
+  "judge_seconds": null,
+  "peak_mb": 2389,
+  "image_sha256": "3ff72ffbf41432db744ece3ec759df2ce58a440065b2b4e3c6cb5d09795aa8b5",
+  "wall_seconds": 11.0,
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [0], data segments: true",
+   "[1 lines with terms left out]",
+   "note time hyps 44 ms",
+   "[2 lines with terms left out]",
+   "note time condNorm 68 ms",
+   "[11 lines with terms left out]",
+   "note list: whnf 0 ms, 29 fast bytes 634 ms of 48",
+   "note time splitGoal 1306 ms",
+   "note time leaf 1437 ms",
+   "note time condNorm 44 ms",
+   "[20 lines with terms left out]",
+   "note list: whnf 0 ms, 33 fast bytes 843 ms of 48",
+   "note time splitGoal 1045 ms",
+   "note time leaf 1136 ms",
+   "[11 lines with terms left out]",
+   "note list: whnf 0 ms, 8 fast bytes 197 ms of 48",
+   "note time splitGoal 248 ms",
+   "note time leaf 302 ms",
+   "note time finish 2911 ms"
+  ]
+ }
+}

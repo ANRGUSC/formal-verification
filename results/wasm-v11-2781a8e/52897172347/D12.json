@@ -1,0 +1,39 @@
+{
+ "label": "inconclusive",
+ "sha256": "8fda1dcc171a6087e946b02cfef7f3c8aca58a6091797b19c87bb37f4c3b5a88",
+ "seconds": 299.3,
+ "cpu": 300.4,
+ "rss_mb": 2196.17578125,
+ "stages": {
+  "prove": 299.3,
+  "prepare": 0.8
+ },
+ "together": 300.1,
+ "peak_mb": 2196.17578125,
+ "check_clock": "inside the limit",
+ "id": "D12",
+ "cause": "time limit",
+ "commit": "2781a8ed6d4400ada03bbbfff79e528684908faa",
+ "limit": 300,
+ "search": {
+  "tested": null,
+  "intended": null,
+  "cause": "no time left"
+ },
+ "hosted": {
+  "id": "D12",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "2781a8ed6d4400ada03bbbfff79e528684908faa",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 299.3,
+  "judge_seconds": null,
+  "peak_mb": 2196,
+  "image_sha256": "8fda1dcc171a6087e946b02cfef7f3c8aca58a6091797b19c87bb37f4c3b5a88",
+  "wall_seconds": 300.4,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": []
+ }
+}

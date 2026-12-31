@@ -1,0 +1,67 @@
+{
+ "label": "unconditional",
+ "sha256": "22784aa566a1045ed2b73ed21a0ef50476197bbaa84666ef96d0bfd3c31777f5",
+ "seconds": 2.6,
+ "cpu": 2.9,
+ "rss_mb": 1926.16796875,
+ "premises": [
+  "global 0 (the stack pointer) has its start value 66560; every function of the module puts it back before it returns, but a call that traps may not"
+ ],
+ "written": [
+  [
+   66480,
+   66508
+  ],
+  [
+   66512,
+   66532
+  ],
+  [
+   66536,
+   66560
+  ]
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "stages": {
+  "prove": 1.3,
+  "check": 1.4,
+  "prepare": 0.3
+ },
+ "together": 3.0,
+ "peak_mb": 1926.16796875,
+ "check_clock": "inside the limit",
+ "id": "D20",
+ "cause": "",
+ "commit": "2781a8ed6d4400ada03bbbfff79e528684908faa",
+ "limit": 300,
+ "hosted": {
+  "id": "D20",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "2781a8ed6d4400ada03bbbfff79e528684908faa",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 2.6,
+  "judge_seconds": null,
+  "peak_mb": 1926,
+  "image_sha256": "22784aa566a1045ed2b73ed21a0ef50476197bbaa84666ef96d0bfd3c31777f5",
+  "wall_seconds": 3.2,
+  "cpu": "Intel(R) Xeon(R) 6973P-C",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [0], data segments: false",
+   "[8 lines with terms left out]",
+   "note time splitGoal 143 ms",
+   "note time leaf 167 ms",
+   "note time finish 170 ms"
+  ]
+ }
+}
