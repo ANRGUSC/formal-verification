@@ -1,0 +1,39 @@
+{
+ "id": "tape",
+ "elf_sha256": "a17513979bc14b61014ae0324f8dafd82eec6e145846bbf09606b0a8508bd552",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 12,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 673,
+  "omega": 205,
+  "omega_ms": 531,
+  "paths": 2,
+  "steps": 40,
+  "written": []
+ },
+ "run": {
+  "frame": 12,
+  "leaf_ms": 425,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 1227,
+  "omega": 214,
+  "omega_ms": 622,
+  "paths": 2,
+  "steps": 40,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "f492f138fc28ed2ae55ddd9fcf4a128748444502746cb51e3907ea99ee7e0ebf",
+ "seconds": 5.1
+}

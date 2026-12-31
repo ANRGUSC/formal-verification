@@ -1,0 +1,7 @@
+[1 lines with terms left out]
+plain blind exit 0 unconditional 32.7 loops 2
+[1 lines with terms left out]
+plain even exit 0 unconditional 4.5 loops 2
+[2 lines with terms left out]
+plain shift exit 0 inconclusive 5.1 loops 3
+plain endless exit 0 inconclusive 1.1 loops None

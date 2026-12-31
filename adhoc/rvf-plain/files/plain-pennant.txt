@@ -1,0 +1,27 @@
+Build completed successfully (22 jobs).
+tests/loops.c:74:100: warning: while loop has empty body [-Wempty-body]
+   74 | static uint32_t __attribute__((noinline)) length(const uint8_t *s) { uint32_t n = 0; while (s[n++]); return n - 1; }
+      |                                                                                                    ^
+tests/loops.c:74:100: note: put the semicolon on a separate line to silence this warning
+1 warning generated.
+{
+ "id": "pennant",
+ "elf_sha256": "31fbd664fb5760e944148d40366ac10ba55cde3f0ea0726140778040edb27159",
+ "label": "inconclusive",
+ "cause": "proof: time limit",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 14,
+  "loops": 14,
+  "ms": 28062,
+  "omega": 556,
+  "omega_ms": 27467,
+  "paths": 16,
+  "steps": 155,
+  "written": []
+ },
+ "run": null,
+ "seconds": 200.2
+}
