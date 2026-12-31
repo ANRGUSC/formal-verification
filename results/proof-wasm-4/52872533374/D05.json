@@ -1,0 +1,45 @@
+{
+ "label": "unconditional",
+ "sha256": "d0e4750e18b6c86fbfd52aa406bd371a5ac538f458fc65de443fc24830038a08",
+ "seconds": 2.3,
+ "cpu": 2.5,
+ "rss_mb": 1942.20703125,
+ "premises": [],
+ "written": [],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "id": "D05",
+ "cause": "",
+ "commit": "76c8439d015014d0353edfbd411ae3aa8e560ffe",
+ "limit": 300,
+ "hosted": {
+  "id": "D05",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "76c8439d015014d0353edfbd411ae3aa8e560ffe",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 2.3,
+  "judge_seconds": null,
+  "peak_mb": 1942.20703125,
+  "image_sha256": "d0e4750e18b6c86fbfd52aa406bd371a5ac538f458fc65de443fc24830038a08",
+  "wall_seconds": 2.7,
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [], data segments: false",
+   "[1 lines with terms left out]",
+   "note list: whnf 0 ms, 23 fast bytes 238 ms of 24",
+   "note time splitGoal 240 ms",
+   "note time leaf 257 ms",
+   "note time finish 275 ms"
+  ]
+ }
+}

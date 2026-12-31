@@ -1,0 +1,42 @@
+{
+ "label": "unconditional",
+ "sha256": "db2a43ca207495969b5023748b3674522d6c5a6aa120ded1a6b04229024a4406",
+ "seconds": 2.9,
+ "cpu": 3.4,
+ "rss_mb": 1963.59765625,
+ "premises": [],
+ "written": [],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "id": "D39",
+ "cause": "",
+ "commit": "76c8439d015014d0353edfbd411ae3aa8e560ffe",
+ "limit": 300,
+ "hosted": {
+  "id": "D39",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "76c8439d015014d0353edfbd411ae3aa8e560ffe",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 2.9,
+  "judge_seconds": null,
+  "peak_mb": 1963.59765625,
+  "image_sha256": "db2a43ca207495969b5023748b3674522d6c5a6aa120ded1a6b04229024a4406",
+  "wall_seconds": 3.3,
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [], data segments: false",
+   "[1 lines with terms left out]",
+   "note time finish 48 ms"
+  ]
+ }
+}
