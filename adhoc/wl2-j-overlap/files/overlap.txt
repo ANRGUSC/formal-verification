@@ -1,0 +1,30 @@
+0.0 note tree leaves 2 bad [2] fixed 0
+0.0 note tree leaves 1 bad [] fixed 1
+0.0 note finish
+0.0 note lists differ: l0
+    and (Nat.brecOn.go (motive := fun x => List (BitVec 8) → List (BitVec 8)) x1.toNat List.take._f).1 l0
+0.0 note lists differ: l0
+    and (Nat.brecOn.go (motive := fun x => List (BitVec 8) → List (BitVec 8)) x1.toNat List.take._f).1 l0
+0.1 note not excluded: x1 : BitVec 64
+    ht1 : x1.toNat < 4294967296
+    l0 : Wasm2Lean.Contract.Bs
+    right✝¹ : x1.toNat ≤ 4000
+    ht0 right✝ : True
+    left✝ : List.length l0 = x1.toNat
+    ps : List (BitVec 32)
+    m0 : Nat → Nat
+    hp : 70688 ≤ (ps[0]?.getD 0#32).toNat
+    ⊢ l0 = List.take x1.toNat l0
+0.1 note time leaf 82 ms
+0.1 note failed: now all lengths at once
+0.1 note a return
+0.1 note regions done
+0.1 note simp done
+0.1 note simp 2 done
+0.2 note return done
+0.2 note plan: steps [some (-1), some (0), some (1)], bounds [x0.toNat], filled from [P 0 + x1.toNat]
+0.4 note no summary: a stored value depends on earlier iterations: if i + P 0 < P 0 + x1.toNat then (List.getD l0 i 0#8).toNat
+    else if i - x1.toNat < i then g0 (i - x1.toNat) % 256 else (List.getD l0 i 0#8).toNat
+0.4 note no proof with loops: a stored value depends on earlier iterations: if i + P 0 < P 0 + x1.toNat then
+      (List.getD l0 i 0#8).toNat
+    else if i - x1.toNat < i then g0 (i - x1.toNat) % 256 else (List.getD l0 i 0#8).toNat
