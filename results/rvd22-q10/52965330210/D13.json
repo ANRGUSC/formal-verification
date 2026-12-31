@@ -1,0 +1,40 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "contradicted",
+ "cause": "the original code breaks its documentation on an intended input",
+ "seconds": {
+  "build": 0.0,
+  "import": 9.8,
+  "contract": 0.7,
+  "load": 9.4,
+  "compare": 10.5,
+  "given": 0.4,
+  "together": 6.4,
+  "refute": 6.0,
+  "judge": 7.1
+ },
+ "elf_sha256": "871acf6c4ff141f89ee830e7455a8bc0359ed5af5c88f49f2641aebdeaa89a61",
+ "input": "given",
+ "lean_refuted": true,
+ "theorem": "RV2Lean.RefutesD13.refuted",
+ "module_sha256": "4efda6213d019555a72e5ca571e22fd2ae66eda0275d1ad8b20b5c02f632078e",
+ "frame": 4096,
+ "hosted": {
+  "id": "D13",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "e41e93b819359c9cd875a5417b15041dd7a69ee7",
+  "label": "contradicted",
+  "judge": "accepted",
+  "seconds": 6.4,
+  "judge_seconds": 7.1,
+  "peak_mb": 3403,
+  "image_sha256": "871acf6c4ff141f89ee830e7455a8bc0359ed5af5c88f49f2641aebdeaa89a61",
+  "wall_seconds": 44.0,
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "cores": "0,2",
+  "log_tail": []
+ }
+}
