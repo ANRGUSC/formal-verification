@@ -1,0 +1,61 @@
+exit status 1
+1 error generated.
+[4 lines with terms left out]
+1 error generated.
+[4 lines with terms left out]
+1 error generated.
+[4 lines with terms left out]
+1 error generated.
+[4 lines with terms left out]
+1 error generated.
+[4 lines with terms left out]
+1 error generated.
+[6 lines with terms left out]
+1 error generated.
+[4 lines with terms left out]
+1 error generated.
+[4 lines with terms left out]
+1 error generated.
+[7 lines with terms left out]
+1 error generated.
+[4 lines with terms left out]
+1 error generated.
+[7 lines with terms left out]
+1 error generated.
+[6 lines with terms left out]
+1 error generated.
+[5 lines with terms left out]
+1 error generated.
+[6 lines with terms left out]
+1 error generated.
+[7 lines with terms left out]
+1 error generated.
+[6 lines with terms left out]
+1 error generated.
+[4 lines with terms left out]
+1 error generated.
+[4 lines with terms left out]
+1 error generated.
+[6 lines with terms left out]
+1 error generated.
+[6 lines with terms left out]
+1 error generated.
+[4 lines with terms left out]
+1 error generated.
+D36 977
+D37 369
+D38 458
+D39 3726
+D40 3821
+D41 3678
+D42 3734
+D43 3806
+D44 370
+D45 826
+D46 3897
+D47 626
+D48 922
+D49 858
+D50 394
+15 of 50 images equal the committed hashes
+[35 lines with terms left out]
