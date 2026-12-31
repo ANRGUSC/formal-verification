@@ -1,0 +1,27 @@
+model name	: Intel(R) Xeon(R) 6975P-C
+build 1b2fcbcb04a2ea961d8c947bf5dba56c80fda2a3 exit 0
+build 548c4b62283702040d27e2d78381d3ccf9f69fb4 exit 0
+1b2fcbc round 1 armv6m D22 unconditional  97.1 s 4621 MB, check 9.4 s
+   second run (last event before, first after, steps so far) [(30.6, 30.7, 4897)] last event 92.0 steps 6134
+548c4b6 round 1 armv6m D22 unconditional  116.5 s 4568 MB, check 9.4 s
+   second run (last event before, first after, steps so far) [(49.0, 51.8, 8116)] last event 111.6 steps 9353
+1b2fcbc round 1 armv6m D25 unconditional  111.8 s 2851 MB, check 66.5 s
+   second run (last event before, first after, steps so far) [] last event 43.6 steps 30
+548c4b6 round 1 armv6m D25 unconditional  118.0 s 2822 MB, check 69.5 s
+   second run (last event before, first after, steps so far) [] last event 46.0 steps 30
+1b2fcbc round 1 armv6m D48 unconditional  95.6 s 2256 MB, check 7.9 s
+   second run (last event before, first after, steps so far) [] last event 92.1 steps 1995
+548c4b6 round 1 armv6m D48 unconditional  94.0 s 2217 MB, check 7.8 s
+   second run (last event before, first after, steps so far) [] last event 90.6 steps 1999
+1b2fcbc round 2 armv6m D22 unconditional  99.9 s 4623 MB, check 10.3 s
+   second run (last event before, first after, steps so far) [(30.5, 30.6, 4897)] last event 94.1 steps 6134
+548c4b6 round 2 armv6m D22 unconditional  116.6 s 4566 MB, check 9.2 s
+   second run (last event before, first after, steps so far) [(49.5, 52.3, 8116)] last event 111.7 steps 9353
+1b2fcbc round 2 armv6m D25 unconditional  108.2 s 2884 MB, check 62.4 s
+   second run (last event before, first after, steps so far) [] last event 43.3 steps 30
+548c4b6 round 2 armv6m D25 unconditional  102.9 s 2829 MB, check 58.8 s
+   second run (last event before, first after, steps so far) [] last event 42.9 steps 30
+1b2fcbc round 2 armv6m D48 unconditional  93.4 s 2221 MB, check 7.9 s
+   second run (last event before, first after, steps so far) [] last event 90.0 steps 1999
+548c4b6 round 2 armv6m D48 unconditional  93.8 s 2214 MB, check 7.6 s
+   second run (last event before, first after, steps so far) [] last event 90.8 steps 1999
