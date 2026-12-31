@@ -1,0 +1,39 @@
+{
+ "id": "wipe",
+ "elf_sha256": "a03098ec29474b34addfb80d37a287cf29358048c5d6b4b23715f46c4cd90450",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 2,
+  "loops": 2,
+  "ms": 457,
+  "omega": 145,
+  "omega_ms": 386,
+  "paths": 2,
+  "steps": 14,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 239,
+  "loaded": [],
+  "loop_trials": 2,
+  "loops": 2,
+  "ms": 773,
+  "omega": 160,
+  "omega_ms": 444,
+  "paths": 2,
+  "steps": 14,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "cf614235283dd0dfce4a56ed5fa329ab1991271bdfb029d5aab272b7dc525361",
+ "seconds": 3.6
+}

@@ -1,0 +1,3 @@
+case ok-walk exit 0 judge accepted {"frame": 0, "conditional": false, "elf_sha256": "8d00af1a4d55c0b21f1dffe3dbbc6ce95d2d97f31ff24c3619196d678a445676"} unconditional 2.1 loops 1 paths 1 omega 67 cause 
+case ok-walk-mid exit 0 judge accepted {"frame": 0, "conditional": false, "elf_sha256": "8d00af1a4d55c0b21f1dffe3dbbc6ce95d2d97f31ff24c3619196d678a445676"} unconditional 2.1 loops 1 paths 1 omega 67 cause 
+case ok-wipe exit 0 judge accepted {"frame": 0, "conditional": false, "elf_sha256": "a03098ec29474b34addfb80d37a287cf29358048c5d6b4b23715f46c4cd90450"} unconditional 3.6 loops 2 paths 2 omega 160 cause 
