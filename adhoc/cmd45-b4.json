@@ -1,0 +1,13 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "837b841820b8a416569fb6071767aec049be5aa3",
+ "script": "scratch/build.sh",
+ "args": [
+  "tank_fill",
+  "armv7m",
+  "scratch/prove.tac",
+  "200"
+ ],
+ "build": false,
+ "minutes": 20
+}
