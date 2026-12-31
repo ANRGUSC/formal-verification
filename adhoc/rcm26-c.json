@@ -1,0 +1,12 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "4d80b5cea738343851c6abd364ef48456bdf9c8b",
+ "script": "scratch/run.sh",
+ "args": [
+  "lay_ok",
+  "lay_bad",
+  "sum9_ok"
+ ],
+ "build": true,
+ "minutes": 45
+}
