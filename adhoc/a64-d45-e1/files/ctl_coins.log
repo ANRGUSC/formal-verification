@@ -1,0 +1,366 @@
+1239713 pc 268435456 steps 0
+1239725 pc 268435460 steps 1
+1239728 pc 268435464 steps 2
+1239732 pc 268435468 steps 3
+1239768 pc 268435472 steps 4
+1239769 pc 0 steps 5
+tt: too many input bits: x0.toNat
+tt: too many input bits: x1.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x1.toNat ≤ x0.toNat ∨
+    x1.toNat ≤ (x0.toNat + 5) % 4294967296 ∨
+      x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ x1.toNat ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+h : ¬x0 < x1
+⊢ ctl_coins.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 x0, regions := [] } =
+    true
+1239828 value 0 x0.toNat < x1.toNat →   x0.toNat =     if x1.toNat ≤ (x0.toNat + 5) % 4294967296 then (x0.toNat + 5) % 4294967296     else       if x1.toNat ≤ (x0.toNat + 5 + 5
+1239844 value 0 x0.toNat =   if x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 then (x0.toNat + 5 + 5) % 4294967296   else (x0.toNat + 5 + 5 + 5) % 4294967296
+1239853 value 0 x0.toNat = (x0.toNat + 5 + 5 + 5) % 4294967296
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+loop 268435460: no summary: a condition that gives no bound: x0 + 5#32 * BitVec.setWidth 32 i + 5#32 < x1
+1239969 pc 268435460 steps 4
+1239972 pc 268435464 steps 5
+1239975 pc 268435468 steps 6
+1240039 pc 268435472 steps 7
+1240040 pc 0 steps 8
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x1.toNat
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x1.toNat ≤ x0.toNat ∨
+    x1.toNat ≤ (x0.toNat + 5) % 4294967296 ∨
+      x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ x1.toNat ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+h✝ : x0 < x1
+h : ¬x0 + 5#32 < x1
+⊢ ctl_coins.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 (x0 + 5#32), regions := [] } =
+    true
+1240090 value 0 (x0 + 5#32).toNat =   if x1.toNat ≤ x0.toNat then x0.toNat   else     if x1.toNat ≤ (x0.toNat + 5) % 4294967296 then (x0.toNat + 5) % 4294967296     else       
+1240105 value 0 (x0 + 5#32).toNat =   if x1.toNat ≤ (x0.toNat + 5) % 4294967296 then (x0.toNat + 5) % 4294967296   else     if x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 then (
+1240136 value 0 (x0 + 5#32).toNat = (x0.toNat + 5) % 4294967296
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+loop 268435460: no summary: a condition that gives no bound: x0 + 5#32 * BitVec.setWidth 32 i + 10#32 < x1
+1240293 pc 268435460 steps 7
+1240296 pc 268435464 steps 8
+1240300 pc 268435468 steps 9
+1240381 pc 268435472 steps 10
+1240382 pc 0 steps 11
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x1.toNat
+1240419 pc 268435460 steps 10
+1240422 pc 268435464 steps 11
+1240426 pc 268435468 steps 12
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x1.toNat ≤ x0.toNat ∨
+    x1.toNat ≤ (x0.toNat + 5) % 4294967296 ∨
+      x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ x1.toNat ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+h✝¹ : x0 < x1
+h✝ : x0 + 5#32 < x1
+h : ¬x0 + 10#32 < x1
+⊢ ctl_coins.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 (x0 + 10#32), regions := [] } =
+    true
+1240445 value 0 (x0 + 10#32).toNat =   if x1.toNat ≤ x0.toNat then x0.toNat   else     if x1.toNat ≤ (x0.toNat + 5) % 4294967296 then (x0.toNat + 5) % 4294967296     else      
+1240458 pc 268435472 steps 13
+1240459 pc 0 steps 14
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x1.toNat
+1240462 value 0 (x0 + 10#32).toNat =   if x1.toNat ≤ (x0.toNat + 5) % 4294967296 then (x0.toNat + 5) % 4294967296   else     if x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 then 
+1240478 value 0 (x0 + 10#32).toNat =   if x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 then (x0.toNat + 5 + 5) % 4294967296   else (x0.toNat + 5 + 5 + 5) % 4294967296
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x1.toNat ≤ x0.toNat ∨
+    x1.toNat ≤ (x0.toNat + 5) % 4294967296 ∨
+      x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ x1.toNat ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+h✝¹ : x0 < x1
+h✝ : x0 + 5#32 < x1
+h : x0 + 10#32 < x1
+⊢ ctl_coins.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 (x0 + 15#32), regions := [] } =
+    true
+1240520 value 0 (x0 + 10#32).toNat = (x0.toNat + 5 + 5) % 4294967296
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+1240529 value 0 (x0 + 15#32).toNat =   if x1.toNat ≤ x0.toNat then x0.toNat   else     if x1.toNat ≤ (x0.toNat + 5) % 4294967296 then (x0.toNat + 5) % 4294967296     else      
+1240545 value 0 (x0 + 15#32).toNat =   if x1.toNat ≤ (x0.toNat + 5) % 4294967296 then (x0.toNat + 5) % 4294967296   else     if x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 then 
+1240564 value 0 (x0 + 15#32).toNat =   if x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 then (x0.toNat + 5 + 5) % 4294967296   else (x0.toNat + 5 + 5 + 5) % 4294967296
+1240581 value 0 (x0 + 15#32).toNat = (x0.toNat + 5 + 5 + 5) % 4294967296
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+
+======
+1239713 pc 268435456 steps 0
+1239725 pc 268435460 steps 1
+1239728 pc 268435464 steps 2
+1239732 pc 268435468 steps 3
+1239768 pc 268435472 steps 4
+1239769 pc 0 steps 5
+tt: too many input bits: x0.toNat
+tt: too many input bits: x1.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x1.toNat ≤ x0.toNat ∨
+    x1.toNat ≤ (x0.toNat + 5) % 4294967296 ∨
+      x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ x1.toNat ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+h : ¬x0 < x1
+⊢ ctl_coins.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 x0, regions := [] } =
+    true
+1239828 value 0 x0.toNat < x1.toNat →   x0.toNat =     if x1.toNat ≤ (x0.toNat + 5) % 4294967296 then (x0.toNat + 5) % 4294967296     else       if x1.toNat ≤ (x0.toNat + 5 + 5
+1239844 value 0 x0.toNat =   if x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 then (x0.toNat + 5 + 5) % 4294967296   else (x0.toNat + 5 + 5 + 5) % 4294967296
+1239853 value 0 x0.toNat = (x0.toNat + 5 + 5 + 5) % 4294967296
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+loop 268435460: no summary: a condition that gives no bound: x0 + 5#32 * BitVec.setWidth 32 i + 5#32 < x1
+1239969 pc 268435460 steps 4
+1239972 pc 268435464 steps 5
+1239975 pc 268435468 steps 6
+1240039 pc 268435472 steps 7
+1240040 pc 0 steps 8
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x1.toNat
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x1.toNat ≤ x0.toNat ∨
+    x1.toNat ≤ (x0.toNat + 5) % 4294967296 ∨
+      x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ x1.toNat ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+h✝ : x0 < x1
+h : ¬x0 + 5#32 < x1
+⊢ ctl_coins.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 (x0 + 5#32), regions := [] } =
+    true
+1240090 value 0 (x0 + 5#32).toNat =   if x1.toNat ≤ x0.toNat then x0.toNat   else     if x1.toNat ≤ (x0.toNat + 5) % 4294967296 then (x0.toNat + 5) % 4294967296     else       
+1240105 value 0 (x0 + 5#32).toNat =   if x1.toNat ≤ (x0.toNat + 5) % 4294967296 then (x0.toNat + 5) % 4294967296   else     if x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 then (
+1240136 value 0 (x0 + 5#32).toNat = (x0.toNat + 5) % 4294967296
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+loop 268435460: no summary: a condition that gives no bound: x0 + 5#32 * BitVec.setWidth 32 i + 10#32 < x1
+1240293 pc 268435460 steps 7
+1240296 pc 268435464 steps 8
+1240300 pc 268435468 steps 9
+1240381 pc 268435472 steps 10
+1240382 pc 0 steps 11
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x1.toNat
+1240419 pc 268435460 steps 10
+1240422 pc 268435464 steps 11
+1240426 pc 268435468 steps 12
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x1.toNat ≤ x0.toNat ∨
+    x1.toNat ≤ (x0.toNat + 5) % 4294967296 ∨
+      x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ x1.toNat ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+h✝¹ : x0 < x1
+h✝ : x0 + 5#32 < x1
+h : ¬x0 + 10#32 < x1
+⊢ ctl_coins.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 (x0 + 10#32), regions := [] } =
+    true
+1240445 value 0 (x0 + 10#32).toNat =   if x1.toNat ≤ x0.toNat then x0.toNat   else     if x1.toNat ≤ (x0.toNat + 5) % 4294967296 then (x0.toNat + 5) % 4294967296     else      
+1240458 pc 268435472 steps 13
+1240459 pc 0 steps 14
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x1.toNat
+1240462 value 0 (x0 + 10#32).toNat =   if x1.toNat ≤ (x0.toNat + 5) % 4294967296 then (x0.toNat + 5) % 4294967296   else     if x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 then 
+1240478 value 0 (x0 + 10#32).toNat =   if x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 then (x0.toNat + 5 + 5) % 4294967296   else (x0.toNat + 5 + 5 + 5) % 4294967296
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x1.toNat ≤ x0.toNat ∨
+    x1.toNat ≤ (x0.toNat + 5) % 4294967296 ∨
+      x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 ∨ x1.toNat ≤ (x0.toNat + 5 + 5 + 5) % 4294967296
+h✝¹ : x0 < x1
+h✝ : x0 + 5#32 < x1
+h : x0 + 10#32 < x1
+⊢ ctl_coins.contract.post { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1], regions := [] }
+      { ret := BitVec.setWidth 64 (x0 + 15#32), regions := [] } =
+    true
+1240520 value 0 (x0 + 10#32).toNat = (x0.toNat + 5 + 5) % 4294967296
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+1240529 value 0 (x0 + 15#32).toNat =   if x1.toNat ≤ x0.toNat then x0.toNat   else     if x1.toNat ≤ (x0.toNat + 5) % 4294967296 then (x0.toNat + 5) % 4294967296     else      
+1240545 value 0 (x0 + 15#32).toNat =   if x1.toNat ≤ (x0.toNat + 5) % 4294967296 then (x0.toNat + 5) % 4294967296   else     if x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 then 
+1240564 value 0 (x0 + 15#32).toNat =   if x1.toNat ≤ (x0.toNat + 5 + 5) % 4294967296 then (x0.toNat + 5 + 5) % 4294967296   else (x0.toNat + 5 + 5 + 5) % 4294967296
+1240581 value 0 (x0 + 15#32).toNat = (x0.toNat + 5 + 5 + 5) % 4294967296
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat

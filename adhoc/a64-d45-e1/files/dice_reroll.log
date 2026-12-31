@@ -1,0 +1,612 @@
+129924 pc 268435456 steps 0
+129936 pc 268435460 steps 1
+129939 pc 268435464 steps 2
+fnf of: ¬x0.toNat >>> 30 < 3
+fnf goal: ¬↑x0.toNat / 1073741824 < 3
+134800 rounds: the way without them ended: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+135250 pc 268435456 steps 0
+135257 pc 268435460 steps 1
+135260 pc 268435464 steps 2
+135310 pc 268435468 steps 3
+135311 pc 268435500 steps 3
+135312 pc 268435472 steps 4
+135314 pc 268435476 steps 5
+135317 pc 268435480 steps 6
+135318 pc 268435504 steps 4
+135320 rounds: arrival 0, 1 names
+135324 pc 268435508 steps 5
+135326 pc 0 steps 6
+tt: too many input bits: n.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+135353 rounds: 37 inputs, 42 words, 38 values
+135357 rounds: number x0.toNat / 536870912: none
+135358 rounds: number x0.toNat / 536870912: none
+135376 rounds: 37 inputs, 42 words, 37 values
+135383 rounds: number x0.toNat / 536870912: none
+135384 rounds: number x0.toNat / 536870912: none
+135386 rounds: condition x0.toNat / 536870912 < 6: none
+135387 rounds: premise of size 69 now 93
+135388 pc 268435484 steps 7
+135393 pc 268435488 steps 8
+135398 pc 268435492 steps 9
+135404 pc 268435496 steps 10
+tt: bits 2, nodes 7, facts 1
+135410 tt: nodes done
+tt: bits 2, nodes 6, facts 1
+135411 rounds: condition x0.toNat / 536870912 < 6: none
+135412 tt: nodes done
+135413 rounds: conclusion of size 251 now 373, 0 words
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n : BitVec 64
+hbnd : (BitVec.extractLsb' 30 2 n).toNat ≤ 2
+⊢ (BitVec.setWidth 32 (BitVec.extractLsb' 29 3 n) + 1#32).toNat =
+    (if dice_reroll.done (BitVec.setWidth 64 x0).toNat = true then (BitVec.setWidth 64 x0).toNat
+        else dice_reroll.final 3 (dice_reroll.step (BitVec.setWidth 64 x0).toNat)) /
+        536870912 +
+      1
+135418 value 0 (BitVec.setWidth 32 (BitVec.extractLsb' 29 3 n) + 1#32).toNat =   (if dice_reroll.done (BitVec.setWidth 64 x0).toNat = true then (BitVec.setWidth 64 x0).toNat  
+bounds: 3 facts, lower #[], upper #[4294967295, 2], of (BitVec.setWidth 64 x0).toNat / 2 ^ 29
+135448 pc 268435500 steps 11
+135453 pc 268435504 steps 12
+tt: too many input bits: n.toNat
+tt: too many input bits: n.toNat
+135458 pc 268435508 steps 13
+135458 pc 0 steps 14
+tt: bits 2, nodes 4, facts 0
+135462 tt: nodes done
+tt: too many input bits: n✝.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+open: case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n : BitVec 64
+hbnd : (BitVec.extractLsb' 30 2 n).toNat ≤ 2
+⊢ (BitVec.setWidth 32 (BitVec.extractLsb' 29 3 n) + 1#32).toNat =
+    (if dice_reroll.done (BitVec.setWidth 64 x0).toNat = true then (BitVec.setWidth 64 x0).toNat
+        else dice_reroll.final 3 (dice_reroll.step (BitVec.setWidth 64 x0).toNat)) /
+        536870912 +
+      1
+135504 rounds: 38 inputs, 47 words, 41 values
+135507 value 1 (BitVec.setWidth 32 (BitVec.extractLsb' 29 3 n) + 1#32).toNat =   (if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice_reroll.step 
+135510 rounds: number x0.toNat / 536870912: none
+135510 rounds: number x0.toNat / 536870912: none
+bounds: 2 facts, lower #[], upper #[4294967295, 2], of x0.toNat / 2 ^ 29
+tt: too many input bits: n.toNat
+tt: too many input bits: n.toNat
+135538 rounds: condition x0.toNat / 536870912 < 6: none
+135540 rounds: conclusion of size 441 now 563, 0 words
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n✝ : BitVec 64
+hbnd : 3 ≤ (BitVec.extractLsb' 30 2 n✝).toNat
+n : BitVec 32
+⊢ ((1664525#32 * BitVec.setWidth 32 n✝ + 1013904223#32) >>> 29 + 1#32).toNat =
+    (if dice_reroll.done (BitVec.setWidth 64 x0).toNat = true then (BitVec.setWidth 64 x0).toNat
+        else dice_reroll.final 3 (dice_reroll.step (BitVec.setWidth 64 x0).toNat)) /
+        536870912 +
+      1
+135545 value 0 ((1664525#32 * BitVec.setWidth 32 n✝ + 1013904223#32) >>> 29 + 1#32).toNat =   (if dice_reroll.done (BitVec.setWidth 64 x0).toNat = true then (BitVec.setWidth 6
+bounds: 3 facts, lower #[3], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat / 2 ^ 29
+open: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n : BitVec 64
+hbnd : (BitVec.extractLsb' 30 2 n).toNat ≤ 2
+h : dice_reroll.done (BitVec.setWidth 64 x0).toNat = true
+⊢ (BitVec.setWidth 32 (BitVec.extractLsb' 29 3 n) + 1#32).toNat =
+    (if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice_reroll.step x0.toNat)) /
+        536870912 +
+      1
+tt: too many input bits: x0.toNat
+tt: too many input bits: n.toNat
+tt: too many input bits: n✝.toNat
+tt: too many input bits: n✝.toNat
+135588 value 2 (BitVec.setWidth 32 (BitVec.extractLsb' 29 3 n) + 1#32).toNat = x0.toNat / 536870912 + 1
+tt: too many input bits: n.toNat
+tt: too many input bits: n.toNat
+fnf of: (1 + ((1013904223 + 1664525 * (n✝.toNat % 4294967296) % 4294967296) % 4294967296) >>> 29) % 4294967296 =
+  (if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice_reroll.step x0.toNat)) / 536870912 +
+    1
+open: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n : BitVec 64
+hbnd : (BitVec.extractLsb' 30 2 n).toNat ≤ 2
+h✝ : dice_reroll.done (BitVec.setWidth 64 x0).toNat = true
+h : dice_reroll.done x0.toNat = true
+⊢ (BitVec.setWidth 32 (BitVec.extractLsb' 29 3 n) + 1#32).toNat = x0.toNat / 536870912 + 1
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: n.toNat
+split on #[n, x0]: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n : BitVec 64
+hbnd : (BitVec.extractLsb' 30 2 n).toNat ≤ 2
+h✝ : dice_reroll.done (BitVec.setWidth 64 x0).toNat = true
+h : dice_reroll.done x0.toNat = true
+⊢ (BitVec.setWidth 32 (BitVec.extractLsb' 29 3 n) + 1#32).toNat = x0.toNat / 536870912 + 1
+fnf: range of ↑(if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice_reroll.step x0.toNat))
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: n.toNat
+fnf goal: (1 + ((1013904223 + 1664525 * (n✝.toNat % 4294967296) % 4294967296) % 4294967296) >>> 29) % 4294967296 =
+  (if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice_reroll.step x0.toNat)) / 536870912 +
+    1
+open: case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n✝ : BitVec 64
+hbnd : 3 ≤ (BitVec.extractLsb' 30 2 n✝).toNat
+n : BitVec 32
+⊢ ((1664525#32 * BitVec.setWidth 32 n✝ + 1013904223#32) >>> 29 + 1#32).toNat =
+    (if dice_reroll.done (BitVec.setWidth 64 x0).toNat = true then (BitVec.setWidth 64 x0).toNat
+        else dice_reroll.final 3 (dice_reroll.step (BitVec.setWidth 64 x0).toNat)) /
+        536870912 +
+      1
+135765 value 1 ((1664525#32 * BitVec.setWidth 32 n✝ + 1013904223#32) >>> 29 + 1#32).toNat =   (if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice
+bounds: 2 facts, lower #[3], upper #[4294967295], of x0.toNat / 2 ^ 29
+tt: too many input bits: n✝.toNat
+tt: too many input bits: n✝.toNat
+fnf of: (1 + ((1013904223 + 1664525 * (n✝.toNat % 4294967296) % 4294967296) % 4294967296) >>> 29) % 4294967296 =
+  (if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice_reroll.step x0.toNat)) / 536870912 +
+    1
+fnf: range of ↑(if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice_reroll.step x0.toNat))
+fnf goal: (1 + ((1013904223 + 1664525 * (n✝.toNat % 4294967296) % 4294967296) % 4294967296) >>> 29) % 4294967296 =
+  (if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice_reroll.step x0.toNat)) / 536870912 +
+    1
+open: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n✝ : BitVec 64
+hbnd : 3 ≤ (BitVec.extractLsb' 30 2 n✝).toNat
+n : BitVec 32
+h : dice_reroll.done (BitVec.setWidth 64 x0).toNat = true
+⊢ ((1664525#32 * BitVec.setWidth 32 n✝ + 1013904223#32) >>> 29 + 1#32).toNat =
+    (if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice_reroll.step x0.toNat)) /
+        536870912 +
+      1
+tt: too many input bits: x0.toNat
+tt: too many input bits: n✝.toNat
+135951 value 2 ((1664525#32 * BitVec.setWidth 32 n✝ + 1013904223#32) >>> 29 + 1#32).toNat = x0.toNat / 536870912 + 1
+tt: too many input bits: n✝.toNat
+tt: too many input bits: n✝.toNat
+fnf of: (1 + ((1013904223 + 1664525 * (n✝.toNat % 4294967296) % 4294967296) % 4294967296) >>> 29) % 4294967296 =
+  x0.toNat / 536870912 + 1
+fnf goal: 2 + -8 * ((1013904223 + 1664525 * ↑n✝.toNat) / 4294967296) + (477033311 + 1664525 * ↑n✝.toNat) / 536870912 =
+  1 + ↑x0.toNat / 536870912
+open: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n✝ : BitVec 64
+hbnd : 3 ≤ (BitVec.extractLsb' 30 2 n✝).toNat
+n : BitVec 32
+h✝ : dice_reroll.done (BitVec.setWidth 64 x0).toNat = true
+h : dice_reroll.done x0.toNat = true
+⊢ ((1664525#32 * BitVec.setWidth 32 n✝ + 1013904223#32) >>> 29 + 1#32).toNat = x0.toNat / 536870912 + 1
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: n✝.toNat
+split on #[n✝, x0]: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n✝ : BitVec 64
+hbnd : 3 ≤ (BitVec.extractLsb' 30 2 n✝).toNat
+n : BitVec 32
+h✝ : dice_reroll.done (BitVec.setWidth 64 x0).toNat = true
+h : dice_reroll.done x0.toNat = true
+⊢ ((1664525#32 * BitVec.setWidth 32 n✝ + 1013904223#32) >>> 29 + 1#32).toNat = x0.toNat / 536870912 + 1
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: n✝.toNat
+136155 rounds: failed: not solved: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n✝ : BitVec 64
+hbnd : 3 ≤ (BitVec.extractLsb' 30 2 n✝).toNat
+n : BitVec 32
+h✝ : dice_reroll.done (BitVec.setWidth 64 x0).toNat = true
+h : dice_reroll.done x0.toNat = true
+⊢ ((1664525#32 * BitVec.setWidth 32 n✝ + 1013904223#32) >>> 29 + 1#32).toNat = x0.toNat / 536870912 + 1
+
+======
+129924 pc 268435456 steps 0
+129936 pc 268435460 steps 1
+129939 pc 268435464 steps 2
+fnf of: ¬x0.toNat >>> 30 < 3
+fnf goal: ¬↑x0.toNat / 1073741824 < 3
+134800 rounds: the way without them ended: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+135250 pc 268435456 steps 0
+135257 pc 268435460 steps 1
+135260 pc 268435464 steps 2
+135310 pc 268435468 steps 3
+135311 pc 268435500 steps 3
+135312 pc 268435472 steps 4
+135314 pc 268435476 steps 5
+135317 pc 268435480 steps 6
+135318 pc 268435504 steps 4
+135320 rounds: arrival 0, 1 names
+135324 pc 268435508 steps 5
+135326 pc 0 steps 6
+tt: too many input bits: n.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+135353 rounds: 37 inputs, 42 words, 38 values
+135357 rounds: number x0.toNat / 536870912: none
+135358 rounds: number x0.toNat / 536870912: none
+135376 rounds: 37 inputs, 42 words, 37 values
+135383 rounds: number x0.toNat / 536870912: none
+135384 rounds: number x0.toNat / 536870912: none
+135386 rounds: condition x0.toNat / 536870912 < 6: none
+135387 rounds: premise of size 69 now 93
+135388 pc 268435484 steps 7
+135393 pc 268435488 steps 8
+135398 pc 268435492 steps 9
+135404 pc 268435496 steps 10
+tt: bits 2, nodes 7, facts 1
+135410 tt: nodes done
+tt: bits 2, nodes 6, facts 1
+135411 rounds: condition x0.toNat / 536870912 < 6: none
+135412 tt: nodes done
+135413 rounds: conclusion of size 251 now 373, 0 words
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n : BitVec 64
+hbnd : (BitVec.extractLsb' 30 2 n).toNat ≤ 2
+⊢ (BitVec.setWidth 32 (BitVec.extractLsb' 29 3 n) + 1#32).toNat =
+    (if dice_reroll.done (BitVec.setWidth 64 x0).toNat = true then (BitVec.setWidth 64 x0).toNat
+        else dice_reroll.final 3 (dice_reroll.step (BitVec.setWidth 64 x0).toNat)) /
+        536870912 +
+      1
+135418 value 0 (BitVec.setWidth 32 (BitVec.extractLsb' 29 3 n) + 1#32).toNat =   (if dice_reroll.done (BitVec.setWidth 64 x0).toNat = true then (BitVec.setWidth 64 x0).toNat  
+bounds: 3 facts, lower #[], upper #[4294967295, 2], of (BitVec.setWidth 64 x0).toNat / 2 ^ 29
+135448 pc 268435500 steps 11
+135453 pc 268435504 steps 12
+tt: too many input bits: n.toNat
+tt: too many input bits: n.toNat
+135458 pc 268435508 steps 13
+135458 pc 0 steps 14
+tt: bits 2, nodes 4, facts 0
+135462 tt: nodes done
+tt: too many input bits: n✝.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+open: case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n : BitVec 64
+hbnd : (BitVec.extractLsb' 30 2 n).toNat ≤ 2
+⊢ (BitVec.setWidth 32 (BitVec.extractLsb' 29 3 n) + 1#32).toNat =
+    (if dice_reroll.done (BitVec.setWidth 64 x0).toNat = true then (BitVec.setWidth 64 x0).toNat
+        else dice_reroll.final 3 (dice_reroll.step (BitVec.setWidth 64 x0).toNat)) /
+        536870912 +
+      1
+135504 rounds: 38 inputs, 47 words, 41 values
+135507 value 1 (BitVec.setWidth 32 (BitVec.extractLsb' 29 3 n) + 1#32).toNat =   (if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice_reroll.step 
+135510 rounds: number x0.toNat / 536870912: none
+135510 rounds: number x0.toNat / 536870912: none
+bounds: 2 facts, lower #[], upper #[4294967295, 2], of x0.toNat / 2 ^ 29
+tt: too many input bits: n.toNat
+tt: too many input bits: n.toNat
+135538 rounds: condition x0.toNat / 536870912 < 6: none
+135540 rounds: conclusion of size 441 now 563, 0 words
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n✝ : BitVec 64
+hbnd : 3 ≤ (BitVec.extractLsb' 30 2 n✝).toNat
+n : BitVec 32
+⊢ ((1664525#32 * BitVec.setWidth 32 n✝ + 1013904223#32) >>> 29 + 1#32).toNat =
+    (if dice_reroll.done (BitVec.setWidth 64 x0).toNat = true then (BitVec.setWidth 64 x0).toNat
+        else dice_reroll.final 3 (dice_reroll.step (BitVec.setWidth 64 x0).toNat)) /
+        536870912 +
+      1
+135545 value 0 ((1664525#32 * BitVec.setWidth 32 n✝ + 1013904223#32) >>> 29 + 1#32).toNat =   (if dice_reroll.done (BitVec.setWidth 64 x0).toNat = true then (BitVec.setWidth 6
+bounds: 3 facts, lower #[3], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat / 2 ^ 29
+open: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n : BitVec 64
+hbnd : (BitVec.extractLsb' 30 2 n).toNat ≤ 2
+h : dice_reroll.done (BitVec.setWidth 64 x0).toNat = true
+⊢ (BitVec.setWidth 32 (BitVec.extractLsb' 29 3 n) + 1#32).toNat =
+    (if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice_reroll.step x0.toNat)) /
+        536870912 +
+      1
+tt: too many input bits: x0.toNat
+tt: too many input bits: n.toNat
+tt: too many input bits: n✝.toNat
+tt: too many input bits: n✝.toNat
+135588 value 2 (BitVec.setWidth 32 (BitVec.extractLsb' 29 3 n) + 1#32).toNat = x0.toNat / 536870912 + 1
+tt: too many input bits: n.toNat
+tt: too many input bits: n.toNat
+fnf of: (1 + ((1013904223 + 1664525 * (n✝.toNat % 4294967296) % 4294967296) % 4294967296) >>> 29) % 4294967296 =
+  (if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice_reroll.step x0.toNat)) / 536870912 +
+    1
+open: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n : BitVec 64
+hbnd : (BitVec.extractLsb' 30 2 n).toNat ≤ 2
+h✝ : dice_reroll.done (BitVec.setWidth 64 x0).toNat = true
+h : dice_reroll.done x0.toNat = true
+⊢ (BitVec.setWidth 32 (BitVec.extractLsb' 29 3 n) + 1#32).toNat = x0.toNat / 536870912 + 1
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: n.toNat
+split on #[n, x0]: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n : BitVec 64
+hbnd : (BitVec.extractLsb' 30 2 n).toNat ≤ 2
+h✝ : dice_reroll.done (BitVec.setWidth 64 x0).toNat = true
+h : dice_reroll.done x0.toNat = true
+⊢ (BitVec.setWidth 32 (BitVec.extractLsb' 29 3 n) + 1#32).toNat = x0.toNat / 536870912 + 1
+fnf: range of ↑(if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice_reroll.step x0.toNat))
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: n.toNat
+fnf goal: (1 + ((1013904223 + 1664525 * (n✝.toNat % 4294967296) % 4294967296) % 4294967296) >>> 29) % 4294967296 =
+  (if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice_reroll.step x0.toNat)) / 536870912 +
+    1
+open: case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n✝ : BitVec 64
+hbnd : 3 ≤ (BitVec.extractLsb' 30 2 n✝).toNat
+n : BitVec 32
+⊢ ((1664525#32 * BitVec.setWidth 32 n✝ + 1013904223#32) >>> 29 + 1#32).toNat =
+    (if dice_reroll.done (BitVec.setWidth 64 x0).toNat = true then (BitVec.setWidth 64 x0).toNat
+        else dice_reroll.final 3 (dice_reroll.step (BitVec.setWidth 64 x0).toNat)) /
+        536870912 +
+      1
+135765 value 1 ((1664525#32 * BitVec.setWidth 32 n✝ + 1013904223#32) >>> 29 + 1#32).toNat =   (if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice
+bounds: 2 facts, lower #[3], upper #[4294967295], of x0.toNat / 2 ^ 29
+tt: too many input bits: n✝.toNat
+tt: too many input bits: n✝.toNat
+fnf of: (1 + ((1013904223 + 1664525 * (n✝.toNat % 4294967296) % 4294967296) % 4294967296) >>> 29) % 4294967296 =
+  (if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice_reroll.step x0.toNat)) / 536870912 +
+    1
+fnf: range of ↑(if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice_reroll.step x0.toNat))
+fnf goal: (1 + ((1013904223 + 1664525 * (n✝.toNat % 4294967296) % 4294967296) % 4294967296) >>> 29) % 4294967296 =
+  (if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice_reroll.step x0.toNat)) / 536870912 +
+    1
+open: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n✝ : BitVec 64
+hbnd : 3 ≤ (BitVec.extractLsb' 30 2 n✝).toNat
+n : BitVec 32
+h : dice_reroll.done (BitVec.setWidth 64 x0).toNat = true
+⊢ ((1664525#32 * BitVec.setWidth 32 n✝ + 1013904223#32) >>> 29 + 1#32).toNat =
+    (if dice_reroll.done x0.toNat = true then x0.toNat else dice_reroll.final 3 (dice_reroll.step x0.toNat)) /
+        536870912 +
+      1
+tt: too many input bits: x0.toNat
+tt: too many input bits: n✝.toNat
+135951 value 2 ((1664525#32 * BitVec.setWidth 32 n✝ + 1013904223#32) >>> 29 + 1#32).toNat = x0.toNat / 536870912 + 1
+tt: too many input bits: n✝.toNat
+tt: too many input bits: n✝.toNat
+fnf of: (1 + ((1013904223 + 1664525 * (n✝.toNat % 4294967296) % 4294967296) % 4294967296) >>> 29) % 4294967296 =
+  x0.toNat / 536870912 + 1
+fnf goal: 2 + -8 * ((1013904223 + 1664525 * ↑n✝.toNat) / 4294967296) + (477033311 + 1664525 * ↑n✝.toNat) / 536870912 =
+  1 + ↑x0.toNat / 536870912
+open: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n✝ : BitVec 64
+hbnd : 3 ≤ (BitVec.extractLsb' 30 2 n✝).toNat
+n : BitVec 32
+h✝ : dice_reroll.done (BitVec.setWidth 64 x0).toNat = true
+h : dice_reroll.done x0.toNat = true
+⊢ ((1664525#32 * BitVec.setWidth 32 n✝ + 1013904223#32) >>> 29 + 1#32).toNat = x0.toNat / 536870912 + 1
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: n✝.toNat
+split on #[n✝, x0]: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n✝ : BitVec 64
+hbnd : 3 ≤ (BitVec.extractLsb' 30 2 n✝).toNat
+n : BitVec 32
+h✝ : dice_reroll.done (BitVec.setWidth 64 x0).toNat = true
+h : dice_reroll.done x0.toNat = true
+⊢ ((1664525#32 * BitVec.setWidth 32 n✝ + 1013904223#32) >>> 29 + 1#32).toNat = x0.toNat / 536870912 + 1
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: n✝.toNat
+136155 rounds: failed: not solved: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+n✝ : BitVec 64
+hbnd : 3 ≤ (BitVec.extractLsb' 30 2 n✝).toNat
+n : BitVec 32
+h✝ : dice_reroll.done (BitVec.setWidth 64 x0).toNat = true
+h : dice_reroll.done x0.toNat = true
+⊢ ((1664525#32 * BitVec.setWidth 32 n✝ + 1013904223#32) >>> 29 + 1#32).toNat = x0.toNat / 536870912 + 1

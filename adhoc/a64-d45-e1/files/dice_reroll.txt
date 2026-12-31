@@ -1,0 +1,9 @@
+/home/runner/work/formal-verification/formal-verification/tool/out/dice_reroll/Proof/Image_meets.lean:10:73: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/home/runner/work/formal-verification/formal-verification/tool/out/dice_reroll/Proof/Image_fails.lean:10:75: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 7.6, "peak_mb": 1765, "label": "inconclusive", "cause": "a proof step failed", "elf_sha256": "49a86fb52029fbdbb923e125cf978d38c344c5f08e75c7fd97305f599249bde3", "bytes_checked": 56, "prover_sha256": "ff25d7b2e0769199cc0d3fbb8cad957a7dd45396ce1105e3247a4782a55e0d72", "prover_commit": "8fc09746d204347038afdfd2f5788e0e71bb25f7", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/formal-verification/formal-verification/tool/out/dice_reroll/Proof/Image_meets.lean

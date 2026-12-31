@@ -1,0 +1,12 @@
+recursive precondition and a loop: the proof without rounds had a limit
+loops: 0 summaries, 2 trial runs, at most 2 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 2.1, "peak_mb": 1588, "callable": true, "check_seconds": 2.7, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "83940c2c730e775818c1776225613c8a0ac50eb151c961d61c7f96ccad77ded6", "bytes_checked": 20, "prover_sha256": "ff25d7b2e0769199cc0d3fbb8cad957a7dd45396ce1105e3247a4782a55e0d72", "prover_commit": "8fc09746d204347038afdfd2f5788e0e71bb25f7", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/formal-verification/formal-verification/tool/out/ctl_peel/Proof/Image_callable.lean
+recursive precondition and a loop: the proof without rounds had a limit
+loops: 0 summaries, 2 trial runs, at most 2 open conditions at one branch of a path

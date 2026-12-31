@@ -1,0 +1,252 @@
+1234035 pc 268435456 steps 0
+1234046 pc 268435460 steps 1
+1234051 pc 268435464 steps 2
+1234103 pc 268435468 steps 3
+1234106 pc 268435472 steps 4
+1234107 pc 0 steps 5
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0 ∨ x0.toNat / 2 / 2 % 2 = 0
+h : ¬x0.toNat / 1 % 2 = 1
+⊢ ctl_peel.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [] }
+      { ret := BitVec.setWidth 64 x0, regions := [] } =
+    true
+1234163 value 0 x0.toNat % 2 = 1 → x0.toNat = if x0.toNat / 2 % 2 = 0 then x0.toNat / 2 else x0.toNat / 2 / 2
+1234188 value 0 x0.toNat = x0.toNat / 2 / 2
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+loop 268435456: no summary: a condition on data: (BitVec.setWidth 32 t0).toNat / 1 % 2 = 1
+1234262 pc 268435456 steps 3
+1234266 pc 268435460 steps 4
+1234269 pc 268435464 steps 5
+1234333 pc 268435468 steps 6
+1234337 pc 268435472 steps 7
+1234338 pc 0 steps 8
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0 ∨ x0.toNat / 2 / 2 % 2 = 0
+h✝ : x0.toNat / 1 % 2 = 1
+h : ¬(x0 >>> 1).toNat / 1 % 2 = 1
+⊢ ctl_peel.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [] }
+      { ret := BitVec.setWidth 64 (x0 >>> 1), regions := [] } =
+    true
+1234394 pc 268435456 steps 6
+1234394 value 0 (x0 >>> 1).toNat =   if x0.toNat % 2 = 0 then x0.toNat else if x0.toNat / 2 % 2 = 0 then x0.toNat / 2 else x0.toNat / 2 / 2
+1234398 pc 268435460 steps 7
+1234402 pc 268435464 steps 8
+1234412 value 0 (x0 >>> 1).toNat = if x0.toNat / 2 % 2 = 0 then x0.toNat / 2 else x0.toNat / 2 / 2
+1234459 pc 268435468 steps 9
+1234464 pc 268435472 steps 10
+1234464 pc 0 steps 11
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+1234484 value 0 (x0 >>> 1).toNat = x0.toNat / 2
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0 ∨ x0.toNat / 2 / 2 % 2 = 0
+h✝ : x0.toNat / 1 % 2 = 1
+h : (x0 >>> 1).toNat / 1 % 2 = 1
+⊢ ctl_peel.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [] }
+      { ret := BitVec.setWidth 64 (x0 >>> 2), regions := [] } =
+    true
+1234535 value 0 (x0 >>> 2).toNat =   if x0.toNat % 2 = 0 then x0.toNat else if x0.toNat / 2 % 2 = 0 then x0.toNat / 2 else x0.toNat / 2 / 2
+1234554 value 0 (x0 >>> 2).toNat = if x0.toNat / 2 % 2 = 0 then x0.toNat / 2 else x0.toNat / 2 / 2
+1234568 value 0 (x0 >>> 2).toNat = x0.toNat / 2 / 2
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+
+======
+1234035 pc 268435456 steps 0
+1234046 pc 268435460 steps 1
+1234051 pc 268435464 steps 2
+1234103 pc 268435468 steps 3
+1234106 pc 268435472 steps 4
+1234107 pc 0 steps 5
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0 ∨ x0.toNat / 2 / 2 % 2 = 0
+h : ¬x0.toNat / 1 % 2 = 1
+⊢ ctl_peel.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [] }
+      { ret := BitVec.setWidth 64 x0, regions := [] } =
+    true
+1234163 value 0 x0.toNat % 2 = 1 → x0.toNat = if x0.toNat / 2 % 2 = 0 then x0.toNat / 2 else x0.toNat / 2 / 2
+1234188 value 0 x0.toNat = x0.toNat / 2 / 2
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+loop 268435456: no summary: a condition on data: (BitVec.setWidth 32 t0).toNat / 1 % 2 = 1
+1234262 pc 268435456 steps 3
+1234266 pc 268435460 steps 4
+1234269 pc 268435464 steps 5
+1234333 pc 268435468 steps 6
+1234337 pc 268435472 steps 7
+1234338 pc 0 steps 8
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0 ∨ x0.toNat / 2 / 2 % 2 = 0
+h✝ : x0.toNat / 1 % 2 = 1
+h : ¬(x0 >>> 1).toNat / 1 % 2 = 1
+⊢ ctl_peel.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [] }
+      { ret := BitVec.setWidth 64 (x0 >>> 1), regions := [] } =
+    true
+1234394 pc 268435456 steps 6
+1234394 value 0 (x0 >>> 1).toNat =   if x0.toNat % 2 = 0 then x0.toNat else if x0.toNat / 2 % 2 = 0 then x0.toNat / 2 else x0.toNat / 2 / 2
+1234398 pc 268435460 steps 7
+1234402 pc 268435464 steps 8
+1234412 value 0 (x0 >>> 1).toNat = if x0.toNat / 2 % 2 = 0 then x0.toNat / 2 else x0.toNat / 2 / 2
+1234459 pc 268435468 steps 9
+1234464 pc 268435472 steps 10
+1234464 pc 0 steps 11
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+1234484 value 0 (x0 >>> 1).toNat = x0.toNat / 2
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0 ∨ x0.toNat / 2 / 2 % 2 = 0
+h✝ : x0.toNat / 1 % 2 = 1
+h : (x0 >>> 1).toNat / 1 % 2 = 1
+⊢ ctl_peel.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [] }
+      { ret := BitVec.setWidth 64 (x0 >>> 2), regions := [] } =
+    true
+1234535 value 0 (x0 >>> 2).toNat =   if x0.toNat % 2 = 0 then x0.toNat else if x0.toNat / 2 % 2 = 0 then x0.toNat / 2 else x0.toNat / 2 / 2
+1234554 value 0 (x0 >>> 2).toNat = if x0.toNat / 2 % 2 = 0 then x0.toNat / 2 else x0.toNat / 2 / 2
+1234568 value 0 (x0 >>> 2).toNat = x0.toNat / 2 / 2
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat

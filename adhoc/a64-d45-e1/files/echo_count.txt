@@ -1,0 +1,12 @@
+loops: 0 summaries, 4 trial runs, at most 4 open conditions at one branch of a path
+recursive precondition and a loop: the proof without rounds had a limit and was cut off, the run by rounds failed, and the proof without rounds was started again
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 95.6, "peak_mb": 4070, "callable": true, "check_seconds": 3.7, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "fdd35d8f1eb0c651797eb706510674f2cf3ed1aad01f3e648f73f3f480f7435e", "bytes_checked": 48, "prover_sha256": "ff25d7b2e0769199cc0d3fbb8cad957a7dd45396ce1105e3247a4782a55e0d72", "prover_commit": "8fc09746d204347038afdfd2f5788e0e71bb25f7", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/formal-verification/formal-verification/tool/out/echo_count/Proof/Image_callable.lean
+loops: 0 summaries, 4 trial runs, at most 4 open conditions at one branch of a path
+recursive precondition and a loop: the proof without rounds had a limit and was cut off, the run by rounds failed, and the proof without rounds was started again
