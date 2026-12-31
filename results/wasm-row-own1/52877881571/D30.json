@@ -1,0 +1,56 @@
+{
+ "label": "conditional",
+ "sha256": "34b0430b3a2454d96d8f2f18f3eba1527d94f9e1893d06539c32245e9633baf1",
+ "seconds": 19.1,
+ "cpu": 30.1,
+ "rss_mb": 6054.69140625,
+ "premises": [
+  "the data segments are in memory as in the file, which an earlier call or the host can change"
+ ],
+ "written": [],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "stages": {
+  "prove": 6.7,
+  "check": 12.5,
+  "prepare": 0.4
+ },
+ "together": 19.6,
+ "peak_mb": 6054.69140625,
+ "check_clock": "inside the limit",
+ "id": "D30",
+ "cause": "",
+ "commit": "c5939bfd3f0a29576e6f0364d20aa131a82988e2",
+ "limit": 300,
+ "hosted": {
+  "id": "D30",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "c5939bfd3f0a29576e6f0364d20aa131a82988e2",
+  "label": "conditional",
+  "judge": "accepted",
+  "seconds": 19.1,
+  "judge_seconds": null,
+  "peak_mb": 6055,
+  "image_sha256": "34b0430b3a2454d96d8f2f18f3eba1527d94f9e1893d06539c32245e9633baf1",
+  "wall_seconds": 20.0,
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [], data segments: true",
+   "[2 lines with terms left out]",
+   "note constant table at an unknown index",
+   "note truth table: 24 bits",
+   "note time truth 4073 ms",
+   "note time leaf 4073 ms",
+   "note time finish 4076 ms"
+  ]
+ }
+}
