@@ -1,0 +1,10 @@
+example pad_words: exit status 1
+[1 lines with terms left out]
+example pad_plain: exit status 0
+[3 lines with terms left out]
+example peek_flip: exit status 0
+[3 lines with terms left out]
+example tint_two: exit status 1
+[3 lines with terms left out]
+example pad_long: exit status 0
+[1 lines with terms left out]
