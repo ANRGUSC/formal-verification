@@ -1,0 +1,5 @@
+== no_next inconclusive 3.2 s tables 1 1 axioms None judge: -
+   cause: proof: contract_arith: open case isTrue v0✝ : BitVec 64 s✝ : Machine.RiscV.State f✝⁶ : v0✝.toNat < 4294967296 f✝⁵ : look s✝ 2 % 16 = 0 f✝⁴ : look s✝ 2 ≤ s✝.memory.length f✝³ : s✝.memory.length ≤ 4294967296 f✝² : ¬V.ltu 5000 v0✝.toNat f✝¹ : V.tab run.table_1_30
+    [RV2Lean.contract] 333525 closed by bounds
+    [RV2Lean.contract] tt: block rule, node 9: blocks of 2^3, 626 of them, 5008 entries, 10 planes
+    [RV2Lean.contract] tt: false for v0✝.toNat = 5000

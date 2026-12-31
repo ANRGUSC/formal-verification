@@ -1,0 +1,33 @@
+{
+ "name": "review-rv59-att3",
+ "tool": "rv2lean",
+ "tool_commit": "cb830d829b081d11a94d47b83ea56cf71ca8ad12",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "no_next"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 3.6,
+ "lines_total": 5,
+ "output_bytes_total": 577,
+ "memory_limit_mb": 6144,
+ "peak_mb": 180,
+ "cgroup_peak_mb": 308,
+ "oom_kills": 0,
+ "lines_left_out": 5,
+ "lines_published": 1,
+ "files": [
+  "results.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53003508710,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53003508710",
+ "runner_result": "success"
+}
