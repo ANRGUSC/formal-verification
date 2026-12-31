@@ -1,0 +1,3 @@
+tt: bits 10, nodes 4, facts 0
+149637 tt: nodes done
+tt: too many input bits: BitVec.toNat b

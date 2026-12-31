@@ -1,0 +1,5 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+tt: bits 16, nodes 36, facts 1
+143758 tt: nodes done

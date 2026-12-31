@@ -1,0 +1,12 @@
+/tmp/adhoc-tier_small/Proof/Image_meets.lean:10:72: error: not solved: case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+--
+/tmp/adhoc-tier_small/Proof/Image_fails.lean:10:74: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 15.6, "peak_mb": 1816, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "06751c8dbc5d9302b6db0e0a93ff9f824de823b669ce12a6c5f30e220b31c52f", "bytes_checked": 82640, "prover_sha256": "43d3ef3730635c27d1534268a83bf8f9906b5e200ed303a8e0151422648611a9", "prover_commit": "468001c00e776c79da0833d8df8884f371b089d0", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795

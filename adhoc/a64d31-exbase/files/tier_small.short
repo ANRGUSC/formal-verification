@@ -1,0 +1,15 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+tt: number match
+      tier_small.runs.reverse) with
+tt: number match
+      tier_small.runs.reverse) with
+tt: number match
+open: case refine_2
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+kernel 1150 ms path

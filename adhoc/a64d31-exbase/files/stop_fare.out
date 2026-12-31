@@ -1,0 +1,12 @@
+/tmp/adhoc-stop_fare/Proof/Image_meets.lean:10:71: error: at 268435488#64: table load from BitVec.signExtend 64
+      (BitVec.setWidth 16
+        (image.rom.read Size.h (BitVec.setWidth 64 (BitVec.extractLsb' 4 28 x0) <<< 3 + 268435544#64))) <<<
+    1 +
+  268435508#64
+b : Word
+E : Arm64.Prove.Env
+--
+/tmp/adhoc-stop_fare/Proof/Image_fails.lean:10:73: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 2.1, "peak_mb": 1547, "label": "inconclusive", "cause": "load from a table at an unknown index", "elf_sha256": "c40b34e89acee4dbc25bbda3b6a3e504f18a7b1786e5da833fa35b2a4e335003", "bytes_checked": 588, "prover_sha256": "43d3ef3730635c27d1534268a83bf8f9906b5e200ed303a8e0151422648611a9", "prover_commit": "468001c00e776c79da0833d8df8884f371b089d0", "runner_sha256": "a9fb11cdda9737b4c50251e

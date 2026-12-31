@@ -1,0 +1,28 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat a0
+post goal case refine_2
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat a0
+post goal case refine_2
+tt: bits 17, nodes 8, facts 1
+457928 tt: nodes done
+tt: bits 17, nodes 8, facts 1
+457968 tt: nodes done
+bounds: 5 facts, lower #[], upper #[4294967295, 99999], of x0.toNat
+bounds: 6 facts, lower #[], upper #[4294967295, 99999, 99795], of x0.toNat
+bounds: 7 facts, lower #[], upper #[4294967295, 99999, 99795, 99532], of x0.toNat
+bounds: 8 facts, lower #[], upper #[4294967295, 99999, 99795, 99532, 99269], of x0.toNat
+bounds: 9 facts, lower #[], upper #[4294967295, 99999, 99795, 99532, 99269, 99006], of x0.toNat
+bounds: 10 facts, lower #[], upper #[4294967295, 99999, 99795, 99532, 99269, 99006, 98840], of x0.toNat
+kernel 2414 ms path
+bounds: 11 facts, lower #[], upper #[4294967295, 99999, 99795, 99532, 99269, 99006, 98840, 98577], of x0.toNat
+bounds: 12 facts, lower #[], upper #[4294967295, 99999, 99795, 99532, 99269, 99006, 98840, 98577, 98314], of x0.toNat
+bounds: 13 facts, lower #[], upper #[4294967295, 99999, 99795, 99532, 99269, 99006, 98840, 98577, 98314, 98051], of x0.toNat
+bounds: 14 facts, lower #[], upper #[4294967295, 99999, 99795, 99532, 99269, 99006, 98840, 98577, 98314, 98051, 97788], of x0.toNat
+tt: equation [BitVec.setWidth 8
+open: case refine_2.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue.isTrue
+tt: too many input bits: x0.toNat

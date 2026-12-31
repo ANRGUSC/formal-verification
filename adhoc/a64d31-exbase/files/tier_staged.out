@@ -1,0 +1,4 @@
+/tmp/adhoc-tier_staged/Proof/Image_fails.lean:10:75: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 285.5, "peak_mb": 2572, "label": "inconclusive", "cause": "time limit", "elf_sha256": "a64493738dba633611e6002b6f696327db8c35e9205124696f74e9bfade5f576", "bytes_checked": 55946, "prover_sha256": "43d3ef3730635c27d1534268a83bf8f9906b5e200ed303a8e0151422648611a9", "prover_commit": "468001c00e776c79da0833d8df8884f371b089d0", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9
