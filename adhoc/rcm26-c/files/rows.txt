@@ -1,0 +1,6 @@
+lay_ok armv7m inconclusive time limit 285.6 2572 
+lay_bad armv7m contradicted  3.9 1590 ['Classical.choice', 'Quot.sound', 'propext']
+sum9_ok armv7m inconclusive contract goal not solved 1.8 1543 
+lay_ok armv6m inconclusive time limit 285.5 2587 
+lay_bad armv6m contradicted  4.0 1592 ['Classical.choice', 'Quot.sound', 'propext']
+sum9_ok armv6m inconclusive contract goal not solved 1.8 1545 
