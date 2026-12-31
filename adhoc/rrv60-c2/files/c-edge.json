@@ -1,0 +1,39 @@
+{
+ "id": "edge",
+ "elf_sha256": "cadef9fe94abfb3a1670ee15a5e17553c2f5e08d245ecb9a377e3f0a2fd62dac",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 25,
+  "omega": 9,
+  "omega_ms": 19,
+  "paths": 3,
+  "steps": 9,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 173,
+  "loaded": [],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 222,
+  "omega": 12,
+  "omega_ms": 31,
+  "paths": 3,
+  "steps": 9,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "57b2aacaed7429484ec37dfccb1f24715aab58383239d70398a38471e8798113",
+ "seconds": 1.9
+}
