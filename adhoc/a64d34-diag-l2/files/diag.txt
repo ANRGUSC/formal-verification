@@ -1,0 +1,21 @@
+D34 MeetsContractAnyData: error / contract goal not solved, 86.5 s, 3955 MB
+  error lines 1, general cause of the first: contract goal not solved
+  MeetsContractAnyData: steps logged 3451, path ends (contract goals) 50, splits logged 3
+  path ends at seconds: first 2.0, last 80.9; by 30 s: 32 6 12 0 0 0 0 0 0 0
+  loop 1: plan with 1 bounds: 10 times
+  loop 2: plan with 1 bounds: 5 times
+  loop 3: no summary: several stores to a segment: 7 times
+  loop 4: plan with 1 bounds: 5 times
+  loop 1: 8 trial plans, 5.9 s together, longest 0.9 s
+  loop 2: 5 trial plans, 8.9 s together, longest 1.9 s
+  loop 3: 7 trial plans, 0.2 s together, longest 0.0 s
+  loop 4: 7 trial plans, 24.8 s together, longest 5.7 s
+  restart at 9.8 s: with loop summaries, since: contract goal not solved
+  open goals logged: 2, kinds: 1
+    2 x (first at 9.7 s): equation | size 0+ | words getD:1 | index hypothesis yes | loop index left no
+D34 MeetsContract: memory limit / no output, 133.7 s, 6146 MB
+  error lines 0, general cause of the first: none
+  MeetsContract: steps logged 39518, path ends (contract goals) 476, splits logged 0
+  path ends at seconds: first 2.0, last 132.8; by 30 s: 124 124 104 90 34 0 0 0 0 0
+  loop 1: plan with 1 bounds: 4 times
+  open goals logged: 0, kinds: 0

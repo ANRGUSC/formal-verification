@@ -1,0 +1,36 @@
+{
+ "name": "a64d34-diag-l2",
+ "tool": "arm2lean",
+ "tool_commit": "c3fa3b4b4fbfc5d4419fe6f6936b7a434fbd8022",
+ "script": "scratch/a64-d34/diag.sh",
+ "stage": "script",
+ "args": [
+  "D34",
+  "285",
+  "MeetsContractAnyData",
+  "MeetsContract"
+ ],
+ "build": true,
+ "minutes": 15,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 221.0,
+ "lines_total": 21,
+ "output_bytes_total": 1270,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4654,
+ "cgroup_peak_mb": 4850,
+ "oom_kills": 0,
+ "lines_left_out": 19,
+ "lines_published": 4,
+ "files": [
+  "diag.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52938721695,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52938721695",
+ "runner_result": "success"
+}

@@ -1,0 +1,4 @@
+D34 MeetsContractAnyData: error / contract goal not solved, 86.5 s, 3955 MB
+[14 lines with terms left out]
+D34 MeetsContract: memory limit / no output, 133.7 s, 6146 MB
+[5 lines with terms left out]
