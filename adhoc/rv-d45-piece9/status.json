@@ -1,0 +1,33 @@
+{
+ "name": "rv-d45-piece9",
+ "tool": "rv2lean",
+ "tool_commit": "b9000e29254983a8d8d6e3c70262746525b81cf0",
+ "script": "scratch/rounds.sh",
+ "stage": "script",
+ "args": [
+  "piece"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 280.5,
+ "lines_total": 2,
+ "output_bytes_total": 230,
+ "memory_limit_mb": 6144,
+ "peak_mb": 915,
+ "cgroup_peak_mb": 1253,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 2,
+ "files": [
+  "piece.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52967121897,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52967121897",
+ "runner_result": "success"
+}
