@@ -1,0 +1,39 @@
+{
+ "id": "twin",
+ "elf_sha256": "f31e887e09ff153db80925ac7821dcd29630ff9d171156d7d0e05edd6aecba10",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 4526,
+  "omega": 330,
+  "omega_ms": 1618,
+  "paths": 4,
+  "steps": 46,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 617,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 14918,
+  "omega": 352,
+  "omega_ms": 1898,
+  "paths": 4,
+  "steps": 46,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "394718e978db57b5d90576f9b1b150391a599d31e6b16e25f85f03cf120183cc",
+ "seconds": 23.7
+}

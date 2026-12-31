@@ -1,0 +1,45 @@
+{
+ "id": "tick",
+ "elf_sha256": "24a4f1b910959a57785e3a216503aed62836abea6493c67f9e7de7efc00ae3de",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 3038,
+  "omega": 275,
+  "omega_ms": 1133,
+  "paths": 4,
+  "steps": 49,
+  "written": [
+   1
+  ]
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 292,
+  "loaded": [
+   0
+  ],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 6125,
+  "omega": 294,
+  "omega_ms": 1253,
+  "paths": 4,
+  "steps": 49,
+  "written": [
+   0
+  ]
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "4279afdc3811d34f5c903055946246cb7747b293a2232e21d1a001c60ca42e09",
+ "seconds": 12.1
+}

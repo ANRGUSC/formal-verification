@@ -1,0 +1,7 @@
+{
+ "id": "seal",
+ "elf_sha256": "2e63d3094435aefe689030906073c9ef6e2a48f51201cff25fe35dbea375be1f",
+ "label": "unsupported",
+ "cause": "the contract does not elaborate: unexpected token 'seal'; expected identifier",
+ "seconds": 0.2
+}

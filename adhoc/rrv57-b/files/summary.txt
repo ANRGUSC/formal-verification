@@ -1,0 +1,7 @@
+case ok-twin exit 0 judge accepted {"frame": 0, "conditional": false, "elf_sha256": "f31e887e09ff153db80925ac7821dcd29630ff9d171156d7d0e05edd6aecba10"} unconditional 23.7 loops 3 paths 4 cause 
+case bad-twin exit 1 judge none inconclusive 9.3 loops 3 paths 4 cause proof: contract_arith: open case refine_2 v1✝ : BitVec 64 r0✝ r1✝ r2✝ r3✝ : List (BitVec 8) p0✝ p1✝ p2✝ p3✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat f✝²² : v1✝.t
+case bad-twin-end exit 1 judge none inconclusive 6.1 loops 3 paths 2 cause proof: contract_arith: open case refine_2.isFalse v1✝ : BitVec 64 r0✝ r1✝ r2✝ r3✝ : List (BitVec 8) p0✝ p1✝ p2✝ p3✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat f✝²²
+case bad-tick exit 1 judge none inconclusive 7.0 loops 3 paths 4 cause proof: contract_arith: open r0✝ r1✝ r2✝ : List (BitVec 8) p0✝ p1✝ p2✝ : Nat s✝ : Machine.RiscV.State b0✝ : BitVec 8 f✝²² : r2✝.length = 1 f✝²¹ : look s✝ 2 % 16 
+case ok-tick exit 0 judge accepted {"frame": 0, "conditional": false, "elf_sha256": "24a4f1b910959a57785e3a216503aed62836abea6493c67f9e7de7efc00ae3de"} unconditional 12.1 loops 3 paths 4 cause 
+case ok-seal exit 1 judge none unsupported 0.2 loops None paths None cause the contract does not elaborate: unexpected token 'seal'; expected identifier
+case bad-seal exit 1 judge none unsupported 0.2 loops None paths None cause the contract does not elaborate: unexpected token 'seal'; expected identifier
