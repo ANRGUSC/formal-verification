@@ -1,0 +1,8 @@
+build 0
+[1 lines with terms left out]
+start 1
+[2 lines with terms left out]
+contract 1
+[1 lines with terms left out]
+Start 0
+row 0
