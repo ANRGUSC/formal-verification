@@ -1,0 +1,19 @@
+[1 lines with terms left out]
+base 8fd8150 build 0
+head ce4ebee build 0
+base D04 unconditional  15.8 s 1877 MB, check 5.5 s
+base D25 unconditional  42.2 s 2610 MB, check 31.6 s
+base D22 unconditional  91.7 s 3877 MB, check 7.8 s
+base D19 unconditional  64.1 s 3035 MB, check 12.4 s
+head D04 unconditional  16.0 s 1869 MB, check 6.0 s
+head D25 unconditional  47.4 s 2567 MB, check 34.5 s
+head D22 unconditional  102.3 s 3908 MB, check 8.8 s
+head D19 unconditional  71.3 s 3036 MB, check 13.4 s
+base D04 unconditional  17.6 s 1867 MB, check 5.9 s
+base D25 unconditional  47.7 s 2562 MB, check 33.5 s
+base D22 unconditional  98.7 s 3875 MB, check 8.4 s
+base D19 unconditional  68.2 s 3016 MB, check 11.5 s
+head D04 unconditional  15.8 s 1859 MB, check 5.5 s
+head D25 unconditional  42.4 s 2589 MB, check 30.4 s
+head D22 unconditional  91.7 s 3906 MB, check 8.0 s
+head D19 unconditional  64.3 s 3068 MB, check 12.1 s

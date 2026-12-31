@@ -1,0 +1,38 @@
+{
+ "name": "a64-d45-p6",
+ "tool": "arm2lean",
+ "tool_commit": "2ac2277c0e7f02860c171fffff002619d7b48840",
+ "script": "scratch/pair.sh",
+ "stage": "script",
+ "args": [
+  "8fd8150f9a83560f7fb0c2bb20de9fb9376511da",
+  "ce4ebeecd0cb50dd93e70350f2fba071371ac035",
+  "D04",
+  "D25",
+  "D22",
+  "D19"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 1247.3,
+ "lines_total": 19,
+ "output_bytes_total": 928,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2557,
+ "cgroup_peak_mb": 4253,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 19,
+ "files": [
+  "pair.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53052779539,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53052779539",
+ "runner_result": "success"
+}
