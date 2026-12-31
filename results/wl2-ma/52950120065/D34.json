@@ -1,0 +1,113 @@
+{
+ "label": "start-data",
+ "sha256": "e670f32b85005dbffeaee5bd49de314b97f247f76343c3909c1c650ff1063e73",
+ "seconds": 99.3,
+ "cpu": 153.8,
+ "rss_mb": 3079.1328125,
+ "premises": [
+  "the data segments are in memory as in the file, which an earlier call or the host can change"
+ ],
+ "written": [
+  [
+   1056,
+   1148
+  ],
+  [
+   1152,
+   1156
+  ],
+  [
+   1168,
+   1236
+  ]
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "all_lengths": false,
+ "stages": {
+  "prove": 43.8,
+  "check": 55.5,
+  "prepare": 0.3
+ },
+ "together": 99.6,
+ "peak_mb": 3079.1328125,
+ "check_clock": "inside the limit",
+ "id": "D34",
+ "cause": "",
+ "commit": "0e1578f01f1fadaa5daba3bcafffc46c424bf03f",
+ "limit": 300,
+ "hosted": {
+  "id": "D34",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "0e1578f01f1fadaa5daba3bcafffc46c424bf03f",
+  "label": "start-data",
+  "judge": "accepted",
+  "seconds": 99.3,
+  "judge_seconds": null,
+  "peak_mb": 3079,
+  "image_sha256": "e670f32b85005dbffeaee5bd49de314b97f247f76343c3909c1c650ff1063e73",
+  "wall_seconds": 99.8,
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [], data segments: true",
+   "[2 lines with terms left out]",
+   "note any contents of the data segments: leaves 4, only steer: false",
+   "[2 lines with terms left out]",
+   "note time finish 44 ms",
+   "note time finish 41 ms",
+   "[1 lines with terms left out]",
+   "note time finish 44 ms",
+   "[1 lines with terms left out]",
+   "note time finish 41 ms",
+   "[2 lines with terms left out]",
+   "note time finish 41 ms",
+   "note time finish 41 ms",
+   "note time finish 41 ms",
+   "[2 lines with terms left out]",
+   "note time finish 43 ms",
+   "[2 lines with terms left out]",
+   "note time leaf 41 ms",
+   "note time finish 83 ms",
+   "note time finish 71 ms",
+   "note time finish 71 ms",
+   "note time finish 72 ms",
+   "note time finish 71 ms",
+   "note time finish 70 ms",
+   "note time finish 71 ms",
+   "note time finish 70 ms",
+   "note time finish 71 ms",
+   "note time finish 73 ms",
+   "note time finish 70 ms",
+   "note time finish 70 ms",
+   "note time finish 67 ms",
+   "note time finish 65 ms",
+   "note time finish 64 ms",
+   "note time finish 64 ms",
+   "note time finish 64 ms",
+   "note time finish 72 ms",
+   "note time finish 69 ms",
+   "note time finish 68 ms",
+   "note time finish 69 ms",
+   "note time finish 66 ms",
+   "note time finish 65 ms",
+   "note time finish 65 ms",
+   "note time finish 65 ms",
+   "note time finish 66 ms",
+   "note time finish 65 ms",
+   "note time finish 68 ms",
+   "note time finish 67 ms",
+   "note time finish 65 ms",
+   "note time finish 69 ms",
+   "note time finish 63 ms"
+  ]
+ }
+}
