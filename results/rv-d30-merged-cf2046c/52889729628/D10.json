@@ -1,0 +1,50 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 200,
+ "label": "unconditional",
+ "cause": "",
+ "seconds": {
+  "build": 0.0,
+  "import": 1.5,
+  "contract": 0.4,
+  "load": 0.6,
+  "compare": 3.5,
+  "prove": 18.4,
+  "together": 18.4,
+  "judge": 13.2,
+  "admit": 0.3
+ },
+ "elf_sha256": "39438e437f1d97e865cce0de9eb5ba65ba6c5f8d18cfe76a85627fab87573880",
+ "theorem": "RV2Lean.MeetsD10.meets",
+ "module_sha256": "43a7b95e16084b297dad2b044636347e01db2a631733dbd8bad4d8d81a8fc4f9",
+ "frame": 32,
+ "hosted": {
+  "id": "D10",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "cf2046c36b4de26f6dc0d4a4636eccf6aed1646d",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 18.4,
+  "judge_seconds": 13.2,
+  "peak_mb": 3386,
+  "image_sha256": "39438e437f1d97e865cce0de9eb5ba65ba6c5f8d18cfe76a85627fab87573880",
+  "wall_seconds": 38.0,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- D10.log",
+   "contract-run frame 24 leaf_ms 6154 ms 9165 omega 281 omega_ms 459 paths 72 steps 15767",
+   "[2 lines with terms left out]",
+   "-- D10.probe.log",
+   "contract-run frame 24 leaf_ms 0 ms 591 omega 137 omega_ms 74 paths 72 steps 15767",
+   "ProbeD10.lean:23: warning: declaration uses `sorry`",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]",
+   "-- judge.log",
+   "accepted"
+  ]
+ }
+}

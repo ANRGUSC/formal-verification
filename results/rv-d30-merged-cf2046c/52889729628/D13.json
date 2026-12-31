@@ -1,0 +1,35 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "inconclusive",
+ "cause": "symbolic run: more than 400000 symbolic steps",
+ "seconds": {
+  "build": 0.0,
+  "import": 10.4,
+  "contract": 0.9,
+  "load": 9.7,
+  "compare": 11.1,
+  "prove": 30.2,
+  "together": 120.3,
+  "search": 90.1
+ },
+ "elf_sha256": "871acf6c4ff141f89ee830e7455a8bc0359ed5af5c88f49f2641aebdeaa89a61",
+ "searched": 1565,
+ "hosted": {
+  "id": "D13",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "cf2046c36b4de26f6dc0d4a4636eccf6aed1646d",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 120.3,
+  "judge_seconds": null,
+  "peak_mb": 1949,
+  "image_sha256": "871acf6c4ff141f89ee830e7455a8bc0359ed5af5c88f49f2641aebdeaa89a61",
+  "wall_seconds": 152.6,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": []
+ }
+}
