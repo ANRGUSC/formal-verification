@@ -1,0 +1,8 @@
+{
+ "tool": "arm2lean",
+ "commit": "f9acb30fa95ea5c4f51034bc15d2b980f29827f8",
+ "script": "scratch/wrong.sh",
+ "args": [],
+ "build": false,
+ "minutes": 45
+}
