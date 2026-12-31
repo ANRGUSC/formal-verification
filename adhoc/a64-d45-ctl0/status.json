@@ -1,0 +1,41 @@
+{
+ "name": "a64-d45-ctl0",
+ "tool": "arm2lean",
+ "tool_commit": "959bad866f1b0a97d845d5ecc3615553f29ad5ba",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [
+  "rank_in_5",
+  "low_ones",
+  "first_digit"
+ ],
+ "build": false,
+ "minutes": 25,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 87.7,
+ "lines_total": 1,
+ "output_bytes_total": 8,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4668,
+ "cgroup_peak_mb": 5179,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "build.txt",
+  "first_digit.log",
+  "first_digit.txt",
+  "low_ones.log",
+  "low_ones.txt",
+  "rank_in_5.log",
+  "rank_in_5.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53044583034,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53044583034",
+ "runner_result": "success"
+}

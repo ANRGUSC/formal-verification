@@ -1,0 +1,1412 @@
+847996 pc 268435456 steps 0
+848003 pc 268435460 steps 1
+848004 pc 268435464 steps 2
+848009 pc 268435468 steps 3
+848014 pc 268435472 steps 4
+848017 pc 268435476 steps 5
+848043 pc 268435480 steps 6
+848043 pc 268435492 steps 6
+848045 pc 268435484 steps 7
+848045 pc 0 steps 7
+848046 pc 268435488 steps 8
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat B0b1
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h : x0 ≤ B0b0
+⊢ rank_in_5.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [[B0b0, B0b1, B0b2, B0b3, B0b4]] }
+      { ret := 0#64, regions := [[B0b0, B0b1, B0b2, B0b3, B0b4]] } =
+    true
+848094 value 0 0 =   ((((if BitVec.toNat B0b4 < x0.toNat then 1 else 0) + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) +         if BitVec.toNat B0b2 < x0.toNat then 1 else 
+tt: too many input bits: BitVec.toNat B0b3
+tt: too many input bits: BitVec.toNat B0b3
+open: case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h : x0 ≤ B0b0
+⊢ 0 =
+    ((((if BitVec.toNat B0b4 < x0.toNat then 1 else 0) + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) +
+          if BitVec.toNat B0b2 < x0.toNat then 1 else 0) +
+        if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +
+      if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+848153 value 1 0 =   (((1 + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) +       if BitVec.toNat B0b1 < x0.toNat then 1 else
+loop 268435468: no summary: a condition that gives no bound: ¬x0 ≤ [B0b0, B0b1, B0b2, B0b3, B0b4].getD (i + 1#64).toNat 0#8
+848166 pc 268435468 steps 9
+848168 pc 268435472 steps 10
+tt: too many input bits: BitVec.toNat B0b2
+tt: too many input bits: BitVec.toNat B0b2
+tt: too many input bits: BitVec.toNat B0b2
+848171 pc 268435476 steps 11
+848190 pc 268435480 steps 12
+848191 pc 268435484 steps 13
+848192 pc 268435488 steps 14
+open: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝ : x0 ≤ B0b0
+h : BitVec.toNat B0b4 < x0.toNat
+⊢ 0 =
+    (((1 + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) +
+        if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +
+      if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat B0b1
+848213 value 2 0 =   ((2 + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +     if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: BitVec.toNat B0b1
+tt: too many input bits: BitVec.toNat B0b1
+tt: too many input bits: BitVec.toNat B0b1
+open: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝¹ : x0 ≤ B0b0
+h✝ : BitVec.toNat B0b4 < x0.toNat
+h : BitVec.toNat B0b3 < x0.toNat
+⊢ 0 =
+    ((2 + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +
+      if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat a0
+848265 value 3 0 = (3 + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) + if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat B0b0
+tt: bits 19, nodes 16, facts 0
+848304 tt: nodes done
+loop 268435468: no summary: a condition that gives no bound: ¬x0 ≤ [B0b0, B0b1, B0b2, B0b3, B0b4].getD (i + 2#64).toNat 0#8
+848307 pc 268435468 steps 15
+848310 pc 268435472 steps 16
+848312 pc 268435476 steps 17
+open: case refine_2.isTrue.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝² : x0 ≤ B0b0
+h✝¹ : BitVec.toNat B0b4 < x0.toNat
+h✝ : BitVec.toNat B0b3 < x0.toNat
+h : BitVec.toNat B0b2 < x0.toNat
+⊢ 0 = (3 + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) + if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat B0b0
+848330 pc 268435480 steps 18
+848332 pc 268435484 steps 19
+848332 pc 268435488 steps 20
+848337 value 4 0 = 4 + if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+848342 value 4 False
+tt: bits 16, nodes 4, facts 0
+848344 tt: nodes done
+tt: bits 16, nodes 4, facts 0
+848346 tt: nodes done
+tt: bits 16, nodes 4, facts 0
+848348 tt: nodes done
+tt: bits 16, nodes 4, facts 0
+848349 tt: nodes done
+tt: bits 16, nodes 5, facts 0
+848351 tt: nodes done
+tt: too many input bits: BitVec.toNat a0
+open: case refine_2.isTrue.isTrue.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝³ : x0 ≤ B0b0
+h✝² : BitVec.toNat B0b4 < x0.toNat
+h✝¹ : BitVec.toNat B0b3 < x0.toNat
+h✝ : BitVec.toNat B0b2 < x0.toNat
+h : BitVec.toNat B0b1 < x0.toNat
+⊢ False
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+loop 268435468: no summary: a condition that gives no bound: ¬x0 ≤ [B0b0, B0b1, B0b2, B0b3, B0b4].getD (i + 3#64).toNat 0#8
+848450 pc 268435468 steps 21
+with loop summaries, since: not solved: case refine_2.isTrue.isTrue.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝³ : x0 ≤ B0b0
+h✝² : BitVec.toNat B0b4 < x0.toNat
+h✝¹ : BitVec.toNat B0b3 < x0.toNat
+h✝ : BitVec.toNat B0b2 < x0.toNat
+h : BitVec.toNat B0b1 < x0.toNat
+⊢ False
+848456 pc 268435456 steps 0
+848457 pc 268435460 steps 1
+848458 pc 268435464 steps 2
+loop 268435468: no summary: a condition that gives no bound: ¬x0 ≤ [B0b0, B0b1, B0b2, B0b3, B0b4].getD i.toNat 0#8
+plan 268435468 268435488 96 ms
+848559 pc 268435468 steps 3
+848562 pc 268435472 steps 4
+848565 pc 268435476 steps 5
+848585 pc 268435480 steps 6
+848586 pc 268435492 steps 6
+848587 pc 268435484 steps 7
+848588 pc 0 steps 7
+848588 pc 268435488 steps 8
+848589 pc 268435468 steps 9
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat B0b1
+tt: too many input bits: BitVec.toNat b
+848595 pc 268435472 steps 10
+848599 pc 268435476 steps 11
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h : x0 ≤ B0b0
+⊢ rank_in_5.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [[B0b0, B0b1, B0b2, B0b3, B0b4]] }
+      { ret := 0#64, regions := [[B0b0, B0b1, B0b2, B0b3, B0b4]] } =
+    true
+848618 pc 268435480 steps 12
+848619 pc 268435484 steps 13
+848620 pc 268435488 steps 14
+848621 pc 268435468 steps 15
+848623 pc 268435472 steps 16
+848626 pc 268435476 steps 17
+848633 value 0 0 =   ((((if BitVec.toNat B0b4 < x0.toNat then 1 else 0) + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) +         if BitVec.toNat B0b2 < x0.toNat then 1 else 
+848645 pc 268435480 steps 18
+848646 pc 268435484 steps 19
+848647 pc 268435488 steps 20
+848648 pc 268435468 steps 21
+848650 pc 268435472 steps 22
+tt: too many input bits: BitVec.toNat B0b3
+tt: too many input bits: BitVec.toNat B0b3
+848653 pc 268435476 steps 23
+848672 pc 268435480 steps 24
+848673 pc 268435484 steps 25
+848674 pc 268435488 steps 26
+848675 pc 268435468 steps 27
+848677 pc 268435472 steps 28
+848680 pc 268435476 steps 29
+open: case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h : x0 ≤ B0b0
+⊢ 0 =
+    ((((if BitVec.toNat B0b4 < x0.toNat then 1 else 0) + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) +
+          if BitVec.toNat B0b2 < x0.toNat then 1 else 0) +
+        if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +
+      if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+848690 value 1 0 =   (((1 + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) +       if BitVec.toNat B0b1 < x0.toNat then 1 else
+848699 pc 268435480 steps 30
+848701 pc 268435484 steps 31
+848701 pc 268435488 steps 32
+848703 pc 268435492 steps 33
+848703 pc 0 steps 34
+tt: too many input bits: BitVec.toNat B0b4
+tt: too many input bits: BitVec.toNat B0b3
+tt: too many input bits: BitVec.toNat B0b2
+tt: too many input bits: BitVec.toNat B0b2
+tt: too many input bits: BitVec.toNat B0b1
+tt: too many input bits: BitVec.toNat B0b2
+tt: too many input bits: BitVec.toNat B0b2
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝³ : ¬x0 ≤ B0b0
+h✝² : ¬x0 ≤ B0b1
+h✝¹ : ¬x0 ≤ B0b2
+h✝ : ¬x0 ≤ B0b3
+h : ¬x0 ≤ B0b4
+⊢ rank_in_5.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [[B0b0, B0b1, B0b2, B0b3, B0b4]] }
+      { ret := 5#64, regions := [[B0b0, B0b1, B0b2, B0b3, B0b4]] } =
+    true
+open: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝ : x0 ≤ B0b0
+h : BitVec.toNat B0b4 < x0.toNat
+⊢ 0 =
+    (((1 + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) +
+        if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +
+      if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat B0b1
+848745 value 0 5 =   ((((if BitVec.toNat B0b4 < x0.toNat then 1 else 0) + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) +         if BitVec.toNat B0b2 < x0.toNat then 1 else 
+848749 value 2 0 =   ((2 + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +     if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: BitVec.toNat B0b1
+tt: too many input bits: BitVec.toNat B0b1
+848764 value 0 5 =   (((1 + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) +       if BitVec.toNat B0b1 < x0.toNat then 1 else
+tt: too many input bits: BitVec.toNat B0b1
+848779 value 0 5 =   ((2 + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +     if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+open: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝¹ : x0 ≤ B0b0
+h✝ : BitVec.toNat B0b4 < x0.toNat
+h : BitVec.toNat B0b3 < x0.toNat
+⊢ 0 =
+    ((2 + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +
+      if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat a0
+848793 value 0 5 = (3 + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) + if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+848801 value 3 0 = (3 + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) + if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+848807 value 0 5 = 4 + if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat B0b0
+tt: bits 19, nodes 16, facts 0
+848827 pc 268435492 steps 12
+848829 pc 0 steps 13
+tt: too many input bits: BitVec.toNat B0b1
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat B0b1
+848836 tt: nodes done
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝ : ¬x0 ≤ B0b0
+h : x0 ≤ B0b1
+⊢ rank_in_5.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [[B0b0, B0b1, B0b2, B0b3, B0b4]] }
+      { ret := 1#64, regions := [[B0b0, B0b1, B0b2, B0b3, B0b4]] } =
+    true
+open: case refine_2.isTrue.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝² : x0 ≤ B0b0
+h✝¹ : BitVec.toNat B0b4 < x0.toNat
+h✝ : BitVec.toNat B0b3 < x0.toNat
+h : BitVec.toNat B0b2 < x0.toNat
+⊢ 0 = (3 + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) + if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat B0b0
+848868 value 4 0 = 4 + if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+848868 value 0 1 =   ((((if BitVec.toNat B0b4 < x0.toNat then 1 else 0) + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) +         if BitVec.toNat B0b2 < x0.toNat then 1 else 
+848874 value 4 False
+tt: bits 16, nodes 4, facts 0
+848876 tt: nodes done
+tt: bits 16, nodes 4, facts 0
+848878 tt: nodes done
+tt: bits 16, nodes 4, facts 0
+848880 tt: nodes done
+tt: bits 16, nodes 4, facts 0
+848881 tt: nodes done
+tt: bits 16, nodes 5, facts 0
+848883 tt: nodes done
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat B0b3
+tt: too many input bits: BitVec.toNat B0b3
+tt: too many input bits: BitVec.toNat B0b3
+open: case refine_2.isTrue.isTrue.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝³ : x0 ≤ B0b0
+h✝² : BitVec.toNat B0b4 < x0.toNat
+h✝¹ : BitVec.toNat B0b3 < x0.toNat
+h✝ : BitVec.toNat B0b2 < x0.toNat
+h : BitVec.toNat B0b1 < x0.toNat
+⊢ False
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+open: case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝ : ¬x0 ≤ B0b0
+h : x0 ≤ B0b1
+⊢ 1 =
+    ((((if BitVec.toNat B0b4 < x0.toNat then 1 else 0) + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) +
+          if BitVec.toNat B0b2 < x0.toNat then 1 else 0) +
+        if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +
+      if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+848923 value 1 1 =   (((1 + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) +       if BitVec.toNat B0b1 < x0.toNat then 1 else
+tt: too many input bits: BitVec.toNat B0b2
+tt: too many input bits: BitVec.toNat B0b2
+tt: too many input bits: BitVec.toNat B0b2
+
+======
+847996 pc 268435456 steps 0
+848003 pc 268435460 steps 1
+848004 pc 268435464 steps 2
+848009 pc 268435468 steps 3
+848014 pc 268435472 steps 4
+848017 pc 268435476 steps 5
+848043 pc 268435480 steps 6
+848043 pc 268435492 steps 6
+848045 pc 268435484 steps 7
+848045 pc 0 steps 7
+848046 pc 268435488 steps 8
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat B0b1
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h : x0 ≤ B0b0
+⊢ rank_in_5.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [[B0b0, B0b1, B0b2, B0b3, B0b4]] }
+      { ret := 0#64, regions := [[B0b0, B0b1, B0b2, B0b3, B0b4]] } =
+    true
+848094 value 0 0 =   ((((if BitVec.toNat B0b4 < x0.toNat then 1 else 0) + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) +         if BitVec.toNat B0b2 < x0.toNat then 1 else 
+tt: too many input bits: BitVec.toNat B0b3
+tt: too many input bits: BitVec.toNat B0b3
+open: case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h : x0 ≤ B0b0
+⊢ 0 =
+    ((((if BitVec.toNat B0b4 < x0.toNat then 1 else 0) + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) +
+          if BitVec.toNat B0b2 < x0.toNat then 1 else 0) +
+        if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +
+      if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+848153 value 1 0 =   (((1 + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) +       if BitVec.toNat B0b1 < x0.toNat then 1 else
+loop 268435468: no summary: a condition that gives no bound: ¬x0 ≤ [B0b0, B0b1, B0b2, B0b3, B0b4].getD (i + 1#64).toNat 0#8
+848166 pc 268435468 steps 9
+848168 pc 268435472 steps 10
+tt: too many input bits: BitVec.toNat B0b2
+tt: too many input bits: BitVec.toNat B0b2
+tt: too many input bits: BitVec.toNat B0b2
+848171 pc 268435476 steps 11
+848190 pc 268435480 steps 12
+848191 pc 268435484 steps 13
+848192 pc 268435488 steps 14
+open: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝ : x0 ≤ B0b0
+h : BitVec.toNat B0b4 < x0.toNat
+⊢ 0 =
+    (((1 + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) +
+        if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +
+      if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat B0b1
+848213 value 2 0 =   ((2 + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +     if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: BitVec.toNat B0b1
+tt: too many input bits: BitVec.toNat B0b1
+tt: too many input bits: BitVec.toNat B0b1
+open: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝¹ : x0 ≤ B0b0
+h✝ : BitVec.toNat B0b4 < x0.toNat
+h : BitVec.toNat B0b3 < x0.toNat
+⊢ 0 =
+    ((2 + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +
+      if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat a0
+848265 value 3 0 = (3 + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) + if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat B0b0
+tt: bits 19, nodes 16, facts 0
+848304 tt: nodes done
+loop 268435468: no summary: a condition that gives no bound: ¬x0 ≤ [B0b0, B0b1, B0b2, B0b3, B0b4].getD (i + 2#64).toNat 0#8
+848307 pc 268435468 steps 15
+848310 pc 268435472 steps 16
+848312 pc 268435476 steps 17
+open: case refine_2.isTrue.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝² : x0 ≤ B0b0
+h✝¹ : BitVec.toNat B0b4 < x0.toNat
+h✝ : BitVec.toNat B0b3 < x0.toNat
+h : BitVec.toNat B0b2 < x0.toNat
+⊢ 0 = (3 + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) + if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat B0b0
+848330 pc 268435480 steps 18
+848332 pc 268435484 steps 19
+848332 pc 268435488 steps 20
+848337 value 4 0 = 4 + if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+848342 value 4 False
+tt: bits 16, nodes 4, facts 0
+848344 tt: nodes done
+tt: bits 16, nodes 4, facts 0
+848346 tt: nodes done
+tt: bits 16, nodes 4, facts 0
+848348 tt: nodes done
+tt: bits 16, nodes 4, facts 0
+848349 tt: nodes done
+tt: bits 16, nodes 5, facts 0
+848351 tt: nodes done
+tt: too many input bits: BitVec.toNat a0
+open: case refine_2.isTrue.isTrue.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝³ : x0 ≤ B0b0
+h✝² : BitVec.toNat B0b4 < x0.toNat
+h✝¹ : BitVec.toNat B0b3 < x0.toNat
+h✝ : BitVec.toNat B0b2 < x0.toNat
+h : BitVec.toNat B0b1 < x0.toNat
+⊢ False
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+loop 268435468: no summary: a condition that gives no bound: ¬x0 ≤ [B0b0, B0b1, B0b2, B0b3, B0b4].getD (i + 3#64).toNat 0#8
+848450 pc 268435468 steps 21
+with loop summaries, since: not solved: case refine_2.isTrue.isTrue.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝³ : x0 ≤ B0b0
+h✝² : BitVec.toNat B0b4 < x0.toNat
+h✝¹ : BitVec.toNat B0b3 < x0.toNat
+h✝ : BitVec.toNat B0b2 < x0.toNat
+h : BitVec.toNat B0b1 < x0.toNat
+⊢ False
+848456 pc 268435456 steps 0
+848457 pc 268435460 steps 1
+848458 pc 268435464 steps 2
+loop 268435468: no summary: a condition that gives no bound: ¬x0 ≤ [B0b0, B0b1, B0b2, B0b3, B0b4].getD i.toNat 0#8
+plan 268435468 268435488 96 ms
+848559 pc 268435468 steps 3
+848562 pc 268435472 steps 4
+848565 pc 268435476 steps 5
+848585 pc 268435480 steps 6
+848586 pc 268435492 steps 6
+848587 pc 268435484 steps 7
+848588 pc 0 steps 7
+848588 pc 268435488 steps 8
+848589 pc 268435468 steps 9
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat B0b1
+tt: too many input bits: BitVec.toNat b
+848595 pc 268435472 steps 10
+848599 pc 268435476 steps 11
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h : x0 ≤ B0b0
+⊢ rank_in_5.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [[B0b0, B0b1, B0b2, B0b3, B0b4]] }
+      { ret := 0#64, regions := [[B0b0, B0b1, B0b2, B0b3, B0b4]] } =
+    true
+848618 pc 268435480 steps 12
+848619 pc 268435484 steps 13
+848620 pc 268435488 steps 14
+848621 pc 268435468 steps 15
+848623 pc 268435472 steps 16
+848626 pc 268435476 steps 17
+848633 value 0 0 =   ((((if BitVec.toNat B0b4 < x0.toNat then 1 else 0) + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) +         if BitVec.toNat B0b2 < x0.toNat then 1 else 
+848645 pc 268435480 steps 18
+848646 pc 268435484 steps 19
+848647 pc 268435488 steps 20
+848648 pc 268435468 steps 21
+848650 pc 268435472 steps 22
+tt: too many input bits: BitVec.toNat B0b3
+tt: too many input bits: BitVec.toNat B0b3
+848653 pc 268435476 steps 23
+848672 pc 268435480 steps 24
+848673 pc 268435484 steps 25
+848674 pc 268435488 steps 26
+848675 pc 268435468 steps 27
+848677 pc 268435472 steps 28
+848680 pc 268435476 steps 29
+open: case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h : x0 ≤ B0b0
+⊢ 0 =
+    ((((if BitVec.toNat B0b4 < x0.toNat then 1 else 0) + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) +
+          if BitVec.toNat B0b2 < x0.toNat then 1 else 0) +
+        if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +
+      if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+848690 value 1 0 =   (((1 + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) +       if BitVec.toNat B0b1 < x0.toNat then 1 else
+848699 pc 268435480 steps 30
+848701 pc 268435484 steps 31
+848701 pc 268435488 steps 32
+848703 pc 268435492 steps 33
+848703 pc 0 steps 34
+tt: too many input bits: BitVec.toNat B0b4
+tt: too many input bits: BitVec.toNat B0b3
+tt: too many input bits: BitVec.toNat B0b2
+tt: too many input bits: BitVec.toNat B0b2
+tt: too many input bits: BitVec.toNat B0b1
+tt: too many input bits: BitVec.toNat B0b2
+tt: too many input bits: BitVec.toNat B0b2
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝³ : ¬x0 ≤ B0b0
+h✝² : ¬x0 ≤ B0b1
+h✝¹ : ¬x0 ≤ B0b2
+h✝ : ¬x0 ≤ B0b3
+h : ¬x0 ≤ B0b4
+⊢ rank_in_5.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [[B0b0, B0b1, B0b2, B0b3, B0b4]] }
+      { ret := 5#64, regions := [[B0b0, B0b1, B0b2, B0b3, B0b4]] } =
+    true
+open: case refine_2.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝ : x0 ≤ B0b0
+h : BitVec.toNat B0b4 < x0.toNat
+⊢ 0 =
+    (((1 + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) +
+        if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +
+      if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat B0b1
+848745 value 0 5 =   ((((if BitVec.toNat B0b4 < x0.toNat then 1 else 0) + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) +         if BitVec.toNat B0b2 < x0.toNat then 1 else 
+848749 value 2 0 =   ((2 + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +     if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: BitVec.toNat B0b1
+tt: too many input bits: BitVec.toNat B0b1
+848764 value 0 5 =   (((1 + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) +       if BitVec.toNat B0b1 < x0.toNat then 1 else
+tt: too many input bits: BitVec.toNat B0b1
+848779 value 0 5 =   ((2 + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +     if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+open: case refine_2.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝¹ : x0 ≤ B0b0
+h✝ : BitVec.toNat B0b4 < x0.toNat
+h : BitVec.toNat B0b3 < x0.toNat
+⊢ 0 =
+    ((2 + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +
+      if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat a0
+848793 value 0 5 = (3 + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) + if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+848801 value 3 0 = (3 + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) + if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+848807 value 0 5 = 4 + if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat B0b0
+tt: bits 19, nodes 16, facts 0
+848827 pc 268435492 steps 12
+848829 pc 0 steps 13
+tt: too many input bits: BitVec.toNat B0b1
+tt: too many input bits: BitVec.toNat B0b0
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat B0b1
+848836 tt: nodes done
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝ : ¬x0 ≤ B0b0
+h : x0 ≤ B0b1
+⊢ rank_in_5.contract.post { scalars := [BitVec.setWidth 64 x0], regions := [[B0b0, B0b1, B0b2, B0b3, B0b4]] }
+      { ret := 1#64, regions := [[B0b0, B0b1, B0b2, B0b3, B0b4]] } =
+    true
+open: case refine_2.isTrue.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝² : x0 ≤ B0b0
+h✝¹ : BitVec.toNat B0b4 < x0.toNat
+h✝ : BitVec.toNat B0b3 < x0.toNat
+h : BitVec.toNat B0b2 < x0.toNat
+⊢ 0 = (3 + if BitVec.toNat B0b1 < x0.toNat then 1 else 0) + if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat B0b0
+848868 value 4 0 = 4 + if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+848868 value 0 1 =   ((((if BitVec.toNat B0b4 < x0.toNat then 1 else 0) + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) +         if BitVec.toNat B0b2 < x0.toNat then 1 else 
+848874 value 4 False
+tt: bits 16, nodes 4, facts 0
+848876 tt: nodes done
+tt: bits 16, nodes 4, facts 0
+848878 tt: nodes done
+tt: bits 16, nodes 4, facts 0
+848880 tt: nodes done
+tt: bits 16, nodes 4, facts 0
+848881 tt: nodes done
+tt: bits 16, nodes 5, facts 0
+848883 tt: nodes done
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat B0b3
+tt: too many input bits: BitVec.toNat B0b3
+tt: too many input bits: BitVec.toNat B0b3
+open: case refine_2.isTrue.isTrue.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝³ : x0 ≤ B0b0
+h✝² : BitVec.toNat B0b4 < x0.toNat
+h✝¹ : BitVec.toNat B0b3 < x0.toNat
+h✝ : BitVec.toNat B0b2 < x0.toNat
+h : BitVec.toNat B0b1 < x0.toNat
+⊢ False
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+open: case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#64
+u1 : BitVec 56
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 B0b4 : Byte
+right✝¹ : rank_in_5.rising [B0b0, B0b1, B0b2, B0b3, B0b4] = true
+hE : E.Ok image [(b, 8192), (a0, 5)]
+right✝ : BitVec.toNat a0 + 5 < 2 ^ 64
+h✝ : ¬x0 ≤ B0b0
+h : x0 ≤ B0b1
+⊢ 1 =
+    ((((if BitVec.toNat B0b4 < x0.toNat then 1 else 0) + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) +
+          if BitVec.toNat B0b2 < x0.toNat then 1 else 0) +
+        if BitVec.toNat B0b1 < x0.toNat then 1 else 0) +
+      if BitVec.toNat B0b0 < x0.toNat then 1 else 0
+848923 value 1 1 =   (((1 + if BitVec.toNat B0b3 < x0.toNat then 1 else 0) + if BitVec.toNat B0b2 < x0.toNat then 1 else 0) +       if BitVec.toNat B0b1 < x0.toNat then 1 else
+tt: too many input bits: BitVec.toNat B0b2
+tt: too many input bits: BitVec.toNat B0b2
+tt: too many input bits: BitVec.toNat B0b2
