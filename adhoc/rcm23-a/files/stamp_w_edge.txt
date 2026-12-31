@@ -1,0 +1,52 @@
+/tmp/out-stamp_w_edge/Proof/Image_meets.lean:10:74: error: at 134217774#32: load at the edge of what a loop has stored 8081 8076
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x0 : BitVec 32
+x1 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+hpre : x0.toNat < 4294967296
+hbnd✝ : x0.toNat ≤ 96
+hbnd : 1 ≤ x0.toNat
+fl : Flags
+h : x0 - (x0 + 4294967295#32) = 1#32
+⊢ CortexM.Prove.WP E [(b, 8192)]
+    (CortexM.Prove.regs (b + 8076#32) (90#32) (9#32) (1#32) r4 r5 r6 (b + 8184#32) r8 r9 r10 r11 r12 (b + 8076#32)
+      (E.stop + 1#32) r15)
+    (134217774#32)
+    (logicFlags (subFlags (1#32) (1#32) (1#32 - 1#32))
+      (logicFlags (subFlags (1#32) (1#32) (1#32 - 1#32))
+          (logicFlags (subFlags (1#32) (1#32) (1#32 - 1#32)) (subFlags (1#32) (1#32) (1#32 - 1#32)).c 7#32).c 90#32).c
+      9#32)
+    0
+    [CortexM.Prove.Mm.wr 8166 Size.b (9#32)
+        (CortexM.Prove.Mm.wr 8078 Size.b (7#32)
+          (CortexM.Prove.Mm.base
+            (CortexM.Prove.fill 8076 (1 * x0.toNat) (CortexM.Prove.gen 1 fun i => BitVec.setWidth 32 x1)
+              (CortexM.Prove.Mm.wr 8081 Size.b (1#32)
+                  (CortexM.Prove.Mm.wr 8188 Size.w (E.stop + 1#32)
+                    (CortexM.Prove.Mm.wr 8184 Size.w r7
+                      (CortexM.Prove.Mm.wr 8180 Size.w r6
+                        (CortexM.Prove.Mm.wr 8176 Size.w r5
+                          (CortexM.Prove.Mm.wr 8172 Size.w r4 (CortexM.Prove.Mm.base fS))))))).get)))]
+    (CortexM.Prove.Post image
+      { params := [Param.int 4 false, Param.int 1 false], result := some (4, false), stack := 8192 }
+      stamp_w_edge.contract [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1] []
+      (CortexM.Prove.regs x0 (BitVec.setWidth 32 x1) r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 (b + 8192#32) (E.stop + 1)
+        r15))
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/out-stamp_w_edge/Proof/Image_fails.lean:10:76: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 2.1, "peak_mb": 1553, "label": "inconclusive", "cause": "a proof step failed", "elf_sha256": "74c4cc5896850f2b348bcab5b3785aa2a3b2e58f2843ff9aa529ff5213ec1262", "bytes_checked": 52, "prover_sha256": "b9959e4bb51becb4bef6dadceae843ff75646db2ce623de8b9e70eda73d81b80", "prover_commit": "a61890348361794923298e0c1c219647d2f82626", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/out-stamp_w_edge/Proof/Image_meets.lean

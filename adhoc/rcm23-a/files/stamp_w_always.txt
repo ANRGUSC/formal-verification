@@ -1,0 +1,26 @@
+/tmp/out-stamp_w_always/Proof/Image_meets.lean:10:76: error: not solved: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+x1 : BitVec 8
+hE : E.Ok image [(b, 8192)]
+hbd : BitVec.toNat b + 8192 < 2 ^ 32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+hpre : (0#32).toNat < 4294967296
+hbnd : (0#32).toNat ≤ 96
+⊢ 1 = x1.toNat
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.5, "peak_mb": 1548, "check_seconds": 2.2, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "74c4cc5896850f2b348bcab5b3785aa2a3b2e58f2843ff9aa529ff5213ec1262", "bytes_checked": 52, "prover_sha256": "b9959e4bb51becb4bef6dadceae843ff75646db2ce623de8b9e70eda73d81b80", "prover_commit": "a61890348361794923298e0c1c219647d2f82626", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/out-stamp_w_always/Proof/Image_fails.lean

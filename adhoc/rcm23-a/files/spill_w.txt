@@ -1,0 +1,7 @@
+/tmp/out-spill_w/Proof/Image_meets.lean:10:69: error: r4 is not restored: BitVec.extractLsb' 24 8 r4 ++ BitVec.extractLsb' 16 8 r4 ++ BitVec.extractLsb' 8 8 r4 ++ 9#8
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/out-spill_w/Proof/Image_fails.lean:10:71: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 1.6, "peak_mb": 1540, "label": "inconclusive", "cause": "saved register not shown restored", "elf_sha256": "77d189592e24c8303d2a776f00c6b15b5770233a89de18ce1656aab846acdac9", "bytes_checked": 54, "prover_sha256": "b9959e4bb51becb4bef6dadceae843ff75646db2ce623de8b9e70eda73d81b80", "prover_commit": "a61890348361794923298e0c1c219647d2f82626", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/out-spill_w/Proof/Image_meets.lean

@@ -1,0 +1,6 @@
+RESULT stamp_ok exit 1 seconds 2
+RESULT stamp_w_always exit 1 seconds 5
+RESULT stamp_w_edge exit 1 seconds 2
+RESULT spill_w exit 1 seconds 3
+RESULT overrun_w exit 1 seconds 2
+RESULT overrun_ok exit 1 seconds 2
