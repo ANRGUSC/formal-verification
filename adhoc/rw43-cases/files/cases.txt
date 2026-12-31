@@ -1,0 +1,370 @@
+[
+ {
+  "mode": "only",
+  "name": "route",
+  "want": "Y",
+  "label": "unconditional",
+  "ok": true,
+  "cause": "",
+  "premises": [],
+  "seconds": 3.5,
+  "mb": 1993.015625,
+  "all_lengths": true,
+  "notes": []
+ },
+ {
+  "mode": "only",
+  "name": "route-swapped-table",
+  "want": "N",
+  "label": "inconclusive",
+  "ok": true,
+  "cause": "no proof with loops steps [(hyps, (1, 29))] note a return note regions done note simp done note simp 2 done note return done note plan: steps [some (-1), some (1), some (1)], bounds [x1.toNat], filled from [P 1] note loop: steps [some (-1), some (1), some (1)], at most x1.toNat times, filled from [P",
+  "premises": null,
+  "seconds": 1.8,
+  "mb": 1965.328125,
+  "all_lengths": false,
+  "notes": [
+   "/tmp/tmp0dgi9nx3/out/Proof.lean:149:0: error: no proof with loops",
+   "note no proof with loops: a byte of the result: BitVec.ofNat 8 (List.getD l0 i 0#8).toNat = List.getD l0 i 0 + 100#8"
+  ]
+ },
+ {
+  "mode": "only",
+  "name": "route-swapped-table-and-contract",
+  "want": "Y",
+  "label": "unconditional",
+  "ok": true,
+  "cause": "",
+  "premises": [],
+  "seconds": 3.6,
+  "mb": 1997.68359375,
+  "all_lengths": true,
+  "notes": []
+ },
+ {
+  "mode": "only",
+  "name": "route-one-entry-replaced",
+  "want": "N",
+  "label": "inconclusive",
+  "ok": true,
+  "cause": "no proof with loops steps [(hyps, (1, 29))] note a return note regions done note simp done note simp 2 done note return done note plan: steps [some (-1), some (1), some (1)], bounds [x1.toNat], filled from [P 1] note loop: steps [some (-1), some (1), some (1)], at most x1.toNat times, filled from [P",
+  "premises": null,
+  "seconds": 2.3,
+  "mb": 1969.04296875,
+  "all_lengths": false,
+  "notes": [
+   "/tmp/tmpt_rr5hcs/out/Proof.lean:149:0: error: no proof with loops",
+   "note no proof with loops: a byte of the result: BitVec.ofNat 8 (((List.getD l0 i 0#8).toNat + 100) % 256) = List.getD l0 i 0"
+  ]
+ },
+ {
+  "mode": "only",
+  "name": "route-exported-table",
+  "want": "C",
+  "label": "conditional",
+  "ok": true,
+  "cause": "",
+  "premises": [
+   "the function table is as in the file, which the module or the host can change"
+  ],
+  "seconds": 3.6,
+  "mb": 1998.33203125,
+  "all_lengths": true,
+  "notes": []
+ },
+ {
+  "mode": "only",
+  "name": "chase-wrong",
+  "want": "N",
+  "label": "inconclusive",
+  "ok": true,
+  "cause": "no proof with loops steps [(hyps, (1, 19))] note a return note regions done note simp done note simp 2 done note return done note a return note regions done note simp done note simp 2 done note no proof with loops: postcondition: 1 = List.idxOf (7#8) l0",
+  "premises": null,
+  "seconds": 1.1,
+  "mb": 1941.953125,
+  "all_lengths": false,
+  "notes": [
+   "/tmp/tmpmsk85x_7/out/Proof.lean:149:0: error: no proof with loops",
+   "note no proof with loops: postcondition: 1 = List.idxOf (7#8) l0"
+  ]
+ },
+ {
+  "mode": "only",
+  "name": "second-wrong",
+  "want": "N",
+  "label": "inconclusive",
+  "ok": true,
+  "cause": "no proof with loops steps [(hyps, (1, 21))] note plan: steps [some (0), some (1), none, none], bounds [List.idxOf (7#8) l0 + 1], filled from [] note loop: steps [some (0), some (1), none, none], at most List.idxOf (7#8) l0 + 1 times, filled from [] note no summary: a loop of 0 iterations is unrolled",
+  "premises": null,
+  "seconds": 1.3,
+  "mb": 1954.35546875,
+  "all_lengths": false,
+  "notes": [
+   "/tmp/tmp89col8km/out/Proof.lean:149:0: error: no proof with loops",
+   "note no summary: a loop of 0 iterations is unrolled",
+   "note no proof with loops: load outside the memory: (P 0 + List.idxOf (7#8) l0 + 2) % 4294967296 + 1 ≤ sz"
+  ]
+ },
+ {
+  "mode": "only",
+  "name": "second-no-second-mark",
+  "want": "N",
+  "label": "inconclusive",
+  "ok": true,
+  "cause": "no proof with loops steps [(hyps, (1, 19))] note plan: steps [some (0), some (1), none, none], bounds [List.idxOf (7#8) l0 + 1], filled from [] note loop: steps [some (0), some (1), none, none], at most List.idxOf (7#8) l0 + 1 times, filled from [] note no summary: a loop of 0 iterations is unrolled",
+  "premises": null,
+  "seconds": 1.2,
+  "mb": 1944.24609375,
+  "all_lengths": false,
+  "notes": [
+   "/tmp/tmpjic12a6w/out/Proof.lean:149:0: error: no proof with loops",
+   "note no summary: a loop of 0 iterations is unrolled",
+   "note no proof with loops: load outside the memory: (P 0 + List.idxOf (7#8) l0 + 1) % 4294967296 + 1 ≤ sz"
+  ]
+ },
+ {
+  "mode": "only",
+  "name": "badge-old-text",
+  "want": "N",
+  "label": "inconclusive",
+  "ok": true,
+  "cause": "no proof with loops steps [(hyps, (1, 24))] note no summary: a loop of 6 iterations is unrolled note no proof with loops: needs a start value: the data segments steps [(hyps, (1, 6))] note no summary: a loop of 6 iterations is unrolled note a return note regions done note simp done note simp 2 done ",
+  "premises": null,
+  "seconds": 1.6,
+  "mb": 1956.79296875,
+  "all_lengths": false,
+  "notes": [
+   "/tmp/tmp39fys_2z/out/Proof.lean:149:0: error: no proof with loops",
+   "note no summary: a loop of 6 iterations is unrolled",
+   "note no proof with loops: needs a start value: the data segments",
+   "note no summary: a loop of 6 iterations is unrolled"
+  ]
+ },
+ {
+  "mode": "only",
+  "name": "badge-new-text",
+  "want": "S",
+  "label": "start-data",
+  "ok": true,
+  "cause": "",
+  "premises": [
+   "the data segments are in memory as in the file, which an earlier call or the host can change"
+  ],
+  "seconds": 3.7,
+  "mb": 2012.4453125,
+  "all_lengths": true,
+  "notes": [
+   "note no summary: a loop of 6 iterations is unrolled",
+   "note no proof with loops: needs a start value: the data segments",
+   "note no summary: a loop of 6 iterations is unrolled"
+  ]
+ },
+ {
+  "mode": "only",
+  "name": "round-wrong",
+  "want": "N",
+  "label": "inconclusive",
+  "ok": true,
+  "cause": "no proof with loops steps [(hyps, (1, 24))] note a return note regions done note simp done note simp 2 done note no proof with loops: postcondition: 8 * ((x0.toNat + 7) / 8) % 4294967296 % 18446744073709551616 = x0.toNat + 7",
+  "premises": null,
+  "seconds": 1.1,
+  "mb": 1944.2265625,
+  "all_lengths": false,
+  "notes": [
+   "/tmp/tmpzl3gp_lf/out/Proof.lean:149:0: error: no proof with loops",
+   "note no proof with loops: postcondition: 8 * ((x0.toNat + 7) / 8) % 4294967296 % 18446744073709551616 = x0.toNat + 7"
+  ]
+ },
+ {
+  "mode": "only",
+  "name": "round",
+  "want": "Y",
+  "label": "unconditional",
+  "ok": true,
+  "cause": "",
+  "premises": [],
+  "seconds": 2.7,
+  "mb": 1971.515625,
+  "all_lengths": true,
+  "notes": []
+ },
+ {
+  "mode": "default",
+  "name": "route",
+  "want": "Y",
+  "label": "unconditional",
+  "ok": true,
+  "cause": "",
+  "premises": [],
+  "seconds": 4.5,
+  "mb": 2011.25390625,
+  "all_lengths": true,
+  "notes": []
+ },
+ {
+  "mode": "default",
+  "name": "route-swapped-table",
+  "want": "N",
+  "label": "inconclusive",
+  "ok": true,
+  "cause": "leaf open: Route.contract.post { scalars := [0#64, 16#64], regions := [ofF w✝¹ 16 0, ofF w✝ 16 0] } { ret := 0#64, regions := [[w✝¹ 0, w✝¹ 1, w✝¹ 2, w✝¹ 3, w✝¹ 4, w✝¹ 5, w✝¹ 6, w✝¹ 7, w✝¹ 8, w✝¹ 9, w✝¹ 10, w✝¹ 11, w✝¹ 12, w✝¹ 13, w✝¹ 14, w✝¹ 15], [BitVec.ofNat 8 ((bin32 IBinOp.add (BitVec.ofNat 32 (",
+  "premises": null,
+  "seconds": 2.7,
+  "mb": 1977.0859375,
+  "all_lengths": false,
+  "notes": [
+   "note no proof with loops: a byte of the result: BitVec.ofNat 8 (List.getD l0 i 0#8).toNat = List.getD l0 i 0 + 100#8"
+  ]
+ },
+ {
+  "mode": "default",
+  "name": "route-swapped-table-and-contract",
+  "want": "Y",
+  "label": "unconditional",
+  "ok": true,
+  "cause": "",
+  "premises": [],
+  "seconds": 5.2,
+  "mb": 2008.19140625,
+  "all_lengths": true,
+  "notes": []
+ },
+ {
+  "mode": "default",
+  "name": "route-one-entry-replaced",
+  "want": "N",
+  "label": "inconclusive",
+  "ok": true,
+  "cause": "leaf open: Route.contract.post { scalars := [0#64, 16#64], regions := [ofF w✝¹ 16 0, ofF w✝ 16 0] } { ret := 0#64, regions := [[w✝¹ 0, w✝¹ 1, w✝¹ 2, w✝¹ 3, w✝¹ 4, w✝¹ 5, w✝¹ 6, w✝¹ 7, w✝¹ 8, w✝¹ 9, w✝¹ 10, w✝¹ 11, w✝¹ 12, w✝¹ 13, w✝¹ 14, w✝¹ 15], [BitVec.ofNat 8 ((bin32 IBinOp.add (BitVec.ofNat 32 (",
+  "premises": null,
+  "seconds": 3.2,
+  "mb": 1977.859375,
+  "all_lengths": false,
+  "notes": [
+   "note no proof with loops: a byte of the result: BitVec.ofNat 8 (((List.getD l0 i 0#8).toNat + 100) % 256) = List.getD l0 i 0"
+  ]
+ },
+ {
+  "mode": "default",
+  "name": "route-exported-table",
+  "want": "C",
+  "label": "conditional",
+  "ok": true,
+  "cause": "",
+  "premises": [
+   "the function table is as in the file, which the module or the host can change"
+  ],
+  "seconds": 4.5,
+  "mb": 2006.85546875,
+  "all_lengths": true,
+  "notes": []
+ },
+ {
+  "mode": "default",
+  "name": "chase-wrong",
+  "want": "N",
+  "label": "inconclusive",
+  "ok": true,
+  "cause": "no bound for the length of a region: case cons.nil l0 : Bs H : List.idxOf (7#8) l0 < List.length l0 ⊢ Contract.Res M_Chase.module 3 66576 { glo := [], dat := false } ?m.11 [PK.reg] (some 32) (fun xs rs r rs' => Chase.contract.post { scalars := xs, regions := rs } { ret := r, regions := rs' }) [] [l0",
+  "premises": null,
+  "seconds": 1.1,
+  "mb": 1944.34765625,
+  "all_lengths": false,
+  "notes": [
+   "note no proof with loops: postcondition: 1 = List.idxOf (7#8) l0"
+  ]
+ },
+ {
+  "mode": "default",
+  "name": "second-wrong",
+  "want": "N",
+  "label": "inconclusive",
+  "ok": true,
+  "cause": "no bound for the length of a region: case cons.nil l0 : Bs left✝ : List.idxOf (7#8) l0 + 1 < List.length l0 right✝ : List.idxOf (7#8) (List.drop (List.idxOf (7#8) l0 + 1) l0) + List.idxOf (7#8) l0 + 1 < List.length l0 ⊢ Contract.Res M_Second.module 4 66576 { glo := [], dat := false } ?m.11 [PK.reg] ",
+  "premises": null,
+  "seconds": 1.3,
+  "mb": 1949.2890625,
+  "all_lengths": false,
+  "notes": [
+   "note no summary: a loop of 0 iterations is unrolled",
+   "note no proof with loops: load outside the memory: (P 0 + List.idxOf (7#8) l0 + 2) % 4294967296 + 1 ≤ sz"
+  ]
+ },
+ {
+  "mode": "default",
+  "name": "second-no-second-mark",
+  "want": "N",
+  "label": "inconclusive",
+  "ok": true,
+  "cause": "no bound for the length of a region: case cons.nil l0 : Bs H : List.idxOf (7#8) l0 < List.length l0 ⊢ Contract.Res M_Second.module 4 66576 { glo := [], dat := false } ?m.11 [PK.reg] (some 32) (fun xs rs r rs' => Second.contract.post { scalars := xs, regions := rs } { ret := r, regions := rs' }) [] [",
+  "premises": null,
+  "seconds": 1.2,
+  "mb": 1944.984375,
+  "all_lengths": false,
+  "notes": [
+   "note no summary: a loop of 0 iterations is unrolled",
+   "note no proof with loops: load outside the memory: (P 0 + List.idxOf (7#8) l0 + 1) % 4294967296 + 1 ≤ sz"
+  ]
+ },
+ {
+  "mode": "default",
+  "name": "badge-old-text",
+  "want": "N",
+  "label": "inconclusive",
+  "ok": true,
+  "cause": "leaf open: Badge.contract.post { scalars := [16#64], regions := [ofF w✝ 16 0] } { ret := 0#64, regions := [[104#8, 97#8, 114#8, 98#8, 111#8, 114#8, 61#8, 61#8, 61#8, 61#8, 61#8, 61#8, 61#8, 61#8, 61#8, 61#8]] } = true steps [(bounds, (2, 6)), (facts, (3, 1)), (hyps, (4, 28)), (absurdQ, (2, 2)), (com",
+  "premises": null,
+  "seconds": 1.6,
+  "mb": 1957.69140625,
+  "all_lengths": false,
+  "notes": [
+   "note no summary: a loop of 6 iterations is unrolled",
+   "note no proof with loops: a byte of the result: 104#8 = 72#8"
+  ]
+ },
+ {
+  "mode": "default",
+  "name": "badge-new-text",
+  "want": "S",
+  "label": "start-data",
+  "ok": true,
+  "cause": "",
+  "premises": [
+   "the data segments are in memory as in the file, which an earlier call or the host can change"
+  ],
+  "seconds": 4.1,
+  "mb": 2020.58203125,
+  "all_lengths": true,
+  "notes": [
+   "note no summary: a loop of 6 iterations is unrolled"
+  ]
+ },
+ {
+  "mode": "default",
+  "name": "round-wrong",
+  "want": "N",
+  "label": "inconclusive",
+  "ok": true,
+  "cause": "leaf open: Round.contract.post { scalars := [0#64], regions := [[]] } { ret := BitVec.ofNat 64 (0 % 4294967296), regions := [[]] } = true steps [(bounds, (2, 4)), (absurdQ, (1, 1)), (splitGoal, (1, 35)), (condNorm, (1, 1)), (facts, (2, 1)), (simpTarget, (1, 5)), (hyps, (4, 34)), (exfalso, (1, 1)), (",
+  "premises": null,
+  "seconds": 1.4,
+  "mb": 1945.3828125,
+  "all_lengths": false,
+  "notes": [
+   "note no proof with loops: postcondition: 8 * ((x0.toNat + 7) / 8) % 4294967296 % 18446744073709551616 = x0.toNat + 7"
+  ]
+ },
+ {
+  "mode": "default",
+  "name": "round",
+  "want": "Y",
+  "label": "unconditional",
+  "ok": true,
+  "cause": "",
+  "premises": [],
+  "seconds": 3.3,
+  "mb": 1978.26171875,
+  "all_lengths": true,
+  "notes": []
+ }
+]

@@ -1,0 +1,26 @@
+[2 lines with terms left out]
+row only route want Y label unconditional ok 3.5 1993.015625
+row only route-swapped-table want N label inconclusive ok 1.8 1965.328125
+row only route-swapped-table-and-contract want Y label unconditional ok 3.6 1997.68359375
+row only route-one-entry-replaced want N label inconclusive ok 2.3 1969.04296875
+row only route-exported-table want C label conditional ok 3.6 1998.33203125
+row only chase-wrong want N label inconclusive ok 1.1 1941.953125
+row only second-wrong want N label inconclusive ok 1.3 1954.35546875
+row only second-no-second-mark want N label inconclusive ok 1.2 1944.24609375
+row only badge-old-text want N label inconclusive ok 1.6 1956.79296875
+row only badge-new-text want S label start-data ok 3.7 2012.4453125
+row only round-wrong want N label inconclusive ok 1.1 1944.2265625
+row only round want Y label unconditional ok 2.7 1971.515625
+row default route want Y label unconditional ok 4.5 2011.25390625
+row default route-swapped-table want N label inconclusive ok 2.7 1977.0859375
+row default route-swapped-table-and-contract want Y label unconditional ok 5.2 2008.19140625
+row default route-one-entry-replaced want N label inconclusive ok 3.2 1977.859375
+row default route-exported-table want C label conditional ok 4.5 2006.85546875
+row default chase-wrong want N label inconclusive ok 1.1 1944.34765625
+row default second-wrong want N label inconclusive ok 1.3 1949.2890625
+row default second-no-second-mark want N label inconclusive ok 1.2 1944.984375
+row default badge-old-text want N label inconclusive ok 1.6 1957.69140625
+row default badge-new-text want S label start-data ok 4.1 2020.58203125
+row default round-wrong want N label inconclusive ok 1.4 1945.3828125
+row default round want Y label unconditional ok 3.3 1978.26171875
+unexpected 0
