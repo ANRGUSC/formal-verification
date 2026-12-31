@@ -1,0 +1,2280 @@
+187014 pc 134217728 steps 0
+187043 pc 134217730 steps 1
+187045 pc 134217732 steps 2
+187047 pc 134217734 steps 3
+187051 pc 134217738 steps 4
+187055 pc 134217740 steps 5
+187059 pc 134217742 steps 6
+187062 pc 134217744 steps 7
+187065 pc 134217748 steps 8
+187068 pc 134217752 steps 9
+187071 pc 134217756 steps 10
+187073 pc 134217758 steps 11
+187077 pc 134217762 steps 12
+187080 pc 134217766 steps 13
+187084 pc 134217768 steps 14
+187088 pc 134217770 steps 15
+187091 pc 134217774 steps 16
+187093 pc 134217778 steps 17
+187096 pc 134217782 steps 18
+187098 pc 134217784 steps 19
+187101 pc 134217786 steps 20
+named n
+named n
+omega 789 ms BitVec.toNat B0b0 +
+    256 *
+      (BitVec.toNat B0b1 +
+        256 *
+          (BitVec.toNat B0b2 +
+            256 *
+              (BitVec.toNat B0b3 +
+                256 *
+                  (BitVec.toNat B0b4 +
+                    256 * (BitVec.toNat B0b5 + 256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) =
+  (B0b3 ++ B0b2 ++ (B0b1 ++ B0b0)).toNat + 4294967296 * (B0b7 ++ B0b6 ++ (B0b5 ++ B0b4)).toNat
+round: proved in 1173 ms
+premise: open in 39 ms
+188323 pc 134217788 steps 21
+188325 pc 134217790 steps 22
+188328 pc 134217794 steps 23
+188331 pc 134217796 steps 24
+188335 pc 134217800 steps 25
+188338 pc 134217802 steps 26
+188344 pc 134217804 steps 27
+named n
+named n
+named n
+fnf of: n✝.toNat + 4294967296 * n.toNat - (n✝.toNat + 4294967296 * n.toNat) / 32 + 512 * x0.toNat =
+  ((x0.toNat <<< 9 % 4294967296 + n✝.toNat) % 4294967296 + (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) %
+      4294967296 +
+    4294967296 *
+      ((((x0.toNat >>> 23 +
+                  ((if
+                          4294967296 ≤
+                            (n✝.toNat + (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) % 4294967296 +
+                                x0.toNat <<< 9 % 4294967296 +
+                              0 then
+                        1
+                      else 0) +
+                      n.toNat) %
+                    4294967296) %
+                4294967296 +
+              (4294967296 - (BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)).toNat)) %
+            4294967296 +
+          (4294967296 - n.toNat >>> 5)) %
+        4294967296)
+fnf goal: ↑n✝.toNat + 4160749568 * ↑n.toNat + -1 * (↑n✝.toNat / 32) + 512 * ↑x0.toNat =
+  ↑n✝.toNat + 4294967296 * ↑n.toNat + 512 * ↑x0.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27)) +
+          18446744069414584320 * ((↑n✝.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) / 4294967296) +
+        18446744069414584320 * ↑(BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)).toNat +
+      18446744069414584320 * (↑n.toNat / 32) +
+    -18446744073709551616 *
+      ((↑n✝.toNat + 4294967296 * ↑n.toNat + 512 * ↑x0.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27)) +
+              18446744069414584320 * ((↑n✝.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) / 4294967296) +
+            18446744069414584320 * ↑(BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)).toNat +
+          18446744069414584320 * (↑n.toNat / 32)) /
+        18446744073709551616)
+omega 4776 ms n✝.toNat + 4294967296 * n.toNat - (n✝.toNat + 4294967296 * n.toNat) / 32 + x0.toNat * 512 =
+  (n✝ + x0 <<< 9 - (n✝ >>> 5 ||| n <<< 27)).toNat +
+    4294967296 *
+      (n +
+                BitVec.setWidth 32
+                  (BitVec.ofBool
+                    (decide (4294967296 ≤ (n✝ - (n✝ >>> 5 ||| n <<< 27)).toNat + (x0 <<< 9).toNat + false.toNat))) +
+              x0 >>> 23 -
+            BitVec.setWidth 32 (BitVec.ofBool !decide (n✝ >>> 5 ||| n <<< 27 ≤ n✝)) -
+          n >>> 5).toNat
+round: OPEN in 4893 ms: n✝³.toNat + 4294967296 * n✝².toNat - (n✝³.toNat + 4294967296 * n✝².toNat) / 32 + x0.toNat * 512 =
+  (n✝³ + x0 <<< 9 - (n✝³ >>> 5 ||| n✝² <<< 27)).toNat +
+    4294967296 *
+      (n✝² +
+                BitVec.setWidth 32
+                  (BitVec.ofBool
+                    (decide (4294967296 ≤ (n✝³ - (n✝³ >>> 5 ||| n✝² <<< 27)).toNat + (x0 <<< 9).toNat + false.toNat))) +
+              x0 >>> 23 -
+            BitVec.setWidth 32 (BitVec.ofBool !decide (n✝³ >>> 5 ||| n✝² <<< 27 ≤ n✝³)) -
+          n✝² >>> 5).toNat
+fnf of: (n✝.toNat + 4294967296 * n.toNat - (n✝.toNat + 4294967296 * n.toNat) / 32 + 512 * x0.toNat) % 18446744073709551616 =
+  ((x0.toNat <<< 9 % 4294967296 + n✝.toNat) % 4294967296 + (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) %
+      4294967296 +
+    4294967296 *
+      ((((x0.toNat >>> 23 +
+                  ((if
+                          4294967296 ≤
+                            (n✝.toNat + (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) % 4294967296 +
+                                x0.toNat <<< 9 % 4294967296 +
+                              0 then
+                        1
+                      else 0) +
+                      n.toNat) %
+                    4294967296) %
+                4294967296 +
+              (4294967296 - (BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)).toNat)) %
+            4294967296 +
+          (4294967296 - n.toNat >>> 5)) %
+        4294967296)
+fnf goal: ↑n✝.toNat + 4160749568 * ↑n.toNat + -1 * (↑n✝.toNat / 32) + 512 * ↑x0.toNat =
+  ↑n✝.toNat + 4294967296 * ↑n.toNat + 512 * ↑x0.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27)) +
+          18446744069414584320 * ((↑n✝.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) / 4294967296) +
+        18446744069414584320 * ↑(BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)).toNat +
+      18446744069414584320 * (↑n.toNat / 32) +
+    -18446744073709551616 *
+      ((↑n✝.toNat + 4294967296 * ↑n.toNat + 512 * ↑x0.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27)) +
+              18446744069414584320 * ((↑n✝.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) / 4294967296) +
+            18446744069414584320 * ↑(BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)).toNat +
+          18446744069414584320 * (↑n.toNat / 32)) /
+        18446744073709551616)
+omega 1148 ms (n✝.toNat + 4294967296 * n.toNat - (n✝.toNat + 4294967296 * n.toNat) / 32 + x0.toNat * 512) % 18446744073709551616 =
+  (n✝ + x0 <<< 9 - (n✝ >>> 5 ||| n <<< 27)).toNat +
+    4294967296 *
+      (n +
+                BitVec.setWidth 32
+                  (BitVec.ofBool
+                    (decide (4294967296 ≤ (n✝ - (n✝ >>> 5 ||| n <<< 27)).toNat + (x0 <<< 9).toNat + false.toNat))) +
+              x0 >>> 23 -
+            BitVec.setWidth 32 (BitVec.ofBool !decide (n✝ >>> 5 ||| n <<< 27 ≤ n✝)) -
+          n >>> 5).toNat
+round: OPEN in 1286 ms: (n✝³.toNat + 4294967296 * n✝².toNat - (n✝³.toNat + 4294967296 * n✝².toNat) / 32 + x0.toNat * 512) %
+    18446744073709551616 =
+  (n✝³ + x0 <<< 9 - (n✝³ >>> 5 ||| n✝² <<< 27)).toNat +
+    4294967296 *
+      (n✝² +
+                BitVec.setWidth 32
+                  (BitVec.ofBool
+                    (decide (4294967296 ≤ (n✝³ - (n✝³ >>> 5 ||| n✝² <<< 27)).toNat + (x0 <<< 9).toNat + false.toNat))) +
+              x0 >>> 23 -
+            BitVec.setWidth 32 (BitVec.ofBool !decide (n✝³ >>> 5 ||| n✝² <<< 27 ≤ n✝³)) -
+          n✝² >>> 5).toNat
+194547 pc 134217808 steps 28
+194585 pc 134217810 steps 29
+194587 pc 134217812 steps 30
+194589 pc 134217788 steps 29
+194591 pc 134217816 steps 31
+194591 pc 134217790 steps 30
+194593 pc 134217794 steps 31
+194595 pc 134217796 steps 32
+194595 pc 134217820 steps 32
+194597 pc 134217822 steps 33
+194598 pc 134217800 steps 33
+194600 pc 134217824 steps 34
+194600 pc 134217802 steps 34
+194603 pc 134217828 steps 35
+194605 pc 134217804 steps 35
+194605 pc 134217830 steps 36
+named n
+194609 pc 134217834 steps 37
+named n
+named n
+194613 pc 134217838 steps 38
+194616 pc 134217840 steps 39
+194620 pc 134217842 steps 40
+194622 pc 134217844 steps 41
+194626 pc 134217846 steps 42
+194629 pc 134217848 steps 43
+194633 pc 134217852 steps 44
+194648 pc 0 steps 45
+fnf of: (n✝.toNat + 4294967296 * n.toNat - (n✝.toNat + 4294967296 * n.toNat) / 32 + 512 * x0.toNat) % 18446744073709551616 -
+      (n✝.toNat + 4294967296 * n.toNat - (n✝.toNat + 4294967296 * n.toNat) / 32 + 512 * x0.toNat) %
+          18446744073709551616 /
+        32 +
+    512 * x0.toNat =
+  ((x0.toNat <<< 9 % 4294967296 +
+            ((x0.toNat <<< 9 % 4294967296 + n✝.toNat) % 4294967296 +
+                (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) %
+              4294967296) %
+          4294967296 +
+        (4294967296 -
+          BitVec.toNat
+            ((n✝ + x0 <<< 9 - (n✝ >>> 5 ||| n <<< 27)) >>> 5 |||
+              (n +
+                        BitVec.setWidth 32
+                          (BitVec.ofBool
+                            (decide
+                              (4294967296 ≤
+                                (n✝.toNat + (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) % 4294967296 +
+                                    x0.toNat <<< 9 % 4294967296 +
+                                  0))) +
+                      x0 >>> 23 -
+                    BitVec.setWidth 32 (BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)) -
+                  n >>> 5) <<<
+                27))) %
+      4294967296 +
+    4294967296 *
+      ((((x0.toNat >>> 23 +
+                  ((if
+                          4294967296 ≤
+                            (((x0.toNat <<< 9 % 4294967296 + n✝.toNat) % 4294967296 +
+                                        (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) %
+                                      4294967296 +
+                                    (4294967296 -
+                                      BitVec.toNat
+                                        ((n✝ + x0 <<< 9 - (n✝ >>> 5 ||| n <<< 27)) >>> 5 |||
+                                          (n +
+                                                    BitVec.setWidth 32
+                                                      (BitVec.ofBool
+                                                        (decide
+                                                          (4294967296 ≤
+                                                            (n✝.toNat +
+                                                                    (4294967296 -
+                                                                      BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) %
+                                                                  4294967296 +
+                                                                x0.toNat <<< 9 % 4294967296 +
+                                                              0))) +
+                                                  x0 >>> 23 -
+                                                BitVec.setWidth 32
+                                                  (BitVec.ofBool
+                                                    !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)) -
+                                              n >>> 5) <<<
+                                            27))) %
+                                  4294967296 +
+                                x0.toNat <<< 9 % 4294967296 +
+                              0 then
+                        1
+                      else 0) +
+                      (((x0.toNat >>> 23 +
+                                  ((if
+                                          4294967296 ≤
+                                            (n✝.toNat + (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) %
+                                                  4294967296 +
+                                                x0.toNat <<< 9 % 4294967296 +
+                                              0 then
+                                        1
+                                      else 0) +
+                                      n.toNat) %
+                                    4294967296) %
+                                4294967296 +
+                              (4294967296 -
+                                (BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)).toNat)) %
+                            4294967296 +
+                          (4294967296 - n.toNat >>> 5)) %
+                        4294967296) %
+                    4294967296) %
+                4294967296 +
+              (4294967296 -
+                (BitVec.ofBool
+                    !decide
+                        (BitVec.toNat
+                            ((n✝ + x0 <<< 9 - (n✝ >>> 5 ||| n <<< 27)) >>> 5 |||
+                              (n +
+                                        BitVec.setWidth 32
+                                          (BitVec.ofBool
+                                            (decide
+                                              (4294967296 ≤
+                                                (n✝.toNat + (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) %
+                                                      4294967296 +
+                                                    x0.toNat <<< 9 % 4294967296 +
+                                                  0))) +
+                                      x0 >>> 23 -
+                                    BitVec.setWidth 32
+                                      (BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)) -
+                                  n >>> 5) <<<
+                                27) ≤
+                          ((x0.toNat <<< 9 % 4294967296 + n✝.toNat) % 4294967296 +
+                              (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) %
+                            4294967296)).toNat)) %
+            4294967296 +
+          (4294967296 -
+            ((((x0.toNat >>> 23 +
+                          ((if
+                                  4294967296 ≤
+                                    (n✝.toNat + (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) % 4294967296 +
+                                        x0.toNat <<< 9 % 4294967296 +
+                                      0 then
+                                1
+                              else 0) +
+                              n.toNat) %
+                            4294967296) %
+                        4294967296 +
+                      (4294967296 - (BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)).toNat)) %
+                    4294967296 +
+                  (4294967296 - n.toNat >>> 5)) %
+                4294967296) >>>
+              5)) %
+        4294967296)
+at the end: case refine_3
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+a0 : Word
+x0 : BitVec 32
+hnn : ¬a0 = 0#32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 32
+B0b0 B0b1 B0b2 B0b3 B0b4 B0b5 B0b6 B0b7 : Byte
+hE : E.Ok image [(b, 8192), (a0, 8)]
+right✝ : BitVec.toNat a0 + 8 < 2 ^ 32
+n✝³ n✝² n✝¹ n✝ n : BitVec 32
+hbnd : 900 ≤ n.toNat
+⊢ (match
+      if
+          3865470566400 ≤
+            (BitVec.toNat B0b0 +
+                    256 *
+                      (BitVec.toNat B0b1 +
+                        256 *
+                          (BitVec.toNat B0b2 +
+                            256 *
+                              (BitVec.toNat B0b3 +
+                                256 *
+                                  (BitVec.toNat B0b4 +
+                                    256 *
+                                      (BitVec.toNat B0b5 + 256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                  (BitVec.toNat B0b0 +
+                      256 *
+                        (BitVec.toNat B0b1 +
+                          256 *
+                            (BitVec.toNat B0b2 +
+                              256 *
+                                (BitVec.toNat B0b3 +
+                                  256 *
+                                    (BitVec.toNat B0b4 +
+                                      256 *
+                                        (BitVec.toNat B0b5 + 256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7))))))) /
+                    32 +
+                x0.toNat * 512) %
+              18446744073709551616 then
+        some
+          ((BitVec.toNat B0b0 +
+                  256 *
+                    (BitVec.toNat B0b1 +
+                      256 *
+                        (BitVec.toNat B0b2 +
+                          256 *
+                            (BitVec.toNat B0b3 +
+                              256 *
+                                (BitVec.toNat B0b4 +
+                                  256 * (BitVec.toNat B0b5 + 256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                (BitVec.toNat B0b0 +
+                    256 *
+                      (BitVec.toNat B0b1 +
+                        256 *
+                          (BitVec.toNat B0b2 +
+                            256 *
+                              (BitVec.toNat B0b3 +
+                                256 *
+                                  (BitVec.toNat B0b4 +
+                                    256 *
+                                      (BitVec.toNat B0b5 + 256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7))))))) /
+                  32 +
+              x0.toNat * 512) %
+            18446744073709551616)
+      else
+        if
+            3865470566400 ≤
+              ((BitVec.toNat B0b0 +
+                            256 *
+                              (BitVec.toNat B0b1 +
+                                256 *
+                                  (BitVec.toNat B0b2 +
+                                    256 *
+                                      (BitVec.toNat B0b3 +
+                                        256 *
+                                          (BitVec.toNat B0b4 +
+                                            256 *
+                                              (BitVec.toNat B0b5 +
+                                                256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                          (BitVec.toNat B0b0 +
+                              256 *
+                                (BitVec.toNat B0b1 +
+                                  256 *
+                                    (BitVec.toNat B0b2 +
+                                      256 *
+                                        (BitVec.toNat B0b3 +
+                                          256 *
+                                            (BitVec.toNat B0b4 +
+                                              256 *
+                                                (BitVec.toNat B0b5 +
+                                                  256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7))))))) /
+                            32 +
+                        x0.toNat * 512) %
+                      18446744073709551616 -
+                    (BitVec.toNat B0b0 +
+                              256 *
+                                (BitVec.toNat B0b1 +
+                                  256 *
+                                    (BitVec.toNat B0b2 +
+                                      256 *
+                                        (BitVec.toNat B0b3 +
+                                          256 *
+                                            (BitVec.toNat B0b4 +
+                                              256 *
+                                                (BitVec.toNat B0b5 +
+                                                  256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                            (BitVec.toNat B0b0 +
+                                256 *
+                                  (BitVec.toNat B0b1 +
+                                    256 *
+                                      (BitVec.toNat B0b2 +
+                                        256 *
+                                          (BitVec.toNat B0b3 +
+                                            256 *
+                                              (BitVec.toNat B0b4 +
+                                                256 *
+                                                  (BitVec.toNat B0b5 +
+                                                    256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7))))))) /
+                              32 +
+                          x0.toNat * 512) %
+                        18446744073709551616 /
+                      32 +
+                  x0.toNat * 512) %
+                18446744073709551616 then
+          some
+            (((BitVec.toNat B0b0 +
+                          256 *
+                            (BitVec.toNat B0b1 +
+                              256 *
+                                (BitVec.toNat B0b2 +
+                                  256 *
+                                    (BitVec.toNat B0b3 +
+                                      256 *
+                                        (BitVec.toNat B0b4 +
+                                          256 *
+                                            (BitVec.toNat B0b5 +
+                                              256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                        (BitVec.toNat B0b0 +
+                            256 *
+                              (BitVec.toNat B0b1 +
+                                256 *
+                                  (BitVec.toNat B0b2 +
+                                    256 *
+                                      (BitVec.toNat B0b3 +
+                                        256 *
+                                          (BitVec.toNat B0b4 +
+                                            256 *
+                                              (BitVec.toNat B0b5 +
+                                                256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7))))))) /
+                          32 +
+                      x0.toNat * 512) %
+                    18446744073709551616 -
+                  (BitVec.toNat B0b0 +
+                            256 *
+                              (BitVec.toNat B0b1 +
+                                256 *
+                                  (BitVec.toNat B0b2 +
+                                    256 *
+                                      (BitVec.toNat B0b3 +
+                                        256 *
+                                          (BitVec.toNat B0b4 +
+                                            256 *
+                                              (BitVec.toNat B0b5 +
+                                                256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                          (BitVec.toNat B0b0 +
+                              256 *
+                                (BitVec.toNat B0b1 +
+                                  256 *
+                                    (BitVec.toNat B0b2 +
+                                      256 *
+                                        (BitVec.toNat B0b3 +
+                                          256 *
+                                            (BitVec.toNat B0b4 +
+                                              256 *
+                                                (BitVec.toNat B0b5 +
+                                                  256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7))))))) /
+                            32 +
+                        x0.toNat * 512) %
+                      18446744073709551616 /
+                    32 +
+                x0.toNat * 512) %
+              18446744073709551616)
+        else
+          if
+              3865470566400 ≤
+                (((BitVec.toNat B0b0 +
+                                    256 *
+                                      (BitVec.toNat B0b1 +
+                                        256 *
+                                          (BitVec.toNat B0b2 +
+                                            256 *
+                                              (BitVec.toNat B0b3 +
+                                                256 *
+                                                  (BitVec.toNat B0b4 +
+                                                    256 *
+                                                      (BitVec.toNat B0b5 +
+                                                        256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                                  (BitVec.toNat B0b0 +
+                                      256 *
+                                        (BitVec.toNat B0b1 +
+                                          256 *
+                                            (BitVec.toNat B0b2 +
+                                              256 *
+                                                (BitVec.toNat B0b3 +
+                                                  256 *
+                                                    (BitVec.toNat B0b4 +
+                                                      256 *
+                                                        (BitVec.toNat B0b5 +
+                                                          256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7))))))) /
+                                    32 +
+                                x0.toNat * 512) %
+                              18446744073709551616 -
+                            (BitVec.toNat B0b0 +
+                                      256 *
+                                        (BitVec.toNat B0b1 +
+                                          256 *
+                                            (BitVec.toNat B0b2 +
+                                              256 *
+                                                (BitVec.toNat B0b3 +
+                                                  256 *
+                                                    (BitVec.toNat B0b4 +
+                                                      256 *
+                                                        (BitVec.toNat B0b5 +
+                                                          256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                                    (BitVec.toNat B0b0 +
+                                        256 *
+                                          (BitVec.toNat B0b1 +
+                                            256 *
+                                              (BitVec.toNat B0b2 +
+                                                256 *
+                                                  (BitVec.toNat B0b3 +
+                                                    256 *
+                                                      (BitVec.toNat B0b4 +
+                                                        256 *
+                                                          (BitVec.toNat B0b5 +
+                                                            256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7))))))) /
+                                      32 +
+                                  x0.toNat * 512) %
+                                18446744073709551616 /
+                              32 +
+                          x0.toNat * 512) %
+                        18446744073709551616 -
+                      ((BitVec.toNat B0b0 +
+                                      256 *
+                                        (BitVec.toNat B0b1 +
+                                          256 *
+                                            (BitVec.toNat B0b2 +
+                                              256 *
+                                                (BitVec.toNat B0b3 +
+                                                  256 *
+                                                    (BitVec.toNat B0b4 +
+                                                      256 *
+                                                        (BitVec.toNat B0b5 +
+                                                          256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                                    (BitVec.toNat B0b0 +
+                                        256 *
+                                          (BitVec.toNat B0b1 +
+                                            256 *
+                                              (BitVec.toNat B0b2 +
+                                                256 *
+                                                  (BitVec.toNat B0b3 +
+                                                    256 *
+                                                      (BitVec.toNat B0b4 +
+                                                        256 *
+                                                          (BitVec.toNat B0b5 +
+                                                            256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7))))))) /
+                                      32 +
+                                  x0.toNat * 512) %
+                                18446744073709551616 -
+                              (BitVec.toNat B0b0 +
+                                        256 *
+                                          (BitVec.toNat B0b1 +
+                                            256 *
+                                              (BitVec.toNat B0b2 +
+                                                256 *
+                                                  (BitVec.toNat B0b3 +
+                                                    256 *
+                                                      (BitVec.toNat B0b4 +
+                                                        256 *
+                                                          (BitVec.toNat B0b5 +
+                                                            256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                                      (BitVec.toNat B0b0 +
+                                          256 *
+                                            (BitVec.toNat B0b1 +
+                                              256 *
+                                                (BitVec.toNat B0b2 +
+                                                  256 *
+                                                    (BitVec.toNat B0b3 +
+                                                      256 *
+                                                        (BitVec.toNat B0b4 +
+                                                          256 *
+                                                            (BitVec.toNat B0b5 +
+                                                              256 *
+                                                                (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7))))))) /
+                                        32 +
+                                    x0.toNat * 512) %
+                                  18446744073709551616 /
+                                32 +
+                            x0.toNat * 512) %
+                          18446744073709551616 /
+                        32 +
+                    x0.toNat * 512) %
+                  18446744073709551616 then
+            some
+              ((((BitVec.toNat B0b0 +
+                                  256 *
+                                    (BitVec.toNat B0b1 +
+                                      256 *
+                                        (BitVec.toNat B0b2 +
+                                          256 *
+                                            (BitVec.toNat B0b3 +
+                                              256 *
+                                                (BitVec.toNat B0b4 +
+                                                  256 *
+                                                    (BitVec.toNat B0b5 +
+                                                      256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                                (BitVec.toNat B0b0 +
+                                    256 *
+                                      (BitVec.toNat B0b1 +
+                                        256 *
+                                          (BitVec.toNat B0b2 +
+                                            256 *
+                                              (BitVec.toNat B0b3 +
+                                                256 *
+                                                  (BitVec.toNat B0b4 +
+                                                    256 *
+                                                      (BitVec.toNat B0b5 +
+                                                        256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7))))))) /
+                                  32 +
+                              x0.toNat * 512) %
+                            18446744073709551616 -
+                          (BitVec.toNat B0b0 +
+                                    256 *
+                                      (BitVec.toNat B0b1 +
+                                        256 *
+                                          (BitVec.toNat B0b2 +
+                                            256 *
+                                              (BitVec.toNat B0b3 +
+                                                256 *
+                                                  (BitVec.toNat B0b4 +
+                                                    256 *
+                                                      (BitVec.toNat B0b5 +
+                                                        256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                                  (BitVec.toNat B0b0 +
+                                      256 *
+                                        (BitVec.toNat B0b1 +
+                                          256 *
+                                            (BitVec.toNat B0b2 +
+                                              256 *
+                                                (BitVec.toNat B0b3 +
+                                                  256 *
+                                                    (BitVec.toNat B0b4 +
+                                                      256 *
+                                                        (BitVec.toNat B0b5 +
+                                                          256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7))))))) /
+                                    32 +
+                                x0.toNat * 512) %
+                              18446744073709551616 /
+                            32 +
+                        x0.toNat * 512) %
+                      18446744073709551616 -
+                    ((BitVec.toNat B0b0 +
+                                    256 *
+                                      (BitVec.toNat B0b1 +
+                                        256 *
+                                          (BitVec.toNat B0b2 +
+                                            256 *
+                                              (BitVec.toNat B0b3 +
+                                                256 *
+                                                  (BitVec.toNat B0b4 +
+                                                    256 *
+                                                      (BitVec.toNat B0b5 +
+                                                        256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                                  (BitVec.toNat B0b0 +
+                                      256 *
+                                        (BitVec.toNat B0b1 +
+                                          256 *
+                                            (BitVec.toNat B0b2 +
+                                              256 *
+                                                (BitVec.toNat B0b3 +
+                                                  256 *
+                                                    (BitVec.toNat B0b4 +
+                                                      256 *
+                                                        (BitVec.toNat B0b5 +
+                                                          256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7))))))) /
+                                    32 +
+                                x0.toNat * 512) %
+                              18446744073709551616 -
+                            (BitVec.toNat B0b0 +
+                                      256 *
+                                        (BitVec.toNat B0b1 +
+                                          256 *
+                                            (BitVec.toNat B0b2 +
+                                              256 *
+                                                (BitVec.toNat B0b3 +
+                                                  256 *
+                                                    (BitVec.toNat B0b4 +
+                                                      256 *
+                                                        (BitVec.toNat B0b5 +
+                                                          256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                                    (BitVec.toNat B0b0 +
+                                        256 *
+                                          (BitVec.toNat B0b1 +
+                                            256 *
+                                              (BitVec.toNat B0b2 +
+                                                256 *
+                                                  (BitVec.toNat B0b3 +
+                                                    256 *
+                                                      (BitVec.toNat B0b4 +
+                                                        256 *
+                                                          (BitVec.toNat B0b5 +
+                                                            256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7))))))) /
+                                      32 +
+                                  x0.toNat * 512) %
+                                18446744073709551616 /
+                              32 +
+                          x0.toNat * 512) %
+                        18446744073709551616 /
+                      32 +
+                  x0.toNat * 512) %
+                18446744073709551616)
+          else
+            if
+                3865470566400 ≤
+                  ((((BitVec.toNat B0b0 +
+                                            256 *
+                                              (BitVec.toNat B0b1 +
+                                                256 *
+                                                  (BitVec.toNat B0b2 +
+                                                    256 *
+                                                      (BitVec.toNat B0b3 +
+                                                        256 *
+                                                          (BitVec.toNat B0b4 +
+                                                            256 *
+                                                              (BitVec.toNat B0b5 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                                          (BitVec.toNat B0b0 +
+                                              256 *
+                                                (BitVec.toNat B0b1 +
+                                                  256 *
+                                                    (BitVec.toNat B0b2 +
+                                                      256 *
+                                                        (BitVec.toNat B0b3 +
+                                                          256 *
+                                                            (BitVec.toNat B0b4 +
+                                                              256 *
+                                                                (BitVec.toNat B0b5 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b6 +
+                                                                      256 * BitVec.toNat B0b7))))))) /
+                                            32 +
+                                        x0.toNat * 512) %
+                                      18446744073709551616 -
+                                    (BitVec.toNat B0b0 +
+                                              256 *
+                                                (BitVec.toNat B0b1 +
+                                                  256 *
+                                                    (BitVec.toNat B0b2 +
+                                                      256 *
+                                                        (BitVec.toNat B0b3 +
+                                                          256 *
+                                                            (BitVec.toNat B0b4 +
+                                                              256 *
+                                                                (BitVec.toNat B0b5 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                                            (BitVec.toNat B0b0 +
+                                                256 *
+                                                  (BitVec.toNat B0b1 +
+                                                    256 *
+                                                      (BitVec.toNat B0b2 +
+                                                        256 *
+                                                          (BitVec.toNat B0b3 +
+                                                            256 *
+                                                              (BitVec.toNat B0b4 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b5 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b6 +
+                                                                        256 * BitVec.toNat B0b7))))))) /
+                                              32 +
+                                          x0.toNat * 512) %
+                                        18446744073709551616 /
+                                      32 +
+                                  x0.toNat * 512) %
+                                18446744073709551616 -
+                              ((BitVec.toNat B0b0 +
+                                              256 *
+                                                (BitVec.toNat B0b1 +
+                                                  256 *
+                                                    (BitVec.toNat B0b2 +
+                                                      256 *
+                                                        (BitVec.toNat B0b3 +
+                                                          256 *
+                                                            (BitVec.toNat B0b4 +
+                                                              256 *
+                                                                (BitVec.toNat B0b5 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                                            (BitVec.toNat B0b0 +
+                                                256 *
+                                                  (BitVec.toNat B0b1 +
+                                                    256 *
+                                                      (BitVec.toNat B0b2 +
+                                                        256 *
+                                                          (BitVec.toNat B0b3 +
+                                                            256 *
+                                                              (BitVec.toNat B0b4 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b5 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b6 +
+                                                                        256 * BitVec.toNat B0b7))))))) /
+                                              32 +
+                                          x0.toNat * 512) %
+                                        18446744073709551616 -
+                                      (BitVec.toNat B0b0 +
+                                                256 *
+                                                  (BitVec.toNat B0b1 +
+                                                    256 *
+                                                      (BitVec.toNat B0b2 +
+                                                        256 *
+                                                          (BitVec.toNat B0b3 +
+                                                            256 *
+                                                              (BitVec.toNat B0b4 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b5 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b6 +
+                                                                        256 * BitVec.toNat B0b7)))))) -
+                                              (BitVec.toNat B0b0 +
+                                                  256 *
+                                                    (BitVec.toNat B0b1 +
+                                                      256 *
+                                                        (BitVec.toNat B0b2 +
+                                                          256 *
+                                                            (BitVec.toNat B0b3 +
+                                                              256 *
+                                                                (BitVec.toNat B0b4 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b5 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b6 +
+                                                                          256 * BitVec.toNat B0b7))))))) /
+                                                32 +
+                                            x0.toNat * 512) %
+                                          18446744073709551616 /
+                                        32 +
+                                    x0.toNat * 512) %
+                                  18446744073709551616 /
+                                32 +
+                            x0.toNat * 512) %
+                          18446744073709551616 -
+                        (((BitVec.toNat B0b0 +
+                                              256 *
+                                                (BitVec.toNat B0b1 +
+                                                  256 *
+                                                    (BitVec.toNat B0b2 +
+                                                      256 *
+                                                        (BitVec.toNat B0b3 +
+                                                          256 *
+                                                            (BitVec.toNat B0b4 +
+                                                              256 *
+                                                                (BitVec.toNat B0b5 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                                            (BitVec.toNat B0b0 +
+                                                256 *
+                                                  (BitVec.toNat B0b1 +
+                                                    256 *
+                                                      (BitVec.toNat B0b2 +
+                                                        256 *
+                                                          (BitVec.toNat B0b3 +
+                                                            256 *
+                                                              (BitVec.toNat B0b4 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b5 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b6 +
+                                                                        256 * BitVec.toNat B0b7))))))) /
+                                              32 +
+                                          x0.toNat * 512) %
+                                        18446744073709551616 -
+                                      (BitVec.toNat B0b0 +
+                                                256 *
+                                                  (BitVec.toNat B0b1 +
+                                                    256 *
+                                                      (BitVec.toNat B0b2 +
+                                                        256 *
+                                                          (BitVec.toNat B0b3 +
+                                                            256 *
+                                                              (BitVec.toNat B0b4 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b5 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b6 +
+                                                                        256 * BitVec.toNat B0b7)))))) -
+                                              (BitVec.toNat B0b0 +
+                                                  256 *
+                                                    (BitVec.toNat B0b1 +
+                                                      256 *
+                                                        (BitVec.toNat B0b2 +
+                                                          256 *
+                                                            (BitVec.toNat B0b3 +
+                                                              256 *
+                                                                (BitVec.toNat B0b4 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b5 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b6 +
+                                                                          256 * BitVec.toNat B0b7))))))) /
+                                                32 +
+                                            x0.toNat * 512) %
+                                          18446744073709551616 /
+                                        32 +
+                                    x0.toNat * 512) %
+                                  18446744073709551616 -
+                                ((BitVec.toNat B0b0 +
+                                                256 *
+                                                  (BitVec.toNat B0b1 +
+                                                    256 *
+                                                      (BitVec.toNat B0b2 +
+                                                        256 *
+                                                          (BitVec.toNat B0b3 +
+                                                            256 *
+                                                              (BitVec.toNat B0b4 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b5 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b6 +
+                                                                        256 * BitVec.toNat B0b7)))))) -
+                                              (BitVec.toNat B0b0 +
+                                                  256 *
+                                                    (BitVec.toNat B0b1 +
+                                                      256 *
+                                                        (BitVec.toNat B0b2 +
+                                                          256 *
+                                                            (BitVec.toNat B0b3 +
+                                                              256 *
+                                                                (BitVec.toNat B0b4 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b5 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b6 +
+                                                                          256 * BitVec.toNat B0b7))))))) /
+                                                32 +
+                                            x0.toNat * 512) %
+                                          18446744073709551616 -
+                                        (BitVec.toNat B0b0 +
+                                                  256 *
+                                                    (BitVec.toNat B0b1 +
+                                                      256 *
+                                                        (BitVec.toNat B0b2 +
+                                                          256 *
+                                                            (BitVec.toNat B0b3 +
+                                                              256 *
+                                                                (BitVec.toNat B0b4 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b5 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b6 +
+                                                                          256 * BitVec.toNat B0b7)))))) -
+                                                (BitVec.toNat B0b0 +
+                                                    256 *
+                                                      (BitVec.toNat B0b1 +
+                                                        256 *
+                                                          (BitVec.toNat B0b2 +
+                                                            256 *
+                                                              (BitVec.toNat B0b3 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b4 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b5 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b6 +
+                                                                            256 * BitVec.toNat B0b7))))))) /
+                                                  32 +
+                                              x0.toNat * 512) %
+                                            18446744073709551616 /
+                                          32 +
+                                      x0.toNat * 512) %
+                                    18446744073709551616 /
+                                  32 +
+                              x0.toNat * 512) %
+                            18446744073709551616 /
+                          32 +
+                      x0.toNat * 512) %
+                    18446744073709551616 then
+              some
+                (((((BitVec.toNat B0b0 +
+                                          256 *
+                                            (BitVec.toNat B0b1 +
+                                              256 *
+                                                (BitVec.toNat B0b2 +
+                                                  256 *
+                                                    (BitVec.toNat B0b3 +
+                                                      256 *
+                                                        (BitVec.toNat B0b4 +
+                                                          256 *
+                                                            (BitVec.toNat B0b5 +
+                                                              256 * (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                                        (BitVec.toNat B0b0 +
+                                            256 *
+                                              (BitVec.toNat B0b1 +
+                                                256 *
+                                                  (BitVec.toNat B0b2 +
+                                                    256 *
+                                                      (BitVec.toNat B0b3 +
+                                                        256 *
+                                                          (BitVec.toNat B0b4 +
+                                                            256 *
+                                                              (BitVec.toNat B0b5 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7))))))) /
+                                          32 +
+                                      x0.toNat * 512) %
+                                    18446744073709551616 -
+                                  (BitVec.toNat B0b0 +
+                                            256 *
+                                              (BitVec.toNat B0b1 +
+                                                256 *
+                                                  (BitVec.toNat B0b2 +
+                                                    256 *
+                                                      (BitVec.toNat B0b3 +
+                                                        256 *
+                                                          (BitVec.toNat B0b4 +
+                                                            256 *
+                                                              (BitVec.toNat B0b5 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                                          (BitVec.toNat B0b0 +
+                                              256 *
+                                                (BitVec.toNat B0b1 +
+                                                  256 *
+                                                    (BitVec.toNat B0b2 +
+                                                      256 *
+                                                        (BitVec.toNat B0b3 +
+                                                          256 *
+                                                            (BitVec.toNat B0b4 +
+                                                              256 *
+                                                                (BitVec.toNat B0b5 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b6 +
+                                                                      256 * BitVec.toNat B0b7))))))) /
+                                            32 +
+                                        x0.toNat * 512) %
+                                      18446744073709551616 /
+                                    32 +
+                                x0.toNat * 512) %
+                              18446744073709551616 -
+                            ((BitVec.toNat B0b0 +
+                                            256 *
+                                              (BitVec.toNat B0b1 +
+                                                256 *
+                                                  (BitVec.toNat B0b2 +
+                                                    256 *
+                                                      (BitVec.toNat B0b3 +
+                                                        256 *
+                                                          (BitVec.toNat B0b4 +
+                                                            256 *
+                                                              (BitVec.toNat B0b5 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                                          (BitVec.toNat B0b0 +
+                                              256 *
+                                                (BitVec.toNat B0b1 +
+                                                  256 *
+                                                    (BitVec.toNat B0b2 +
+                                                      256 *
+                                                        (BitVec.toNat B0b3 +
+                                                          256 *
+                                                            (BitVec.toNat B0b4 +
+                                                              256 *
+                                                                (BitVec.toNat B0b5 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b6 +
+                                                                      256 * BitVec.toNat B0b7))))))) /
+                                            32 +
+                                        x0.toNat * 512) %
+                                      18446744073709551616 -
+                                    (BitVec.toNat B0b0 +
+                                              256 *
+                                                (BitVec.toNat B0b1 +
+                                                  256 *
+                                                    (BitVec.toNat B0b2 +
+                                                      256 *
+                                                        (BitVec.toNat B0b3 +
+                                                          256 *
+                                                            (BitVec.toNat B0b4 +
+                                                              256 *
+                                                                (BitVec.toNat B0b5 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                                            (BitVec.toNat B0b0 +
+                                                256 *
+                                                  (BitVec.toNat B0b1 +
+                                                    256 *
+                                                      (BitVec.toNat B0b2 +
+                                                        256 *
+                                                          (BitVec.toNat B0b3 +
+                                                            256 *
+                                                              (BitVec.toNat B0b4 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b5 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b6 +
+                                                                        256 * BitVec.toNat B0b7))))))) /
+                                              32 +
+                                          x0.toNat * 512) %
+                                        18446744073709551616 /
+                                      32 +
+                                  x0.toNat * 512) %
+                                18446744073709551616 /
+                              32 +
+                          x0.toNat * 512) %
+                        18446744073709551616 -
+                      (((BitVec.toNat B0b0 +
+                                            256 *
+                                              (BitVec.toNat B0b1 +
+                                                256 *
+                                                  (BitVec.toNat B0b2 +
+                                                    256 *
+                                                      (BitVec.toNat B0b3 +
+                                                        256 *
+                                                          (BitVec.toNat B0b4 +
+                                                            256 *
+                                                              (BitVec.toNat B0b5 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                                          (BitVec.toNat B0b0 +
+                                              256 *
+                                                (BitVec.toNat B0b1 +
+                                                  256 *
+                                                    (BitVec.toNat B0b2 +
+                                                      256 *
+                                                        (BitVec.toNat B0b3 +
+                                                          256 *
+                                                            (BitVec.toNat B0b4 +
+                                                              256 *
+                                                                (BitVec.toNat B0b5 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b6 +
+                                                                      256 * BitVec.toNat B0b7))))))) /
+                                            32 +
+                                        x0.toNat * 512) %
+                                      18446744073709551616 -
+                                    (BitVec.toNat B0b0 +
+                                              256 *
+                                                (BitVec.toNat B0b1 +
+                                                  256 *
+                                                    (BitVec.toNat B0b2 +
+                                                      256 *
+                                                        (BitVec.toNat B0b3 +
+                                                          256 *
+                                                            (BitVec.toNat B0b4 +
+                                                              256 *
+                                                                (BitVec.toNat B0b5 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                                            (BitVec.toNat B0b0 +
+                                                256 *
+                                                  (BitVec.toNat B0b1 +
+                                                    256 *
+                                                      (BitVec.toNat B0b2 +
+                                                        256 *
+                                                          (BitVec.toNat B0b3 +
+                                                            256 *
+                                                              (BitVec.toNat B0b4 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b5 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b6 +
+                                                                        256 * BitVec.toNat B0b7))))))) /
+                                              32 +
+                                          x0.toNat * 512) %
+                                        18446744073709551616 /
+                                      32 +
+                                  x0.toNat * 512) %
+                                18446744073709551616 -
+                              ((BitVec.toNat B0b0 +
+                                              256 *
+                                                (BitVec.toNat B0b1 +
+                                                  256 *
+                                                    (BitVec.toNat B0b2 +
+                                                      256 *
+                                                        (BitVec.toNat B0b3 +
+                                                          256 *
+                                                            (BitVec.toNat B0b4 +
+                                                              256 *
+                                                                (BitVec.toNat B0b5 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b6 + 256 * BitVec.toNat B0b7)))))) -
+                                            (BitVec.toNat B0b0 +
+                                                256 *
+                                                  (BitVec.toNat B0b1 +
+                                                    256 *
+                                                      (BitVec.toNat B0b2 +
+                                                        256 *
+                                                          (BitVec.toNat B0b3 +
+                                                            256 *
+                                                              (BitVec.toNat B0b4 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b5 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b6 +
+                                                                        256 * BitVec.toNat B0b7))))))) /
+                                              32 +
+                                          x0.toNat * 512) %
+                                        18446744073709551616 -
+                                      (BitVec.toNat B0b0 +
+                                                256 *
+                                                  (BitVec.toNat B0b1 +
+                                                    256 *
+                                                      (BitVec.toNat B0b2 +
+                                                        256 *
+                                                          (BitVec.toNat B0b3 +
+                                                            256 *
+                                                              (BitVec.toNat B0b4 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b5 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b6 +
+                                                                        256 * BitVec.toNat B0b7)))))) -
+                                              (BitVec.toNat B0b0 +
+                                                  256 *
+                                                    (BitVec.toNat B0b1 +
+                                                      256 *
+                                                        (BitVec.toNat B0b2 +
+                                                          256 *
+                                                            (BitVec.toNat B0b3 +
+                                                              256 *
+                                                                (BitVec.toNat B0b4 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b5 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b6 +
+                                                                          256 * BitVec.toNat B0b7))))))) /
+                                                32 +
+                                            x0.toNat * 512) %
+                                          18446744073709551616 /
+                                        32 +
+                                    x0.toNat * 512) %
+                                  18446744073709551616 /
+                                32 +
+                            x0.toNat * 512) %
+                          18446744073709551616 /
+                        32 +
+                    x0.toNat * 512) %
+                  18446744073709551616)
+            else
+              if
+                  3865470566400 ≤
+                    (((((BitVec.toNat B0b0 +
+                                                    256 *
+                                                      (BitVec.toNat B0b1 +
+                                                        256 *
+                                                          (BitVec.toNat B0b2 +
+                                                            256 *
+                                                              (BitVec.toNat B0b3 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b4 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b5 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b6 +
+                                                                            256 * BitVec.toNat B0b7)))))) -
+                                                  (BitVec.toNat B0b0 +
+                                                      256 *
+                                                        (BitVec.toNat B0b1 +
+                                                          256 *
+                                                            (BitVec.toNat B0b2 +
+                                                              256 *
+                                                                (BitVec.toNat B0b3 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b4 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b5 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b6 +
+                                                                              256 * BitVec.toNat B0b7))))))) /
+                                                    32 +
+                                                x0.toNat * 512) %
+                                              18446744073709551616 -
+                                            (BitVec.toNat B0b0 +
+                                                      256 *
+                                                        (BitVec.toNat B0b1 +
+                                                          256 *
+                                                            (BitVec.toNat B0b2 +
+                                                              256 *
+                                                                (BitVec.toNat B0b3 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b4 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b5 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b6 +
+                                                                              256 * BitVec.toNat B0b7)))))) -
+                                                    (BitVec.toNat B0b0 +
+                                                        256 *
+                                                          (BitVec.toNat B0b1 +
+                                                            256 *
+                                                              (BitVec.toNat B0b2 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b3 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b4 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b5 +
+                                                                            256 *
+                                                                              (BitVec.toNat B0b6 +
+                                                                                256 * BitVec.toNat B0b7))))))) /
+                                                      32 +
+                                                  x0.toNat * 512) %
+                                                18446744073709551616 /
+                                              32 +
+                                          x0.toNat * 512) %
+                                        18446744073709551616 -
+                                      ((BitVec.toNat B0b0 +
+                                                      256 *
+                                                        (BitVec.toNat B0b1 +
+                                                          256 *
+                                                            (BitVec.toNat B0b2 +
+                                                              256 *
+                                                                (BitVec.toNat B0b3 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b4 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b5 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b6 +
+                                                                              256 * BitVec.toNat B0b7)))))) -
+                                                    (BitVec.toNat B0b0 +
+                                                        256 *
+                                                          (BitVec.toNat B0b1 +
+                                                            256 *
+                                                              (BitVec.toNat B0b2 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b3 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b4 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b5 +
+                                                                            256 *
+                                                                              (BitVec.toNat B0b6 +
+                                                                                256 * BitVec.toNat B0b7))))))) /
+                                                      32 +
+                                                  x0.toNat * 512) %
+                                                18446744073709551616 -
+                                              (BitVec.toNat B0b0 +
+                                                        256 *
+                                                          (BitVec.toNat B0b1 +
+                                                            256 *
+                                                              (BitVec.toNat B0b2 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b3 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b4 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b5 +
+                                                                            256 *
+                                                                              (BitVec.toNat B0b6 +
+                                                                                256 * BitVec.toNat B0b7)))))) -
+                                                      (BitVec.toNat B0b0 +
+                                                          256 *
+                                                            (BitVec.toNat B0b1 +
+                                                              256 *
+                                                                (BitVec.toNat B0b2 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b3 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b4 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b5 +
+                                                                              256 *
+                                                                                (BitVec.toNat B0b6 +
+                                                                                  256 * BitVec.toNat B0b7))))))) /
+                                                        32 +
+                                                    x0.toNat * 512) %
+                                                  18446744073709551616 /
+                                                32 +
+                                            x0.toNat * 512) %
+                                          18446744073709551616 /
+                                        32 +
+                                    x0.toNat * 512) %
+                                  18446744073709551616 -
+                                (((BitVec.toNat B0b0 +
+                                                      256 *
+                                                        (BitVec.toNat B0b1 +
+                                                          256 *
+                                                            (BitVec.toNat B0b2 +
+                                                              256 *
+                                                                (BitVec.toNat B0b3 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b4 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b5 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b6 +
+                                                                              256 * BitVec.toNat B0b7)))))) -
+                                                    (BitVec.toNat B0b0 +
+                                                        256 *
+                                                          (BitVec.toNat B0b1 +
+                                                            256 *
+                                                              (BitVec.toNat B0b2 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b3 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b4 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b5 +
+                                                                            256 *
+                                                                              (BitVec.toNat B0b6 +
+                                                                                256 * BitVec.toNat B0b7))))))) /
+                                                      32 +
+                                                  x0.toNat * 512) %
+                                                18446744073709551616 -
+                                              (BitVec.toNat B0b0 +
+                                                        256 *
+                                                          (BitVec.toNat B0b1 +
+                                                            256 *
+                                                              (BitVec.toNat B0b2 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b3 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b4 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b5 +
+                                                                            256 *
+                                                                              (BitVec.toNat B0b6 +
+                                                                                256 * BitVec.toNat B0b7)))))) -
+                                                      (BitVec.toNat B0b0 +
+                                                          256 *
+                                                            (BitVec.toNat B0b1 +
+                                                              256 *
+                                                                (BitVec.toNat B0b2 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b3 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b4 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b5 +
+                                                                              256 *
+                                                                                (BitVec.toNat B0b6 +
+                                                                                  256 * BitVec.toNat B0b7))))))) /
+                                                        32 +
+                                                    x0.toNat * 512) %
+                                                  18446744073709551616 /
+                                                32 +
+                                            x0.toNat * 512) %
+                                          18446744073709551616 -
+                                        ((BitVec.toNat B0b0 +
+                                                        256 *
+                                                          (BitVec.toNat B0b1 +
+                                                            256 *
+                                                              (BitVec.toNat B0b2 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b3 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b4 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b5 +
+                                                                            256 *
+                                                                              (BitVec.toNat B0b6 +
+                                                                                256 * BitVec.toNat B0b7)))))) -
+                                                      (BitVec.toNat B0b0 +
+                                                          256 *
+                                                            (BitVec.toNat B0b1 +
+                                                              256 *
+                                                                (BitVec.toNat B0b2 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b3 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b4 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b5 +
+                                                                              256 *
+                                                                                (BitVec.toNat B0b6 +
+                                                                                  256 * BitVec.toNat B0b7))))))) /
+                                                        32 +
+                                                    x0.toNat * 512) %
+                                                  18446744073709551616 -
+                                                (BitVec.toNat B0b0 +
+                                                          256 *
+                                                            (BitVec.toNat B0b1 +
+                                                              256 *
+                                                                (BitVec.toNat B0b2 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b3 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b4 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b5 +
+                                                                              256 *
+                                                                                (BitVec.toNat B0b6 +
+                                                                                  256 * BitVec.toNat B0b7)))))) -
+                                                        (BitVec.toNat B0b0 +
+                                                            256 *
+                                                              (BitVec.toNat B0b1 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b2 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b3 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b4 +
+                                                                            256 *
+                                                                              (BitVec.toNat B0b5 +
+                                                                                256 *
+                                                                                  (BitVec.toNat B0b6 +
+                                                                                    256 * BitVec.toNat B0b7))))))) /
+                                                          32 +
+                                                      x0.toNat * 512) %
+                                                    18446744073709551616 /
+                                                  32 +
+                                              x0.toNat * 512) %
+                                            18446744073709551616 /
+                                          32 +
+                                      x0.toNat * 512) %
+                                    18446744073709551616 /
+                                  32 +
+                              x0.toNat * 512) %
+                            18446744073709551616 -
+                          ((((BitVec.toNat B0b0 +
+                                                      256 *
+                                                        (BitVec.toNat B0b1 +
+                                                          256 *
+                                                            (BitVec.toNat B0b2 +
+                                                              256 *
+                                                                (BitVec.toNat B0b3 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b4 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b5 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b6 +
+                                                                              256 * BitVec.toNat B0b7)))))) -
+                                                    (BitVec.toNat B0b0 +
+                                                        256 *
+                                                          (BitVec.toNat B0b1 +
+                                                            256 *
+                                                              (BitVec.toNat B0b2 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b3 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b4 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b5 +
+                                                                            256 *
+                                                                              (BitVec.toNat B0b6 +
+                                                                                256 * BitVec.toNat B0b7))))))) /
+                                                      32 +
+                                                  x0.toNat * 512) %
+                                                18446744073709551616 -
+                                              (BitVec.toNat B0b0 +
+                                                        256 *
+                                                          (BitVec.toNat B0b1 +
+                                                            256 *
+                                                              (BitVec.toNat B0b2 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b3 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b4 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b5 +
+                                                                            256 *
+                                                                              (BitVec.toNat B0b6 +
+                                                                                256 * BitVec.toNat B0b7)))))) -
+                                                      (BitVec.toNat B0b0 +
+                                                          256 *
+                                                            (BitVec.toNat B0b1 +
+                                                              256 *
+                                                                (BitVec.toNat B0b2 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b3 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b4 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b5 +
+                                                                              256 *
+                                                                                (BitVec.toNat B0b6 +
+                                                                                  256 * BitVec.toNat B0b7))))))) /
+                                                        32 +
+                                                    x0.toNat * 512) %
+                                                  18446744073709551616 /
+                                                32 +
+                                            x0.toNat * 512) %
+                                          18446744073709551616 -
+                                        ((BitVec.toNat B0b0 +
+                                                        256 *
+                                                          (BitVec.toNat B0b1 +
+                                                            256 *
+                                                              (BitVec.toNat B0b2 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b3 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b4 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b5 +
+                                                                            256 *
+                                                                              (BitVec.toNat B0b6 +
+                                                                                256 * BitVec.toNat B0b7)))))) -
+                                                      (BitVec.toNat B0b0 +
+                                                          256 *
+                                                            (BitVec.toNat B0b1 +
+                                                              256 *
+                                                                (BitVec.toNat B0b2 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b3 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b4 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b5 +
+                                                                              256 *
+                                                                                (BitVec.toNat B0b6 +
+                                                                                  256 * BitVec.toNat B0b7))))))) /
+                                                        32 +
+                                                    x0.toNat * 512) %
+                                                  18446744073709551616 -
+                                                (BitVec.toNat B0b0 +
+                                                          256 *
+                                                            (BitVec.toNat B0b1 +
+                                                              256 *
+                                                                (BitVec.toNat B0b2 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b3 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b4 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b5 +
+                                                                              256 *
+                                                                                (BitVec.toNat B0b6 +
+                                                                                  256 * BitVec.toNat B0b7)))))) -
+                                                        (BitVec.toNat B0b0 +
+                                                            256 *
+                                                              (BitVec.toNat B0b1 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b2 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b3 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b4 +
+                                                                            256 *
+                                                                              (BitVec.toNat B0b5 +
+                                                                                256 *
+                                                                                  (BitVec.toNat B0b6 +
+                                                                                    256 * BitVec.toNat B0b7))))))) /
+                                                          32 +
+                                                      x0.toNat * 512) %
+                                                    18446744073709551616 /
+                                                  32 +
+                                              x0.toNat * 512) %
+                                            18446744073709551616 /
+                                          32 +
+                                      x0.toNat * 512) %
+                                    18446744073709551616 -
+                                  (((BitVec.toNat B0b0 +
+                                                        256 *
+                                                          (BitVec.toNat B0b1 +
+                                                            256 *
+                                                              (BitVec.toNat B0b2 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b3 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b4 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b5 +
+                                                                            256 *
+                                                                              (BitVec.toNat B0b6 +
+                                                                                256 * BitVec.toNat B0b7)))))) -
+                                                      (BitVec.toNat B0b0 +
+                                                          256 *
+                                                            (BitVec.toNat B0b1 +
+                                                              256 *
+                                                                (BitVec.toNat B0b2 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b3 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b4 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b5 +
+                                                                              256 *
+                                                                                (BitVec.toNat B0b6 +
+                                                                                  256 * BitVec.toNat B0b7))))))) /
+                                                        32 +
+                                                    x0.toNat * 512) %
+                                                  18446744073709551616 -
+                                                (BitVec.toNat B0b0 +
+                                                          256 *
+                                                            (BitVec.toNat B0b1 +
+                                                              256 *
+                                                                (BitVec.toNat B0b2 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b3 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b4 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b5 +
+                                                                              256 *
+                                                                                (BitVec.toNat B0b6 +
+                                                                                  256 * BitVec.toNat B0b7)))))) -
+                                                        (BitVec.toNat B0b0 +
+                                                            256 *
+                                                              (BitVec.toNat B0b1 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b2 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b3 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b4 +
+                                                                            256 *
+                                                                              (BitVec.toNat B0b5 +
+                                                                                256 *
+                                                                                  (BitVec.toNat B0b6 +
+                                                                                    256 * BitVec.toNat B0b7))))))) /
+                                                          32 +
+                                                      x0.toNat * 512) %
+                                                    18446744073709551616 /
+                                                  32 +
+                                              x0.toNat * 512) %
+                                            18446744073709551616 -
+                                          ((BitVec.toNat B0b0 +
+                                                          256 *
+                                                            (BitVec.toNat B0b1 +
+                                                              256 *
+                                                                (BitVec.toNat B0b2 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b3 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b4 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b5 +
+                                                                              256 *
+                                                                                (BitVec.toNat B0b6 +
+                                                                                  256 * BitVec.toNat B0b7)))))) -
+                                                        (BitVec.toNat B0b0 +
+                                                            256 *
+                                                              (BitVec.toNat B0b1 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b2 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b3 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b4 +
+                                                                            256 *
+                                                                              (BitVec.toNat B0b5 +
+                                                                                256 *
+                                                                                  (BitVec.toNat B0b6 +
+                                                                                    256 * BitVec.toNat B0b7))))))) /
+                                                          32 +
+                                                      x0.toNat * 512) %
+                                                    18446744073709551616 -
+                                                  (BitVec.toNat B0b0 +
+                                                            256 *
+                                                              (BitVec.toNat B0b1 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b2 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b3 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b4 +
+                                                                            256 *
+                                                                              (BitVec.toNat B0b5 +
+                                                                                256 *
+                                                                                  (BitVec.toNat B0b6 +
+                                                                                    256 * BitVec.toNat B0b7)))))) -
+                                                          (BitVec.toNat B0b0 +
+                                                              256 *
+                                                                (BitVec.toNat B0b1 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b2 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b3 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b4 +
+                                                                              256 *
+                                                                                (BitVec.toNat B0b5 +
+                                                                                  256 *
+                                                                                    (BitVec.toNat B0b6 +
+                                                                                      256 * BitVec.toNat B0b7))))))) /
+                                                            32 +
+                                                        x0.toNat * 512) %
+                                                      18446744073709551616 /
+                                                    32 +
+                                                x0.toNat * 512) %
+                                              18446744073709551616 /
+                                            32 +
+                                        x0.toNat * 512) %
+                                      18446744073709551616 /
+                                    32 +
+                                x0.toNat * 512) %
+                              18446744073709551616 /
+                            32 +
+                        x0.toNat * 512) %
+                      18446744073709551616 then
+                some
+                  ((((((BitVec.toNat B0b0 +
+                                                  256 *
+                                                    (BitVec.toNat B0b1 +
+                                                      256 *
+                                                        (BitVec.toNat B0b2 +
+                                                          256 *
+                                                            (BitVec.toNat B0b3 +
+                                                              256 *
+                                                                (BitVec.toNat B0b4 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b5 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b6 +
+                                                                          256 * BitVec.toNat B0b7)))))) -
+                                                (BitVec.toNat B0b0 +
+                                                    256 *
+                                                      (BitVec.toNat B0b1 +
+                                                        256 *
+                                                          (BitVec.toNat B0b2 +
+                                                            256 *
+                                                              (BitVec.toNat B0b3 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b4 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b5 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b6 +
+                                                                            256 * BitVec.toNat B0b7))))))) /
+                                                  32 +
+                                              x0.toNat * 512) %
+                                            18446744073709551616 -
+                                          (BitVec.toNat B0b0 +
+                                                    256 *
+                                                      (BitVec.toNat B0b1 +
+                                                        256 *
+                                                          (BitVec.toNat B0b2 +
+                                                            256 *
+                                                              (BitVec.toNat B0b3 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b4 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b5 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b6 +
+                                                                            256 * BitVec.toNat B0b7)))))) -
+                                                  (BitVec.toNat B0b0 +
+                                                      256 *
+                                                        (BitVec.toNat B0b1 +
+                                                          256 *
+                                                            (BitVec.toNat B0b2 +
+                                                              256 *
+                                                                (BitVec.toNat B0b3 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b4 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b5 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b6 +
+                                                                              256 * BitVec.toNat B0b7))))))) /
+                                                    32 +
+                                                x0.toNat * 512) %
+                                              18446744073709551616 /
+                                            32 +
+                                        x0.toNat * 512) %
+                                      18446744073709551616 -
+                                    ((BitVec.toNat B0b0 +
+                                                    256 *
+                                                      (BitVec.toNat B0b1 +
+                                                        256 *
+                                                          (BitVec.toNat B0b2 +
+                                                            256 *
+                                                              (BitVec.toNat B0b3 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b4 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b5 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b6 +
+                                                                            256 * BitVec.toNat B0b7)))))) -
+                                                  (BitVec.toNat B0b0 +
+                                                      256 *
+                                                        (BitVec.toNat B0b1 +
+                                                          256 *
+                                                            (BitVec.toNat B0b2 +
+                                                              256 *
+                                                                (BitVec.toNat B0b3 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b4 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b5 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b6 +
+                                                                              256 * BitVec.toNat B0b7))))))) /
+                                                    32 +
+                                                x0.toNat * 512) %
+                                              18446744073709551616 -
+                                            (BitVec.toNat B0b0 +
+                                                      256 *
+                                                        (BitVec.toNat B0b1 +
+                                                          256 *
+                                                            (BitVec.toNat B0b2 +
+                                                              256 *
+                                                                (BitVec.toNat B0b3 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b4 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b5 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b6 +
+                                                                              256 * BitVec.toNat B0b7)))))) -
+                                                    (BitVec.toNat B0b0 +
+                                                        256 *
+                                                          (BitVec.toNat B0b1 +
+                                                            256 *
+                                                              (BitVec.toNat B0b2 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b3 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b4 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b5 +
+                                                                            256 *
+                                                                              (BitVec.toNat B0b6 +
+                                                                                256 * BitVec.toNat B0b7))))))) /
+                                                      32 +
+                                                  x0.toNat * 512) %
+                                                18446744073709551616 /
+                                              32 +
+                                          x0.toNat * 512) %
+                                        18446744073709551616 /
+                                      32 +
+                                  x0.toNat * 512) %
+                                18446744073709551616 -
+                              (((BitVec.toNat B0b0 +
+                                                    256 *
+                                                      (BitVec.toNat B0b1 +
+                                                        256 *
+                                                          (BitVec.toNat B0b2 +
+                                                            256 *
+                                                              (BitVec.toNat B0b3 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b4 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b5 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b6 +
+                                                                            256 * BitVec.toNat B0b7)))))) -
+                                                  (BitVec.toNat B0b0 +
+                                                      256 *
+                                                        (BitVec.toNat B0b1 +
+                                                          256 *
+                                                            (BitVec.toNat B0b2 +
+                                                              256 *
+                                                                (BitVec.toNat B0b3 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b4 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b5 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b6 +
+                                                                              256 * BitVec.toNat B0b7))))))) /
+                                                    32 +
+                                                x0.toNat * 512) %
+                                              18446744073709551616 -
+                                            (BitVec.toNat B0b0 +
+                                                      256 *
+                                                        (BitVec.toNat B0b1 +
+                                                          256 *
+                                                            (BitVec.toNat B0b2 +
+                                                              256 *
+                                                                (BitVec.toNat B0b3 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b4 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b5 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b6 +
+                                                                              256 * BitVec.toNat B0b7)))))) -
+                                                    (BitVec.toNat B0b0 +
+                                                        256 *
+                                                          (BitVec.toNat B0b1 +
+                                                            256 *
+                                                              (BitVec.toNat B0b2 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b3 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b4 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b5 +
+                                                                            256 *
+                                                                              (BitVec.toNat B0b6 +
+                                                                                256 * BitVec.toNat B0b7))))))) /
+                                                      32 +
+                                                  x0.toNat * 512) %
+                                                18446744073709551616 /
+                                              32 +
+                                          x0.toNat * 512) %
+                                        18446744073709551616 -
+                                      ((BitVec.toNat B0b0 +
+                                                      256 *
+                                                        (BitVec.toNat B0b1 +
+                                                          256 *
+                                                            (BitVec.toNat B0b2 +
+                                                              256 *
+                                                                (BitVec.toNat B0b3 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b4 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b5 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b6 +
+                                                                              256 * BitVec.toNat B0b7)))))) -
+                                                    (BitVec.toNat B0b0 +
+                                                        256 *
+                                                          (BitVec.toNat B0b1 +
+                                                            256 *
+                                                              (BitVec.toNat B0b2 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b3 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b4 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b5 +
+                                                                            256 *
+                                                                              (BitVec.toNat B0b6 +
+                                                                                256 * BitVec.toNat B0b7))))))) /
+                                                      32 +
+                                                  x0.toNat * 512) %
+                                                18446744073709551616 -
+                                              (BitVec.toNat B0b0 +
+                                                        256 *
+                                                          (BitVec.toNat B0b1 +
+                                                            256 *
+                                                              (BitVec.toNat B0b2 +
+                                                                256 *
+                                                                  (BitVec.toNat B0b3 +
+                                                                    256 *
+                                                                      (BitVec.toNat B0b4 +
+                                                                        256 *
+                                                                          (BitVec.toNat B0b5 +
+                                                                            256 *
+                                                                              (BitVec.toNat B0b6 +
+                                                                                256 * BitVec.toNat B0b7)))))) -
+                                                      (BitVec.toNat B0b0 +
+                                                          256 *
+                                                            (BitVec.toNat B0b1 +
+                                                              256 *
+                                                                (BitVec.toNat B0b2 +
+                                                                  256 *
+                                                                    (BitVec.toNat B0b3 +
+                                                                      256 *
+                                                                        (BitVec.toNat B0b4 +
+                                                                          256 *
+                                                                            (BitVec.toNat B0b5 +
+                                                                              256 *
+                                                                                (BitVec.toNat B0b6 +
+                                                                                  256 * BitVec.toNat B0b7))))))) /
+                                                        32 +
+                                                    x0.toNat * 512) %
+                                                  18446744073709551616 /
+                                                32 +
+                                            x0.toNat * 512) %
+                                          18446744073709551616 /
+                                        32 +
+                                    x0.toNat * 512) %
+                                  18446744073709551616 /
+                                32 +
+                            ⋯) %
+                          ⋯ -
+                        ⋯ +
+                      ⋯) %
+                    ⋯)
+              else ⋯ with
+    | ⋯ => ⋯
+    | ⋯ => ⋯) =
+    ⋯
+round: proved in 23 ms
+fnf goal: ↑n✝.toNat + 4030726144 * ↑n.toNat + 1008 * ↑x0.toNat + -1 * ((↑n✝.toNat + 31 * (↑n✝.toNat / 32)) / 32) =
+  ↑n✝.toNat + 4294967296 * ↑n.toNat + 1024 * ↑x0.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27)) +
+                      4294967296 *
+                        ((↑n✝.toNat + 512 * ↑x0.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) /
+                          4294967296) +
+                    4294967295 *
+                      ↑(BitVec.toNat
+                          ((n✝ + x0 <<< 9 - (n✝ >>> 5 ||| n <<< 27)) >>> 5 |||
+                            (n +
+                                      BitVec.setWidth 32
+                                        (BitVec.ofBool
+                                          (decide
+                                            (4294967296 ≤
+                                              (n✝.toNat + (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) %
+                                                    4294967296 +
+                                                  x0.toNat <<< 9 % 4294967296 +
+                                                0))) +
+                                    x0 >>> 23 -
+                                  BitVec.setWidth 32
+                                    (BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)) -
+                                n >>> 5) <<<
+                              27)) +
+                  18446744069414584320 *
+                    ((↑n✝.toNat + 512 * ↑x0.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27)) +
+                        4294967295 *
+                          ↑(BitVec.toNat
+                              ((n✝ + x0 <<< 9 - (n✝ >>> 5 ||| n <<< 27)) >>> 5 |||
+                                (n +
+                                          BitVec.setWidth 32
+                                            (BitVec.ofBool
+                                              (decide
+                                                (4294967296 ≤
+                                                  (n✝.toNat + (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) %
+                                                        4294967296 +
+                                                      x0.toNat <<< 9 % 4294967296 +
+                                                    0))) +
+                                        x0 >>> 23 -
+                                      BitVec.setWidth 32
+                                        (BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)) -
+                                    n >>> 5) <<<
+                                  27))) /
+                      4294967296) +
+                17870283321406128128 *
+                  ((↑n✝.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) / 4294967296) +
+              17870283321406128128 * ↑(BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)).toNat +
+            17870283321406128128 * (↑n.toNat / 32) +
+          576460752303423488 *
+            ((↑n✝.toNat + 4294967296 * ↑n.toNat + 512 * ↑x0.toNat +
+                      4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27)) +
+                    18446744069414584320 *
+                      ((↑n✝.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) / 4294967296) +
+                  18446744069414584320 *
+                    ↑(BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)).toNat +
+                18446744069414584320 * (↑n.toNat / 32)) /
+              18446744073709551616) +
+        18446744069414584320 *
+          ↑(BitVec.ofBool
+                !decide
+                    (BitVec.toNat
+                        ((n✝ + x0 <<< 9 - (n✝ >>> 5 ||| n <<< 27)) >>> 5 |||
+                          (n +
+                                    BitVec.setWidth 32
+                                      (BitVec.ofBool
+                                        (decide
+                                          (4294967296 ≤
+                                            (n✝.toNat + (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) %
+                                                  4294967296 +
+                                                x0.toNat <<< 9 % 4294967296 +
+                                              0))) +
+                                  x0 >>> 23 -
+                                BitVec.setWidth 32
+                                  (BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)) -
+                              n >>> 5) <<<
+                            27) ≤
+                      ((x0.toNat <<< 9 % 4294967296 + n✝.toNat) % 4294967296 +
+                          (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) %
+                        4294967296)).toNat +
+      18446744069414584320 *
+        ((↑n✝.toNat + 4294967296 * ↑n.toNat + 512 * ↑x0.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27)) +
+                133143986176 * ((↑n✝.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) / 4294967296) +
+              133143986176 * ↑(BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)).toNat +
+            133143986176 * (↑n.toNat / 32)) /
+          137438953472) +
+    -18446744073709551616 *
+      ((↑n✝.toNat + 4294967296 * ↑n.toNat + 512 * ↑x0.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27)) +
+                        4294967296 *
+                          ((↑n✝.toNat + 1024 * ↑x0.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27)) +
+                              4294967295 *
+                                ↑(BitVec.toNat
+                                    ((n✝ + x0 <<< 9 - (n✝ >>> 5 ||| n <<< 27)) >>> 5 |||
+                                      (n +
+                                                BitVec.setWidth 32
+                                                  (BitVec.ofBool
+                                                    (decide
+                                                      (4294967296 ≤
+                                                        (n✝.toNat +
+                                                                (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) %
+                                                              4294967296 +
+                                                            x0.toNat <<< 9 % 4294967296 +
+                                                          0))) +
+                                              x0 >>> 23 -
+                                            BitVec.setWidth 32
+                                              (BitVec.ofBool
+                                                !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)) -
+                                          n >>> 5) <<<
+                                        27))) /
+                            4294967296) +
+                      18446744069414584320 *
+                        ((↑n✝.toNat + 512 * ↑x0.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27)) +
+                            4294967295 *
+                              ↑(BitVec.toNat
+                                  ((n✝ + x0 <<< 9 - (n✝ >>> 5 ||| n <<< 27)) >>> 5 |||
+                                    (n +
+                                              BitVec.setWidth 32
+                                                (BitVec.ofBool
+                                                  (decide
+                                                    (4294967296 ≤
+                                                      (n✝.toNat + (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) %
+                                                            4294967296 +
+                                                          x0.toNat <<< 9 % 4294967296 +
+                                                        0))) +
+                                            x0 >>> 23 -
+                                          BitVec.setWidth 32
+                                            (BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)) -
+                                        n >>> 5) <<<
+                                      27))) /
+                          4294967296) +
+                    17870283321406128128 *
+                      ((↑n✝.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) / 4294967296) +
+                  17870283321406128128 *
+                    ↑(BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)).toNat +
+                17870283321406128128 * (↑n.toNat / 32) +
+              576460752303423488 *
+                ((↑n✝.toNat + 4294967296 * ↑n.toNat + 512 * ↑x0.toNat +
+                          4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27)) +
+                        18446744069414584320 *
+                          ((↑n✝.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) / 4294967296) +
+                      18446744069414584320 *
+                        ↑(BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)).toNat +
+                    18446744069414584320 * (↑n.toNat / 32)) /
+                  18446744073709551616) +
+            18446744069414584320 *
+              ↑(BitVec.ofBool
+                    !decide
+                        (BitVec.toNat
+                            ((n✝ + x0 <<< 9 - (n✝ >>> 5 ||| n <<< 27)) >>> 5 |||
+                              (n +
+                                        BitVec.setWidth 32
+                                          (BitVec.ofBool
+                                            (decide
+                                              (4294967296 ≤
+                                                (n✝.toNat + (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) %
+                                                      4294967296 +
+                                                    x0.toNat <<< 9 % 4294967296 +
+                                                  0))) +
+                                      x0 >>> 23 -
+                                    BitVec.setWidth 32
+                                      (BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)) -
+                                  n >>> 5) <<<
+                                27) ≤
+                          ((x0.toNat <<< 9 % 4294967296 + n✝.toNat) % 4294967296 +
+                              (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) %
+                            4294967296)).toNat +
+          18446744069414584320 *
+            ((↑n✝.toNat + 4294967296 * ↑n.toNat + 512 * ↑x0.toNat +
+                      4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27)) +
+                    133143986176 * ((↑n✝.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) / 4294967296) +
+                  133143986176 * ↑(BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)).toNat +
+                133143986176 * (↑n.toNat / 32)) /
+              137438953472)) /
+        18446744073709551616)
+round: OPEN in 25 ms: BitVec.toNat B0b0 +
+    256 * (BitVec.toNat B0b1 + 256 * (BitVec.toNat B0b2 + 256 * (BitVec.toNat B0b3 + 256 * n✝².toNat))) =
+  n✝³.toNat + 4294967296 * n✝².toNat
+fnf of: W.toNat + 4294967296 * n.toNat - (W.toNat + 4294967296 * n.toNat) / 32 + 512 * x0.toNat =
+  ((x0.toNat <<< 9 % 4294967296 + n✝.toNat) % 4294967296 + (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) %
+      4294967296 +
+    4294967296 *
+      ((((x0.toNat >>> 23 +
+                  ((if
+                          4294967296 ≤
+                            (n✝.toNat + (4294967296 - BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) % 4294967296 +
+                                x0.toNat <<< 9 % 4294967296 +
+                              0 then
+                        1
+                      else 0) +
+                      n.toNat) %
+                    4294967296) %
+                4294967296 +
+              (4294967296 - (BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)).toNat)) %
+            4294967296 +
+          (4294967296 - n.toNat >>> 5)) %
+        4294967296)
+fnf goal: ↑W.toNat + 4160749568 * ↑n.toNat + -1 * (↑W.toNat / 32) + 512 * ↑x0.toNat =
+  4294967296 * ↑n.toNat + 512 * ↑x0.toNat + ↑n✝.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27)) +
+          18446744069414584320 * ((↑n✝.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) / 4294967296) +
+        18446744069414584320 * ↑(BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)).toNat +
+      18446744069414584320 * (↑n.toNat / 32) +
+    -18446744073709551616 *
+      ((4294967296 * ↑n.toNat + 512 * ↑x0.toNat + ↑n✝.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27)) +
+              18446744069414584320 * ((↑n✝.toNat + 4294967295 * ↑(BitVec.toNat (n✝ >>> 5 ||| n <<< 27))) / 4294967296) +
+            18446744069414584320 * ↑(BitVec.ofBool !decide (BitVec.toNat (n✝ >>> 5 ||| n <<< 27) ≤ n✝.toNat)).toNat +
+          18446744069414584320 * (↑n.toNat / 32)) /
+        18446744073709551616)
