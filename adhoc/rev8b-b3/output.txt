@@ -1,0 +1,4 @@
+example long_plain: exit status 0
+[1 lines with terms left out]
+example long_lamp: exit status 0
+[1 lines with terms left out]

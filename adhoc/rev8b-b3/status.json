@@ -1,0 +1,35 @@
+{
+ "name": "rev8b-b3",
+ "tool": "arm2lean",
+ "tool_commit": "9b83e7fa0433e855536b749267ae3c2692d67e0c",
+ "script": "scratch/review-a64-8b/run.sh",
+ "stage": "script",
+ "args": [
+  "long_plain",
+  "long_lamp"
+ ],
+ "build": true,
+ "minutes": 35,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 182.3,
+ "lines_total": 4,
+ "output_bytes_total": 1406,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2424,
+ "cgroup_peak_mb": 2656,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 4,
+ "files": [
+  "long_lamp.txt",
+  "long_plain.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53014189169,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53014189169",
+ "runner_result": "success"
+}
