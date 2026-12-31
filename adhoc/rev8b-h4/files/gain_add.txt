@@ -1,0 +1,99 @@
+== gain_add
+/tmp/tmp.2YBPqTvooh/Proof/Image_meets_any.lean:10:72: error: not solved: fD : Nat → Nat → Byte
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 : Word
+B1 : List Byte
+a1 : Word
+hE : E.Ok image [(536870912#64, 8), (b, 8192), (a0, B0.length), (a1, B1.length)]
+u2 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝³ : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+right✝² : BitVec.toNat a1 + B1.length < 2 ^ 64
+right✝¹ : B1.length = 1
+right✝ : B0.length = 4
+j : Nat
+hj✝ : j < B0.length
+hj : 0 < B0.length
+⊢ fD 0 4 ||| B1.getD 0 0#8 ^^^ fD 0 0 = B1.getD 0 0#8 ^^^ 9#8
+start data was read as unknown bytes: the run with loop summaries is left to a later attempt
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+loops: 0 summaries, 9 trial runs, at most 11 open conditions at one branch of a path
+the run with loop summaries started after 4329 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+/tmp/tmp.2YBPqTvooh/Proof/Image_meets_any.lean:10:72: error: not solved: case left.h.isTrue
+fD : Nat → Nat → Byte
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 : Word
+B1 : List Byte
+a1 : Word
+hE : E.Ok image [(536870912#64, 8), (b, 8192), (a0, B0.length), (a1, B1.length)]
+u2 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝³ : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+right✝² : BitVec.toNat a1 + B1.length < 2 ^ 64
+fl✝ : Flags
+t13 : BitVec 64
+fl : Flags
+t11 : BitVec 64
+right✝¹ : B1.length = 1
+right✝ : B0.length = 4
+hj : 0 < B0.length
+⊢ Arm64.Prove.gen 4
+      (fun i =>
+        BitVec.setWidth 64 (fD 0 4) ||| BitVec.setWidth 64 (B1.getD i.toNat 0#8) ^^^ BitVec.setWidth 64 (fD 0 0))
+      0 =
+    B1.getD 0 0#8 ^^^ 9#8
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+meets start data; data; start-data; -; Classical.choice, Quot.sound, propext
+meets; data; conditional; premise: start values of the ranges that this function reaches, not of every writable section; Classical.choice, Quot.sound, propext
+callable start data; data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 17.7, "peak_mb": 1750, "upgrade_seconds": 3.4, "upgrade_needs": 7.9, "callable": true, "check_seconds": 3.9, "label": "start-data", "claim": "meets start data", "axioms": ["Classical.choice", "Quot.sound", "propext"], "any_data": "contract goal not solved", "elf_sha256": "1b5a6e873deceb184bacea29500abae1fcd3e5da6c4e8c7cc740ab32c3a49a9c", "bytes_checked": 104, "prover_sha256": "43d3ef3730635c27d1534268a83bf8f9906b5e200ed303a8e0151422648611a9", "prover_commit": "468001c00e776c79da0833d8df8884f371b089d0", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.2YBPqTvooh/Proof/Image_callable.lean
+-- log
+later loop 268435524: a summary is due after 8 paths and 9 turns
+with loop summaries, since: a loop with a summary, after one that was unrolled
+later loop 268435524: a summary is due after 8 paths and 9 turns
+without loop summaries and without the rule for later loops, since: not solved: case left.h.isTrue

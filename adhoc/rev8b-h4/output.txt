@@ -1,0 +1,9 @@
+[6 lines with terms left out]
+example gain_add: exit status 1
+[6 lines with terms left out]
+extra compiled
+[1 lines with terms left out]
+extra2 compiled
+[1 lines with terms left out]
+longer compiled
+[3 lines with terms left out]

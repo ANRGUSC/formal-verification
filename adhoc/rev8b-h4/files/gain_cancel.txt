@@ -1,0 +1,13 @@
+== gain_cancel
+loops: 0 summaries, 6 trial runs, at most 11 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets any data; data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 22.8, "peak_mb": 1963, "callable": true, "check_seconds": 4.5, "label": "unconditional", "claim": "meets any data", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "3a4aa8e5e9b87cb1942fb462628e24d626edf11ef7b24be2bf9869777963f7aa", "bytes_checked": 92, "prover_sha256": "43d3ef3730635c27d1534268a83bf8f9906b5e200ed303a8e0151422648611a9", "prover_commit": "468001c00e776c79da0833d8df8884f371b089d0", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.Fk2pMe4U0L/Proof/Image_callable.lean
+-- log
+later loop 268435512: a summary is due after 8 paths and 9 turns
+without loop summaries and without the rule for later loops, since: a loop with a summary, after one that was unrolled
