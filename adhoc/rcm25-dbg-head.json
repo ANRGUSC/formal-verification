@@ -1,0 +1,8 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "85e08253cd0f71ac7193c7f7b8da42e43aeb1647",
+ "script": "scratch/dbg.sh",
+ "args": [],
+ "build": true,
+ "minutes": 20
+}
