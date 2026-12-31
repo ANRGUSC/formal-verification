@@ -1,0 +1,9 @@
+control ctl_all label inconclusive cause contract goal not solved seconds 1.4 peak 1551
+control ctl_mask label unconditional cause None seconds 1.5 peak 1592
+control ctl_small label unconditional cause None seconds 1.5 peak 1605
+control own_loop label unconditional cause None seconds 6.7 peak 1690
+control own_scale label unconditional cause None seconds 5.5 peak 1663
+control q_turns label unconditional cause None seconds 5.8 peak 1656
+control r_count label unconditional cause None seconds 11.3 peak 1753
+control r_scale label unconditional cause None seconds 6.3 peak 1687
+control r_shift label unconditional cause None seconds 8.3 peak 1704
