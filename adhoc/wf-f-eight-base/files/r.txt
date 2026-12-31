@@ -1,0 +1,8 @@
+control relay_bytes unconditional None seconds 7.3 peak 1641 summaries and trials [('2', '7')]
+control wipe_front unconditional None seconds 11.9 peak 1716 summaries and trials [('6', '8')]
+control clear16 unconditional None seconds 1.8 peak 1573 summaries and trials [('0', '0')]
+control sum8 unconditional None seconds 1.9 peak 1566 summaries and trials [('0', '0')]
+control count_byte unconditional None seconds 6.4 peak 1674 summaries and trials [('0', '4')]
+control find_first unconditional None seconds 2.3 peak 1562 summaries and trials [('1', '2')]
+control lamp_15_notches unconditional None seconds 4.5 peak 1664 summaries and trials [('0', '4')]
+control dim_lamp inconclusive memory limit seconds 148.0 peak 6156 summaries and trials []

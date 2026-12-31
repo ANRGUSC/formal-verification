@@ -1,0 +1,31 @@
+{
+ "name": "wf-f-eight-base",
+ "tool": "arm2lean",
+ "tool_commit": "99be0c9b7cd410321921fae108c6c674470b9f08",
+ "script": "scratch/controls.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 222.1,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4616,
+ "cgroup_peak_mb": 5173,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "r.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53052212917,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53052212917",
+ "runner_result": "success"
+}
