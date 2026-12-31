@@ -1,0 +1,57 @@
+{
+ "any_data": "contract goal not solved",
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "bytes_checked": 5514,
+ "callable": true,
+ "check_seconds": 59.2,
+ "claim": "meets start data",
+ "contract_sha256": "bdfd6a3fb8e129254c024a7b0ef0ab68d84964379997d9ed9b6e9b284383e751",
+ "elf_sha256": "f87d26c969b665fac935173b9c55b3c53c65a13872e2b3b6ef75745a54da601b",
+ "label": "start-data",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 4662,
+ "prover_commit": "468001c00e776c79da0833d8df8884f371b089d0",
+ "prover_sha256": "43d3ef3730635c27d1534268a83bf8f9906b5e200ed303a8e0151422648611a9",
+ "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737",
+ "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28",
+ "seconds": 241.2,
+ "signature_sha256": "f3db217cf2049135742761c6a836f0eee3a53d41946bc83f62ae760c839d0fd2",
+ "upgrade_needs": 219.5,
+ "upgrade_seconds": 0.0,
+ "writable_data": true,
+ "hosted": {
+  "id": "D34",
+  "tool": "arm2lean",
+  "profile": "a64",
+  "tool_commit": "b0bf45b351253aa762dbd73ca88d99527292d737",
+  "label": "start-data",
+  "judge": "accepted",
+  "seconds": 241.2,
+  "judge_seconds": 59.2,
+  "peak_mb": 4662,
+  "image_sha256": "f87d26c969b665fac935173b9c55b3c53c65a13872e2b3b6ef75745a54da601b",
+  "wall_seconds": 301.8,
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "cores": "0,2",
+  "log_tail": [
+   "-- messages.txt",
+   "D34_meets_any.lean:10: error: [text left out]",
+   "[48 lines with terms left out]",
+   "start data was read as unknown bytes: the run with loop summaries is left to a later attempt",
+   "'Cohort.A64.D34.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "loops: 28 summaries, 52 trial runs, at most 2 open conditions at one branch of a path",
+   "the run with loop summaries started after 10215 ms",
+   "'Cohort.A64.D34.meets' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.A64.D34.start' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.A64.D34.callable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "[3 lines with terms left out]"
+  ]
+ }
+}
