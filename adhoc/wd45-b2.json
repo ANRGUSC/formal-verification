@@ -1,0 +1,11 @@
+{
+ "tool": "wasm2lean",
+ "commit": "88fa8e7e45ecbe0128a7df49edd09ae4faf2f66b",
+ "script": "scratch/b.sh",
+ "args": [
+  "Wasm2Lean.Contract.Names",
+  "Wasm2Lean.Contract.Rounds"
+ ],
+ "build": false,
+ "minutes": 20
+}
