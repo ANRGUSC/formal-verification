@@ -1,0 +1,41 @@
+{
+ "name": "rw45-past",
+ "tool": "wasm2lean",
+ "tool_commit": "dc6ec7d184fac6e06f0c977fa5a4b968d611f27f",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "bad_outside",
+  "past_wrong",
+  "past_silent",
+  "past_far",
+  "stage_past"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 0.5,
+ "lines_total": 5,
+ "output_bytes_total": 195,
+ "memory_limit_mb": 6144,
+ "peak_mb": 29,
+ "cgroup_peak_mb": 47,
+ "oom_kills": 0,
+ "lines_left_out": 5,
+ "lines_published": 1,
+ "files": [
+  "bad_outside.txt",
+  "past_far.txt",
+  "past_silent.txt",
+  "past_wrong.txt",
+  "stage_past.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53000737635,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53000737635",
+ "runner_result": "success"
+}
