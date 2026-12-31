@@ -1,0 +1,6 @@
+[2 lines with terms left out]
+Proof.lean:106: error: [text left out]
+Proof.lean:104: error: no proof by rounds
+Proof.lean:106: error: [text left out]
+Ran 2 tests in 8.146s
+[1 lines with terms left out]

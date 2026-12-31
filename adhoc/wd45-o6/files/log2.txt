@@ -1,0 +1,230 @@
+2052669 note time hyps 49 ms
+2052823 note round 0
+2052914 note round 1
+2052954 note rounds: a value of the code that was not proved
+2052955 note rounds: a value of the code that was not proved
+2053002 note rounds: a value of the code that was not proved
+2053003 note rounds: a value of the code that was not proved
+2053026 note round 2
+2053047 note rounds: a value of the code that was not proved
+2053047 note rounds: a value of the code that was not proved
+2053075 note rounds: a value of the code that was not proved
+2053076 note rounds: a value of the code that was not proved
+2053099 note round 3
+2053121 note rounds: a value of the code that was not proved
+2053121 note rounds: a value of the code that was not proved
+2053149 note rounds: a value of the code that was not proved
+2053150 note rounds: a value of the code that was not proved
+2053176 note round 4
+2053200 note rounds: a value of the code that was not proved
+2053201 note rounds: a value of the code that was not proved
+2053228 note rounds: a value of the code that was not proved
+2053230 note rounds: a value of the code that was not proved
+2053254 note round 5
+2053280 note rounds: a value of the code that was not proved
+2053280 note rounds: a value of the code that was not proved
+2053308 note rounds: a value of the code that was not proved
+2053309 note rounds: a value of the code that was not proved
+2053334 note round 6
+2053362 note rounds: a value of the code that was not proved
+2053362 note rounds: a value of the code that was not proved
+2053390 note rounds: a value of the code that was not proved
+2053391 note rounds: a value of the code that was not proved
+2053417 note round 7
+2053446 note rounds: a value of the code that was not proved
+2053447 note rounds: a value of the code that was not proved
+2053475 note rounds: a value of the code that was not proved
+2053476 note rounds: a value of the code that was not proved
+2053508 note round 8
+2053539 note rounds: a value of the code that was not proved
+2053540 note rounds: a value of the code that was not proved
+2053568 note rounds: a value of the code that was not proved
+2053570 note rounds: a value of the code that was not proved
+2053598 note round 9
+2053631 note rounds: a value of the code that was not proved
+2053632 note rounds: a value of the code that was not proved
+2053660 note rounds: a value of the code that was not proved
+2053661 note rounds: a value of the code that was not proved
+2053692 note round 10
+2053726 note rounds: a value of the code that was not proved
+2053727 note rounds: a value of the code that was not proved
+2053756 note rounds: a value of the code that was not proved
+2053758 note rounds: a value of the code that was not proved
+2053788 note round 11
+2053826 note rounds: a value of the code that was not proved
+2053827 note rounds: a value of the code that was not proved
+2053855 note rounds: a value of the code that was not proved
+2053856 note rounds: a value of the code that was not proved
+2053887 note round 12
+2053926 note rounds: a value of the code that was not proved
+2053927 note rounds: a value of the code that was not proved
+2053955 note rounds: a value of the code that was not proved
+2053956 note rounds: a value of the code that was not proved
+2053989 note round 13
+2054030 note rounds: a value of the code that was not proved
+2054031 note rounds: a value of the code that was not proved
+2054059 note rounds: a value of the code that was not proved
+2054060 note rounds: a value of the code that was not proved
+2054093 note round 14
+2054136 note rounds: a value of the code that was not proved
+2054137 note rounds: a value of the code that was not proved
+2054165 note rounds: a value of the code that was not proved
+2054166 note rounds: a value of the code that was not proved
+2054201 note round 15
+2054246 note rounds: a value of the code that was not proved
+2054246 note rounds: a value of the code that was not proved
+2054274 note rounds: a value of the code that was not proved
+2054275 note rounds: a value of the code that was not proved
+2054320 note round 16
+2054368 note rounds: a value of the code that was not proved
+2054369 note rounds: a value of the code that was not proved
+2054398 note rounds: a value of the code that was not proved
+2054399 note rounds: a value of the code that was not proved
+2054436 note round 17
+2054485 note rounds: a value of the code that was not proved
+2054486 note rounds: a value of the code that was not proved
+2054514 note rounds: a value of the code that was not proved
+2054516 note rounds: a value of the code that was not proved
+2054554 note round 18
+2054606 note rounds: a value of the code that was not proved
+2054607 note rounds: a value of the code that was not proved
+2054635 note rounds: a value of the code that was not proved
+2054637 note rounds: a value of the code that was not proved
+2054675 note round 19
+2054729 note rounds: a value of the code that was not proved
+2054730 note rounds: a value of the code that was not proved
+2054758 note rounds: a value of the code that was not proved
+2054760 note rounds: a value of the code that was not proved
+2054801 note round 20
+2054858 note rounds: a value of the code that was not proved
+2054859 note rounds: a value of the code that was not proved
+2054887 note rounds: a value of the code that was not proved
+2054888 note rounds: a value of the code that was not proved
+2054929 note round 21
+2054988 note rounds: a value of the code that was not proved
+2054989 note rounds: a value of the code that was not proved
+2055018 note rounds: a value of the code that was not proved
+2055020 note rounds: a value of the code that was not proved
+2055063 note round 22
+2055123 note rounds: a value of the code that was not proved
+2055124 note rounds: a value of the code that was not proved
+2055152 note rounds: a value of the code that was not proved
+2055154 note rounds: a value of the code that was not proved
+2055197 note round 23
+2055261 note rounds: a value of the code that was not proved
+2055262 note rounds: a value of the code that was not proved
+2055290 note rounds: a value of the code that was not proved
+2055292 note rounds: a value of the code that was not proved
+2055336 note round 24
+2055401 note rounds: a value of the code that was not proved
+2055402 note rounds: a value of the code that was not proved
+2055430 note rounds: a value of the code that was not proved
+2055432 note rounds: a value of the code that was not proved
+2055477 note round 25
+2055546 note rounds: a value of the code that was not proved
+2055546 note rounds: a value of the code that was not proved
+2055574 note rounds: a value of the code that was not proved
+2055576 note rounds: a value of the code that was not proved
+2055623 note round 26
+2055693 note rounds: a value of the code that was not proved
+2055694 note rounds: a value of the code that was not proved
+2055722 note rounds: a value of the code that was not proved
+2055723 note rounds: a value of the code that was not proved
+2055771 note round 27
+2055844 note rounds: a value of the code that was not proved
+2055845 note rounds: a value of the code that was not proved
+2055873 note rounds: a value of the code that was not proved
+2055875 note rounds: a value of the code that was not proved
+2055923 note round 28
+2055998 note rounds: a value of the code that was not proved
+2055999 note rounds: a value of the code that was not proved
+2056027 note rounds: a value of the code that was not proved
+2056029 note rounds: a value of the code that was not proved
+2056079 note round 29
+2056159 note rounds: a value of the code that was not proved
+2056160 note rounds: a value of the code that was not proved
+2056189 note rounds: a value of the code that was not proved
+2056190 note rounds: a value of the code that was not proved
+2056242 note round 30
+2056323 note rounds: a value of the code that was not proved
+2056324 note rounds: a value of the code that was not proved
+2056352 note rounds: a value of the code that was not proved
+2056353 note rounds: a value of the code that was not proved
+2056423 note round 31
+2056507 note rounds: a value of the code that was not proved
+2056508 note rounds: a value of the code that was not proved
+2056536 note rounds: a value of the code that was not proved
+2056537 note rounds: a value of the code that was not proved
+2056590 note round 32
+2056677 note rounds: a value of the code that was not proved
+2056678 note rounds: a value of the code that was not proved
+2056706 note rounds: a value of the code that was not proved
+2056707 note rounds: a value of the code that was not proved
+2056767 note round 33
+2056857 note rounds: a value of the code that was not proved
+2056858 note rounds: a value of the code that was not proved
+2056886 note rounds: a value of the code that was not proved
+2056888 note rounds: a value of the code that was not proved
+2056943 note round 34
+2057034 note rounds: a value of the code that was not proved
+2057035 note rounds: a value of the code that was not proved
+2057063 note rounds: a value of the code that was not proved
+2057065 note rounds: a value of the code that was not proved
+2057122 note round 35
+2057216 note rounds: a value of the code that was not proved
+2057217 note rounds: a value of the code that was not proved
+2057245 note rounds: a value of the code that was not proved
+2057247 note rounds: a value of the code that was not proved
+2057304 note round 36
+2057402 note rounds: a value of the code that was not proved
+2057403 note rounds: a value of the code that was not proved
+2057431 note rounds: a value of the code that was not proved
+2057433 note rounds: a value of the code that was not proved
+2057491 note round 37
+2057592 note rounds: a value of the code that was not proved
+2057593 note rounds: a value of the code that was not proved
+2057621 note rounds: a value of the code that was not proved
+2057623 note rounds: a value of the code that was not proved
+2057683 note round 38
+2057790 note rounds: a value of the code that was not proved
+2057791 note rounds: a value of the code that was not proved
+2057820 note rounds: a value of the code that was not proved
+2057821 note rounds: a value of the code that was not proved
+2057884 note round 39
+2057991 note rounds: a value of the code that was not proved
+2057992 note rounds: a value of the code that was not proved
+2058020 note rounds: a value of the code that was not proved
+2058022 note rounds: a value of the code that was not proved
+2058113 note no proof by rounds: too many rounds of a loop without a summary
+2059353 note time hyps 209 ms
+2059509 note time hyps 156 ms
+2059616 note no proof by rounds: load outside the memory: x✝ + 1024 + 1 ≤ sz
+from [List (Nat × Nat),
+ Wasm2Lean.Contract.Lp.Kept
+   (Tank.contract.pre { scalars := [], regions := [[w✝ 0, w✝ 1, w✝ 2, w✝ 3, w✝ 4, w✝ 5, w✝ 6, w✝ 7]] } = true),
+ True,
+ Type,
+ Wasm2Lean.Host σ,
+ Wasm2Lean.World σ,
+ Nat,
+ Nat,
+ host.indirect = none,
+ 66576 ≤ sz,
+ sz ≤ 4294967296,
+ 66576 ≤ P 0,
+ P 0 + 8 ≤ sz,
+ P 0 < 4294967296,
+ Nat,
+ Wasm2Lean.Contract.Lp.Nm x✝¹
+   ((w✝ 0).toNat + 256 * (w✝ 1).toNat + 65536 * (w✝ 2).toNat + 16777216 * (w✝ 3).toNat + 4294967296 * (w✝ 4).toNat +
+         1099511627776 * (w✝ 5).toNat +
+       281474976710656 * (w✝ 6).toNat +
+     72057594037927936 * (w✝ 7).toNat)
+   18446744073709551615,
+ x✝¹ < 35184372088832,
+ Nat,
+ Wasm2Lean.Contract.Lp.Nm x✝ (x✝¹ / 4398046511104) 4194303,
+ Nat,
+ Wasm2Lean.Contract.Lp.Nm x (x✝ + 1024) 4195327,
+ x✝ ≤ 4194303,
+ x = x✝ + 1024]
