@@ -1,0 +1,7 @@
+layer_label.dash label contradicted cause None seconds 4.6 peak 1634 check 2.1
+layer_label.start label inconclusive cause contract goal not solved seconds 14.4 peak 1624 check None
+tier_small.outside label contradicted cause None seconds 7.9 peak 1696 check 2.2
+tier_small.start label inconclusive cause contract goal not solved seconds 11.0 peak 1698 check None
+tier_small.value label inconclusive cause contract goal not solved seconds 10.9 peak 1698 check None
+tier_staged.value label inconclusive cause time limit seconds 285.6 peak 2100 check None
+writable label inconclusive cause contract goal not solved seconds 12.4 peak 1682 check None

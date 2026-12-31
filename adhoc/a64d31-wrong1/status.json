@@ -1,0 +1,31 @@
+{
+ "name": "a64d31-wrong1",
+ "tool": "arm2lean",
+ "tool_commit": "53dd33ed69939492974738f8661d822a54b8f7d0",
+ "script": "scratch/wrong.sh",
+ "stage": "script",
+ "args": [],
+ "build": false,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 404.2,
+ "lines_total": 8,
+ "output_bytes_total": 659,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2220,
+ "cgroup_peak_mb": 2781,
+ "oom_kills": 0,
+ "lines_left_out": 7,
+ "lines_published": 2,
+ "files": [
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53029047914,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53029047914",
+ "runner_result": "success"
+}
