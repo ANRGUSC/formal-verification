@@ -1,0 +1,35 @@
+is unused:
+  Nat.testBit_xor
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_zero, Nat.add_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Truth.lean:472:20: This simp argument is unused:
+  Nat.mod_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BitVec.of_length_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [60/75] Built Arm64.Prove.Blocks (2.2s)
+⚠ [62/75] Built Arm64.Prove.TruthTac (6.7s)
+warning: Arm64/Prove/TruthTac.lean:932:44: `Lean.levelOne` has been deprecated: Use `Lean.Level.one` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.levelOne` to `Level.one x`).
+
+Hint: Replace the deprecated name:
+  l̵e̵v̵e̵l̵O̵n̵e̵L̲e̲v̲e̲l̲.̲o̲n̲e̲
+⚠ [64/75] Built Arm64.Prove.Drive (10s)
+warning: Arm64/Prove/Drive.lean:324:4: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [66/75] Built Arm64.Prove.Elems (1.2s)
+✔ [68/75] Built Arm64.Prove.LoopTac (4.2s)
+✔ [70/75] Built Arm64.Prove.LoopLater (636ms)
+✔ [72/75] Built Arm64.Prove.Main (18s)
+✔ [74/75] Built Arm64.Prove (508ms)
+Build completed successfully (75 jobs).

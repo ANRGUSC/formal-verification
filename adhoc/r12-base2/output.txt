@@ -1,0 +1,10 @@
+build 0
+base2 long_all_600 unconditional 26.5
+base2 long_cond_600 unconditional 22.1
+base2 long_coat_600 unconditional 44.9
+base2 long_all_1200 unconditional 91.7
+base2 long_cond_1200 unconditional 72.2
+base2 long_coat_1200 unconditional 122.2
+[1 lines with terms left out]
+base2 long_cond_1900 unconditional 178.7
+[1 lines with terms left out]
