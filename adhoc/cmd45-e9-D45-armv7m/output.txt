@@ -1,0 +1,78 @@
+label [] [] [] []
+steps 473 last step at 10.4 0x80000c4
+[1 lines with terms left out]
+slow steps (start s, pc, ms) []
+event 0.4 named 9
+event 0.4 round: proved in 20 ms 1
+event 0.4 round: proved in 37 ms 1
+event 0.4 round: OPEN in 209 ms 1
+event 0.4 round: OPEN in 190 ms 1
+event 0.4 condition: open in 204 ms 1
+event 0.4 condition: open in 205 ms 1
+event 0.4 premise in 908 ms 1
+event 1.4 named 7
+event 1.5 condition: open in 209 ms 1
+event 1.5 condition: open in 208 ms 1
+event 1.5 premise in 428 ms 1
+event 2.0 named 7
+event 2.0 condition: open in 206 ms 1
+event 2.0 condition: open in 212 ms 1
+event 2.0 premise in 431 ms 1
+event 2.5 named 7
+event 2.6 condition: open in 206 ms 2
+event 2.6 premise in 424 ms 1
+event 3.1 named 7
+event 3.1 condition: open in 210 ms 1
+event 3.1 condition: open in 213 ms 1
+event 3.1 premise in 436 ms 1
+event 3.6 named 7
+event 3.7 condition: open in 205 ms 1
+event 3.7 condition: open in 207 ms 1
+event 3.7 premise in 425 ms 1
+event 4.2 named 7
+event 4.2 condition: open in 207 ms 1
+event 4.2 condition: open in 208 ms 1
+event 4.2 premise in 426 ms 1
+event 4.7 named 7
+event 4.8 condition: open in 208 ms 1
+event 4.8 condition: open in 209 ms 1
+event 4.8 premise in 430 ms 1
+event 5.3 named 7
+event 5.3 condition: open in 215 ms 1
+event 5.3 condition: open in 211 ms 1
+event 5.3 premise in 439 ms 1
+event 5.9 named 7
+event 6.0 condition: open in 206 ms 1
+event 6.0 condition: open in 209 ms 1
+event 6.0 premise in 427 ms 1
+event 6.4 named 7
+event 6.5 condition: open in 213 ms 1
+event 6.5 condition: open in 210 ms 1
+event 6.5 premise in 436 ms 1
+event 7.0 named 7
+event 7.0 condition: open in 206 ms 1
+event 7.0 condition: open in 210 ms 1
+event 7.0 premise in 429 ms 1
+event 7.5 named 7
+event 7.6 condition: open in 212 ms 1
+event 7.6 condition: open in 211 ms 1
+event 7.6 premise in 437 ms 1
+event 8.1 named 7
+event 8.2 condition: open in 211 ms 1
+event 8.2 condition: open in 217 ms 1
+event 8.2 premise in 442 ms 1
+event 8.7 named 7
+event 8.7 condition: open in 211 ms 2
+event 8.7 premise in 435 ms 1
+event 9.3 named 7
+event 9.3 condition: open in 212 ms 1
+event 9.3 condition: open in 217 ms 1
+event 9.3 premise in 443 ms 1
+event 9.8 named 7
+event 9.9 condition: open in 210 ms 1
+event 9.9 condition: open in 211 ms 1
+event 9.9 premise in 436 ms 1
+event 10.4 named 7
+event 10.4 condition: open in 214 ms 1
+event 10.4 condition: open in 213 ms 1
+event 10.4 premise in 441 ms 1

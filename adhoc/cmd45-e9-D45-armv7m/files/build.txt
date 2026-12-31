@@ -1,0 +1,130 @@
+⚠ [23/77] Replayed CortexM.Prove.Linear
+warning: CortexM/Prove/Linear.lean:103:33: This simp argument is unused:
+  BitVec.add_zero
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pev, m1, pev_nil]
+⚠ [27/77] Replayed CortexM.Prove.Values
+warning: CortexM/Prove/Values.lean:73:51: This simp argument is unused:
+  BitVec.getLsbD_rotateRight
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi]
+warning: CortexM/Prove/Values.lean:274:8: This simp argument is unused:
+  BitVec.getLsbD_extractLsb'
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, show s + i < n by omega]
+warning: CortexM/Prove/Values.lean:279:8: This simp argument is unused:
+  BitVec.getLsbD_extractLsb'
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, Nat.add_assoc]
+warning: CortexM/Prove/Values.lean:281:51: This simp argument is unused:
+  BitVec.getLsbD_extractLsb'
+Hint: Omit it from the simp argument list.
+  [apply] simp [BitVec.getLsbD_setWidth, hi]
+warning: CortexM/Prove/Values.lean:281:79: This simp argument is unused:
+  BitVec.getLsbD_setWidth
+Hint: Omit it from the simp argument list.
+  [apply] simp [BitVec.getLsbD_extractLsb', hi]
+⚠ [29/77] Replayed CortexM.Prove.Wire
+warning: CortexM/Prove/Wire.lean:568:21: This simp argument is unused:
+  wireAnd
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireExt, wireSet, wireShl, wireApp]
+warning: CortexM/Prove/Wire.lean:568:39: This simp argument is unused:
+  wireSet
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireShl, wireApp]
+warning: CortexM/Prove/Wire.lean:568:48: This simp argument is unused:
+  wireShl
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireSet, wireApp]
+warning: CortexM/Prove/Wire.lean:570:13: This simp argument is unused:
+  wireOr
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireAnd, wireExt, wireSet, wireShl, wireShr, wireApp]
+warning: CortexM/Prove/Wire.lean:570:30: This simp argument is unused:
+  wireExt
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireSet, wireShl, wireShr, wireApp]
+warning: CortexM/Prove/Wire.lean:570:39: This simp argument is unused:
+  wireSet
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireShl, wireShr, wireApp]
+warning: CortexM/Prove/Wire.lean:570:48: This simp argument is unused:
+  wireShl
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireSet, wireShr, wireApp]
+warning: CortexM/Prove/Wire.lean:570:66: This simp argument is unused:
+  wireApp
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireSet, wireShl, wireShr]
+warning: CortexM/Prove/Wire.lean:573:13: This simp argument is unused:
+  wireOr
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireAnd, wireExt, wireSet, wireShl, wireShr, wireApp]
+warning: CortexM/Prove/Wire.lean:573:21: This simp argument is unused:
+  wireAnd
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireExt, wireSet, wireShl, wireShr, wireApp]
+warning: CortexM/Prove/Wire.lean:573:30: This simp argument is unused:
+  wireExt
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireSet, wireShl, wireShr, wireApp]
+warning: CortexM/Prove/Wire.lean:573:48: This simp argument is unused:
+  wireShl
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireSet, wireShr, wireApp]
+warning: CortexM/Prove/Wire.lean:577:30: This simp argument is unused:
+  wireExt
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireSet, wireShl, wireShr, wireApp]
+warning: CortexM/Prove/Wire.lean:577:39: This simp argument is unused:
+  wireSet
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireShl, wireShr, wireApp]
+warning: CortexM/Prove/Wire.lean:577:57: This simp argument is unused:
+  wireShr
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireSet, wireShl, wireApp]
+⚠ [33/77] Replayed CortexM.Prove.Start
+warning: CortexM/Prove/Start.lean:185:91: Variable name `hb` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+warning: CortexM/Prove/Start.lean:187:80: Variable name `hj` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+⚠ [37/77] Replayed CortexM.Prove.Lists
+warning: CortexM/Prove/Lists.lean:92:60: This simp argument is unused:
+  List.getElem?_range
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.getD_eq_getElem?_getD, List.getElem?_map]
+warning: CortexM/Prove/Lists.lean:99:13: This simp argument is unused:
+  List.getElem?_eq_none (Nat.not_lt.1 h)
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+⚠ [41/77] Replayed CortexM.Prove.Truth
+warning: CortexM/Prove/Truth.lean:102:42: This simp argument is unused:
+  Nat.testBit_and
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_zero, Nat.add_mod]
+warning: CortexM/Prove/Truth.lean:110:42: This simp argument is unused:
+  Nat.testBit_or
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_zero, Nat.add_mod]
+warning: CortexM/Prove/Truth.lean:118:42: This simp argument is unused:
+  Nat.testBit_xor
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_zero, Nat.add_mod]
+warning: CortexM/Prove/Truth.lean:472:20: This simp argument is unused:
+  Nat.mod_one
+Hint: Omit it from the simp argument list.
+  [apply] simp [BitVec.of_length_zero]
+⚠ [45/77] Replayed CortexM.Prove.TruthTac
+warning: CortexM/Prove/TruthTac.lean:934:44: `Lean.levelOne` has been deprecated: Use `Lean.Level.one` instead
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.levelOne` to `Level.one x`).
+Hint: Replace the deprecated name:
+  l̵e̵v̵e̵l̵O̵n̵e̵L̲e̲v̲e̲l̲.̲o̲n̲e̲
+⚠ [49/77] Replayed CortexM.Prove.Drive
+warning: CortexM/Prove/Drive.lean:331:4: Variable name `k` is not explicitly referenced.
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+Build completed successfully (77 jobs).
