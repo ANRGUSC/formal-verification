@@ -10,7 +10,11 @@ tool, root, profile, images, out, *ids = sys.argv[1:]
 root, images, out = (pathlib.Path(x).resolve() for x in (root, images, out))
 coh = pathlib.Path(os.environ['CC2LEAN_COHORT'])
 work = pathlib.Path('/home/claude/run/work')
+# Given inputs for D12 to D15 (inputs/README.md says where they come from); without the file these four stay open here
+GIVEN = pathlib.Path(__file__).resolve().parent.parent / 'inputs' / 'dev-conflict-inputs.json'
 os.environ.pop('CC2LEAN_COUNTEREXAMPLES', None)
+if GIVEN.is_file():
+    os.environ['CC2LEAN_COUNTEREXAMPLES'] = str(GIVEN)
 CONFLICTS = {'D12', 'D13', 'D14', 'D15', 'D35'}
 PROVED, broken = ('unconditional', 'conditional', 'start-data'), []  # 'start-data': scorecard v1.1 class, proved from the image's start data
 for d in ('rows', 'logs'):

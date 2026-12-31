@@ -42,7 +42,7 @@ A function that isn't proved is a normal result. The job fails only if the setup
 - Two cores, 6 GB and 300 seconds for each function, as in scorecard version 1. The two cores are set with `taskset`, and memory and time by the tool itself. One function runs at a time on each runner.
 - **Hosted times come from another CPU than the local scorecard runs.** Compare them with other hosted times only. A function near the 300 seconds can have another label here than on the scorecard machine. The CPU is in each row.
 - The helper prints the tool's committed label and seconds beside each row. RV2Lean's committed row is older than its shared 300-second budget: for functions without a proof it gives the proof attempt only, and the hosted figure adds the search.
-- **D12 to D15 are measured elsewhere.** Their refutations need inputs that aren't in this repository, so a row for them here says nothing about the tool. The tool's own search still runs, and what it finds stays on the runner.
+- **D12 to D15 run here with given inputs since 31 December 2026.** Their refutations need one input each, written by hand: `inputs/dev-conflict-inputs.json` (`inputs/README.md` says where the inputs come from). `ci/rows.py` passes the file to the tool. Before that date the inputs were not in this repository, and rows for D12 to D15 from earlier runs say nothing about the tool.
 - For D12 to D15, D35 and every function with a breaking input, only the row is uploaded, without messages.
 - RV2Lean's rows hold no memory figure. The peak is read from the tool's own sampling of the Lean process, every 0.2 seconds.
 - Everything here is public: requests, tables, rows and messages.
