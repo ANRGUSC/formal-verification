@@ -1,0 +1,11 @@
+{
+ "tool": "rv2lean",
+ "commit": "6712baa5e2d7b9a02a3cbc60df87760f9bd35595",
+ "script": "scratch/scan.sh",
+ "args": [
+  "crest",
+  "stamp"
+ ],
+ "build": true,
+ "minutes": 20
+}
