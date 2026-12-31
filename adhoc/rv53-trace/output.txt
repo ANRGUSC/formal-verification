@@ -1,0 +1,36 @@
+D40 label "label": "unconditional"
+D40 trace exit 0
+D40 goals 4 bytes 4 first 4 closed by classes 4
+D42 label "label": "unconditional"
+D42 trace exit 0
+D42 goals 1056 bytes 528 first 0 closed by classes 0
+D48 label "label": "unconditional"
+D48 trace exit 0
+D48 goals 62 bytes 0 first 0 closed by classes 0
+D30 label "label": "unconditional"
+D30 trace exit 0
+D30 goals 256 bytes 0 first 0 closed by classes 256
+D01 label "label": "inconclusive"
+D01 trace exit 1
+D01 goals 526 bytes 1 first 0 closed by classes 0
+D23 label "label": "inconclusive"
+D23 trace exit 1
+D23 goals 10 bytes 5 first 0 closed by classes 0
+D29 label "label": "inconclusive"
+D29 trace exit 1
+D29 goals 2 bytes 2 first 0 closed by classes 0
+D32 label "label": "unconditional"
+D32 trace exit 0
+D32 goals 8 bytes 4 first 0 closed by classes 0
+D43 label "label": "unconditional"
+D43 trace exit 0
+D43 goals 1 bytes 1 first 0 closed by classes 0
+D46 label "label": "inconclusive"
+D46 trace exit 1
+D46 goals 4 bytes 4 first 0 closed by classes 0
+D49 label "label": "unconditional"
+D49 trace exit 0
+D49 goals 8 bytes 7 first 0 closed by classes 0
+D47 label "label": "inconclusive"
+D47 trace exit 1
+D47 goals 50 bytes 16 first 0 closed by classes 0
