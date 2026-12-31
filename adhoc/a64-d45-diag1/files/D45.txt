@@ -1,0 +1,76 @@
+399 lines
+       0 ms    961 MB pc 0x0 took 9
+     175 ms   1549 MB pc 0xa0 took 5
+     310 ms   1549 MB pc 0x100 took 21323
+   21633 ms   2979 MB rounds: the way without them ended took 259
+   21942 ms   3009 MB pc 0x38 took 4
+   22154 ms   3013 MB pc 0xd8 took 3
+   22225 ms   3013 MB pc 0x108 took 67
+   22293 ms   3013 MB rounds: arrival 0, 10 names took 0
+   22376 ms   3013 MB rounds: 71 inputs, 82 words, 70 values took 55
+   22431 ms   3013 MB rounds: proved (184 chars) took 23
+   22454 ms   3013 MB rounds: proved (94 chars) took 24
+   22478 ms   3013 MB rounds: proved (94 chars) took 3
+   22501 ms   3013 MB rounds: proved (94 chars) took 3
+   22513 ms   3013 MB rounds: not proved (141 chars) took 2
+   22526 ms   3013 MB pc 0x190 took 0
+   22526 ms   3013 MB rounds: proved (94 chars) took 2
+   22641 ms   3013 MB rounds: not proved (179 chars) took 1
+   22642 ms   3013 MB rounds: not proved (142 chars) took 2
+   22655 ms   3013 MB pc 0x0 took 149
+   22804 ms   3003 MB rounds: 71 inputs, 77 words, 66 values took 56
+   22860 ms   3003 MB rounds: proved (184 chars) took 22
+   22882 ms   3003 MB rounds: proved (94 chars) took 22
+   22904 ms   3003 MB rounds: proved (94 chars) took 21
+   22925 ms   3003 MB rounds: proved (94 chars) took 23
+   22948 ms   3003 MB rounds: proved (94 chars) took 35
+   22983 ms   3003 MB rounds: condition none took 12
+   22995 ms   3003 MB rounds: not proved (204 chars) took 2
+   22997 ms   3003 MB rounds: not proved (171 chars) took 37
+   23034 ms   3003 MB rounds: not proved (258 chars) took 11
+   23045 ms   3003 MB rounds: not proved (225 chars) took 284
+   23329 ms   3009 MB rounds: condition none took 3
+   23332 ms   3009 MB rounds: premise of size 201 now 1357 took 4
+   23373 ms   3009 MB pc 0x134 took 2
+   23375 ms   3009 MB rounds: condition none took 43
+   23418 ms   3009 MB rounds: conclusion of size 1717 now 3319, 15 words took 0
+   23418 ms   3009 MB post goal 24 chars took 30
+   23437 ms   3009 MB value 0 took 13
+   23460 ms   3009 MB bounds: 244 chars took 158
+   23618 ms   3009 MB value 1 took 53
+   23674 ms   3017 MB bounds: 244 chars took 3
+   23677 ms   3017 MB pc 0x160 took 4
+   23817 ms   3017 MB pc 0x200 took 2
+   23849 ms   3017 MB open: 20 chars took 159
+   24008 ms   3017 MB rounds: 75 inputs, 89 words, 73 values took -29
+   23979 ms   3017 MB value 2 took 73
+   24052 ms   3017 MB value 2 took 12
+   24064 ms   3017 MB rounds: proved (184 chars) took 21
+   24085 ms   3017 MB rounds: proved (94 chars) took 20
+   24105 ms   3017 MB rounds: proved (94 chars) took 22
+   24127 ms   3017 MB rounds: proved (94 chars) took 0
+   24127 ms   3017 MB bounds: 244 chars took 23
+   24150 ms   3017 MB rounds: proved (94 chars) took 0
+   24150 ms   3017 MB open: 32 chars took 235
+   24385 ms   3022 MB value 3 took 0
+   24385 ms   3022 MB open: 39 chars took 227
+   24612 ms   3022 MB rounds: condition none took 48
+   24660 ms   3022 MB rounds: conclusion of size 1717 now 3319, 15 words took 0
+   24660 ms   3022 MB post goal 24 chars took 19
+   24679 ms   3022 MB value 0 took 0
+   24679 ms   3022 MB bounds: 244 chars took 197
+   24876 ms   3022 MB value 1 took 0
+   24876 ms   3022 MB bounds: 244 chars took 0
+   24876 ms   3022 MB open: 20 chars took 378
+   25254 ms   3022 MB value 2 took 77
+   25331 ms   3022 MB value 2 took 0
+   25331 ms   3022 MB bounds: 244 chars took 0
+   25331 ms   3022 MB open: 32 chars took 340
+   25671 ms   3022 MB value 3 took 0
+   25671 ms   3022 MB open: 39 chars took 1169
+   26840 ms   2909 MB rounds: failed: not solved took 196
+   27043 ms   2909 MB pc 0x8 took 4
+   27228 ms   2092 MB pc 0xa8 took 4
+   27362 ms   2092 MB pc 0x100 took 41701
+   69069 ms   3970 MB pc 0x108 took 4847
+mem end [(-1483, 0), (8574, 2145), (18631, 2864), (28697, 1775), (38754, 2367), (48811, 2970), (58870, 3613), (68926, 3970), (78999, 4079), (89088, 4887), (99187, 5710)]

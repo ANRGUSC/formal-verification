@@ -1,0 +1,34 @@
+{
+ "name": "a64-d45-diag1",
+ "tool": "arm2lean",
+ "tool_commit": "f61c1d06c0579f661b9b37f5c8bbef0e6c1e8993",
+ "script": "scratch/diag.sh",
+ "stage": "script",
+ "args": [
+  "D45"
+ ],
+ "build": true,
+ "minutes": 15,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 107.1,
+ "lines_total": 2,
+ "output_bytes_total": 95,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4672,
+ "cgroup_peak_mb": 5761,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 1,
+ "files": [
+  "D45.txt",
+  "summary.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53047614696,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53047614696",
+ "runner_result": "success"
+}

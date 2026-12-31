@@ -1,0 +1,2 @@
+model name	: Intel(R) Xeon(R) 6975P-C
+D45 inconclusive memory limit 106.2 s 6153 MB, check 0 s
