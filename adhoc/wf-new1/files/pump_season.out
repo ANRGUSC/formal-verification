@@ -1,0 +1,18 @@
+loops: 0 summaries, 8 trial runs, at most 79 open conditions at one branch of a path
+the run with loop summaries started after 884 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets any data; data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 22.1, "peak_mb": 2423, "callable": true, "check_seconds": 8.3, "label": "unconditional", "claim": "meets any data", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "da0628dffc562749a9c0b80c8ad68e4638e0eb617bcb767b4f3f92e0854eb571", "bytes_checked": 61, "prover_sha256": "5c7adbe07cb843759878f93e2b8a38cf0ed1bf6f466c9ab9a89e72e064c0846b", "prover_commit": "b4b5c40b34d4e5cd9afd08c70ab55ab1c815ef44", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.IbLCdofQCI/pump_season/Proof/Image_callable.lean
+---- trace
+loop 268435472: no summary: a loop reads what it stores
+loop 268435472: a way through: #[¬2#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base (fD 0), Arm64.Prove.Mm.base fS,
+loop 268435472: a way through: #[¬3#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base (fD 0), Arm64.Prove.Mm.base fS,
+loop 268435472: counter in memory, steps #[some { width := 64, by_ := 0, free := false }, some { width := 64, by_ := 0, free := false },
+with loop summaries, since: a loop with a summary
+loop 268435472: a way through: #[¬1#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base (fD 0), Arm64.Prove.Mm.base fS,
+without counters in memory, since: not solved: case refine_2

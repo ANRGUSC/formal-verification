@@ -1,0 +1,7 @@
+pump_season wanted proved label unconditional claim meets any data seconds 22.1 peak_mb 2423 cause  loops [('0', '8')]
+pump_yard wanted proved label unconditional claim meets seconds 119.7 peak_mb 3703 cause  loops [('80', '90')]
+yard_pump wanted proved label unconditional claim meets seconds 72.0 peak_mb 3482 cause  loops [('1', '14')]
+quot_start wanted proved label unconditional claim meets any data seconds 23.6 peak_mb 2503 cause  loops [('0', '8')]
+quot_wide wanted proved label unconditional claim meets seconds 135.0 peak_mb 3917 cause  loops [('85', '95')]
+quot_late wanted proved label unconditional claim meets seconds 84.3 peak_mb 4118 cause  loops [('1', '13')]
+g_few wanted proved label unconditional claim meets seconds 4.0 peak_mb 1600 cause  loops [('2', '6')]
