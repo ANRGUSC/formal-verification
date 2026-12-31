@@ -1,0 +1,36 @@
+{
+ "name": "rvd22-s7",
+ "tool": "rv2lean",
+ "tool_commit": "6712baa5e2d7b9a02a3cbc60df87760f9bd35595",
+ "script": "scratch/scan.sh",
+ "stage": "script",
+ "args": [
+  "crest",
+  "stamp"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 78.2,
+ "lines_total": 3,
+ "output_bytes_total": 34,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2193,
+ "cgroup_peak_mb": 2266,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 2,
+ "files": [
+  "build.txt",
+  "crest.txt",
+  "stamp.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52959815598,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52959815598",
+ "runner_result": "success"
+}
