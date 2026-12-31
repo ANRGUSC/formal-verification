@@ -1,0 +1,2 @@
+[1 lines with terms left out]
+part exit 1 inconclusive 280.1 paths None named None joined None loops None proof by rounds: time limit

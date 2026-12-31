@@ -1,0 +1,194 @@
+⚠ [20/30] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:54:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (30 jobs).
+{
+ "id": "decay",
+ "elf_sha256": "28de77f3654c20eabdf0db64903cf5bd7d1687535dabc0a1f1c62bd57e0c4dd9",
+ "label": "inconclusive",
+ "cause": "proof by rounds: time limit",
+ "probe": {
+  "cut": 0,
+  "frame": 0,
+  "joined": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 4,
+  "loops": 0,
+  "ms": 406,
+  "named": 64,
+  "omega": 50,
+  "omega_ms": 363,
+  "paths": 17,
+  "steps": 149,
+  "tables": 0,
+  "written": []
+ },
+ "run": null,
+ "seconds": 280.1
+}
+== build/rounds/decay/out/decay.contract.log
+== build/rounds/decay/out/decay.log
+note 189759 steps 2 paths 0 omega 2: open branch at 131076, time 1, facts 0
+note 189760 steps 3 paths 0 omega 2: end of a path at 131114, facts 1, names 0
+note 189763 leaf: start, 1 goals
+note 189769 leaf: unfolded once, 1 goals
+note 189794 leaf: unfolded, 1 goals
+note 189794 rounds: 0 names, 1 inputs
+note 189797 rounds: 0 replaced, 0 words named
+note 189797 leaf: rounds done, 1 goals
+note 189796 rounds: 1 words with values
+note 189801 rounds: 0 names, 1 inputs
+note 189802 rounds: 1 words with values
+note 189803 rounds: 0 replaced, 0 words named
+note 189836 leaf: conditionals asked, 1 goals
+note 189842 leaf: the rules, 1 goals
+note 189851 shared: 0 goals left
+note 189854 steps 5 paths 1 omega 2: head of a loop at 131086: names for 0 registers
+note 189889 steps 13 paths 1 omega 4: open branch at 131112, time 1, facts 1
+note 189889 steps 13 paths 1 omega 4: plan for the loop at 131086, asked at 131112
+note 189917 steps 21 paths 1 omega 6: open branch at 131112, time 1, facts 1, trial
+note 189932 steps 29 paths 1 omega 8: open branch at 131112, time 1, facts 1, trial
+note 189932 steps 13 paths 1 omega 8: plan none
+note 189933 steps 13 paths 1 omega 8: head of a loop at 131086: names for 4 registers
+note 189946 steps 21 paths 1 omega 10: open branch at 131112, time 2, facts 2
+note 189946 steps 21 paths 1 omega 10: plan for the loop at 131086, asked at 131112
+note 189974 steps 29 paths 1 omega 12: open branch at 131112, time 1, facts 1, trial
+note 189987 steps 37 paths 1 omega 14: open branch at 131112, time 1, facts 1, trial
+note 189988 steps 21 paths 1 omega 14: plan none
+note 189988 steps 21 paths 1 omega 14: head of a loop at 131086: names for 4 registers
+note 189989 steps 21 paths 1 omega 14: ask the premises at the head 131086
+note 189989 steps 21 paths 1 omega 14: end of a path at 131086, facts 3, names 8, for a contradiction
+note 189990 leaf: start, 1 goals
+note 189996 leaf: unfolded once, 1 goals
+note 190008 leaf: unfolded, 1 goals
+note 190008 rounds: 8 names, 1 inputs
+note 190013 rounds: 9 words with values
+note 190014 rounds: a match, depth 9
+note 190035 rounds: proved and replaced
+note 190036 rounds: a match, depth 11
+note 190056 rounds: proved and replaced
+note 190056 rounds: 2 replaced, 0 words named
+note 190057 leaf: rounds done, 1 goals
+note 190105 steps 21 paths 1 omega 14: the leaf said: leaf at end of path 1 open: contract_refute: no premise against the tests of the path
+note 190105 steps 21 paths 1 omega 14: not excluded, 0 conditionals left
+note 190122 steps 29 paths 1 omega 16: plan for the loop at 131086, asked at 131112
+note 190122 steps 29 paths 1 omega 16: open branch at 131112, time 3, facts 3
+note 190157 steps 37 paths 1 omega 18: open branch at 131112, time 1, facts 1, trial
+note 190171 steps 45 paths 1 omega 20: open branch at 131112, time 1, facts 1, trial
+note 190172 steps 29 paths 1 omega 20: plan none
+note 190173 steps 29 paths 1 omega 20: head of a loop at 131086: names for 4 registers
+note 190173 steps 29 paths 1 omega 20: end of a path at 131086, facts 4, names 12, for a contradiction
+note 190173 steps 29 paths 1 omega 20: ask the premises at the head 131086
+note 190175 leaf: start, 1 goals
+note 190181 leaf: unfolded once, 1 goals
+note 190195 leaf: unfolded, 1 goals
+note 190195 rounds: 12 names, 1 inputs
+note 190201 rounds: 13 words with values
+note 190202 rounds: a match, depth 9
+note 190202 rounds: proved and replaced
+note 190203 rounds: a match, depth 11
+note 190203 rounds: proved and replaced
+note 190204 rounds: a match, depth 11
+note 190204 rounds: proved and replaced
+note 190205 rounds: 3 replaced, 0 words named
+note 190205 leaf: rounds done, 1 goals
+note 190335 steps 29 paths 1 omega 20: excluded
+note 190337 steps 30 paths 1 omega 20: end of a path at 131114, facts 4, names 8
+note 190339 leaf: start, 1 goals
+note 190347 leaf: unfolded once, 1 goals
+note 190367 leaf: unfolded, 1 goals
+note 190367 rounds: 8 names, 1 inputs
+note 190375 rounds: 15 words with values
+note 190375 rounds: a match, depth 9
+note 190376 rounds: proved and replaced
+note 190377 rounds: a match, depth 11
+note 190377 rounds: proved and replaced
+note 190378 rounds: a match, depth 11
+note 190397 rounds: proved and replaced
+note 190400 rounds: named V.add (V.mulhu n6✝ 3006477107) (V.mul n7✝ 3006477107)
+note 190401 rounds: named V.add (V.sltu w✝ (V.mulhu n6✝ 3006477107)) (V.mulhu n7✝ 3006477107)
+note 190401 rounds: 3 replaced, 2 words named
+note 190401 leaf: rounds done, 1 goals
+note 190405 rounds: 10 names, 1 inputs
+note 190411 rounds: 12 words with values
+note 190412 rounds: 0 replaced, 0 words named
+note 190470 leaf: conditionals asked, 1 goals
+note 190478 leaf: the rules, 1 goals
+note 190487 shared: 0 goals left
+note 190495 steps 31 paths 2 omega 20: end of a path at 131114, facts 3, names 4
+note 190497 leaf: start, 1 goals
+note 190504 leaf: unfolded once, 1 goals
+note 190522 leaf: unfolded, 1 goals
+note 190522 rounds: 4 names, 1 inputs
+note 190527 rounds: 11 words with values
+note 190528 rounds: a match, depth 9
+note 190529 rounds: proved and replaced
+note 190529 rounds: a match, depth 11
+note 190530 rounds: proved and replaced
+note 190532 rounds: named V.add (V.mulhu n2✝ 3006477107) (V.mul n3✝ 3006477107)
+note 190533 rounds: named V.add (V.sltu w✝ (V.mulhu n2✝ 3006477107)) (V.mulhu n3✝ 3006477107)
+note 190533 rounds: 2 replaced, 2 words named
+note 190533 leaf: rounds done, 1 goals
+note 190537 rounds: 6 names, 1 inputs
+note 190541 rounds: 8 words with values
+note 190542 rounds: 0 replaced, 0 words named
+note 190586 leaf: conditionals asked, 1 goals
+note 190593 leaf: the rules, 1 goals
+note 190595 shared: 0 goals left
+note 190601 steps 32 paths 3 omega 20: end of a path at 131114, facts 2, names 0
+note 190603 leaf: start, 1 goals
+note 190609 leaf: unfolded once, 1 goals
+note 190627 leaf: unfolded, 1 goals
+note 190627 rounds: 0 names, 1 inputs
+note 190630 rounds: 7 words with values
+note 190631 rounds: a match, depth 9
+note 190664 rounds: proved and replaced
+note 190667 rounds: named V.add (V.mulhu (v0✝.toNat % 4294967296) 3006477107) (V.mul (v0✝.toNat / 4294967296) 3006477107)
+note 190668 rounds: named V.add (V.sltu w✝ (V.mulhu (v0✝.toNat % 4294967296) 3006477107)) (V.mulhu (v0✝.toNat / 4294967296) 3006477107)
+note 190669 leaf: rounds done, 1 goals
+note 190668 rounds: 1 replaced, 2 words named
+note 190673 rounds: 2 names, 1 inputs
+note 190675 rounds: 4 words with values
+note 190676 rounds: 0 replaced, 0 words named
+note 190713 leaf: conditionals asked, 1 goals
+note 190719 leaf: the rules, 1 goals
+note 190721 shared: 0 goals left
+== build/rounds/decay/out/decay.probe.log
+note 209886 steps 2 paths 0 omega 2: open branch at 131076, time 1, facts 0
+note 209887 steps 3 paths 0 omega 2: end of a path at 131114, facts 1, names 0
+note 209921 steps 13 paths 1 omega 4: open branch at 131112, time 1, facts 1
+note 209921 steps 13 paths 1 omega 4: plan for the loop at 131086, asked at 131112
+note 209947 steps 21 paths 1 omega 6: open branch at 131112, time 1, facts 1, trial
+note 209961 steps 29 paths 1 omega 8: open branch at 131112, time 1, facts 1, trial
+note 209962 steps 13 paths 1 omega 8: plan none
+note 210013 steps 21 paths 1 omega 10: open branch at 131112, time 1, facts 2
+note 210013 steps 21 paths 1 omega 10: plan for the loop at 131086, asked at 131112
+note 210039 steps 29 paths 1 omega 12: open branch at 131112, time 1, facts 1, trial
+note 210052 steps 37 paths 1 omega 14: open branch at 131112, time 1, facts 1, trial
+note 210052 steps 21 paths 1 omega 14: plan none
+note 210131 steps 29 paths 1 omega 16: open branch at 131112, time 1, facts 3
+note 210131 steps 29 paths 1 omega 16: plan for the loop at 131086, asked at 131112
+note 210158 steps 37 paths 1 omega 18: open branch at 131112, time 1, facts 1, trial
+note 210171 steps 45 paths 1 omega 20: open branch at 131112, time 1, facts 1, trial
+note 210172 steps 29 paths 1 omega 20: plan none
+note 210291 steps 37 paths 1 omega 22: open branch at 131112, time 1, facts 4
+note 210291 steps 37 paths 1 omega 22: plan for the loop at 131086, asked at 131112
+note 210319 steps 45 paths 1 omega 24: open branch at 131112, time 1, facts 1, trial
+note 210333 steps 53 paths 1 omega 26: open branch at 131112, time 1, facts 1, trial
+note 210333 steps 37 paths 1 omega 26: plan none
+note 210509 steps 45 paths 1 omega 28: open branch at 131112, time 1, facts 5
+note 210765 steps 53 paths 1 omega 30: open branch at 131112, time 1, facts 6
+note 211137 steps 61 paths 1 omega 32: open branch at 131112, time 1, facts 7
+note 211663 steps 69 paths 1 omega 34: open branch at 131112, time 1, facts 8
+note 212463 steps 77 paths 1 omega 36: open branch at 131112, time 1, facts 9
+note 213802 steps 85 paths 1 omega 38: open branch at 131112, time 1, facts 10
+note 216367 steps 93 paths 1 omega 40: open branch at 131112, time 1, facts 11
+note 222172 steps 101 paths 1 omega 42: open branch at 131112, time 1, facts 12
+note 237092 steps 109 paths 1 omega 44: open branch at 131112, time 1, facts 13
+note 278621 steps 117 paths 1 omega 46: open branch at 131112, time 1, facts 14
+note 398518 steps 125 paths 1 omega 48: open branch at 131112, time 1, facts 15
