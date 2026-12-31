@@ -1,0 +1,13 @@
+{
+ "name": "ci-adhoc-t8-broken-a",
+ "tool": "cortexm2lean",
+ "tool_commit": "f9ed8d1f3a9ee3c2bb30617c4ceeb6a6941400cd",
+ "script": "scratch/ci-adhoc/run.sh",
+ "stage": "build",
+ "note": "the step build failed: failed-build.txt",
+ "files": [],
+ "run_id": 52936377738,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52936377738",
+ "runner_result": "failure"
+}
