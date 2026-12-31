@@ -1,0 +1,25 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+tt: number match
+      tier_small.runs.reverse) with
+tt: bits 16, nodes 45, facts 1
+1871944 tt: block: start, table node 7
+1872009 tt: block: first entries of 1291 blocks
+1876081 tt: block: values of 41312 entries
+1876237 tt: block: tables
+1876254 tt: block: planes checked
+1876256 tt: block: blocks checked
+1876259 tt: block: done
+tt: block rule used by [39]
+tt: block rule, node 14: blocks of 2^5, 1291 of them, 41312 entries, 3 planes
+1876265 tt: runs: start, 3 stretches
+kernel 0 ms runs
+1876282 tt: runs: checked
+kernel 1 ms runs value
+1876283 tt: nodes done
