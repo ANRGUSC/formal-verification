@@ -1,0 +1,13 @@
+{
+ "name": "cmd42-ctl5",
+ "tool": "cortexm2lean",
+ "tool_commit": "3b8a203ea722013fcff61a3a059a0c1946c53d0f",
+ "script": "scratch/ctl.sh",
+ "stage": "runner",
+ "note": "the job left no result: see the run",
+ "files": [],
+ "run_id": 53040882111,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53040882111",
+ "runner_result": "cancelled"
+}
