@@ -1,0 +1,10 @@
+{
+ "tool": "rv2lean",
+ "commit": "29540b1a47a0d3347950ea9daa0aaae8c4a02ccb",
+ "script": "scratch/forge.sh",
+ "args": [
+  "D19"
+ ],
+ "build": true,
+ "minutes": 44
+}
