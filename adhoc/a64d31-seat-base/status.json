@@ -1,0 +1,35 @@
+{
+ "name": "a64d31-seat-base",
+ "tool": "arm2lean",
+ "tool_commit": "4e6eb6b691d972aa8ead8a962c5bddf6fe66d9d2",
+ "script": "scratch/ex.sh",
+ "stage": "script",
+ "args": [
+  "seat_zone"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 116.8,
+ "lines_total": 3,
+ "output_bytes_total": 115,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2486,
+ "cgroup_peak_mb": 2958,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 3,
+ "files": [
+  "errors.txt",
+  "seat_zone.out",
+  "seat_zone.short"
+ ],
+ "files_skipped": [],
+ "run_id": 53037049885,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53037049885",
+ "runner_result": "success"
+}

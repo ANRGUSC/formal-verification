@@ -1,0 +1,20 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+bounds: 5 facts, lower #[40960], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+tt: bits 16, nodes 1824, facts 1
+tt: table index of 16 bits
+tt: bits 16, nodes 1824, facts 1
+138105 tt: block: start, table node 3
+138726 tt: block: first entries of 20480 blocks
+141623 tt: block: values of 40960 entries
+141972 tt: block: tables
+152077 tt: block: planes checked
+156562 tt: block: blocks checked
+156605 tt: block: done
+tt: block rule, node 9: blocks of 2^1, 20480 of them, 40960 entries, 4 planes
+156661 tt: nodes done
+kernel 2508 ms goal by truth table
