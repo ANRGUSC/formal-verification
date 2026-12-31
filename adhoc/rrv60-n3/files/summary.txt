@@ -1,0 +1,14 @@
+case ok-walk exit 0 judge accepted {"frame": 0, "conditional": false, "elf_sha256": "3378f4c50774e04c44e1cd789aca2370f4c9a9a64bf4bd2c134d4d3eefbec97f"} unconditional 3.3 loops 1 paths 1 omega 67 cause 
+case ok-walk-mid exit 0 judge accepted {"frame": 0, "conditional": false, "elf_sha256": "3378f4c50774e04c44e1cd789aca2370f4c9a9a64bf4bd2c134d4d3eefbec97f"} unconditional 3.3 loops 1 paths 1 omega 67 cause 
+case ok-wipe exit 0 judge accepted {"frame": 0, "conditional": false, "elf_sha256": "a97a5b95c4a21deb137002eae9e580e08e2a4e1378e013a501190ec19c53651d"} unconditional 5.9 loops 2 paths 2 omega 160 cause 
+case bad-nopromise exit 1 judge none inconclusive 1.5 loops None paths None omega None cause symbolic run: region 0 may be shorter than 2 bytes at pc 131078
+case bad-beyond exit 1 judge none inconclusive 1.7 loops None paths None omega None cause symbolic run: region 0 may be shorter than 2 bytes at pc 131078
+case bad-none exit 1 judge none inconclusive 1.5 loops None paths None omega None cause symbolic run: region 0 may be shorter than 2 bytes at pc 131078
+case bad-otherbyte exit 1 judge none inconclusive 1.5 loops None paths None omega None cause symbolic run: region 0 may be shorter than 2 bytes at pc 131078
+case bad-semi exit 1 judge none inconclusive 1.5 loops None paths None omega None cause symbolic run: region 0 may be shorter than 2 bytes at pc 131142
+case bad-late exit 1 judge none inconclusive 1.7 loops None paths None omega None cause symbolic run: region 0 may be shorter than 3 bytes at pc 131102
+case bad-skip exit 1 judge none inconclusive 1.7 loops None paths None omega None cause symbolic run: region 0 may be shorter than 3 bytes at pc 131118
+case bad-region exit 1 judge none inconclusive 1.5 loops None paths None omega None cause symbolic run: region 0 may be shorter than 2 bytes at pc 131164
+case bad-first exit 1 judge none inconclusive 3.2 loops 1 paths 1 omega 67 cause proof: contract_arith: open case isTrue r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat f✝¹⁰ : List.idxOf (0#8) r0✝ + 1 = r0✝.length f✝⁹ : r0✝.length ≤ 500 f✝⁸ : look s✝ 2 % 16 = 0 f
+case bad-longest exit 1 judge none inconclusive 3.3 loops 1 paths 1 omega 67 cause proof: contract_arith: open case isTrue r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat f✝¹⁰ : List.idxOf (0#8) r0✝ + 1 = r0✝.length f✝⁹ : r0✝.length ≤ 500 f✝⁸ : look s✝ 2 % 16 = 0 f
+case bad-wipe-first exit 1 judge none inconclusive 5.6 loops 2 paths 2 omega 160 cause proof: contract_arith: open case refine_2 r0✝ r1✝ : List (BitVec 8) p0✝ p1✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat f✝¹⁵ : List.idxOf (0#8) r0✝ + 1 = r0✝.length f✝¹⁴ : r0✝.length ≤ 300 f✝¹³ : r1✝.leng

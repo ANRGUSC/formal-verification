@@ -1,0 +1,8 @@
+[4 lines with terms left out]
+case bad-beyond exit 1 judge none inconclusive 1.7 loops None paths None omega None cause symbolic run: region 0 may be shorter than 2 bytes at pc 131078
+case bad-none exit 1 judge none inconclusive 1.5 loops None paths None omega None cause symbolic run: region 0 may be shorter than 2 bytes at pc 131078
+[2 lines with terms left out]
+case bad-late exit 1 judge none inconclusive 1.7 loops None paths None omega None cause symbolic run: region 0 may be shorter than 3 bytes at pc 131102
+case bad-skip exit 1 judge none inconclusive 1.7 loops None paths None omega None cause symbolic run: region 0 may be shorter than 3 bytes at pc 131118
+case bad-region exit 1 judge none inconclusive 1.5 loops None paths None omega None cause symbolic run: region 0 may be shorter than 2 bytes at pc 131164
+[3 lines with terms left out]

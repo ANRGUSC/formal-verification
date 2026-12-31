@@ -1,0 +1,7 @@
+{
+ "id": "semi",
+ "elf_sha256": "fa1d45db3786ae0cb7c38b06109f6d699cff2dd6977b66678693ddf866c9d5a8",
+ "label": "inconclusive",
+ "cause": "symbolic run: region 0 may be shorter than 2 bytes at pc 131142",
+ "seconds": 1.5
+}
