@@ -1,0 +1,21 @@
+function 0 66576 8 8
+rounds 0 leaves 2 size 16933 seconds 4
+rounds 1 leaves 3 size 1236179 seconds 18
+rounds 2 leaves 4 size 90241137 seconds 1036
+rounds 3 leaves 5 size 100000000 seconds 74120
+function 1 66576 8
+rounds 0 leaves 2 size 37 seconds 1
+rounds 1 leaves 3 size 77 seconds 1
+rounds 2 leaves 4 size 157 seconds 1
+rounds 3 leaves 5 size 317 seconds 3
+rounds 4 leaves 6 size 637 seconds 6
+rounds 5 leaves 7 size 1277 seconds 14
+rounds 6 leaves 8 size 2557 seconds 32
+rounds 7 leaves 9 size 5117 seconds 74
+rounds 8 leaves 10 size 10237 seconds 163
+rounds 9 leaves 11 size 20477 seconds 362
+rounds 10 leaves 12 size 40957 seconds 801
+rounds 11 leaves 13 size 81917 seconds 1743
+rounds 12 leaves 14 size 163837 seconds 3770
+rounds 13 leaves 15 size 327677 seconds 8139
+rounds 14 leaves 16 size 655357 seconds 17223
