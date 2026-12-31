@@ -1,0 +1,33 @@
+{
+ "name": "wd31-test1",
+ "tool": "wasm2lean",
+ "tool_commit": "8c1cdfaaba9b5ab888130440289f4e6d8fe231c5",
+ "script": "scratch/tst.sh",
+ "stage": "script",
+ "args": [
+  "bench/test_runs.py"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 292.6,
+ "lines_total": 18,
+ "output_bytes_total": 1862,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1269,
+ "cgroup_peak_mb": 1351,
+ "oom_kills": 0,
+ "lines_left_out": 14,
+ "lines_published": 9,
+ "files": [
+  "test.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53036513943,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53036513943",
+ "runner_result": "success"
+}
