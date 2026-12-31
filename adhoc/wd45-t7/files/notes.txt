@@ -1,0 +1,15 @@
+0.0 time hyps 97 
+0.1 time hyps 72 
+0.3 time hyps 61 
+0.4 time hyps 72 
+6.1 terms that grow with every round: now by rounds
+6.1 time hyps 61 
+6.4 no proof by rounds: needs a start value: the data segments
+6.7 time hyps 62 
+6.8 time hyps 73 
+12.4 terms that grow with every round: now by rounds
+12.5 time hyps 68 
+12.8 a table of 52 
+12.8 a return
+13.1 regions done
+13.8 no proof by rounds: postcondition: x 
