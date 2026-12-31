@@ -1,0 +1,13 @@
+{
+ "name": "cmd34-len-armv6m",
+ "tool": "cortexm2lean",
+ "tool_commit": "7d1341a359e965061954b592b3b34c0ece2eab90",
+ "script": "scratch/cm-d34/diag.sh",
+ "stage": "runner",
+ "note": "the job left no result: see the run",
+ "files": [],
+ "run_id": 53052870496,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53052870496",
+ "runner_result": "cancelled"
+}
