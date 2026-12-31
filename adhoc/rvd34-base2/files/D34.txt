@@ -1,0 +1,7 @@
+D34 ['RVADMIT=1'] inconclusive 257.9
+stages [('D34.contract.log', 0.2, 0), ('D34.probe.log', 46.8, 0), ('D34.log', 210.8, 'memory limit of 6 GB')]
+probe {'frame': 60, 'leaf_ms': 0, 'loaded': [0, 1], 'loop_trials': 4, 'loops': 0, 'ms': 43766, 'omega': 8978, 'omega_ms': 34889, 'paths': 584, 'steps': 163556, 'tables': 0, 'written': [0]}
+run None
+writable segments 1 data segments 2
+D34.probe.log bytes 304 open leaves 0 leaves 0 leaf ms 0 longest []
+D34.log bytes 0 open leaves 0 leaves 0 leaf ms 0 longest []

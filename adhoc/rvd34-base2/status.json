@@ -1,0 +1,35 @@
+{
+ "name": "rvd34-base2",
+ "tool": "rv2lean",
+ "tool_commit": "ce2f2975f76340027f094d45ba11a2658674e74e",
+ "script": "scratch/rv-d34/diag.sh",
+ "stage": "script",
+ "args": [
+  "D34",
+  "700",
+  "RVADMIT=1"
+ ],
+ "build": true,
+ "minutes": 25,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 258.0,
+ "lines_total": 1,
+ "output_bytes_total": 5,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4626,
+ "cgroup_peak_mb": 5415,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "D34.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53041604478,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53041604478",
+ "runner_result": "success"
+}
