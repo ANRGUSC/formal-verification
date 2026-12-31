@@ -1,0 +1,15 @@
+at 0 s 0 MB step  log 0 lines kernel 0  last 
+at 2 s 1188 MB step  log 0 lines kernel 0  last 
+at 4 s 1682 MB step 12 log 75 lines kernel 0  last bounds 13 facts lower #[1114112] upper #[4294967295 42949672
+at 6 s 1605 MB step 15 log 85 lines kernel 7 kernel 26 ms bound fact last bounds 13 facts lower #[1114112] upper #[4294967295 42949672
+at 8 s 1796 MB step 15 log 678 lines kernel 8 kernel 302 ms packed last bounds 13 facts lower #[1114112] upper #[4294967295 42949672
+at 10 s 1754 MB step 15 log 732 lines kernel 42 kernel 51 ms largest entry last path theorem added
+at 12 s 2095 MB step 15 log 747 lines kernel 57 kernel 27 ms bound fact last path theorem added
+at 14 s 2649 MB step 15 log 747 lines kernel 57 kernel 27 ms bound fact last path theorem added
+at 16 s 3096 MB step 15 log 747 lines kernel 57 kernel 27 ms bound fact last path theorem added
+at 18 s 3638 MB step 15 log 747 lines kernel 57 kernel 27 ms bound fact last path theorem added
+at 20 s 4197 MB step 15 log 747 lines kernel 57 kernel 27 ms bound fact last path theorem added
+at 23 s 4607 MB step 15 log 747 lines kernel 57 kernel 27 ms bound fact last path theorem added
+at 25 s 5206 MB step 15 log 747 lines kernel 57 kernel 27 ms bound fact last path theorem added
+at 27 s 5667 MB step 15 log 747 lines kernel 57 kernel 27 ms bound fact last path theorem added
+at 29 s 991 MB step 15 log 747 lines kernel 57 kernel 27 ms bound fact last path theorem added
