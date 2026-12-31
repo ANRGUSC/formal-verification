@@ -61,7 +61,7 @@ def arm(i):
 
 def wasm(i):
     r = work / f'{i}.rows.json'
-    call([sys.executable, 'bench/contracts/run.py', coh, images, work / 'wasm', '-j', '1', '-t', '300', '--json', r, i], i)
+    call([sys.executable, 'bench/contracts/run.py', coh, images, work / 'wasm', i, '-j', '1', '-t', '300', '--json', r], i)
     row, = json.loads(r.read_text())
     if row['cause'] == 'error in the runner':
         broken.append(i)
