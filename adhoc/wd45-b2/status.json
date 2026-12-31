@@ -1,0 +1,34 @@
+{
+ "name": "wd45-b2",
+ "tool": "wasm2lean",
+ "tool_commit": "88fa8e7e45ecbe0128a7df49edd09ae4faf2f66b",
+ "script": "scratch/b.sh",
+ "stage": "script",
+ "args": [
+  "Wasm2Lean.Contract.Names",
+  "Wasm2Lean.Contract.Rounds"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 27.8,
+ "lines_total": 1,
+ "output_bytes_total": 2,
+ "memory_limit_mb": 6144,
+ "peak_mb": 352,
+ "cgroup_peak_mb": 437,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53044859620,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53044859620",
+ "runner_result": "success"
+}

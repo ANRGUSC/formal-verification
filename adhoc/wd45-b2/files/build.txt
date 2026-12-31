@@ -1,0 +1,47 @@
+info: Wasm2Lean/Fuel.lean:192:0: 'Wasm2Lean.Fuel.invoke_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wasm2Lean/Fuel.lean:193:0: 'Wasm2Lean.Fuel.equivalent_if_completed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wasm2Lean/Fuel.lean:194:0: 'Wasm2Lean.Fuel.equivalent_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: Wasm2Lean/Contract/Sound3.lean:155:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✖ [53/56] Building Wasm2Lean.Contract.Names (731ms)
+trace: .> LEAN_PATH=/home/runner/work/formal-verification/formal-verification/tool/lean/.lake/build/lib/lean /home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/lean /home/runner/work/formal-verification/formal-verification/tool/lean/Wasm2Lean/Contract/Names.lean -o /home/runner/work/formal-verification/formal-verification/tool/lean/.lake/build/lib/lean/Wasm2Lean/Contract/Names.olean -i /home/runner/work/formal-verification/formal-verification/tool/lean/.lake/build/lib/lean/Wasm2Lean/Contract/Names.ilean -c /home/runner/work/formal-verification/formal-verification/tool/lean/.lake/build/ir/Wasm2Lean/Contract/Names.c --setup /home/runner/work/formal-verification/formal-verification/tool/lean/.lake/build/ir/Wasm2Lean/Contract/Names.setup.json --json
+warning: Wasm2Lean/Contract/Names.lean:49:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Wasm2Lean/Contract/Names.lean:50:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Wasm2Lean/Contract/Names.lean:56:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Wasm2Lean/Contract/Names.lean:57:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Wasm2Lean/Contract/Names.lean:227:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Wasm2Lean/Contract/Names.lean:228:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+error: Wasm2Lean/Contract/Names.lean:290:21: invalid `▸` notation, expected result type of cast is 
+  v < B.succ
+however, the equality 
+  hB
+of type 
+  256 ^ n = B + 1
+does not contain the expected result type on either the left or the right hand side
+Some required targets logged failures:
+- Wasm2Lean.Contract.Names
+error: build failed
+
+real	0m27.728s
+user	0m42.798s
+sys	0m1.828s
