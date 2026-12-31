@@ -1,0 +1,41 @@
+{
+ "id": "pick",
+ "elf_sha256": "b9cae3d3221f313f1f73a2c8bfb9c2ddd13ea4fce4f49fbd46dc5e060f8bdd8d",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 4,
+  "loops": 4,
+  "ms": 1339,
+  "omega": 162,
+  "omega_ms": 1269,
+  "paths": 8,
+  "steps": 49,
+  "tables": 0,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 615,
+  "loaded": [],
+  "loop_trials": 4,
+  "loops": 4,
+  "ms": 1838,
+  "omega": 170,
+  "omega_ms": 1107,
+  "paths": 8,
+  "steps": 49,
+  "tables": 0,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "923b4f94a8ce0d93e1fbcbd0d8b8a0a65b79dca1d7d0aa807d1dcfa63305dbfb",
+ "seconds": 5.5
+}

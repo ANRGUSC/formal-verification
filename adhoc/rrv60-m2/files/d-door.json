@@ -1,0 +1,41 @@
+{
+ "id": "door",
+ "elf_sha256": "207a1ddb36ffdab80daada7459826cacd9600e218d192e3d99c3bdec8d18617e",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 32,
+  "omega": 16,
+  "omega_ms": 27,
+  "paths": 4,
+  "steps": 14,
+  "tables": 0,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 287,
+  "loaded": [],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 344,
+  "omega": 20,
+  "omega_ms": 41,
+  "paths": 4,
+  "steps": 14,
+  "tables": 0,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "983429cc839337f67598fc8c107251b29f4d06b04bfa8009ddd0e107f7f15415",
+ "seconds": 2.1
+}

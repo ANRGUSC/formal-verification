@@ -1,0 +1,41 @@
+{
+ "id": "dent",
+ "elf_sha256": "b80bedcdea559019cd5b183ab7092c3886a04dd788f442d56fce0b87dca15f34",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 219,
+  "omega": 42,
+  "omega_ms": 205,
+  "paths": 1,
+  "steps": 14,
+  "tables": 0,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 284,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 519,
+  "omega": 43,
+  "omega_ms": 211,
+  "paths": 1,
+  "steps": 14,
+  "tables": 0,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "2c47bef722be849a10bf07955623085a594b34e88f338e8541afc0c0061b3bf0",
+ "seconds": 3.0
+}
