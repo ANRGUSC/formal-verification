@@ -1,0 +1,33 @@
+{
+ "id": "flag",
+ "elf_sha256": "7e13e1631034f759ac859718480fea975d2ed054377023c4f7285d7875ebe1c1",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case refine_2.isTrue.isTrue v2\u271d : BitVec 64 r0\u271d : List (BitVec 8) p0\u271d : Nat s\u271d : Machine.RiscV.State i\u271d : Nat f\u271d\u00b9\u2070 : v2\u271d.toNat \u2264 40 f\u271d\u2079 : r0\u271d.length = 130 f\u271d\u2078 : look s\u271d 2 % 16 = 0 f\u271d\u2077 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u2076 : s\u271d.memory.length \u2264 4294967296 f\u271d\u2075 : p0\u271d + r0\u271d.length < 4294967296 f\u271d\u2074 : 0 < p0\u271d f\u271d\u00b3 : i\u271d \u2264 64 f\u271d\u00b2 : \u00acv2\u271d.toNat = 0 f\u271d\u00b9 : i\u271d + 1 = v2\u271d.toNat f\u271d : r0\u271d = [] \u2228 p0",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 7,
+  "loops": 7,
+  "ms": 9518,
+  "omega": 716,
+  "omega_ms": 8067,
+  "paths": 8,
+  "steps": 88,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 3526,
+  "loaded": [],
+  "loop_trials": 7,
+  "loops": 7,
+  "ms": 11428,
+  "omega": 721,
+  "omega_ms": 7157,
+  "paths": 8,
+  "steps": 88,
+  "written": []
+ },
+ "seconds": 30.0
+}
