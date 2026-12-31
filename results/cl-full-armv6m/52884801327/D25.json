@@ -1,0 +1,41 @@
+{
+ "bytes_checked": 335378,
+ "cause": "a proof step failed",
+ "contract_sha256": "c9b5305dda42f9414a536ce7177eb25be3b5c14d0089e56b66a4241fd371a74c",
+ "elf_sha256": "b3d5d08263044716ce04e968a21814fc53edbfef84fa6681440c51db0c72f680",
+ "label": "inconclusive",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 1556,
+ "prover_commit": "7cbf8e196926335495c8f8e23df57f84ee08a452",
+ "prover_sha256": "55f6313a2b5279157442c26c72184d2a9a6051c11c860c9ea4e251c2152371a9",
+ "runner_commit": "98099b1723a5b02fe885ae6012c26a249cddfd5c",
+ "runner_sha256": "81a32479fa3cde263a2b76850d9685c5453ec084960db28bbad0182e89fd846a",
+ "seconds": 13.6,
+ "signature_sha256": "35afe60c242e2573ab25acc67a6d4d3b7fb79f75d0c31fd8c58c2c1079ac6599",
+ "writable_data": false,
+ "hosted": {
+  "id": "D25",
+  "tool": "cortexm2lean",
+  "profile": "armv6m",
+  "tool_commit": "7cbf8e196926335495c8f8e23df57f84ee08a452",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 13.6,
+  "judge_seconds": null,
+  "peak_mb": 1556,
+  "image_sha256": "b3d5d08263044716ce04e968a21814fc53edbfef84fa6681440c51db0c72f680",
+  "wall_seconds": 16.0,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- messages.txt",
+   "D25_meets.lean:10: error: open goals",
+   "'Cohort.Armv6m.D25.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "D25_fails.lean:10: error: no counterexample at the edges of the types",
+   "'Cohort.Armv6m.D25.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ]
+ }
+}
