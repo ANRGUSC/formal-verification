@@ -1,0 +1,7 @@
+model name	: AMD EPYC 7763 64-Core Processor
+base build exit 0 seconds 17
+head build exit 0 seconds 1
+round 1 base D34 start-data  243.1 s 4655 MB, check 54.9 s
+round 1 head D34 start-data  244.4 s 4656 MB, check 56.0 s
+round 2 head D34 start-data  246.3 s 4661 MB, check 55.8 s
+round 2 base D34 start-data  244.9 s 4663 MB, check 54.8 s
