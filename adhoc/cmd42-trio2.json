@@ -1,0 +1,14 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "d9ccbc51eaea8b5e5b32300ffd106743ca45adc1",
+ "script": "scratch/trio.sh",
+ "args": [
+  "2",
+  "armv6m/D22,armv6m/D19",
+  "fb724dcb7b87688c71bb679ea5160cb42caf03b9",
+  "450f6df15da73693b7317704ad38277df2ca44cd",
+  "998ae4c63ff9e67a319046d33363fdd60f3708be"
+ ],
+ "build": true,
+ "minutes": 45
+}
