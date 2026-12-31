@@ -1,0 +1,8 @@
+build exit 0
+[1 lines with terms left out]
+example row label unconditional cause None seconds 1.6 peak 1608 check 2.7
+[3 lines with terms left out]
+example row label unconditional cause None seconds 2.7 peak 1601 check 2.8
+[1 lines with terms left out]
+example row label unconditional cause None seconds 18.3 peak 1768 check 13.3
+[7 lines with terms left out]

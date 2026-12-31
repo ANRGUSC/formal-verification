@@ -1,0 +1,8 @@
+Lean refuses the contract: /tmp/adhoc-tier_bytes/Proof/Contract.lean:5:4: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+/tmp/adhoc-tier_bytes/Proof/Contract.lean:257:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'runs', which is 'noncomputable'
+/tmp/adhoc-tier_bytes/Proof/Contract.lean:258:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'value', which is 'noncomputable'
+/tmp/adhoc-tier_bytes/Proof/Contract.lean:267:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'result', which is 'noncomputable'
+/tmp/adhoc-tier_bytes/Proof/Contract.lean:270:4: error(lean.dependsOnNoncomputable): failed to compile definition, consider marking it as 'noncomputable' because it depends on 'post', which is 'noncomputable'
+

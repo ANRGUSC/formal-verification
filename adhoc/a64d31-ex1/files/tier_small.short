@@ -1,0 +1,55 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+tt: bits 16, nodes 1844, facts 1
+tt: table index of 17 bits
+tt: bits 16, nodes 45, facts 1
+368110 tt: block: start, table node 7
+368164 tt: block: first entries of 1291 blocks
+tt: block rule not used: block: the table is not inside one piece of the image
+368165 tt: block: start, table node 7
+368307 tt: block: first entries of 5163 blocks
+tt: block rule not used: block: the table is not inside one piece of the image
+368307 tt: block: start, table node 7
+368324 tt: block: first entries of 162 blocks
+tt: block rule not used: block: the table is not inside one piece of the image
+tt: no table at an index of many bits
+368326 cut: 1 values of tables
+368353 cut: values [16863, 29144, 35328, 20410, 721, 8660, 22500, 60832]
+cut: no value of a table equals a number of the contract
+bounds: 7 facts, lower #[], upper #[4294967295, 41299], of x0.toInt.toNat
+tt: bits 16, nodes 928, facts 1
+tt: table index of 17 bits
+tt: bits 16, nodes 928, facts 1
+369696 tt: block: start, table node 7
+369751 tt: block: first entries of 1291 blocks
+tt: block rule not used: block: the table is not inside one piece of the image
+369753 tt: block: start, table node 7
+369896 tt: block: first entries of 5163 blocks
+tt: block rule not used: block: the table is not inside one piece of the image
+369898 tt: block: start, table node 7
+369915 tt: block: first entries of 162 blocks
+tt: block rule not used: block: the table is not inside one piece of the image
+tt: no table at an index of many bits
+open: case refine_2
+tt: bits 16, nodes 25, facts 2
+tt: table index of 17 bits
+tt: bits 16, nodes 25, facts 2
+403524 tt: block: start, table node 7
+403575 tt: block: first entries of 1291 blocks
+tt: block rule not used: block: the table is not inside one piece of the image
+403576 tt: block: start, table node 7
+403721 tt: block: first entries of 5163 blocks
+tt: block rule not used: block: the table is not inside one piece of the image
+403722 tt: block: start, table node 7
+403740 tt: block: first entries of 162 blocks
+tt: block rule not used: block: the table is not inside one piece of the image
+tt: no table at an index of many bits
+open: case refine_2.isTrue
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
