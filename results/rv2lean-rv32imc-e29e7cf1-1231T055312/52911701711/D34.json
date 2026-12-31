@@ -1,0 +1,42 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "inconclusive",
+ "cause": "proof: memory limit of 6 GB",
+ "seconds": {
+  "build": 0.0,
+  "import": 1.7,
+  "contract": 0.2,
+  "load": 1.3,
+  "compare": 0.9,
+  "prove": 240.3,
+  "together": 296.4,
+  "search": 56.1
+ },
+ "elf_sha256": "7b727bfdd66f34222622973f98b417f30f66397bb7adb909ab2be2bfd87c5ff4",
+ "searched": 19090,
+ "hosted": {
+  "id": "D34",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "e29e7cf1b068d8c0f01c59e1ce8d8a83d0f8f739",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 296.4,
+  "judge_seconds": null,
+  "peak_mb": 6146,
+  "image_sha256": "7b727bfdd66f34222622973f98b417f30f66397bb7adb909ab2be2bfd87c5ff4",
+  "wall_seconds": 300.5,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": [
+   "-- D34.probe.log",
+   "contract-run frame 60 leaf_ms 0 ms 40609 omega 8838 omega_ms 32695 paths 584 steps 163556",
+   "ProbeD34.lean:23: warning: declaration uses `sorry`",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]"
+  ]
+ }
+}

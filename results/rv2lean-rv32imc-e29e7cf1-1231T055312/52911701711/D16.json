@@ -1,0 +1,41 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "inconclusive",
+ "cause": "symbolic run: an address is not in a region, the frame or the data of the file",
+ "seconds": {
+  "build": 0.0,
+  "import": 3.2,
+  "contract": 0.2,
+  "load": 2.5,
+  "compare": 2.4,
+  "prove": 4.0,
+  "together": 90.3,
+  "search": 86.3
+ },
+ "elf_sha256": "e8e4869682862048cfe24d90aa4082de484fe576829d7eed2197c6641431a78f",
+ "searched": 7418,
+ "hosted": {
+  "id": "D16",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "e29e7cf1b068d8c0f01c59e1ce8d8a83d0f8f739",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 90.3,
+  "judge_seconds": null,
+  "peak_mb": 1678,
+  "image_sha256": "e8e4869682862048cfe24d90aa4082de484fe576829d7eed2197c6641431a78f",
+  "wall_seconds": 98.7,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": [
+   "-- D16.probe.log",
+   "ProbeD16.lean:28: error: address 41872 is outside the file's data at pc 268445672",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]"
+  ]
+ }
+}

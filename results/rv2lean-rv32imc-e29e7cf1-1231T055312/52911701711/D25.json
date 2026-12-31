@@ -1,0 +1,41 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "inconclusive",
+ "cause": "symbolic run: no small range for a value that is used as an address or a bound",
+ "seconds": {
+  "build": 0.0,
+  "import": 1.3,
+  "contract": 0.6,
+  "load": 0.7,
+  "compare": 0.7,
+  "prove": 4.9,
+  "together": 92.7,
+  "search": 87.8
+ },
+ "elf_sha256": "9179175de134f70756cc080c8df67804bbfcac7500dc7966f81dc5fc951dfc75",
+ "searched": 48000,
+ "hosted": {
+  "id": "D25",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "e29e7cf1b068d8c0f01c59e1ce8d8a83d0f8f739",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 92.7,
+  "judge_seconds": null,
+  "peak_mb": 1595,
+  "image_sha256": "9179175de134f70756cc080c8df67804bbfcac7500dc7966f81dc5fc951dfc75",
+  "wall_seconds": 96.1,
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "cores": "0,2",
+  "log_tail": [
+   "-- D25.probe.log",
+   "ProbeD25.lean:28: error: [text left out]",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]"
+  ]
+ }
+}
