@@ -1,0 +1,17 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "189c5b72fc5521e3e2f6a77a7353daf1482a071b",
+ "script": "scratch/cm-d34/diag.sh",
+ "args": [
+  "armv7m",
+  "D34",
+  "400",
+  "CMSUMM=1",
+  "CMADMIT=1",
+  "CMWIRE=1",
+  "CMSYNC=1",
+  "MeetsContract"
+ ],
+ "build": true,
+ "minutes": 20
+}
