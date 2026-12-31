@@ -1,0 +1,57 @@
+{
+ "label": "start-data",
+ "sha256": "34b0430b3a2454d96d8f2f18f3eba1527d94f9e1893d06539c32245e9633baf1",
+ "seconds": 37.5,
+ "cpu": 63.6,
+ "rss_mb": 5618.7265625,
+ "premises": [
+  "the data segments are in memory as in the file, which an earlier call or the host can change"
+ ],
+ "written": [],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "all_lengths": false,
+ "stages": {
+  "prove": 9.7,
+  "check": 27.8,
+  "prepare": 0.5
+ },
+ "together": 38.0,
+ "peak_mb": 5618.7265625,
+ "check_clock": "inside the limit",
+ "id": "D30",
+ "cause": "",
+ "commit": "d6c96f82dc62f2d02b334e297434b75e7958c628",
+ "limit": 300,
+ "hosted": {
+  "id": "D30",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "d6c96f82dc62f2d02b334e297434b75e7958c628",
+  "label": "start-data",
+  "judge": "accepted",
+  "seconds": 37.5,
+  "judge_seconds": null,
+  "peak_mb": 5619,
+  "image_sha256": "34b0430b3a2454d96d8f2f18f3eba1527d94f9e1893d06539c32245e9633baf1",
+  "wall_seconds": 38.2,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [], data segments: true",
+   "[2 lines with terms left out]",
+   "note constant table at an unknown index",
+   "note truth table: 24 bits",
+   "note time truth 6700 ms",
+   "note time leaf 6700 ms",
+   "note time finish 6705 ms"
+  ]
+ }
+}
