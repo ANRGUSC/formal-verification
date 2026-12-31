@@ -1,0 +1,16 @@
+{
+ "tool": "rv2lean",
+ "commit": "29540b1a47a0d3347950ea9daa0aaae8c4a02ccb",
+ "script": "scratch/own.sh",
+ "args": [
+  "ok-dye:dye",
+  "bad-last:dye",
+  "bad-shy:shy",
+  "bad-wrap:less",
+  "ok-wrap:less",
+  "bad-incl:incl",
+  "ok-incl:incl"
+ ],
+ "build": true,
+ "minutes": 44
+}
