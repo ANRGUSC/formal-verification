@@ -1,0 +1,54 @@
+== tint_two
+/tmp/tmp.OrUr3TTd2V/Proof/Image_meets_any.lean:10:72: error: not solved: case left.h.isTrue
+fD : Nat → Nat → Byte
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 : Word
+B1 : List Byte
+a1 : Word
+hE : E.Ok image [(536870912#64, 1), (b, 8192), (a0, B0.length), (a1, B1.length)]
+u2 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝³ : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+right✝² : BitVec.toNat a1 + B1.length < 2 ^ 64
+fl✝ : Flags
+t12 : BitVec 64
+fl : Flags
+t10 : BitVec 64
+right✝¹ : B1.length = 1
+right✝ : B0.length = 1
+hj : 0 < B0.length
+⊢ B1.getD 0 0#8 ^^^ fD 0 0 ^^^ 6#8 = B1.getD 0 0#8 ^^^ 39#8
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+loops: 0 summaries, 4 trial runs, at most 39 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets start data; data; start-data; -; Classical.choice, Quot.sound, propext
+meets; data; conditional; premise: start values of the ranges that this function reaches, not of every writable section; Classical.choice, Quot.sound, propext
+callable start data; data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 154.2, "peak_mb": 4438, "callable": true, "check_seconds": 20.5, "label": "start-data", "claim": "meets start data", "axioms": ["Classical.choice", "Quot.sound", "propext"], "any_data": "contract goal not solved", "elf_sha256": "e3417f5beaadbce578d7c6a9633ba44ee8f0a4782aa421b97beba0092f8ffd6a", "bytes_checked": 85, "prover_sha256": "6e639982d6aed97a14eda5245520583e28ba63fb5c137ff50347bbac70f9dc00", "prover_commit": "b59f56319c64f5b7987b86db516a604d3619ae35", "runner_sha256": "807f132f3297700ddc7a340ddea03d2979b0e0621173e2b445794793ac3b7f8a", "runner_commit": "f394f7ee76aa673b62be0fe5ff2663832247c9df", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.OrUr3TTd2V/Proof/Image_callable.lean
+-- log
+with loop summaries, since: not solved: fD : Nat → Nat → Byte

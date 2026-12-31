@@ -1,0 +1,11 @@
+== pad_long
+loops: 0 summaries, 4 trial runs, at most 29 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 28.3, "peak_mb": 2179, "callable": true, "check_seconds": 11.0, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "85e34d8b5f52c35c8bd348bb87b17cd10eeddaf27e030fa70cbf1baa99add079", "bytes_checked": 76, "prover_sha256": "6e639982d6aed97a14eda5245520583e28ba63fb5c137ff50347bbac70f9dc00", "prover_commit": "b59f56319c64f5b7987b86db516a604d3619ae35", "runner_sha256": "807f132f3297700ddc7a340ddea03d2979b0e0621173e2b445794793ac3b7f8a", "runner_commit": "f394f7ee76aa673b62be0fe5ff2663832247c9df", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.cAmB1vVVTE/Proof/Image_callable.lean
+-- log

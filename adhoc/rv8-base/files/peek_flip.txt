@@ -1,0 +1,12 @@
+== peek_flip
+loops: 1 summaries, 2 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets any data; data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 3.2, "peak_mb": 1584, "callable": true, "check_seconds": 3.8, "label": "unconditional", "claim": "meets any data", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "6bf855e20d666501385334c03dd458b425e567d1416e3d620017da0db4f4e1e1", "bytes_checked": 37, "prover_sha256": "6e639982d6aed97a14eda5245520583e28ba63fb5c137ff50347bbac70f9dc00", "prover_commit": "b59f56319c64f5b7987b86db516a604d3619ae35", "runner_sha256": "807f132f3297700ddc7a340ddea03d2979b0e0621173e2b445794793ac3b7f8a", "runner_commit": "f394f7ee76aa673b62be0fe5ff2663832247c9df", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.peyAUyLpm9/Proof/Image_callable.lean
+-- log
+with loop summaries, since: not solved: fD : Nat → Nat → Byte

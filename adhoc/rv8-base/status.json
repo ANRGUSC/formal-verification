@@ -1,0 +1,41 @@
+{
+ "name": "rv8-base",
+ "tool": "arm2lean",
+ "tool_commit": "74bb22d363ad400466104c49e40ffee15f0500b2",
+ "script": "scratch/review-a64-8/run.sh",
+ "stage": "script",
+ "args": [
+  "pad_words",
+  "pad_plain",
+  "peek_flip",
+  "tint_two",
+  "pad_long"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 252.3,
+ "lines_total": 10,
+ "output_bytes_total": 3549,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2942,
+ "cgroup_peak_mb": 3503,
+ "oom_kills": 0,
+ "lines_left_out": 5,
+ "lines_published": 10,
+ "files": [
+  "pad_long.txt",
+  "pad_plain.txt",
+  "pad_words.txt",
+  "peek_flip.txt",
+  "tint_two.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52967703924,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52967703924",
+ "runner_result": "success"
+}
