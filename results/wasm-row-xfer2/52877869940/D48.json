@@ -1,0 +1,90 @@
+{
+ "label": "unconditional",
+ "sha256": "83cd231abe2509555696dbe22c201f0efb56bac1e7445761899f5aeab243dcb0",
+ "seconds": 8.3,
+ "cpu": 10.0,
+ "rss_mb": 2057.3671875,
+ "premises": [
+  "global 0 (the stack pointer) has its start value 66752; every function of the module puts it back before it returns, but a call that traps may not"
+ ],
+ "written": [
+  [
+   66744,
+   66752
+  ]
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "stages": {
+  "prove": 5.2,
+  "check": 3.2,
+  "prepare": 0.4
+ },
+ "together": 8.8,
+ "peak_mb": 2057.3671875,
+ "check_clock": "inside the limit",
+ "id": "D48",
+ "cause": "",
+ "commit": "0861729d36b751d01da3adb1b9c8cfc69543b6b0",
+ "limit": 300,
+ "hosted": {
+  "id": "D48",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "0861729d36b751d01da3adb1b9c8cfc69543b6b0",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 8.3,
+  "judge_seconds": null,
+  "peak_mb": 2057,
+  "image_sha256": "83cd231abe2509555696dbe22c201f0efb56bac1e7445761899f5aeab243dcb0",
+  "wall_seconds": 9.1,
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [0], data segments: false",
+   "[3 lines with terms left out]",
+   "note time absurdT 144 ms",
+   "note list: whnf 2 ms, 8 fast bytes 291 ms of 8",
+   "note time splitGoal 294 ms",
+   "note time leaf 330 ms",
+   "note time finish 541 ms",
+   "note time absurdT 176 ms",
+   "note list: whnf 4 ms, 7 fast bytes 228 ms of 7",
+   "note time splitGoal 229 ms",
+   "note time leaf 259 ms",
+   "note time finish 490 ms",
+   "note time absurdT 165 ms",
+   "note list: whnf 2 ms, 6 fast bytes 182 ms of 6",
+   "note time splitGoal 184 ms",
+   "note time leaf 213 ms",
+   "note time finish 435 ms",
+   "note time absurdT 158 ms",
+   "note list: whnf 1 ms, 5 fast bytes 135 ms of 5",
+   "note time splitGoal 136 ms",
+   "note time leaf 166 ms",
+   "note time finish 378 ms",
+   "note time absurdT 147 ms",
+   "note list: whnf 2 ms, 4 fast bytes 100 ms of 4",
+   "note time splitGoal 101 ms",
+   "note time leaf 129 ms",
+   "note time finish 328 ms",
+   "note time absurdT 128 ms",
+   "note time splitGoal 64 ms",
+   "note time leaf 91 ms",
+   "note time finish 267 ms",
+   "note time absurdT 121 ms",
+   "note time leaf 61 ms",
+   "note time finish 228 ms",
+   "note time absurdT 118 ms",
+   "note time finish 198 ms"
+  ]
+ }
+}

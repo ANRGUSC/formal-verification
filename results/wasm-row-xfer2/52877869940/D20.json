@@ -1,0 +1,67 @@
+{
+ "label": "unconditional",
+ "sha256": "22784aa566a1045ed2b73ed21a0ef50476197bbaa84666ef96d0bfd3c31777f5",
+ "seconds": 3.1,
+ "cpu": 3.5,
+ "rss_mb": 1921.296875,
+ "premises": [
+  "global 0 (the stack pointer) has its start value 66560; every function of the module puts it back before it returns, but a call that traps may not"
+ ],
+ "written": [
+  [
+   66480,
+   66508
+  ],
+  [
+   66512,
+   66532
+  ],
+  [
+   66536,
+   66560
+  ]
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "stages": {
+  "prove": 1.5,
+  "check": 1.7,
+  "prepare": 0.4
+ },
+ "together": 3.6,
+ "peak_mb": 1921.296875,
+ "check_clock": "inside the limit",
+ "id": "D20",
+ "cause": "",
+ "commit": "0861729d36b751d01da3adb1b9c8cfc69543b6b0",
+ "limit": 300,
+ "hosted": {
+  "id": "D20",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "0861729d36b751d01da3adb1b9c8cfc69543b6b0",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 3.1,
+  "judge_seconds": null,
+  "peak_mb": 1921,
+  "image_sha256": "22784aa566a1045ed2b73ed21a0ef50476197bbaa84666ef96d0bfd3c31777f5",
+  "wall_seconds": 3.9,
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [0], data segments: false",
+   "[8 lines with terms left out]",
+   "note time splitGoal 147 ms",
+   "note time leaf 171 ms",
+   "note time finish 176 ms"
+  ]
+ }
+}

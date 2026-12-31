@@ -1,0 +1,79 @@
+{
+ "label": "unconditional",
+ "sha256": "6e26fbe00a003ff6c131949fd2e71d007171e46f29ca7c08f7cc6d8949a37697",
+ "seconds": 3.3,
+ "cpu": 3.5,
+ "rss_mb": 1924.34765625,
+ "premises": [],
+ "written": [
+  [
+   1024,
+   1028
+  ],
+  [
+   1040,
+   1048
+  ],
+  [
+   1132,
+   1136
+  ]
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "stages": {
+  "prove": 1.9,
+  "check": 1.4,
+  "prepare": 0.3
+ },
+ "together": 3.6,
+ "peak_mb": 1924.34765625,
+ "check_clock": "inside the limit",
+ "id": "D27",
+ "cause": "",
+ "commit": "0861729d36b751d01da3adb1b9c8cfc69543b6b0",
+ "limit": 300,
+ "hosted": {
+  "id": "D27",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "0861729d36b751d01da3adb1b9c8cfc69543b6b0",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 3.3,
+  "judge_seconds": null,
+  "peak_mb": 1924,
+  "image_sha256": "6e26fbe00a003ff6c131949fd2e71d007171e46f29ca7c08f7cc6d8949a37697",
+  "wall_seconds": 3.9,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [], data segments: false",
+   "[1 lines with terms left out]",
+   "note time condNorm 109 ms",
+   "note time splitGoal 61 ms",
+   "note time leaf 203 ms",
+   "note time condNorm 51 ms",
+   "note time splitGoal 41 ms",
+   "note time leaf 111 ms",
+   "note time condNorm 50 ms",
+   "note time splitGoal 46 ms",
+   "note time leaf 115 ms",
+   "note time leaf 88 ms",
+   "note time condNorm 50 ms",
+   "note time splitGoal 43 ms",
+   "note time leaf 110 ms",
+   "note time leaf 89 ms",
+   "note time leaf 88 ms",
+   "note time leaf 70 ms",
+   "note time finish 886 ms"
+  ]
+ }
+}

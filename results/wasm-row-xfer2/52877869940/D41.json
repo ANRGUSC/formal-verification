@@ -1,0 +1,56 @@
+{
+ "label": "unconditional",
+ "sha256": "6b27990892fb224a5deffe9c14f08dff08a65c123ef22d760b0e1d5805672afa",
+ "seconds": 9.8,
+ "cpu": 13.7,
+ "rss_mb": 1999.5,
+ "premises": [
+  "global 0 (the stack pointer) has its start value 66944; every function of the module puts it back before it returns, but a call that traps may not"
+ ],
+ "written": [
+  [
+   66880,
+   66944
+  ]
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "stages": {
+  "prove": 4.6,
+  "check": 5.2,
+  "prepare": 0.4
+ },
+ "together": 10.2,
+ "peak_mb": 1999.5,
+ "check_clock": "inside the limit",
+ "id": "D41",
+ "cause": "",
+ "commit": "0861729d36b751d01da3adb1b9c8cfc69543b6b0",
+ "limit": 300,
+ "hosted": {
+  "id": "D41",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "0861729d36b751d01da3adb1b9c8cfc69543b6b0",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 9.8,
+  "judge_seconds": null,
+  "peak_mb": 2000,
+  "image_sha256": "6b27990892fb224a5deffe9c14f08dff08a65c123ef22d760b0e1d5805672afa",
+  "wall_seconds": 10.5,
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [0], data segments: false",
+   "[3 lines with terms left out]"
+  ]
+ }
+}

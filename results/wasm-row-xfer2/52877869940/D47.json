@@ -1,0 +1,70 @@
+{
+ "label": "unconditional",
+ "sha256": "53e683ef08f674ba2475dda252cce8892885d5a1020e1f806f166b38b09689ba",
+ "seconds": 8.9,
+ "cpu": 10.7,
+ "rss_mb": 2135.2109375,
+ "premises": [
+  "global 0 (the stack pointer) has its start value 66560; every function of the module puts it back before it returns, but a call that traps may not"
+ ],
+ "written": [
+  [
+   66544,
+   66560
+  ]
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "stages": {
+  "prove": 6.1,
+  "check": 2.8,
+  "prepare": 0.4
+ },
+ "together": 9.3,
+ "peak_mb": 2135.2109375,
+ "check_clock": "inside the limit",
+ "id": "D47",
+ "cause": "",
+ "commit": "0861729d36b751d01da3adb1b9c8cfc69543b6b0",
+ "limit": 300,
+ "hosted": {
+  "id": "D47",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "0861729d36b751d01da3adb1b9c8cfc69543b6b0",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 8.9,
+  "judge_seconds": null,
+  "peak_mb": 2135,
+  "image_sha256": "53e683ef08f674ba2475dda252cce8892885d5a1020e1f806f166b38b09689ba",
+  "wall_seconds": 9.6,
+  "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [0], data segments: false",
+   "[2 lines with terms left out]",
+   "note time flat atom 555 ms",
+   "note time flat element 56 ms",
+   "note time flat element 69 ms",
+   "note time flat element 86 ms",
+   "note time flat element 95 ms",
+   "note time flat element 156 ms",
+   "note time flat element 198 ms",
+   "note time flat element 146 ms",
+   "note time flat element 127 ms",
+   "note time word 212 ms",
+   "note time word 154 ms",
+   "note time flat 4249 ms",
+   "note time leaf 4354 ms",
+   "note time finish 4413 ms"
+  ]
+ }
+}
