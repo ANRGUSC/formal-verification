@@ -1,0 +1,32 @@
+{
+ "name": "ci-adhoc-t11-env-rv",
+ "tool": "rv2lean",
+ "tool_commit": "6e220c00611c786ce2319a227109f2be86aaabc2",
+ "script": "scratch/ci-adhoc/env.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 0.1,
+ "lines_total": 7,
+ "output_bytes_total": 135,
+ "memory_limit_mb": 6144,
+ "peak_mb": 0,
+ "cgroup_peak_mb": 29,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 7,
+ "files": [
+  "lean-version.txt",
+  "toolchain.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52937112090,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52937112090",
+ "runner_result": "success"
+}
