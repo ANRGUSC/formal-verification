@@ -1,0 +1,34 @@
+{
+ "name": "m6x-ex5-base-83e095d-2",
+ "tool": "cortexm2lean",
+ "tool_commit": "83e095d34a088b68f3dfb3d985c595f722983551",
+ "script": "scratch/m6x.sh",
+ "stage": "script",
+ "args": [
+  "scale_e19"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 88.6,
+ "lines_total": 2,
+ "output_bytes_total": 101,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4665,
+ "cgroup_peak_mb": 4814,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 1,
+ "files": [
+  "scale_e19-armv6m.txt",
+  "scale_e19-armv7m.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52941494635,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52941494635",
+ "runner_result": "success"
+}

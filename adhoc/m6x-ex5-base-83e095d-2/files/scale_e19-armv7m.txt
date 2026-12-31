@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/formal-verification/formal-verification/tool/tools/prove/__main__.py", line 28, in <module>
+    checked, before = prepare(out, elf, a.profile, json.loads(pathlib.Path(a.signature).read_text()), a.contract, 'Proof.Image', 'Proof.Contract')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/formal-verification/formal-verification/tool/tools/prove/core.py", line 159, in prepare
+    im = Image(elf, profile).explore()
+         ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/formal-verification/formal-verification/tool/tools/cohort/importer.py", line 42, in __init__
+    self.raw = self.path.read_bytes()
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1021, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'examples/functions/elf/scale_e19-armv7m.elf'
