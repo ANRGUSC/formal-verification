@@ -1,0 +1,10 @@
+build exit 0
+[1 lines with terms left out]
+control ctl_mask label unconditional cause None seconds 1.6 peak 1574
+control ctl_small label unconditional cause None seconds 1.9 peak 1605
+control own_loop label unconditional cause None seconds 6.0 peak 1608
+[1 lines with terms left out]
+control q_turns label unconditional cause None seconds 30.5 peak 2210
+control r_count label unconditional cause None seconds 281.2 peak 5484
+control r_scale label unconditional cause None seconds 8.0 peak 1710
+[1 lines with terms left out]
