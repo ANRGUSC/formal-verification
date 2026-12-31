@@ -1,0 +1,15 @@
+test_contract_that_changes_the_language (tests.test_prove.Prove.test_contract_that_changes_the_language)
+Contract files that replace the words of the theorem file. Each of them made a tool that reads Lean's own output say `proved`. ... ok
+test_failed_compile_leaves_nothing (tests.test_prove.Prove.test_failed_compile_leaves_nothing) ... ok
+test_memory_limit (tests.test_prove.Prove.test_memory_limit) ... ok
+test_proof_and_witness (tests.test_prove.Prove.test_proof_and_witness) ... ok
+test_start_values_of_globals (tests.test_prove.Prove.test_start_values_of_globals)
+`once_at_start` returns a global that it then changes: proved for its start value in the ELF only. ... ok
+test_tables_at_a_long_index (tests.test_prove.Prove.test_tables_at_a_long_index)
+`shade_of` reads a table of 16384 entries and is proved block by block (it is one of the examples). The same claim is refused when it ... ok
+test_theorem_about_nothing (tests.test_prove.Prove.test_theorem_about_nothing) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 38.727s
+
+OK

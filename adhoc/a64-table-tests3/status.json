@@ -1,0 +1,33 @@
+{
+ "name": "a64-table-tests3",
+ "tool": "arm2lean",
+ "tool_commit": "9e52783e15902d32f7a6426609986a7e7fd3563d",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "tests"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 38.9,
+ "lines_total": 6,
+ "output_bytes_total": 112,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2321,
+ "cgroup_peak_mb": 2382,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 3,
+ "files": [
+  "tests.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52963808002,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52963808002",
+ "runner_result": "success"
+}
