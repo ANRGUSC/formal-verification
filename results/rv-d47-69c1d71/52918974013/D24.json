@@ -1,0 +1,41 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "inconclusive",
+ "cause": "symbolic run: more than 400000 symbolic steps",
+ "seconds": {
+  "build": 0.0,
+  "import": 14.0,
+  "contract": 0.6,
+  "load": 13.8,
+  "compare": 39.2,
+  "prove": 89.8,
+  "together": 179.9,
+  "search": 90.1
+ },
+ "elf_sha256": "3f777476c2f3ce684e809eacafcdaed5e0f6f19d8145f79f5bfb2be875c3c253",
+ "searched": 575,
+ "hosted": {
+  "id": "D24",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "69c1d71e43ae7db39057235d6593ceb59577a33f",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 179.9,
+  "judge_seconds": null,
+  "peak_mb": 5063,
+  "image_sha256": "3f777476c2f3ce684e809eacafcdaed5e0f6f19d8145f79f5bfb2be875c3c253",
+  "wall_seconds": 247.5,
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- D24.probe.log",
+   "ProbeD24.lean:28: error: more than 400000 symbolic steps (319 paths done, 9249 calls to omega in 66670 ms)",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]"
+  ]
+ }
+}

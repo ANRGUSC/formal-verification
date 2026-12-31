@@ -1,0 +1,40 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "contradicted",
+ "cause": "the original code breaks its documentation on an intended input",
+ "seconds": {
+  "build": 0.0,
+  "import": 12.0,
+  "contract": 0.9,
+  "load": 11.4,
+  "compare": 23.7,
+  "given": 0.6,
+  "together": 20.7,
+  "refute": 20.1,
+  "judge": 15.9
+ },
+ "elf_sha256": "b3c32769f2488058fb86184edf1361b5d730daf824f8254fc108d5bdb04c6a0d",
+ "input": "given",
+ "lean_refuted": true,
+ "theorem": "RV2Lean.RefutesD12.refuted",
+ "module_sha256": "a56dd302520b5ebd3f421886b594fbbcc5151d56c9691713b2aa06a9b7c7f4cc",
+ "frame": 4096,
+ "hosted": {
+  "id": "D12",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "69c1d71e43ae7db39057235d6593ceb59577a33f",
+  "label": "contradicted",
+  "judge": "accepted",
+  "seconds": 20.7,
+  "judge_seconds": 15.9,
+  "peak_mb": 3395,
+  "image_sha256": "b3c32769f2488058fb86184edf1361b5d730daf824f8254fc108d5bdb04c6a0d",
+  "wall_seconds": 84.7,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": []
+ }
+}

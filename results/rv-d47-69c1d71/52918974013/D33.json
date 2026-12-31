@@ -1,0 +1,41 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "inconclusive",
+ "cause": "symbolic run: the length of a region is not derived",
+ "seconds": {
+  "build": 0.0,
+  "import": 1.5,
+  "contract": 0.4,
+  "load": 0.9,
+  "compare": 0.9,
+  "prove": 23.8,
+  "together": 109.4,
+  "search": 85.6
+ },
+ "elf_sha256": "3efcf3f0ed42bbe3aeca131fdd6036bde6e5b05c57fd36e71a10b89986b3e640",
+ "searched": 23626,
+ "hosted": {
+  "id": "D33",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "69c1d71e43ae7db39057235d6593ceb59577a33f",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 109.4,
+  "judge_seconds": null,
+  "peak_mb": 1719,
+  "image_sha256": "3efcf3f0ed42bbe3aeca131fdd6036bde6e5b05c57fd36e71a10b89986b3e640",
+  "wall_seconds": 113.3,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- D33.probe.log",
+   "ProbeD33.lean:28: error: region 0 may be shorter than 1 bytes at pc 268444334",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]"
+  ]
+ }
+}
