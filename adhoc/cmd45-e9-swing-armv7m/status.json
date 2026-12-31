@@ -1,0 +1,37 @@
+{
+ "name": "cmd45-e9-swing-armv7m",
+ "tool": "cortexm2lean",
+ "tool_commit": "3b81f4de73eb38472369b86c1b1f7991f5088252",
+ "script": "scratch/many.sh",
+ "stage": "script",
+ "args": [
+  "60",
+  "swing:armv7m"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 102.9,
+ "lines_total": 3,
+ "output_bytes_total": 108,
+ "memory_limit_mb": 6144,
+ "peak_mb": 464,
+ "cgroup_peak_mb": 833,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 2,
+ "files": [
+  "build.txt",
+  "swing-armv7m.dbg.txt",
+  "swing-armv7m.key.txt",
+  "swing-armv7m.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53053642903,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53053642903",
+ "runner_result": "success"
+}
