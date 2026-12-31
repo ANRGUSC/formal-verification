@@ -1,0 +1,28 @@
+model name	: AMD EPYC 7763 64-Core Processor
+build fb724dcb7b87688c71bb679ea5160cb42caf03b9 exit 0
+build 450f6df15da73693b7317704ad38277df2ca44cd exit 0
+build 998ae4c63ff9e67a319046d33363fdd60f3708be exit 0
+fb724dc round 1 armv6m D22 unconditional  135.3 s 4616 MB, check 12.4 s
+   second run (last event before, first after, steps so far) [(40.8, 40.9, 4951)] last event 129.0 steps 6188
+450f6df round 1 armv6m D22 unconditional  161.6 s 4539 MB, check 12.5 s
+   second run (last event before, first after, steps so far) [(72.4, 73.9, 8116)] last event 155.5 steps 9353
+998ae4c round 1 armv6m D22 unconditional  159.3 s 4531 MB, check 12.7 s
+   second run (last event before, first after, steps so far) [(70.9, 72.4, 8116)] last event 149.1 steps 9353
+fb724dc round 1 armv6m D19 unconditional  139.8 s 2783 MB, check 18.4 s
+   second run (last event before, first after, steps so far) [(41.0, 41.2, 2170)] last event 124.8 steps 4288
+450f6df round 1 armv6m D19 unconditional  116.5 s 2831 MB, check 18.3 s
+   second run (last event before, first after, steps so far) [(13.9, 14.1, 1603)] last event 97.3 steps 3721
+998ae4c round 1 armv6m D19 unconditional  116.6 s 2842 MB, check 18.3 s
+   second run (last event before, first after, steps so far) [(14.0, 14.2, 1624)] last event 97.2 steps 3742
+fb724dc round 2 armv6m D22 unconditional  135.1 s 4615 MB, check 12.3 s
+   second run (last event before, first after, steps so far) [(40.7, 40.7, 4884)] last event 128.8 steps 6121
+450f6df round 2 armv6m D22 unconditional  159.8 s 4525 MB, check 12.6 s
+   second run (last event before, first after, steps so far) [(71.4, 72.9, 8116)] last event 149.6 steps 9353
+998ae4c round 2 armv6m D22 unconditional  159.5 s 4524 MB, check 12.4 s
+   second run (last event before, first after, steps so far) [(71.0, 72.9, 8116)] last event 153.6 steps 9353
+fb724dc round 2 armv6m D19 unconditional  142.5 s 2701 MB, check 18.4 s
+   second run (last event before, first after, steps so far) [(41.6, 41.8, 2170)] last event 125.4 steps 4288
+450f6df round 2 armv6m D19 unconditional  115.8 s 2832 MB, check 18.3 s
+   second run (last event before, first after, steps so far) [(14.0, 14.1, 1589)] last event 97.3 steps 3707
+998ae4c round 2 armv6m D19 unconditional  121.8 s 2828 MB, check 22.8 s
+   second run (last event before, first after, steps so far) [(14.3, 14.5, 1589)] last event 98.2 steps 3707

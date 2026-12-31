@@ -1,0 +1,37 @@
+{
+ "name": "cmd42-trio2",
+ "tool": "cortexm2lean",
+ "tool_commit": "d9ccbc51eaea8b5e5b32300ffd106743ca45adc1",
+ "script": "scratch/trio.sh",
+ "stage": "script",
+ "args": [
+  "2",
+  "armv6m/D22,armv6m/D19",
+  "fb724dcb7b87688c71bb679ea5160cb42caf03b9",
+  "450f6df15da73693b7317704ad38277df2ca44cd",
+  "998ae4c63ff9e67a319046d33363fdd60f3708be"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 1945.6,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3154,
+ "cgroup_peak_mb": 4919,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "pair.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53035971276,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53035971276",
+ "runner_result": "success"
+}
