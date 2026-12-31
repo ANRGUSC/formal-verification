@@ -1,0 +1,9 @@
+error: Wasm2Lean/Contract/LoopTac.lean:2940:8: Type mismatch
+  ReaderT.run (args g 0 inp.pk S.loc) cx
+has type
+  MetaM Unit
+but is expected to have type
+  MetaM (List (Nat × Nat))
+Some required targets logged failures:
+- Wasm2Lean.Contract.LoopTac
+error: build failed

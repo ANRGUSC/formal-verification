@@ -1,0 +1,33 @@
+{
+ "name": "wd45-e1",
+ "tool": "wasm2lean",
+ "tool_commit": "8a9d7c50e53cbaa8176ffcde000e0f7ccdeb6e6d",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "rounds"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 94.2,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 905,
+ "cgroup_peak_mb": 1169,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "errors.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53057260458,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53057260458",
+ "runner_result": "success"
+}
