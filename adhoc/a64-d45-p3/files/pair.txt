@@ -1,0 +1,19 @@
+model name	: INTEL(R) XEON(R) PLATINUM 8573C
+base 8fd8150 build 0
+head ce4ebee build 0
+base D04 unsupported not built 0 s 0 MB, check 0 s
+base D25 unsupported not built 0 s 0 MB, check 0 s
+base D22 unsupported not built 0 s 0 MB, check 0 s
+base D19 unsupported not built 0 s 0 MB, check 0 s
+head D04 unsupported not built 0 s 0 MB, check 0 s
+head D25 unsupported not built 0 s 0 MB, check 0 s
+head D22 unsupported not built 0 s 0 MB, check 0 s
+head D19 unsupported not built 0 s 0 MB, check 0 s
+base D04 unsupported not built 0 s 0 MB, check 0 s
+base D25 unsupported not built 0 s 0 MB, check 0 s
+base D22 unsupported not built 0 s 0 MB, check 0 s
+base D19 unsupported not built 0 s 0 MB, check 0 s
+head D04 unsupported not built 0 s 0 MB, check 0 s
+head D25 unsupported not built 0 s 0 MB, check 0 s
+head D22 unsupported not built 0 s 0 MB, check 0 s
+head D19 unsupported not built 0 s 0 MB, check 0 s
