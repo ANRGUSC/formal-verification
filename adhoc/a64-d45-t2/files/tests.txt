@@ -1,0 +1,21 @@
+test_rounds (tests.test_prove.Prove.test_rounds)
+The run by rounds is for a recursive precondition and a loop, and nothing else, and it comes after the proof without rounds. ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 80.436s
+
+OK
+test_loops_in_a_row (tests.test_prove.Prove.test_loops_in_a_row)
+`relay_bytes` copies up to 48 bytes into a buffer and from there to its result. Unrolled, each length is a path with a second loop of ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 35.241s
+
+OK
+test_order_of_the_attempts (tests.test_prove.Prove.test_order_of_the_attempts)
+Three functions with a writable global and a loop over a buffer of any length (tests/fixtures/order). `veil` reads the global, so its ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 33.182s
+
+OK
