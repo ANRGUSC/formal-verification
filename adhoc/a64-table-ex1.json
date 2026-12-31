@@ -1,0 +1,12 @@
+{
+ "tool": "arm2lean",
+ "commit": "ec85aca6b80e12b522fe0fc356ff8dda6cb4b183",
+ "script": "scratch/run.sh",
+ "args": [
+  "tier_of",
+  "shade_of",
+  "char_class"
+ ],
+ "build": true,
+ "minutes": 20
+}
