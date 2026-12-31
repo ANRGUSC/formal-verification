@@ -1,0 +1,42 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "contradicted",
+ "cause": "the original code breaks its documentation on an intended input",
+ "seconds": {
+  "build": 0.0,
+  "import": 1.6,
+  "contract": 0.4,
+  "load": 0.6,
+  "compare": 0.7,
+  "prove": 2.8,
+  "together": 6.9,
+  "search": 2.4,
+  "refute": 1.7,
+  "judge": 3.8
+ },
+ "elf_sha256": "2cae41355cee1a9c2f08d8cbd3eb58d27cf5383238831c6e0075d22e4806003c",
+ "searched": 10,
+ "input": "searched",
+ "lean_refuted": true,
+ "theorem": "RV2Lean.RefutesD35.refuted",
+ "module_sha256": "a05a12c91e64238c2f1f05e3ac49061a2ea1dc370e508805569de3711f4a0101",
+ "frame": 4096,
+ "hosted": {
+  "id": "D35",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "61bf9922b5e259e4b182decf835198cf257920bd",
+  "label": "contradicted",
+  "judge": "accepted",
+  "seconds": 6.9,
+  "judge_seconds": 3.8,
+  "peak_mb": 3368,
+  "image_sha256": "2cae41355cee1a9c2f08d8cbd3eb58d27cf5383238831c6e0075d22e4806003c",
+  "wall_seconds": 14.1,
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "cores": "0,2",
+  "log_tail": []
+ }
+}
