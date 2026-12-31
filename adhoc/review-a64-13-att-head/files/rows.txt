@@ -1,0 +1,8 @@
+w_grow_ok wanted proved label unconditional claim meets seconds 4.5 peak_mb 1613 cause  loops [('1', '4')]
+w_grow_bad wanted refused label inconclusive claim None seconds 6.2 peak_mb 1645 cause contract goal not solved loops []
+w_full_bad wanted refused label inconclusive claim None seconds 75.8 peak_mb 4900 cause time limit loops []
+w_full_one wanted refused label inconclusive claim None seconds 75.8 peak_mb 4889 cause time limit loops []
+m_end_bad wanted refused label inconclusive claim None seconds 75.7 peak_mb 1576 cause time limit loops []
+m_end_ok wanted proved label inconclusive claim None seconds 4.2 peak_mb 1599 cause proved, but no allowed input is known, so the theorem might be empty loops [('0', '2')]
+w_other_bad wanted refused label inconclusive claim None seconds 75.6 peak_mb 2129 cause time limit loops []
+w_hit_bad wanted refused label inconclusive claim None seconds 75.7 peak_mb 4516 cause time limit loops []

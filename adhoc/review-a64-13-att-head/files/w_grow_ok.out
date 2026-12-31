@@ -1,0 +1,17 @@
+loops: 1 summaries, 4 trial runs, at most 1 open conditions at one branch of a path
+the run with loop summaries started after 1265 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 4.5, "peak_mb": 1613, "callable": true, "check_seconds": 2.9, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "d5fc400d0573954135dd9e03c9890931a6b110a340cc4e90d24328657371bb05", "bytes_checked": 48, "prover_sha256": "f78ee03d67b08e2a81b7221d71b7903583b827034427be9e280c2722cfab0574", "prover_commit": "9ba3dce9ce873e3ad39f1677c66a4dc6b96bc6a5", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 90, "memory_mb": 6144}} /tmp/tmp.8EUNIGHqCI/w_grow_ok/Proof/Image_callable.lean
+---- trace
+loop 268435472: no summary: a loop reads what it stores
+loop 268435472: a way through: #[¬253#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base fS,
+loop 268435472: a way through: #[¬252#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base fS,
+loop 268435472: counter in memory, steps #[some { width := 32, by_ := 268435456, free := false }, some { width := 64, by_ := 0, free := false },
+with loop summaries, since: a loop with a summary
+loop 268435472: a way through: #[¬254#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base fS, Arm64.Prove.Mm.wr 0 Size.b (254#64) (Arm64.Prove.Mm.base fun j => [255#8].getD j 0)]

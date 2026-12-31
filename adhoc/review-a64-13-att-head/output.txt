@@ -1,0 +1,2 @@
+w_grow_ok wanted proved label unconditional claim meets seconds 4.5 peak_mb 1613 cause  loops [('1', '4')]
+[7 lines with terms left out]
