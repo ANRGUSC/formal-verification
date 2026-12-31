@@ -1,0 +1,133 @@
+⚠ [20/29] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:54:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (29 jobs).
+rounds: ok
+== build/rounds/valve/out/kiln.contract.log
+== build/rounds/valve/out/kiln.log
+note 772145 steps 7 paths 0 omega 1: end of a path at 131168, facts 0, names 0
+note 773845 leaf: conditionals asked, 1 goals
+note 781018 leaf: the rules, 1 goals
+note 788608 steps 6 paths 0 omega 2: open branch at 131122, time 1, facts 0
+note 788615 steps 7 paths 0 omega 4: end of a path at 131168, facts 1, names 0
+note 801649 leaf: conditionals asked, 1 goals
+note 809124 leaf: the rules, 1 goals
+note 816857 steps 15 paths 1 omega 7: open branch at 131152, time 1, facts 1
+note 816857 steps 15 paths 1 omega 7: plan for the loop at 131146, asked at 131152
+note 816863 steps 18 paths 1 omega 9: open branch at 131152, time 1, facts 1, trial
+note 816871 steps 20 paths 1 omega 11: open branch at 131164, time 1, facts 2, trial
+note 816880 steps 24 paths 1 omega 13: open branch at 131164, time 1, facts 2, trial
+note 816884 steps 27 paths 1 omega 15: open branch at 131152, time 1, facts 1, trial
+note 816889 steps 29 paths 1 omega 17: open branch at 131164, time 1, facts 2, trial
+note 816895 steps 33 paths 1 omega 19: open branch at 131164, time 1, facts 2, trial
+note 816896 steps 15 paths 1 omega 19: plan none
+note 816903 steps 17 paths 1 omega 21: plan for the loop at 131146, asked at 131164
+note 816903 steps 17 paths 1 omega 21: open branch at 131164, time 1, facts 2
+note 816909 steps 20 paths 1 omega 23: open branch at 131152, time 1, facts 1, trial
+note 816916 steps 22 paths 1 omega 25: open branch at 131164, time 1, facts 2, trial
+note 816925 steps 26 paths 1 omega 27: open branch at 131164, time 1, facts 2, trial
+note 816928 steps 29 paths 1 omega 29: open branch at 131152, time 1, facts 1, trial
+note 816933 steps 31 paths 1 omega 31: open branch at 131164, time 1, facts 2, trial
+note 816939 steps 35 paths 1 omega 33: open branch at 131164, time 1, facts 2, trial
+note 816940 steps 17 paths 1 omega 33: plan none
+note 816955 steps 20 paths 1 omega 36: open branch at 131152, time 1, facts 3
+note 816955 steps 20 paths 1 omega 36: plan for the loop at 131146, asked at 131152
+note 816960 steps 23 paths 1 omega 38: open branch at 131152, time 1, facts 1, trial
+note 816967 steps 25 paths 1 omega 40: open branch at 131164, time 1, facts 2, trial
+note 816976 steps 29 paths 1 omega 42: open branch at 131164, time 1, facts 2, trial
+note 816980 steps 32 paths 1 omega 44: open branch at 131152, time 1, facts 1, trial
+note 816984 steps 34 paths 1 omega 46: open branch at 131164, time 1, facts 2, trial
+note 816991 steps 38 paths 1 omega 48: open branch at 131164, time 1, facts 2, trial
+note 816991 steps 20 paths 1 omega 48: plan none
+note 817006 steps 22 paths 1 omega 50: open branch at 131164, time 1, facts 4
+note 817006 steps 22 paths 1 omega 50: plan for the loop at 131146, asked at 131164
+note 817012 steps 25 paths 1 omega 52: open branch at 131152, time 1, facts 1, trial
+note 817019 steps 27 paths 1 omega 54: open branch at 131164, time 1, facts 2, trial
+note 817027 steps 31 paths 1 omega 56: open branch at 131164, time 1, facts 2, trial
+note 817031 steps 34 paths 1 omega 58: open branch at 131152, time 1, facts 1, trial
+note 817036 steps 36 paths 1 omega 60: open branch at 131164, time 1, facts 2, trial
+note 817042 steps 40 paths 1 omega 62: open branch at 131164, time 1, facts 2, trial
+note 817042 steps 22 paths 1 omega 62: plan none
+note 817076 steps 25 paths 1 omega 65: open branch at 131152, time 1, facts 5
+note 817076 steps 25 paths 1 omega 65: plan for the loop at 131146, asked at 131152
+note 817082 steps 28 paths 1 omega 67: open branch at 131152, time 1, facts 1, trial
+note 817089 steps 30 paths 1 omega 69: open branch at 131164, time 1, facts 2, trial
+note 817098 steps 34 paths 1 omega 71: open branch at 131164, time 1, facts 2, trial
+note 817102 steps 37 paths 1 omega 73: open branch at 131152, time 1, facts 1, trial
+note 817107 steps 39 paths 1 omega 75: open branch at 131164, time 1, facts 2, trial
+note 817113 steps 43 paths 1 omega 77: open branch at 131164, time 1, facts 2, trial
+note 817113 steps 25 paths 1 omega 77: plan none
+note 817151 steps 27 paths 1 omega 79: open branch at 131164, time 1, facts 6
+note 817151 steps 27 paths 1 omega 79: plan for the loop at 131146, asked at 131164
+note 817157 steps 30 paths 1 omega 81: open branch at 131152, time 1, facts 1, trial
+note 817164 steps 32 paths 1 omega 83: open branch at 131164, time 1, facts 2, trial
+note 817173 steps 36 paths 1 omega 85: open branch at 131164, time 1, facts 2, trial
+note 817176 steps 39 paths 1 omega 87: open branch at 131152, time 1, facts 1, trial
+note 817181 steps 41 paths 1 omega 89: open branch at 131164, time 1, facts 2, trial
+note 817188 steps 45 paths 1 omega 91: open branch at 131164, time 1, facts 2, trial
+note 817188 steps 27 paths 1 omega 91: plan none
+note 817278 steps 30 paths 1 omega 94: plan for the loop at 131146, asked at 131152
+note 817278 steps 30 paths 1 omega 94: open branch at 131152, time 1, facts 7
+note 817284 steps 33 paths 1 omega 96: open branch at 131152, time 1, facts 1, trial
+note 817291 steps 35 paths 1 omega 98: open branch at 131164, time 1, facts 2, trial
+note 817299 steps 39 paths 1 omega 100: open branch at 131164, time 1, facts 2, trial
+note 817303 steps 42 paths 1 omega 102: open branch at 131152, time 1, facts 1, trial
+note 817308 steps 44 paths 1 omega 104: open branch at 131164, time 1, facts 2, trial
+note 817314 steps 48 paths 1 omega 106: open branch at 131164, time 1, facts 2, trial
+note 817315 steps 30 paths 1 omega 106: plan none
+note 817414 steps 32 paths 1 omega 108: open branch at 131164, time 1, facts 8
+note 817414 steps 32 paths 1 omega 108: plan for the loop at 131146, asked at 131164
+note 817420 steps 35 paths 1 omega 110: open branch at 131152, time 1, facts 1, trial
+note 817428 steps 37 paths 1 omega 112: open branch at 131164, time 1, facts 2, trial
+note 817436 steps 41 paths 1 omega 114: open branch at 131164, time 1, facts 2, trial
+note 817440 steps 44 paths 1 omega 116: open branch at 131152, time 1, facts 1, trial
+note 817445 steps 46 paths 1 omega 118: open branch at 131164, time 1, facts 2, trial
+note 817451 steps 50 paths 1 omega 120: open branch at 131164, time 1, facts 2, trial
+note 817452 steps 32 paths 1 omega 120: plan none
+note 817690 steps 35 paths 1 omega 123: open branch at 131152, time 1, facts 9
+note 817947 steps 37 paths 1 omega 125: open branch at 131164, time 1, facts 10
+note 818533 steps 40 paths 1 omega 128: open branch at 131152, time 1, facts 11
+note 819139 steps 42 paths 1 omega 130: open branch at 131164, time 1, facts 12
+note 820457 steps 45 paths 1 omega 133: open branch at 131152, time 1, facts 13
+note 821761 steps 47 paths 1 omega 135: open branch at 131164, time 1, facts 14
+note 824539 steps 50 paths 1 omega 138: open branch at 131152, time 1, facts 15
+note 827167 steps 52 paths 1 omega 140: open branch at 131164, time 1, facts 16
+note 832528 steps 55 paths 1 omega 143: open branch at 131152, time 1, facts 17
+note 837511 steps 57 paths 1 omega 145: open branch at 131164, time 1, facts 18
+note 847393 steps 60 paths 1 omega 148: open branch at 131152, time 1, facts 19
+note 856293 steps 62 paths 1 omega 150: open branch at 131164, time 1, facts 20
+note 873427 steps 65 paths 1 omega 153: open branch at 131152, time 1, facts 21
+note 888504 steps 67 paths 1 omega 155: open branch at 131164, time 1, facts 22
+note 916624 steps 70 paths 1 omega 158: open branch at 131152, time 1, facts 23
+note 940755 steps 72 paths 1 omega 160: open branch at 131164, time 1, facts 24
+note 985231 steps 75 paths 1 omega 163: open branch at 131152, time 1, facts 25
+note 1022736 steps 77 paths 1 omega 165: open branch at 131164, time 1, facts 26
+== build/rounds/valve/out/kiln.probe.log
+note 768373 steps 7 paths 0 omega 1: end of a path at 131168, facts 0, names 0
+note 768382 steps 6 paths 0 omega 2: open branch at 131122, time 1, facts 0
+note 768388 steps 7 paths 0 omega 4: end of a path at 131168, facts 1, names 0
+note 768396 steps 15 paths 1 omega 7: open branch at 131152, time 1, facts 1
+note 768396 steps 15 paths 1 omega 7: plan for the loop at 131146, asked at 131152
+note 768401 steps 18 paths 1 omega 9: open branch at 131152, time 1, facts 1, trial
+note 768408 steps 20 paths 1 omega 11: open branch at 131164, time 1, facts 2, trial
+note 768415 steps 24 paths 1 omega 13: open branch at 131164, time 1, facts 2, trial
+note 768419 steps 27 paths 1 omega 15: open branch at 131152, time 1, facts 1, trial
+note 768424 steps 29 paths 1 omega 17: open branch at 131164, time 1, facts 2, trial
+note 768430 steps 33 paths 1 omega 19: open branch at 131164, time 1, facts 2, trial
+note 768430 steps 15 paths 1 omega 19: plan none
+note 768437 steps 17 paths 1 omega 21: open branch at 131164, time 1, facts 2
+note 768437 steps 17 paths 1 omega 21: plan for the loop at 131146, asked at 131164
+note 768442 steps 20 paths 1 omega 23: open branch at 131152, time 1, facts 1, trial
+note 768448 steps 22 paths 1 omega 25: open branch at 131164, time 1, facts 2, trial
+note 768456 steps 26 paths 1 omega 27: open branch at 131164, time 1, facts 2, trial
+note 768459 steps 29 paths 1 omega 29: open branch at 131152, time 1, facts 1, trial
+note 768464 steps 31 paths 1 omega 31: open branch at 131164, time 1, facts 2, trial
+note 768470 steps 35 paths 1 omega 33: open branch at 131164, time 1, facts 2, trial
+note 768470 steps 17 paths 1 omega 33: plan none
+note 768473 steps 20 paths 1 omega 34: rounds could help at 131152
+contract-run {"cut":0,"frame":0,"joined":0,"leaf_ms":0,"loaded":[],"loop_trials":0,"loops":0,"ms":8,"named":0,"omega":1,"omega_ms":6,"paths":1,"steps":7,"tables":0,"written":[]}
+/home/runner/work/formal-verification/formal-verification/tool/build/rounds/valve/out/Probekiln.lean:28:12: error: rounds: a loop repeats a computation on its own results

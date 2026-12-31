@@ -1,0 +1,346 @@
+⚠ [20/29] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:54:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (29 jobs).
+{
+ "id": "clamp",
+ "elf_sha256": "8abc00fd4597d3e29324ac7df7c1d38bc69288d86852dede4b2b1fad6da638c9",
+ "label": "inconclusive",
+ "cause": "proof by rounds: time limit",
+ "probe": {
+  "cut": 0,
+  "frame": 0,
+  "joined": 1,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 939,
+  "named": 0,
+  "omega": 77,
+  "omega_ms": 921,
+  "paths": 3,
+  "steps": 23,
+  "tables": 0,
+  "written": []
+ },
+ "run": null,
+ "seconds": 280.2
+}
+== build/rounds/clamp/out/clamp.contract.log
+== build/rounds/clamp/out/clamp.log
+note 500578 steps 1 paths 0 omega 2: open branch at 131222, time 1, facts 0
+note 500579 steps 2 paths 0 omega 2: end of a path at 131248, facts 1, names 0
+note 500587 leaf: start, 1 goals
+note 500594 leaf: unfolded once, 1 goals
+note 500621 leaf: unfolded, 0 goals
+/home/runner/work/formal-verification/formal-verification/tool/build/rounds/clamp/out/Meetsclamp.lean:28:12: error: leaf at end of path 1 open:
+No goals to be solved
+'RV2Lean.Meetsclamp.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RV2Lean.Meetsclamp.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+== build/rounds/clamp/out/clamp.probe.log
+ega 958: open branch at 131244, time 1, facts 74
+note 508948 steps 431 paths 1 omega 964: open branch at 131230, time 1, facts 74
+note 508975 steps 435 paths 1 omega 968: open branch at 131244, time 1, facts 75
+note 509111 steps 437 paths 1 omega 974: open branch at 131230, time 1, facts 75
+note 509138 steps 441 paths 1 omega 978: open branch at 131244, time 1, facts 76
+note 509278 steps 443 paths 1 omega 984: open branch at 131230, time 1, facts 76
+note 509305 steps 447 paths 1 omega 988: open branch at 131244, time 1, facts 77
+note 509447 steps 449 paths 1 omega 994: open branch at 131230, time 1, facts 77
+note 509474 steps 453 paths 1 omega 998: open branch at 131244, time 1, facts 78
+note 509620 steps 455 paths 1 omega 1004: open branch at 131230, time 1, facts 78
+note 509647 steps 459 paths 1 omega 1008: open branch at 131244, time 1, facts 79
+note 509797 steps 461 paths 1 omega 1014: open branch at 131230, time 1, facts 79
+note 509823 steps 465 paths 1 omega 1018: open branch at 131244, time 1, facts 80
+note 509978 steps 467 paths 1 omega 1024: open branch at 131230, time 1, facts 80
+note 510005 steps 471 paths 1 omega 1028: open branch at 131244, time 1, facts 81
+note 510165 steps 473 paths 1 omega 1034: open branch at 131230, time 1, facts 81
+note 510193 steps 477 paths 1 omega 1038: open branch at 131244, time 1, facts 82
+note 510359 steps 479 paths 1 omega 1044: open branch at 131230, time 1, facts 82
+note 510388 steps 483 paths 1 omega 1048: open branch at 131244, time 1, facts 83
+note 510560 steps 485 paths 1 omega 1054: open branch at 131230, time 1, facts 83
+note 510587 steps 489 paths 1 omega 1058: open branch at 131244, time 1, facts 84
+note 510762 steps 491 paths 1 omega 1064: open branch at 131230, time 1, facts 84
+note 510789 steps 495 paths 1 omega 1068: open branch at 131244, time 1, facts 85
+note 510971 steps 497 paths 1 omega 1074: open branch at 131230, time 1, facts 85
+note 510999 steps 501 paths 1 omega 1078: open branch at 131244, time 1, facts 86
+note 511184 steps 503 paths 1 omega 1084: open branch at 131230, time 1, facts 86
+note 511210 steps 507 paths 1 omega 1088: open branch at 131244, time 1, facts 87
+note 511401 steps 509 paths 1 omega 1094: open branch at 131230, time 1, facts 87
+note 511429 steps 513 paths 1 omega 1098: open branch at 131244, time 1, facts 88
+note 511625 steps 515 paths 1 omega 1104: open branch at 131230, time 1, facts 88
+note 511652 steps 519 paths 1 omega 1108: open branch at 131244, time 1, facts 89
+note 511854 steps 521 paths 1 omega 1114: open branch at 131230, time 1, facts 89
+note 511885 steps 525 paths 1 omega 1118: open branch at 131244, time 1, facts 90
+note 512093 steps 527 paths 1 omega 1124: open branch at 131230, time 1, facts 90
+note 512122 steps 531 paths 1 omega 1128: open branch at 131244, time 1, facts 91
+note 512336 steps 533 paths 1 omega 1134: open branch at 131230, time 1, facts 91
+note 512363 steps 537 paths 1 omega 1138: open branch at 131244, time 1, facts 92
+note 512585 steps 539 paths 1 omega 1144: open branch at 131230, time 1, facts 92
+note 512613 steps 543 paths 1 omega 1148: open branch at 131244, time 1, facts 93
+note 512841 steps 545 paths 1 omega 1154: open branch at 131230, time 1, facts 93
+note 512869 steps 549 paths 1 omega 1158: open branch at 131244, time 1, facts 94
+note 513104 steps 551 paths 1 omega 1164: open branch at 131230, time 1, facts 94
+note 513132 steps 555 paths 1 omega 1168: open branch at 131244, time 1, facts 95
+note 513375 steps 557 paths 1 omega 1174: open branch at 131230, time 1, facts 95
+note 513404 steps 561 paths 1 omega 1178: open branch at 131244, time 1, facts 96
+note 513655 steps 563 paths 1 omega 1184: open branch at 131230, time 1, facts 96
+note 513684 steps 567 paths 1 omega 1188: open branch at 131244, time 1, facts 97
+note 513944 steps 569 paths 1 omega 1194: open branch at 131230, time 1, facts 97
+note 513974 steps 573 paths 1 omega 1198: open branch at 131244, time 1, facts 98
+note 514239 steps 575 paths 1 omega 1204: open branch at 131230, time 1, facts 98
+note 514268 steps 579 paths 1 omega 1208: open branch at 131244, time 1, facts 99
+note 514540 steps 581 paths 1 omega 1214: open branch at 131230, time 1, facts 99
+note 514569 steps 585 paths 1 omega 1218: open branch at 131244, time 1, facts 100
+note 514853 steps 587 paths 1 omega 1224: open branch at 131230, time 1, facts 100
+note 514883 steps 591 paths 1 omega 1228: open branch at 131244, time 1, facts 101
+note 515175 steps 593 paths 1 omega 1234: open branch at 131230, time 1, facts 101
+note 515205 steps 597 paths 1 omega 1238: open branch at 131244, time 1, facts 102
+note 515504 steps 599 paths 1 omega 1244: open branch at 131230, time 1, facts 102
+note 515533 steps 603 paths 1 omega 1248: open branch at 131244, time 1, facts 103
+note 515841 steps 605 paths 1 omega 1254: open branch at 131230, time 1, facts 103
+note 515871 steps 609 paths 1 omega 1258: open branch at 131244, time 1, facts 104
+note 516186 steps 611 paths 1 omega 1264: open branch at 131230, time 1, facts 104
+note 516216 steps 615 paths 1 omega 1268: open branch at 131244, time 1, facts 105
+note 516542 steps 617 paths 1 omega 1274: open branch at 131230, time 1, facts 105
+note 516573 steps 621 paths 1 omega 1278: open branch at 131244, time 1, facts 106
+note 516909 steps 623 paths 1 omega 1284: open branch at 131230, time 1, facts 106
+note 516940 steps 627 paths 1 omega 1288: open branch at 131244, time 1, facts 107
+note 517290 steps 629 paths 1 omega 1294: open branch at 131230, time 1, facts 107
+note 517320 steps 633 paths 1 omega 1298: open branch at 131244, time 1, facts 108
+note 517677 steps 635 paths 1 omega 1304: open branch at 131230, time 1, facts 108
+note 517707 steps 639 paths 1 omega 1308: open branch at 131244, time 1, facts 109
+note 518071 steps 641 paths 1 omega 1314: open branch at 131230, time 1, facts 109
+note 518102 steps 645 paths 1 omega 1318: open branch at 131244, time 1, facts 110
+note 518480 steps 647 paths 1 omega 1324: open branch at 131230, time 1, facts 110
+note 518511 steps 651 paths 1 omega 1328: open branch at 131244, time 1, facts 111
+note 518900 steps 653 paths 1 omega 1334: open branch at 131230, time 1, facts 111
+note 518932 steps 657 paths 1 omega 1338: open branch at 131244, time 1, facts 112
+note 519333 steps 659 paths 1 omega 1344: open branch at 131230, time 1, facts 112
+note 519364 steps 663 paths 1 omega 1348: open branch at 131244, time 1, facts 113
+note 519777 steps 665 paths 1 omega 1354: open branch at 131230, time 1, facts 113
+note 519807 steps 669 paths 1 omega 1358: open branch at 131244, time 1, facts 114
+note 520229 steps 671 paths 1 omega 1364: open branch at 131230, time 1, facts 114
+note 520260 steps 675 paths 1 omega 1368: open branch at 131244, time 1, facts 115
+note 520694 steps 677 paths 1 omega 1374: open branch at 131230, time 1, facts 115
+note 520726 steps 681 paths 1 omega 1378: open branch at 131244, time 1, facts 116
+note 521173 steps 683 paths 1 omega 1384: open branch at 131230, time 1, facts 116
+note 521205 steps 687 paths 1 omega 1388: open branch at 131244, time 1, facts 117
+note 521663 steps 689 paths 1 omega 1394: open branch at 131230, time 1, facts 117
+note 521695 steps 693 paths 1 omega 1398: open branch at 131244, time 1, facts 118
+note 522174 steps 695 paths 1 omega 1404: open branch at 131230, time 1, facts 118
+note 522206 steps 699 paths 1 omega 1408: open branch at 131244, time 1, facts 119
+note 522692 steps 701 paths 1 omega 1414: open branch at 131230, time 1, facts 119
+note 522724 steps 705 paths 1 omega 1418: open branch at 131244, time 1, facts 120
+note 523226 steps 707 paths 1 omega 1424: open branch at 131230, time 1, facts 120
+note 523258 steps 711 paths 1 omega 1428: open branch at 131244, time 1, facts 121
+note 523771 steps 713 paths 1 omega 1434: open branch at 131230, time 1, facts 121
+note 523804 steps 717 paths 1 omega 1438: open branch at 131244, time 1, facts 122
+note 524336 steps 719 paths 1 omega 1444: open branch at 131230, time 1, facts 122
+note 524369 steps 723 paths 1 omega 1448: open branch at 131244, time 1, facts 123
+note 524918 steps 725 paths 1 omega 1454: open branch at 131230, time 1, facts 123
+note 524950 steps 729 paths 1 omega 1458: open branch at 131244, time 1, facts 124
+note 525515 steps 731 paths 1 omega 1464: open branch at 131230, time 1, facts 124
+note 525548 steps 735 paths 1 omega 1468: open branch at 131244, time 1, facts 125
+note 526127 steps 737 paths 1 omega 1474: open branch at 131230, time 1, facts 125
+note 526160 steps 741 paths 1 omega 1478: open branch at 131244, time 1, facts 126
+note 526756 steps 743 paths 1 omega 1484: open branch at 131230, time 1, facts 126
+note 526788 steps 747 paths 1 omega 1488: open branch at 131244, time 1, facts 127
+note 527399 steps 749 paths 1 omega 1494: open branch at 131230, time 1, facts 127
+note 527431 steps 753 paths 1 omega 1498: open branch at 131244, time 1, facts 128
+note 528053 steps 755 paths 1 omega 1504: open branch at 131230, time 1, facts 128
+note 528085 steps 759 paths 1 omega 1508: open branch at 131244, time 1, facts 129
+note 528722 steps 761 paths 1 omega 1514: open branch at 131230, time 1, facts 129
+note 528755 steps 765 paths 1 omega 1518: open branch at 131244, time 1, facts 130
+note 529412 steps 767 paths 1 omega 1524: open branch at 131230, time 1, facts 130
+note 529445 steps 771 paths 1 omega 1528: open branch at 131244, time 1, facts 131
+note 530120 steps 773 paths 1 omega 1534: open branch at 131230, time 1, facts 131
+note 530152 steps 777 paths 1 omega 1538: open branch at 131244, time 1, facts 132
+note 530845 steps 779 paths 1 omega 1544: open branch at 131230, time 1, facts 132
+note 530878 steps 783 paths 1 omega 1548: open branch at 131244, time 1, facts 133
+note 531604 steps 785 paths 1 omega 1554: open branch at 131230, time 1, facts 133
+note 531637 steps 789 paths 1 omega 1558: open branch at 131244, time 1, facts 134
+note 532380 steps 791 paths 1 omega 1564: open branch at 131230, time 1, facts 134
+note 532413 steps 795 paths 1 omega 1568: open branch at 131244, time 1, facts 135
+note 533175 steps 797 paths 1 omega 1574: open branch at 131230, time 1, facts 135
+note 533208 steps 801 paths 1 omega 1578: open branch at 131244, time 1, facts 136
+note 533995 steps 803 paths 1 omega 1584: open branch at 131230, time 1, facts 136
+note 534028 steps 807 paths 1 omega 1588: open branch at 131244, time 1, facts 137
+note 534833 steps 809 paths 1 omega 1594: open branch at 131230, time 1, facts 137
+note 534867 steps 813 paths 1 omega 1598: open branch at 131244, time 1, facts 138
+note 535684 steps 815 paths 1 omega 1604: open branch at 131230, time 1, facts 138
+note 535720 steps 819 paths 1 omega 1608: open branch at 131244, time 1, facts 139
+note 536562 steps 821 paths 1 omega 1614: open branch at 131230, time 1, facts 139
+note 536595 steps 825 paths 1 omega 1618: open branch at 131244, time 1, facts 140
+note 537463 steps 827 paths 1 omega 1624: open branch at 131230, time 1, facts 140
+note 537497 steps 831 paths 1 omega 1628: open branch at 131244, time 1, facts 141
+note 538408 steps 833 paths 1 omega 1634: open branch at 131230, time 1, facts 141
+note 538442 steps 837 paths 1 omega 1638: open branch at 131244, time 1, facts 142
+note 539366 steps 839 paths 1 omega 1644: open branch at 131230, time 1, facts 142
+note 539399 steps 843 paths 1 omega 1648: open branch at 131244, time 1, facts 143
+note 540342 steps 845 paths 1 omega 1654: open branch at 131230, time 1, facts 143
+note 540376 steps 849 paths 1 omega 1658: open branch at 131244, time 1, facts 144
+note 541359 steps 851 paths 1 omega 1664: open branch at 131230, time 1, facts 144
+note 541393 steps 855 paths 1 omega 1668: open branch at 131244, time 1, facts 145
+note 542399 steps 857 paths 1 omega 1674: open branch at 131230, time 1, facts 145
+note 542434 steps 861 paths 1 omega 1678: open branch at 131244, time 1, facts 146
+note 543462 steps 863 paths 1 omega 1684: open branch at 131230, time 1, facts 146
+note 543496 steps 867 paths 1 omega 1688: open branch at 131244, time 1, facts 147
+note 544542 steps 869 paths 1 omega 1694: open branch at 131230, time 1, facts 147
+note 544577 steps 873 paths 1 omega 1698: open branch at 131244, time 1, facts 148
+note 545658 steps 875 paths 1 omega 1704: open branch at 131230, time 1, facts 148
+note 545692 steps 879 paths 1 omega 1708: open branch at 131244, time 1, facts 149
+note 546796 steps 881 paths 1 omega 1714: open branch at 131230, time 1, facts 149
+note 546831 steps 885 paths 1 omega 1718: open branch at 131244, time 1, facts 150
+note 547977 steps 887 paths 1 omega 1724: open branch at 131230, time 1, facts 150
+note 548013 steps 891 paths 1 omega 1728: open branch at 131244, time 1, facts 151
+note 549176 steps 893 paths 1 omega 1734: open branch at 131230, time 1, facts 151
+note 549211 steps 897 paths 1 omega 1738: open branch at 131244, time 1, facts 152
+note 550405 steps 899 paths 1 omega 1744: open branch at 131230, time 1, facts 152
+note 550441 steps 903 paths 1 omega 1748: open branch at 131244, time 1, facts 153
+note 551676 steps 905 paths 1 omega 1754: open branch at 131230, time 1, facts 153
+note 551712 steps 909 paths 1 omega 1758: open branch at 131244, time 1, facts 154
+note 552957 steps 911 paths 1 omega 1764: open branch at 131230, time 1, facts 154
+note 552992 steps 915 paths 1 omega 1768: open branch at 131244, time 1, facts 155
+note 554280 steps 917 paths 1 omega 1774: open branch at 131230, time 1, facts 155
+note 554316 steps 921 paths 1 omega 1778: open branch at 131244, time 1, facts 156
+note 555646 steps 923 paths 1 omega 1784: open branch at 131230, time 1, facts 156
+note 555681 steps 927 paths 1 omega 1788: open branch at 131244, time 1, facts 157
+note 557030 steps 929 paths 1 omega 1794: open branch at 131230, time 1, facts 157
+note 557066 steps 933 paths 1 omega 1798: open branch at 131244, time 1, facts 158
+note 558452 steps 935 paths 1 omega 1804: open branch at 131230, time 1, facts 158
+note 558489 steps 939 paths 1 omega 1808: open branch at 131244, time 1, facts 159
+note 559910 steps 941 paths 1 omega 1814: open branch at 131230, time 1, facts 159
+note 559946 steps 945 paths 1 omega 1818: open branch at 131244, time 1, facts 160
+note 561403 steps 947 paths 1 omega 1824: open branch at 131230, time 1, facts 160
+note 561439 steps 951 paths 1 omega 1828: open branch at 131244, time 1, facts 161
+note 562932 steps 953 paths 1 omega 1834: open branch at 131230, time 1, facts 161
+note 562967 steps 957 paths 1 omega 1838: open branch at 131244, time 1, facts 162
+note 564471 steps 959 paths 1 omega 1844: open branch at 131230, time 1, facts 162
+note 564508 steps 963 paths 1 omega 1848: open branch at 131244, time 1, facts 163
+note 566072 steps 965 paths 1 omega 1854: open branch at 131230, time 1, facts 163
+note 566109 steps 969 paths 1 omega 1858: open branch at 131244, time 1, facts 164
+note 567722 steps 971 paths 1 omega 1864: open branch at 131230, time 1, facts 164
+note 567759 steps 975 paths 1 omega 1868: open branch at 131244, time 1, facts 165
+note 569411 steps 977 paths 1 omega 1874: open branch at 131230, time 1, facts 165
+note 569449 steps 981 paths 1 omega 1878: open branch at 131244, time 1, facts 166
+note 571158 steps 983 paths 1 omega 1884: open branch at 131230, time 1, facts 166
+note 571194 steps 987 paths 1 omega 1888: open branch at 131244, time 1, facts 167
+note 572905 steps 989 paths 1 omega 1894: open branch at 131230, time 1, facts 167
+note 572942 steps 993 paths 1 omega 1898: open branch at 131244, time 1, facts 168
+note 574705 steps 995 paths 1 omega 1904: open branch at 131230, time 1, facts 168
+note 574741 steps 999 paths 1 omega 1908: open branch at 131244, time 1, facts 169
+note 576533 steps 1001 paths 1 omega 1914: open branch at 131230, time 1, facts 169
+note 576570 steps 1005 paths 1 omega 1918: open branch at 131244, time 1, facts 170
+note 578438 steps 1007 paths 1 omega 1924: open branch at 131230, time 1, facts 170
+note 578478 steps 1011 paths 1 omega 1928: open branch at 131244, time 1, facts 171
+note 580376 steps 1013 paths 1 omega 1934: open branch at 131230, time 1, facts 171
+note 580413 steps 1017 paths 1 omega 1938: open branch at 131244, time 1, facts 172
+note 582344 steps 1019 paths 1 omega 1944: open branch at 131230, time 1, facts 172
+note 582382 steps 1023 paths 1 omega 1948: open branch at 131244, time 1, facts 173
+note 584335 steps 1025 paths 1 omega 1954: open branch at 131230, time 1, facts 173
+note 584372 steps 1029 paths 1 omega 1958: open branch at 131244, time 1, facts 174
+note 586383 steps 1031 paths 1 omega 1964: open branch at 131230, time 1, facts 174
+note 586421 steps 1035 paths 1 omega 1968: open branch at 131244, time 1, facts 175
+note 588482 steps 1037 paths 1 omega 1974: open branch at 131230, time 1, facts 175
+note 588520 steps 1041 paths 1 omega 1978: open branch at 131244, time 1, facts 176
+note 590639 steps 1043 paths 1 omega 1984: open branch at 131230, time 1, facts 176
+note 590678 steps 1047 paths 1 omega 1988: open branch at 131244, time 1, facts 177
+note 592862 steps 1049 paths 1 omega 1994: open branch at 131230, time 1, facts 177
+note 592901 steps 1053 paths 1 omega 1998: open branch at 131244, time 1, facts 178
+note 595105 steps 1055 paths 1 omega 2004: open branch at 131230, time 1, facts 178
+note 595143 steps 1059 paths 1 omega 2008: open branch at 131244, time 1, facts 179
+note 597392 steps 1061 paths 1 omega 2014: open branch at 131230, time 1, facts 179
+note 597429 steps 1065 paths 1 omega 2018: open branch at 131244, time 1, facts 180
+note 599719 steps 1067 paths 1 omega 2024: open branch at 131230, time 1, facts 180
+note 599758 steps 1071 paths 1 omega 2028: open branch at 131244, time 1, facts 181
+note 602114 steps 1073 paths 1 omega 2034: open branch at 131230, time 1, facts 181
+note 602153 steps 1077 paths 1 omega 2038: open branch at 131244, time 1, facts 182
+note 604607 steps 1079 paths 1 omega 2044: open branch at 131230, time 1, facts 182
+note 604646 steps 1083 paths 1 omega 2048: open branch at 131244, time 1, facts 183
+note 607108 steps 1085 paths 1 omega 2054: open branch at 131230, time 1, facts 183
+note 607146 steps 1089 paths 1 omega 2058: open branch at 131244, time 1, facts 184
+note 609683 steps 1091 paths 1 omega 2064: open branch at 131230, time 1, facts 184
+note 609722 steps 1095 paths 1 omega 2068: open branch at 131244, time 1, facts 185
+note 612286 steps 1097 paths 1 omega 2074: open branch at 131230, time 1, facts 185
+note 612325 steps 1101 paths 1 omega 2078: open branch at 131244, time 1, facts 186
+note 614949 steps 1103 paths 1 omega 2084: open branch at 131230, time 1, facts 186
+note 614989 steps 1107 paths 1 omega 2088: open branch at 131244, time 1, facts 187
+note 617660 steps 1109 paths 1 omega 2094: open branch at 131230, time 1, facts 187
+note 617700 steps 1113 paths 1 omega 2098: open branch at 131244, time 1, facts 188
+note 620427 steps 1115 paths 1 omega 2104: open branch at 131230, time 1, facts 188
+note 620467 steps 1119 paths 1 omega 2108: open branch at 131244, time 1, facts 189
+note 623237 steps 1121 paths 1 omega 2114: open branch at 131230, time 1, facts 189
+note 623277 steps 1125 paths 1 omega 2118: open branch at 131244, time 1, facts 190
+note 626130 steps 1127 paths 1 omega 2124: open branch at 131230, time 1, facts 190
+note 626170 steps 1131 paths 1 omega 2128: open branch at 131244, time 1, facts 191
+note 629073 steps 1133 paths 1 omega 2134: open branch at 131230, time 1, facts 191
+note 629113 steps 1137 paths 1 omega 2138: open branch at 131244, time 1, facts 192
+note 632146 steps 1139 paths 1 omega 2144: open branch at 131230, time 1, facts 192
+note 632186 steps 1143 paths 1 omega 2148: open branch at 131244, time 1, facts 193
+note 635212 steps 1145 paths 1 omega 2154: open branch at 131230, time 1, facts 193
+note 635253 steps 1149 paths 1 omega 2158: open branch at 131244, time 1, facts 194
+note 638308 steps 1151 paths 1 omega 2164: open branch at 131230, time 1, facts 194
+note 638348 steps 1155 paths 1 omega 2168: open branch at 131244, time 1, facts 195
+note 641466 steps 1157 paths 1 omega 2174: open branch at 131230, time 1, facts 195
+note 641508 steps 1161 paths 1 omega 2178: open branch at 131244, time 1, facts 196
+note 644699 steps 1163 paths 1 omega 2184: open branch at 131230, time 1, facts 196
+note 644739 steps 1167 paths 1 omega 2188: open branch at 131244, time 1, facts 197
+note 647985 steps 1169 paths 1 omega 2194: open branch at 131230, time 1, facts 197
+note 648025 steps 1173 paths 1 omega 2198: open branch at 131244, time 1, facts 198
+note 651342 steps 1175 paths 1 omega 2204: open branch at 131230, time 1, facts 198
+note 651384 steps 1179 paths 1 omega 2208: open branch at 131244, time 1, facts 199
+note 654771 steps 1181 paths 1 omega 2214: open branch at 131230, time 1, facts 199
+note 654813 steps 1185 paths 1 omega 2218: open branch at 131244, time 1, facts 200
+note 658295 steps 1187 paths 1 omega 2224: open branch at 131230, time 1, facts 200
+note 658337 steps 1191 paths 1 omega 2228: open branch at 131244, time 1, facts 201
+note 661858 steps 1193 paths 1 omega 2234: open branch at 131230, time 1, facts 201
+note 661899 steps 1197 paths 1 omega 2238: open branch at 131244, time 1, facts 202
+note 665531 steps 1199 paths 1 omega 2244: open branch at 131230, time 1, facts 202
+note 665572 steps 1203 paths 1 omega 2248: open branch at 131244, time 1, facts 203
+note 669207 steps 1205 paths 1 omega 2254: open branch at 131230, time 1, facts 203
+note 669249 steps 1209 paths 1 omega 2258: open branch at 131244, time 1, facts 204
+note 672991 steps 1211 paths 1 omega 2264: open branch at 131230, time 1, facts 204
+note 673033 steps 1215 paths 1 omega 2268: open branch at 131244, time 1, facts 205
+note 676791 steps 1217 paths 1 omega 2274: open branch at 131230, time 1, facts 205
+note 676839 steps 1221 paths 1 omega 2278: open branch at 131244, time 1, facts 206
+note 680809 steps 1223 paths 1 omega 2284: open branch at 131230, time 1, facts 206
+note 680852 steps 1227 paths 1 omega 2288: open branch at 131244, time 1, facts 207
+note 684839 steps 1229 paths 1 omega 2294: open branch at 131230, time 1, facts 207
+note 684882 steps 1233 paths 1 omega 2298: open branch at 131244, time 1, facts 208
+note 688962 steps 1235 paths 1 omega 2304: open branch at 131230, time 1, facts 208
+note 689006 steps 1239 paths 1 omega 2308: open branch at 131244, time 1, facts 209
+note 693235 steps 1241 paths 1 omega 2314: open branch at 131230, time 1, facts 209
+note 693278 steps 1245 paths 1 omega 2318: open branch at 131244, time 1, facts 210
+note 697521 steps 1247 paths 1 omega 2324: open branch at 131230, time 1, facts 210
+note 697564 steps 1251 paths 1 omega 2328: open branch at 131244, time 1, facts 211
+note 701858 steps 1253 paths 1 omega 2334: open branch at 131230, time 1, facts 211
+note 701901 steps 1257 paths 1 omega 2338: open branch at 131244, time 1, facts 212
+note 706282 steps 1259 paths 1 omega 2344: open branch at 131230, time 1, facts 212
+note 706325 steps 1263 paths 1 omega 2348: open branch at 131244, time 1, facts 213
+note 710756 steps 1265 paths 1 omega 2354: open branch at 131230, time 1, facts 213
+note 710800 steps 1269 paths 1 omega 2358: open branch at 131244, time 1, facts 214
+note 715377 steps 1271 paths 1 omega 2364: open branch at 131230, time 1, facts 214
+note 715421 steps 1275 paths 1 omega 2368: open branch at 131244, time 1, facts 215
+note 720019 steps 1277 paths 1 omega 2374: open branch at 131230, time 1, facts 215
+note 720063 steps 1281 paths 1 omega 2378: open branch at 131244, time 1, facts 216
+note 724788 steps 1283 paths 1 omega 2384: open branch at 131230, time 1, facts 216
+note 724832 steps 1287 paths 1 omega 2388: open branch at 131244, time 1, facts 217
+note 729627 steps 1289 paths 1 omega 2394: open branch at 131230, time 1, facts 217
+note 729671 steps 1293 paths 1 omega 2398: open branch at 131244, time 1, facts 218
+note 734515 steps 1295 paths 1 omega 2404: open branch at 131230, time 1, facts 218
+note 734560 steps 1299 paths 1 omega 2408: open branch at 131244, time 1, facts 219
+note 739500 steps 1301 paths 1 omega 2414: open branch at 131230, time 1, facts 219
+note 739544 steps 1305 paths 1 omega 2418: open branch at 131244, time 1, facts 220
+note 744592 steps 1307 paths 1 omega 2424: open branch at 131230, time 1, facts 220
+note 744636 steps 1311 paths 1 omega 2428: open branch at 131244, time 1, facts 221
+note 749771 steps 1313 paths 1 omega 2434: open branch at 131230, time 1, facts 221
+note 749817 steps 1317 paths 1 omega 2438: open branch at 131244, time 1, facts 222
+note 755050 steps 1319 paths 1 omega 2444: open branch at 131230, time 1, facts 222
+note 755094 steps 1323 paths 1 omega 2448: open branch at 131244, time 1, facts 223
+note 760445 steps 1325 paths 1 omega 2454: open branch at 131230, time 1, facts 223
+note 760490 steps 1329 paths 1 omega 2458: open branch at 131244, time 1, facts 224
