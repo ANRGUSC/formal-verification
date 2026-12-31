@@ -1,0 +1,10 @@
+example relay_bytes: exit status 0
+[4 lines with terms left out]
+example veil: exit status 1
+[4 lines with terms left out]
+example veil_reset: exit status 0
+[4 lines with terms left out]
+example veil_wrong: exit status 1
+[3 lines with terms left out]
+example relay_wrong: exit status 1
+[13 lines with terms left out]
