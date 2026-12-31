@@ -1,0 +1,46 @@
+lit_ok armv6m unconditional  2.1 1569 meets ['Classical.choice', 'Quot.sound', 'propext'] loops: 1 summaries
+     3 loop 134217732: no summary: stores are not next to each other 
+     2 loop 134217732: a way through: #[¬2#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217732: a way through: #[¬3#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217732: counter in memory, steps #[(some 3), (some 0), (some 0), (some 1), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)], places #[0], bounds #[fun i => i.toNat ≤ (BitVec.setWidth 32 x0 + 4294967294#32).toNat] 
+     1 loop 134217732: a way through: #[¬1#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, CortexM.Prove.Mm.wr 0 Size.b (1#32) (CortexM.Prove.Mm.base fun j => [0#8].getD j 0)] 
+     1 loop 134217732: counter in memory, steps #[(some 3), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)], places #[0], bounds #[fun i => i.toNat ≤ (BitVec.setWidth 32 x0 + 4294967295#32).toNat] 
+     end: proved
+lit_255_bad armv6m inconclusive contract goal not solved 16.9 4103  
+     3 loop 134217732: no summary: stores are not next to each other 
+     2 loop 134217732: a way through: #[¬2#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217732: a way through: #[¬3#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217732: counter in memory, steps #[(some 3), (some 0), (some 0), (some 1), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)], places #[0], bounds #[fun i => i.toNat ≤ (BitVec.setWidth 32 x0 + 4294967294#32).toNat] 
+     1 loop 134217732: a way through: #[¬1#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, CortexM.Prove.Mm.wr 0 Size.b (1#32) (CortexM.Prove.Mm.base fun j => [0#8].getD j 0)] 
+     1 loop 134217732: counter in memory, steps #[(some 3), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)], places #[0], bounds #[fun i => i.toNat ≤ (BitVec.setWidth 32 x0 + 4294967295#32).toNat] 
+     end: /tmp/tmp.DifzUC7xQL/lit_255_bad-armv6m/Proof/Image_meets.lean:10:73: error: not solved: case refine_3.left.isTrue b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 a0 : Word x0 : BitVec 8 hnn : ¬a0 = 0#32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ 
+lit_down_ok armv6m unconditional  2.5 1601 meets ['Classical.choice', 'Quot.sound', 'propext'] loops: 1 summaries
+     3 loop 134217732: no summary: stores are not next to each other 
+     2 loop 134217732: a way through: #[¬253#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217732: a way through: #[¬252#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217732: counter in memory, steps #[(some 3), (some 0), (some 0), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)], places #[0], bounds #[fun i => i.toNat ≤ (253#32 - BitVec.setWidth 32 x0).toNat] 
+     1 loop 134217732: a way through: #[¬254#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, CortexM.Prove.Mm.wr 0 Size.b (254#32) (CortexM.Prove.Mm.base fun j => [255#8].getD j 0)] 
+     1 loop 134217732: counter in memory, steps #[(some 3), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)], places #[0], bounds #[fun i => i.toNat ≤ (254#32 - BitVec.setWidth 32 x0).toNat] 
+     end: proved
+lit_top_zero_bad armv6m inconclusive contract goal not solved 1.9 1562  
+     2 loop 134217740: no summary: stores are not next to each other 
+     1 loop 134217740: a way through: #[¬253#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217740: a way through: #[¬252#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217740: counter in memory, steps #[(some 0), (some 0), (some 3), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)], places #[0], bounds #[fun i => i.toNat ≤ (253#32 - BitVec.setWidth 32 x0).toNat] 
+     end: /tmp/tmp.DifzUC7xQL/lit_top_zero_bad-armv6m/Proof/Image_meets.lean:10:78: error: not solved: case refine_3.left b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 a0 : Word x0 : BitVec 8 hnn : ¬a0 = 0#32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b 
+lit_near_ok armv6m inconclusive proved, but no allowed input is known, so the theorem might be empty 2.3 1583   loops: 1 summaries
+     3 loop 134217732: no summary: stores are not next to each other 
+     2 loop 134217732: a way through: #[¬2#32 = BitVec.setWidth 32 e✝], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217732: a way through: #[¬3#32 = BitVec.setWidth 32 e✝], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217732: counter in memory, steps #[(some 3), (some 0), (some 1), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)], places #[0], bounds #[fun i => i.toNat ≤ (BitVec.setWidth 32 e✝ + 4294967294#32).toNat] 
+     1 loop 134217732: a way through: #[¬1#32 = BitVec.setWidth 32 e✝], contents [CortexM.Prove.Mm.base fS, CortexM.Prove.Mm.wr 0 Size.b (1#32) (CortexM.Prove.Mm.base fun j => [0#8, e✝].getD j 0)] 
+     1 loop 134217732: counter in memory, steps #[(some 3), (some 0), none, none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)], places #[0], bounds #[fun i => i.toNat ≤ (BitVec.setWidth 32 e✝ + 4294967295#32).toNat] 
+     end: loops: 1 summaries, 4 trial runs, at most 1 open conditions at one branch of a path 'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound] /tmp/tmp.DifzUC7xQL/lit_near_ok-armv6m/Proof/Image_callable.lean:10:5: error: no allowed input among those tried 'Proof.Image.callable' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 2.3, "peak_mb": 1583, "callable": false, "label": "inconclusive", "cause": "proved, but no allowed input is known, so the
+lit_alias_bad armv6m inconclusive time limit 136.9 2454  
+     4 loop 134217736: no summary: several stores to a segment 
+     2 loop 134217736: a way through: #[], contents [CortexM.Prove.Mm.wr 8188 Size.w (E.stop + 1#32) 
+     1 loop 134217736: a way through: #[¬2#32 = BitVec.setWidth 32 x1], contents [CortexM.Prove.Mm.wr 8188 Size.w (E.stop + 1#32) 
+     1 loop 134217736: no summary with a counter in memory: stores 
+     1 loop 134217736: a way through: #[¬3#32 = BitVec.setWidth 32 x1], contents [CortexM.Prove.Mm.wr 8188 Size.w (E.stop + 1#32) 
+     1 loop 134217736: no summary with a counter in memory: several stores to a segment 
+     end:  /tmp/tmp.DifzUC7xQL/lit_alias_bad-armv6m/Proof/Image_fails.lean:10:77: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 136.9, "peak_mb": 2454, "label": "inconclusive", "cause": "time limit", "elf_sha256": "a68d775e767f1271b9462fcc6770c042902181960a0cf2e6784460ef376e56a1", "bytes_checked": 28, "prover_sha256": "a29f5661dc2de019ec00e087d57422207d5138d5e3d0d8192393571693e3560f", "prover_commit": 
