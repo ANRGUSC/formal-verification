@@ -1,0 +1,12 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "bef3ffb9a28c5236b0a95dd1ae0853df5874ad80",
+ "script": "scratch/cm27/run.sh",
+ "args": [
+  "armv7m",
+  "1",
+  "names2"
+ ],
+ "build": true,
+ "minutes": 40
+}
