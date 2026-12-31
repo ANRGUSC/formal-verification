@@ -1,0 +1,40 @@
+{
+ "label": "inconclusive",
+ "sha256": "2b0ca53816ccda538ab0b01a2a6ad049bc89d5be54aece8e537f81f8baa70a83",
+ "seconds": 299.2,
+ "cpu": 300.9,
+ "rss_mb": 2716.45703125,
+ "all_lengths": false,
+ "stages": {
+  "prove": 299.2,
+  "prepare": 0.9
+ },
+ "together": 300.1,
+ "peak_mb": 2716.45703125,
+ "check_clock": "inside the limit",
+ "id": "D24",
+ "cause": "time limit",
+ "commit": "c21c133044b654e4774a269b939907c53f7438e0",
+ "limit": 300,
+ "search": {
+  "tested": null,
+  "intended": null,
+  "cause": "no time left"
+ },
+ "hosted": {
+  "id": "D24",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "c21c133044b654e4774a269b939907c53f7438e0",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 299.2,
+  "judge_seconds": null,
+  "peak_mb": 2716,
+  "image_sha256": "2b0ca53816ccda538ab0b01a2a6ad049bc89d5be54aece8e537f81f8baa70a83",
+  "wall_seconds": 300.3,
+  "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+  "cores": "0,2",
+  "log_tail": []
+ }
+}
