@@ -1,0 +1,10 @@
+{
+ "tool": "rv2lean",
+ "commit": "fc0b3f89da4c3b04ddd9c890199b1ee2046c0d39",
+ "script": "scratch/lean.sh",
+ "args": [
+  "Word"
+ ],
+ "build": true,
+ "minutes": 20
+}
