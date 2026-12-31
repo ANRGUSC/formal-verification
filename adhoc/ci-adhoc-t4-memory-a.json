@@ -1,0 +1,10 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "f6e9d99799da11acaf90fb718b1bb1419153aa38",
+ "script": "scratch/ci-adhoc/limits.sh",
+ "args": [
+  "memory"
+ ],
+ "build": false,
+ "minutes": 20
+}
