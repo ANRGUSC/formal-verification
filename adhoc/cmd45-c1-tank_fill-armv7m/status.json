@@ -1,0 +1,36 @@
+{
+ "name": "cmd45-c1-tank_fill-armv7m",
+ "tool": "cortexm2lean",
+ "tool_commit": "a528eee2e4d88cbc37916b10388f6b63f6548ed4",
+ "script": "scratch/many.sh",
+ "stage": "script",
+ "args": [
+  "150",
+  "tank_fill:armv7m"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 42.5,
+ "lines_total": 3,
+ "output_bytes_total": 117,
+ "memory_limit_mb": 6144,
+ "peak_mb": 446,
+ "cgroup_peak_mb": 843,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 2,
+ "files": [
+  "build.txt",
+  "tank_fill-armv7m.key.txt",
+  "tank_fill-armv7m.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53046357014,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53046357014",
+ "runner_result": "success"
+}

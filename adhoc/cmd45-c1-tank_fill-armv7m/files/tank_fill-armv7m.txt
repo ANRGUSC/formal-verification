@@ -1,0 +1,135 @@
+/tmp/tmpdhi4b82y/Proof/Image_meets.lean:10:71: error: not solved: case refine_3.isTrue.left.left
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+a0 : Word
+x0 : BitVec 32
+hnn : ¬a0 = 0#32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 32
+B0b0 B0b1 B0b2 B0b3 B0b4 B0b5 B0b6 B0b7 : Byte
+hE : E.Ok image [(b, 8192), (a0, 8)]
+right✝ : BitVec.toNat a0 + 8 < 2 ^ 32
+n✝³ n✝² n✝¹ n✝ n : BitVec 32
+hbnd : 900 ≤ n.toNat
+h :
+  3865470566400 ≤
+    (n✝³.toNat + 4294967296 * n✝².toNat - (n✝³.toNat + 4294967296 * n✝².toNat) / 32 + x0.toNat * 512) %
+      18446744073709551616
+⊢ BitVec.extractLsb' 0 8 n✝ =
+    BitVec.ofNat 8
+      ((n✝³.toNat + 4294967296 * n✝².toNat - (n✝³.toNat + 4294967296 * n✝².toNat) / 32 + x0.toNat * 512) %
+        18446744073709551616)
+Error: index out of bounds
+backtrace:
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa60ae65) [0x7fe80f00ae65]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa601504) [0x7fe80f001504]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(lean_array_get_panic+0x6e) [0x7fe80f001a3e]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(Array.get!Internal [boxed]+0x50) [0x7fe8085a42e0]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee22d) [0x7fe80efee22d]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7fe80efee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5efdee) [0x7fe80efefdee]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5efb27) [0x7fe80efefb27]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ef7fd) [0x7fe80efef7fd]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(<apply/1>+0x1671) [0x7fe80f00f5a1]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa59b5ce) [0x7fe80ef9b5ce]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa59bbc5) [0x7fe80ef9bbc5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa59bbc5) [0x7fe80ef9bbc5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa59bbc5) [0x7fe80ef9bbc5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa59bbc5) [0x7fe80ef9bbc5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa59bbc5) [0x7fe80ef9bbc5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa59bbc5) [0x7fe80ef9bbc5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa59bbc5) [0x7fe80ef9bbc5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(lean_find_expr+0x11a) [0x7fe80ef9b1da]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(Lean.Expr.findImpl? [boxed]+0xf) [0x7fe808d8880f]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee22d) [0x7fe80efee22d]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7fe80efee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5efdee) [0x7fe80efefdee]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5efb27) [0x7fe80efefb27]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ef96a) [0x7fe80efef96a]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(<apply/7>+0xbb3) [0x7fe80f01a443]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(lean_apply_n+0x257) [0x7fe80f0225c7]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ed93b) [0x7fe80efed93b]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7fe80efee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5efdee) [0x7fe80efefdee]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5efb27) [0x7fe80efefb27]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ef8aa) [0x7fe80efef8aa]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(<apply/5>+0xd3f) [0x7fe80f0172cf]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(Lean.Meta.withMVarContextImp [arity↓, private]+0x153) [0x7fe809024023]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(Lean.Meta.withMVarContextImp [boxed, arity↓, private]+0x19) [0x7fe809024109]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(_ZN4lean5curryEPvjPP11lean_object+0x1c9) [0x7fe80f00de49]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee22d) [0x7fe80efee22d]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7fe80efee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7fe80efee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7fe80efee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5efdee) [0x7fe80efefdee]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5efb27) [0x7fe80efefb27]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa610497) [0x7fe80f010497]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(<apply/7>+0x275) [0x7fe80f019b05]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(lean_apply_n+0x257) [0x7fe80f0225c7]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ed93b) [0x7fe80efed93b]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7fe80efee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5efdee) [0x7fe80efefdee]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5efb27) [0x7fe80efefb27]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ef8aa) [0x7fe80efef8aa]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(<apply/5>+0xd3f) [0x7fe80f0172cf]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(Lean.Meta.withMVarContextImp [arity↓, private]+0x153) [0x7fe809024023]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(Lean.Meta.withMVarContextImp [boxed, arity↓, private]+0x19) [0x7fe809024109]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(_ZN4lean5curryEPvjPP11lean_object+0x1c9) [0x7fe80f00de49]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee22d) [0x7fe80efee22d]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7fe80efee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7fe80efee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7fe80efee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7fe80efee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5efdee) [0x7fe80efefdee]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5efb27) [0x7fe80efefb27]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa610497) [0x7fe80f010497]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(<apply/7>+0x275) [0x7fe80f019b05]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(lean_apply_n+0x257) [0x7fe80f0225c7]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ed93b) [0x7fe80efed93b]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7fe80efee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5efdee) [0x7fe80efefdee]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5efb27) [0x7fe80efefb27]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ef8aa) [0x7fe80efef8aa]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(<apply/5>+0xd3f) [0x7fe80f0172cf]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(Lean.Meta.withMVarContextImp [arity↓, private]+0x153) [0x7fe809024023]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(Lean.Meta.withMVarContextImp [boxed, arity↓, private]+0x19) [0x7fe809024109]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(_ZN4lean5curryEPvjPP11lean_object+0x1c9) [0x7fe80f00de49]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee22d) [0x7fe80efee22d]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7fe80efee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7fe80efee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5ee3e5) [0x7fe80efee3e5]
+/home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/../lib/lean/libleanshared.so(+0xa5eceae) [0x7fe80efeceae]
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+seconds 3.1 peak 1723 error
