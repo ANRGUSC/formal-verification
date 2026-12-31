@@ -1,0 +1,91 @@
+{
+ "label": "unconditional",
+ "sha256": "6b27990892fb224a5deffe9c14f08dff08a65c123ef22d760b0e1d5805672afa",
+ "seconds": 7.8,
+ "cpu": 10.8,
+ "rss_mb": 2037.125,
+ "premises": [
+  "global 0 (the stack pointer) has its start value 66944; every function of the module puts it back before it returns, but a call that traps may not"
+ ],
+ "written": [
+  [
+   66880,
+   66944
+  ]
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "all_lengths": false,
+ "stages": {
+  "prove": 3.8,
+  "check": 4.0,
+  "prepare": 0.3
+ },
+ "together": 8.1,
+ "peak_mb": 2037.125,
+ "check_clock": "inside the limit",
+ "id": "D41",
+ "cause": "",
+ "commit": "fcd1be0313ee6d050827701a4173117fd788efa6",
+ "limit": 300,
+ "hosted": {
+  "id": "D41",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "fcd1be0313ee6d050827701a4173117fd788efa6",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 7.8,
+  "judge_seconds": null,
+  "peak_mb": 2037,
+  "image_sha256": "6b27990892fb224a5deffe9c14f08dff08a65c123ef22d760b0e1d5805672afa",
+  "wall_seconds": 8.3,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [0], data segments: false",
+   "[2 lines with terms left out]",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "[1 lines with terms left out]",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true"
+  ]
+ }
+}
