@@ -1,0 +1,38 @@
+{
+ "name": "cmd42-pair3",
+ "tool": "cortexm2lean",
+ "tool_commit": "dea440a7f36167c93fb9d0420c05aef66b0ed813",
+ "script": "scratch/pair.sh",
+ "stage": "script",
+ "args": [
+  "fb724dcb7b87688c71bb679ea5160cb42caf03b9",
+  "450f6df15da73693b7317704ad38277df2ca44cd",
+  "2",
+  "armv6m/D22",
+  "armv6m/D19",
+  "armv6m/D04"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 863.1,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3156,
+ "cgroup_peak_mb": 4915,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "pair.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53032493552,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53032493552",
+ "runner_result": "success"
+}

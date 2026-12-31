@@ -1,0 +1,15 @@
+model name	: AMD EPYC 9V45 96-Core Processor
+build fb724dcb7b87688c71bb679ea5160cb42caf03b9 exit 0
+build 450f6df15da73693b7317704ad38277df2ca44cd exit 0
+fb724dc round 1 armv6m D22 unconditional  75.2 s 4618 MB, check 8.2 s
+450f6df round 1 armv6m D22 unconditional  92.9 s 4612 MB, check 9.5 s
+fb724dc round 1 armv6m D19 unconditional  89.9 s 2887 MB, check 14.1 s
+450f6df round 1 armv6m D19 unconditional  76.0 s 2875 MB, check 13.0 s
+fb724dc round 1 armv6m D04 unconditional  11.4 s 1749 MB, check 3.5 s
+450f6df round 1 armv6m D04 unconditional  10.9 s 1753 MB, check 3.5 s
+fb724dc round 2 armv6m D22 unconditional  86.5 s 4618 MB, check 9.5 s
+450f6df round 2 armv6m D22 unconditional  99.2 s 4610 MB, check 9.3 s
+fb724dc round 2 armv6m D19 unconditional  83.6 s 2891 MB, check 11.5 s
+450f6df round 2 armv6m D19 unconditional  68.2 s 2818 MB, check 11.4 s
+fb724dc round 2 armv6m D04 unconditional  10.1 s 1743 MB, check 3.3 s
+450f6df round 2 armv6m D04 unconditional  10.3 s 1742 MB, check 3.4 s
