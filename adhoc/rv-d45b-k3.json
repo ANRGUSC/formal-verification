@@ -1,0 +1,10 @@
+{
+ "tool": "rv2lean",
+ "commit": "7751d1bf3854491ea2262ff63d21611b121fe539",
+ "script": "scratch/kernel.sh",
+ "args": [
+  "D45"
+ ],
+ "build": true,
+ "minutes": 20
+}
