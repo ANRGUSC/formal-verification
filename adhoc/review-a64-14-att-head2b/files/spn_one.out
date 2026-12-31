@@ -1,0 +1,30 @@
+                                                                                                      decide
+                                                                                                        ((BitVec.setWidth
+                                                                                                              64
+                                                                                                              x0).toNat <
+                                                                                                          20744) ||
+                                                                                                    (decide
+                                                                                                          (21614 ≤
+                                                                                                            (BitVec.setWidth
+                                                                                                                64
+                                                                                                                x0).toNat) &&
+                                                                                                        decide
+                                                                                                          ((BitVec.setWidth
+                                                                                                                64
+                                                                                                                x0).toNat <
+                                                                                                            21618) ||
+                                                                                                      (⋯ ||
+                                                                                                        ⋯)))))))))))))))))))))))))))))))))))))))))))))))))) =
+    true
+⊢ (BitVec.setWidth 32
+        (image.rom.read Size.b
+          (BitVec.setWidth 64 (BitVec.setWidth 7 x0) +
+              image.rom.read Size.h (BitVec.setWidth 64 (BitVec.extractLsb' 7 25 x0) <<< 1 + 268450232#64) <<< 6 +
+            268435512#64))).toNat =
+    3
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmp.CFCZs7x7dm/spn_one/Proof/Image_fails.lean:10:71: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 9.6, "peak_mb": 1632, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "d21048fdb91d8d5286a79b1b16e4030736f20a89aab5bb411fe227377e4bc40e", "bytes_checked": 16824, "prover_sha256": "4e2e25d5d99878240d9f32b86812364fdb75f064b8c316bb679add2943ec0554", "prover_commit": "3d64bce8091e54830f8c9ddd83700975ffaa40d0", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limit

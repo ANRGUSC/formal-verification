@@ -1,0 +1,6 @@
+hump_ok wanted proved label unconditional seconds 5.0 peak_mb 1685 cause 
+[3 lines with terms left out]
+spn_ok wanted proved label unconditional seconds 6.3 peak_mb 1731 cause 
+[1 lines with terms left out]
+inside_ok wanted proved label unconditional seconds 4.5 peak_mb 2060 cause 
+[3 lines with terms left out]

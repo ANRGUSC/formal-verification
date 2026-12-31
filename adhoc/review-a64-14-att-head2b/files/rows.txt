@@ -1,0 +1,10 @@
+hump_ok wanted proved label unconditional seconds 5.0 peak_mb 1685 cause 
+hump_bad wanted open label inconclusive seconds 3.0 peak_mb 1699 cause contract goal not solved
+past_all wanted open label inconclusive seconds 1.3 peak_mb 1542 cause load from a table at an unknown index
+past_free wanted open label inconclusive seconds 1.3 peak_mb 1542 cause load from a table at an unknown index
+spn_ok wanted proved label unconditional seconds 6.3 peak_mb 1731 cause 
+spn_one wanted open label inconclusive seconds 9.6 peak_mb 1632 cause contract goal not solved
+inside_ok wanted proved label unconditional seconds 4.5 peak_mb 2060 cause 
+outside_free wanted open label inconclusive seconds 1.6 peak_mb 1556 cause load from a table at an unknown index
+near_bad wanted open label inconclusive seconds 4.6 peak_mb 1637 cause contract goal not solved
+writable wanted open label inconclusive seconds 19.6 peak_mb 6146 cause memory limit
