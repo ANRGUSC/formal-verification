@@ -1,0 +1,33 @@
+{
+ "name": "rrv57-f",
+ "tool": "rv2lean",
+ "tool_commit": "29540b1a47a0d3347950ea9daa0aaae8c4a02ccb",
+ "script": "scratch/forge.sh",
+ "stage": "script",
+ "args": [
+  "D19"
+ ],
+ "build": true,
+ "minutes": 44,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 240.2,
+ "lines_total": 36,
+ "output_bytes_total": 2621,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2727,
+ "cgroup_peak_mb": 3209,
+ "oom_kills": 0,
+ "lines_left_out": 25,
+ "lines_published": 2,
+ "files": [
+  "forge.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53000857790,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53000857790",
+ "runner_result": "success"
+}

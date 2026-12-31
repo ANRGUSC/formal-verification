@@ -1,0 +1,36 @@
+proof unconditional 144.3 loops 13
+fault same file equal [scratch/Forge.lean:38:78: warning: `Lean.levelZero` has been deprecated: Use `Lean.Level.zero` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.levelZero` to `Level.zero x`).
+
+Hint: Replace the deprecated name:
+  l̵e̵v̵e̵l̵Z̵e̵r̵o̵L̲e̲v̲e̲l̲.̲z̲e̲r̲o̲
+theorems 1470 parts 1451 with an induction 13] judge: accepted {"frame": 80, "conditional": false, "elf_sha256": "74e62ad81398d2bca75bc88662b245295377b00ecb6619e323
+fault shift file changed [scratch/Forge.lean:38:78: warning: `Lean.levelZero` has been deprecated: Use `Lean.Level.zero` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.levelZero` to `Level.zero x`).
+
+Hint: Replace the deprecated name:
+  l̵e̵v̵e̵l̵Z̵e̵r̵o̵L̲e̲v̲e̲l̲.̲z̲e̲r̲o̲
+theorems 1470 parts 1451 with an induction 13] judge: refused: while replaying declaration 'RV2Lean.MeetsD19.run.part_1_1320': (kernel) application type mismatch   
+fault false file changed [scratch/Forge.lean:38:78: warning: `Lean.levelZero` has been deprecated: Use `Lean.Level.zero` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.levelZero` to `Level.zero x`).
+
+Hint: Replace the deprecated name:
+  l̵e̵v̵e̵l̵Z̵e̵r̵o̵L̲e̲v̲e̲l̲.̲z̲e̲r̲o̲
+theorems 1470 parts 1451 with an induction 13] judge: refused: while replaying declaration 'RV2Lean.MeetsD19.run.part_1_1399': (kernel) declaration type mismatch, '
+fault swap file changed [scratch/Forge.lean:38:78: warning: `Lean.levelZero` has been deprecated: Use `Lean.Level.zero` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.levelZero` to `Level.zero x`).
+
+Hint: Replace the deprecated name:
+  l̵e̵v̵e̵l̵Z̵e̵r̵o̵L̲e̲v̲e̲l̲.̲z̲e̲r̲o̲
+theorems 1470 parts 1451 with an induction 13] judge: refused: while replaying declaration 'RV2Lean.MeetsD19.run.part_1_1399': (kernel) declaration type mismatch, '
+fault sorry file changed [scratch/Forge.lean:38:78: warning: `Lean.levelZero` has been deprecated: Use `Lean.Level.zero` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.levelZero` to `Level.zero x`).
+
+Hint: Replace the deprecated name:
+  l̵e̵v̵e̵l̵Z̵e̵r̵o̵L̲e̲v̲e̲l̲.̲z̲e̲r̲o̲
+theorems 1470 parts 1451 with an induction 13] judge: refused: RV2Lean.MeetsD19.meets uses the axiom sorryAx 
