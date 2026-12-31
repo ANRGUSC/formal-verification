@@ -1,0 +1,38 @@
+{
+ "name": "wd31-ctlc-bfb31c2",
+ "tool": "wasm2lean",
+ "tool_commit": "b569512c0c75adb30b2ad5cf2057cfb0d51d5c11",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "bench/contracts/example-runs",
+  "runs",
+  "ctl_small",
+  "ctl_mask"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 17.6,
+ "lines_total": 2,
+ "output_bytes_total": 502,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1166,
+ "cgroup_peak_mb": 1228,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 1,
+ "files": [
+  "ctl_mask.txt",
+  "ctl_small.txt",
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53036539437,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53036539437",
+ "runner_result": "success"
+}
