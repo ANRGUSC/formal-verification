@@ -1,0 +1,2 @@
+317687 note time hyps 173 ms
+317742 note time hyps 47 ms
