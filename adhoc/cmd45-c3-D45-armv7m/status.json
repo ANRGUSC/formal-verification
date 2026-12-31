@@ -1,0 +1,35 @@
+{
+ "name": "cmd45-c3-D45-armv7m",
+ "tool": "cortexm2lean",
+ "tool_commit": "a35a4d14de2c5d7c74b38b441026df08fed0b8b4",
+ "script": "scratch/many.sh",
+ "stage": "script",
+ "args": [
+  "150",
+  "D45:armv7m"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 20.6,
+ "lines_total": 128,
+ "output_bytes_total": 5328,
+ "memory_limit_mb": 6144,
+ "peak_mb": 336,
+ "cgroup_peak_mb": 397,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 128,
+ "files": [
+  "armv7m-D45.txt",
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53047283480,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53047283480",
+ "runner_result": "success"
+}
