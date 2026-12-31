@@ -1,0 +1,67 @@
+== row
+{"id": "D22", "label": "inconclusive", "seconds": 10.2, "probe": null, "run": null} peak_mb 1861
+== trace Probe
+contract-run {"frame":4096,"leaf_ms":0,"loaded":[1],"loop_trials":25,"loops":13,"ms":21239,"omega":2630,"omega_ms":17717,"paths":4,"steps":936,"written":[]}
+loop at 268436082: the split of a trial run comes before the loop
+loop at 268436272: a store met recorded values: the run with summaries first is asked for
+the run with summaries first starts
+loop at 268435920: literal count 79, long  (x5)
+loop at 268435920: literal count 159, long  (x5)
+1 other lines not shown
+log 0.4 s: plan at 268436082: no
+log 0.4 s: split before the loop at 268436082
+log 0.7 s: plan at 268436082: yes
+log 0.7 s: summary at 268436082
+log 1.3 s: plan at 268436272: no
+log 1.3 s: blocked at 268436272
+log 1.3 s: second run starts
+log 1.7 s: plan at 268435678: no
+log 2.0 s: plan at 268435678: no
+log 2.2 s: plan at 268435678: no
+log 2.5 s: plan at 268435920: yes
+log 2.5 s: literal count at 268435920: 79
+log 2.5 s: summary at 268435920
+log 3.0 s: plan at 268435920: yes
+log 3.0 s: literal count at 268435920: 159
+log 3.0 s: summary at 268435920
+log 3.8 s: plan at 268435822: no
+log 4.4 s: plan at 268435822: no
+log 5.0 s: plan at 268435822: no
+log 5.6 s: plan at 268435822: no
+log 6.4 s: plan at 268435920: yes
+log 6.4 s: literal count at 268435920: 79
+log 6.4 s: summary at 268435920
+log 7.2 s: plan at 268435920: yes
+log 7.2 s: literal count at 268435920: 159
+log 7.2 s: summary at 268435920
+log 8.0 s: plan at 268436082: yes
+log 8.0 s: summary at 268436082
+log 8.3 s: plan at 268435920: no
+log 8.5 s: plan at 268435920: no
+log 8.7 s: plan at 268435920: no
+log 9.4 s: plan at 268436272: yes
+log 9.4 s: summary at 268436272
+log 9.8 s: plan at 268436306: nothing
+log 11.4 s: plan at 268435920: yes
+log 11.4 s: literal count at 268435920: 79
+log 11.4 s: summary at 268435920
+log 12.8 s: plan at 268435920: yes
+log 12.8 s: literal count at 268435920: 159
+log 12.8 s: summary at 268435920
+log 14.4 s: plan at 268436272: yes
+log 14.4 s: summary at 268436272
+log 14.8 s: plan at 268436306: nothing
+log 15.9 s: plan at 268435920: yes
+log 15.9 s: literal count at 268435920: 79
+log 15.9 s: summary at 268435920
+log 17.1 s: plan at 268435920: yes
+log 17.1 s: literal count at 268435920: 159
+log 17.1 s: summary at 268435920
+log 19.5 s: plan at 268435920: yes
+log 19.5 s: literal count at 268435920: 79
+log 19.5 s: summary at 268435920
+log 20.6 s: plan at 268435920: yes
+log 20.6 s: literal count at 268435920: 159
+log 20.6 s: summary at 268435920
+log: 2757 calls to omega; slow ones: []; 15 lines about steps and paths
+log, last lines: ['21.2 s: omega! true', '21.2 s: omega? 14 facts', '21.2 s: omega! true', '21.2 s: omega? 0 facts', '21.2 s: omega! true', '21.2 s: path 4 ends']

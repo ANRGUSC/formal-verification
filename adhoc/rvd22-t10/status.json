@@ -1,0 +1,36 @@
+{
+ "name": "rvd22-t10",
+ "tool": "rv2lean",
+ "tool_commit": "e41e93b819359c9cd875a5417b15041dd7a69ee7",
+ "script": "scratch/trace.sh",
+ "stage": "script",
+ "args": [
+  "D22",
+  "400000",
+  "10",
+  "290"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 33.1,
+ "lines_total": 2,
+ "output_bytes_total": 17,
+ "memory_limit_mb": 6144,
+ "peak_mb": 677,
+ "cgroup_peak_mb": 737,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "D22.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52965321293,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52965321293",
+ "runner_result": "success"
+}
