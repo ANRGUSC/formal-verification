@@ -1,0 +1,10 @@
+Build completed successfully (26 jobs).
+{
+ "id": "clamp",
+ "elf_sha256": "8abc00fd4597d3e29324ac7df7c1d38bc69288d86852dede4b2b1fad6da638c9",
+ "label": "inconclusive",
+ "cause": "symbolic run: time limit",
+ "seconds": 280.2
+}
+== build/rounds/clamp/out/clamp.contract.log
+== build/rounds/clamp/out/clamp.probe.log

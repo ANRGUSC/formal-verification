@@ -1,0 +1,49 @@
+Build completed successfully (26 jobs).
+{
+ "id": "ridge",
+ "elf_sha256": "07fbcb95d0b20f0c23a63f97622edb66b05ee157f43e90ef907de6cc0b03ec2b",
+ "label": "inconclusive",
+ "cause": "proof: Tactic `decide` proved that the proposition ridge.contract.pre { scalars := [], regions := [[0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8]] } = true is false 'RV2Lean.Meetsridge.meets' depends on axioms: [propext, Classical.choice, Quot.sound] 'RV2Lean.Meetsridge.inhabited' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 4,
+  "loops": 0,
+  "ms": 284,
+  "omega": 186,
+  "omega_ms": 227,
+  "paths": 64,
+  "steps": 576,
+  "tables": 0,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 8270,
+  "loaded": [],
+  "loop_trials": 4,
+  "loops": 0,
+  "ms": 8878,
+  "omega": 250,
+  "omega_ms": 382,
+  "paths": 64,
+  "steps": 576,
+  "tables": 0,
+  "written": []
+ },
+ "seconds": 12.4
+}
+== build/rounds/ridge/out/ridge.contract.log
+== build/rounds/ridge/out/ridge.log
+contract-run {"frame":0,"leaf_ms":8270,"loaded":[],"loop_trials":4,"loops":0,"ms":8878,"omega":250,"omega_ms":382,"paths":64,"steps":576,"tables":0,"written":[]}
+/home/runner/work/formal-verification/formal-verification/tool/build/rounds/ridge/out/Meetsridge.lean:53:117: error: Tactic `decide` proved that the proposition
+  ridge.contract.pre
+      { scalars := [], regions := [[0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8]] } =
+    true
+is false
+'RV2Lean.Meetsridge.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RV2Lean.Meetsridge.inhabited' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+== build/rounds/ridge/out/ridge.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":4,"loops":0,"ms":284,"omega":186,"omega_ms":227,"paths":64,"steps":576,"tables":0,"written":[]}
+/home/runner/work/formal-verification/formal-verification/tool/build/rounds/ridge/out/Proberidge.lean:23:8: warning: declaration uses `sorry`
