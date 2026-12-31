@@ -1,0 +1,35 @@
+{
+ "name": "a64d34f-om3",
+ "tool": "arm2lean",
+ "tool_commit": "81e620a13885e081480ed7449ec83dcfa44119c6",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "D34",
+  "cut2+clock+omega"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 473.5,
+ "lines_total": 145,
+ "output_bytes_total": 14722,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3195,
+ "cgroup_peak_mb": 4096,
+ "oom_kills": 0,
+ "lines_left_out": 145,
+ "lines_published": 1,
+ "files": [
+  "build-cut2_clock_omega.txt",
+  "summary.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53047298779,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53047298779",
+ "runner_result": "success"
+}

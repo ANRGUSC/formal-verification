@@ -1,0 +1,216 @@
+⚠ [29/75] Replayed Arm64.Prove.Start
+warning: Arm64/Prove/Start.lean:182:87: Variable name `h8` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h8
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [46/75] Built Arm64.Prove.Values (4.4s)
+warning: Arm64/Prove/Values.lean:87:51: This simp argument is unused:
+  BitVec.getLsbD_rotateRight
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:210:8: This simp argument is unused:
+  BitVec.getLsbD_extractLsb'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, show s + i < n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:217:8: This simp argument is unused:
+  BitVec.getLsbD_extractLsb'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, show s' + i < l by omega, Nat.add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:220:8: This simp argument is unused:
+  BitVec.getLsbD_extractLsb'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, show i < l by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:245:12: This simp argument is unused:
+  show i < 64 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, show i - k < 32 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:245:34: This simp argument is unused:
+  show i - k < 32 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, show i < 64 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:253:55: This simp argument is unused:
+  BitVec.getLsbD_signExtend
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:292:8: This simp argument is unused:
+  BitVec.getLsbD_extractLsb'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, Nat.add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:294:51: This simp argument is unused:
+  BitVec.getLsbD_extractLsb'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BitVec.getLsbD_setWidth, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:294:79: This simp argument is unused:
+  BitVec.getLsbD_setWidth
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BitVec.getLsbD_extractLsb', hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Values.lean:325:98: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [48/75] Built Arm64.Prove.Lists (1.7s)
+warning: Arm64/Prove/Lists.lean:84:60: This simp argument is unused:
+  List.getElem?_range
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.getD_eq_getElem?_getD, List.getElem?_map]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Lists.lean:91:13: This simp argument is unused:
+  List.getElem?_eq_none (Nat.not_lt.1 h)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [50/75] Built Arm64.Prove.Wire (5.1s)
+warning: Arm64/Prove/Wire.lean:472:21: This simp argument is unused:
+  wireAnd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireExt, wireSet, wireShl, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Wire.lean:472:39: This simp argument is unused:
+  wireSet
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireShl, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Wire.lean:472:48: This simp argument is unused:
+  wireShl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireSet, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Wire.lean:472:57: This simp argument is unused:
+  wireApp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireSet, wireShl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Wire.lean:474:13: This simp argument is unused:
+  wireOr
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireAnd, wireExt, wireSet, wireShl, wireShr, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Wire.lean:474:30: This simp argument is unused:
+  wireExt
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireSet, wireShl, wireShr, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Wire.lean:474:39: This simp argument is unused:
+  wireSet
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireShl, wireShr, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Wire.lean:474:48: This simp argument is unused:
+  wireShl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireSet, wireShr, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Wire.lean:474:66: This simp argument is unused:
+  wireApp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireSet, wireShl, wireShr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [52/75] Built Arm64.Prove.Truth (6.7s)
+warning: Arm64/Prove/Truth.lean:102:42: This simp argument is unused:
+  Nat.testBit_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_zero, Nat.add_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Truth.lean:110:42: This simp argument is unused:
+  Nat.testBit_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_zero, Nat.add_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Truth.lean:118:42: This simp argument is unused:
+  Nat.testBit_xor
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_zero, Nat.add_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Arm64/Prove/Truth.lean:472:20: This simp argument is unused:
+  Nat.mod_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BitVec.of_length_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [54/75] Built Arm64.Prove.Exec (5.3s)
+✔ [56/75] Built Arm64.Prove.Floor (9.0s)
+✔ [58/75] Built Arm64.Prove.Blocks (3.8s)
+✔ [60/75] Built Arm64.Prove.Chunks (5.3s)
+⚠ [62/75] Built Arm64.Prove.TruthTac (7.9s)
+warning: Arm64/Prove/TruthTac.lean:932:44: `Lean.levelOne` has been deprecated: Use `Lean.Level.one` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.levelOne` to `Level.one x`).
+
+Hint: Replace the deprecated name:
+  l̵e̵v̵e̵l̵O̵n̵e̵L̲e̲v̲e̲l̲.̲o̲n̲e̲
+⚠ [64/75] Built Arm64.Prove.Drive (10s)
+warning: Arm64/Prove/Drive.lean:324:4: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [66/75] Built Arm64.Prove.Elems (1.3s)
+✔ [68/75] Built Arm64.Prove.LoopTac (4.2s)
+✔ [70/75] Built Arm64.Prove.LoopLater (753ms)
+✔ [72/75] Built Arm64.Prove.Main (18s)
+✔ [74/75] Built Arm64.Prove (581ms)
+Build completed successfully (75 jobs).
