@@ -1,0 +1,13 @@
+{
+ "name": "cmd45-e4-D45-armv7m",
+ "tool": "cortexm2lean",
+ "tool_commit": "d1370c71b990bfb76c4659931bb41175b6367766",
+ "script": "scratch/many.sh",
+ "stage": "build",
+ "note": "the step build failed: failed-build.txt",
+ "files": [],
+ "run_id": 53051815282,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53051815282",
+ "runner_result": "failure"
+}
