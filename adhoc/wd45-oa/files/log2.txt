@@ -1,0 +1,66 @@
+264771 note time hyps 47 ms
+264923 note round 0
+265006 note round 1
+265092 note round 2
+265174 note round 3
+265244 note round 4
+265311 note round 5
+265365 note the precondition ends the loop
+265370 note a return
+265425 note regions done
+265677 note a return
+265711 note regions done
+265793 note a return
+265827 note regions done
+265906 note a return
+265940 note regions done
+266017 note a return
+266050 note regions done
+266120 note clock [(omega all, (55, 118739)),
+ (precondition, (6, 393841)),
+ (frame, (5, 15896)),
+ (tac, (1, 741)),
+ (postcondition, (5, 524704)),
+ (omega near, (101, 135032)),
+ (alone, (10, 0)),
+ (rule, (263, 24669)),
+ (omega no, (10, 0)),
+ (close, (10, 22308))]
+266120 note loops: 0 summaries, 0 trial runs, 6 rounds unrolled, 140 steps
+266120 note run done
+266141 note proof of 81176 terms
+266159 note ranges put in
+266159 note time rounds 1373 ms
+268957 note time hyps 51 ms
+269209 note round 0
+269352 note round 1
+269493 note round 2
+269631 note round 3
+269753 note round 4
+269876 note round 5
+269983 note the precondition ends the loop
+269989 note a return
+270222 note regions done
+270555 note a return
+270711 note regions done
+270872 note a return
+271030 note regions done
+271199 note a return
+271363 note regions done
+271522 note a return
+271680 note regions done
+271828 note clock [(omega all, (180, 608472)),
+ (precondition, (6, 720054)),
+ (frame, (5, 30944)),
+ (tac, (1, 749)),
+ (postcondition, (5, 893084)),
+ (omega near, (284, 345874)),
+ (alone, (10, 0)),
+ (rule, (345, 33263)),
+ (omega no, (10, 0)),
+ (close, (10, 58229))]
+271828 note loops: 0 summaries, 0 trial runs, 6 rounds unrolled, 181 steps
+271828 note run done
+271863 note proof of 138404 terms
+271894 note ranges put in
+271894 note time rounds 2916 ms

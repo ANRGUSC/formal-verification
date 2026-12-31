@@ -1,0 +1,57 @@
+test_account (__main__.Rounds.test_account) ... /home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:106: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpzgb_3v12/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:107: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpzgb_3v12/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': [{'name': r, 'kind': 'region'} for r in rg], 'returns': 'u32'}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/formal-verification/formal-verification/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpzgb_3v12/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpzgb_3v12/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpzgb_3v12/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:180: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpzgb_3v12/out/check.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'check.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:110: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpzgb_3v12/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Years {'id': 'Years', 'label': 'unconditional', 'cause': '', 'seconds': 3.8, 'cpu': 4.4, 'rss_mb': 2033.4765625, 'all_lengths': False, 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'premises': [], 'written': [], 'by_rounds': True}
+ok
+test_clock_with_a_carry (__main__.Rounds.test_clock_with_a_carry) ... /home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:106: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpayk14cnt/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:107: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpayk14cnt/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': [{'name': r, 'kind': 'region'} for r in rg], 'returns': 'u32'}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/formal-verification/formal-verification/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpayk14cnt/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpayk14cnt/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpayk14cnt/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:180: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpayk14cnt/out/check.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'check.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:110: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpayk14cnt/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Ticks {'id': 'Ticks', 'label': 'unconditional', 'cause': '', 'seconds': 6.2, 'cpu': 7.2, 'rss_mb': 2074.78515625, 'all_lengths': False, 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'premises': [], 'written': [], 'by_rounds': True}
+ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 10.822s
+
+OK
