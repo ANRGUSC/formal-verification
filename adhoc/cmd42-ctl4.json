@@ -1,0 +1,12 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "fcc1f5086b5a04c909102b3ed7de2bea87ad4d83",
+ "script": "scratch/ctl.sh",
+ "args": [
+  "fb724dcb7b87688c71bb679ea5160cb42caf03b9",
+  "parcels",
+  "usher"
+ ],
+ "build": true,
+ "minutes": 20
+}
