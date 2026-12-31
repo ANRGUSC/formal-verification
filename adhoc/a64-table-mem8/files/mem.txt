@@ -1,0 +1,16 @@
+at 0 s 0 MB step  log 0 lines kernel 0  last 
+at 3 s 328 MB step  log 0 lines kernel 0  last 
+at 5 s 1567 MB step 12 log 75 lines kernel 0  last bounds 13 facts lower [1114112] upper [4294967295 4294967295
+at 7 s 1669 MB step 12 log 82 lines kernel 7 kernel 33 ms bound fact last bounds 13 facts lower [1114112] upper [4294967295 4294967295
+at 9 s 1677 MB step 15 log 93 lines kernel 11 kernel 52 ms table address last path to be added table address
+at 11 s 1947 MB step 15 log 687 lines kernel 14 kernel 76 ms largest entry last bounds 13 facts lower [1114112] upper [4294967295 4294967295
+at 13 s 1939 MB step 15 log 1321 lines kernel 51 kernel 35 ms largest entry last path theorem added
+at 15 s 2231 MB step 15 log 1332 lines kernel 61 kernel 35 ms bound fact last path to be added table index below the length
+at 17 s 2715 MB step 15 log 1332 lines kernel 61 kernel 35 ms bound fact last path to be added table index below the length
+at 19 s 3258 MB step 15 log 1332 lines kernel 61 kernel 35 ms bound fact last path to be added table index below the length
+at 21 s 3708 MB step 15 log 1332 lines kernel 61 kernel 35 ms bound fact last path to be added table index below the length
+at 23 s 4189 MB step 15 log 1332 lines kernel 61 kernel 35 ms bound fact last path to be added table index below the length
+at 25 s 4583 MB step 15 log 1332 lines kernel 61 kernel 35 ms bound fact last path to be added table index below the length
+at 27 s 5108 MB step 15 log 1332 lines kernel 61 kernel 35 ms bound fact last path to be added table index below the length
+at 29 s 5556 MB step 15 log 1332 lines kernel 61 kernel 35 ms bound fact last path to be added table index below the length
+at 31 s 6085 MB step 15 log 1332 lines kernel 61 kernel 35 ms bound fact last path to be added table index below the length

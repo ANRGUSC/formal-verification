@@ -1,0 +1,35 @@
+{
+ "name": "a64-table-mem8",
+ "tool": "arm2lean",
+ "tool_commit": "32bfbaa29292bc5f951078634783415e0d30f310",
+ "script": "scratch/mem.sh",
+ "stage": "script",
+ "args": [
+  "D25",
+  "sync"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 32.5,
+ "lines_total": 2,
+ "output_bytes_total": 11,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4618,
+ "cgroup_peak_mb": 4770,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "mem.txt",
+  "row.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52952210604,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52952210604",
+ "runner_result": "success"
+}
