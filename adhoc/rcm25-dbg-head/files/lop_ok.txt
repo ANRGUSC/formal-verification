@@ -1,0 +1,10 @@
+=== lop_ok
+loops: 1 summaries, 2 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 6.9, "peak_mb": 1689, "callable": true, "check_seconds": 4.2, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "4177764e5f90b64e57f551ffd05b4f14c6e6a2c01a58485ca4912bc4603e9349", "bytes_checked": 22, "prover_sha256": "59f43e7a9647606324c13c148e0c06540fbc841f6f226c21c132174231923b87", "prover_commit": "0c92e60e16df727e70a26dc907bc85f34514db56", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 200, "memory_mb": 6144}} /tmp/tmp.g26OV6GuTJ/lop_ok/Proof/Image_callable.lean

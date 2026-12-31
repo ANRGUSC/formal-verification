@@ -1,0 +1,37 @@
+=== join_ok
+/tmp/tmp.g26OV6GuTJ/join_ok/Proof/Image_meets.lean:10:69: error: not solved: case refine_3.right
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+B0 : List Byte
+a0 : Word
+x0 : BitVec 32
+B1 : List Byte
+a1 : Word
+x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8196), (a0, B0.length), (a1, B1.length)]
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+left✝³ : ¬a0 = 0#32
+right✝² : ¬a1 = 0#32
+left✝² : BitVec.toNat b + 8196 < 2 ^ 32
+left✝¹ : B0.length = x0.toNat
+right✝¹ : B1.length = x1.toNat
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 32
+right✝ : BitVec.toNat a1 + B1.length < 2 ^ 32
+h✝ : x0 ≤ x2
+h : x1 ≤ x2 - x0
+⊢ 0 = BitVec.toNat (B1.getD (x2.toNat - B0.length) 0#8)
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmp.g26OV6GuTJ/join_ok/Proof/Image_fails.lean:10:71: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 2.2, "peak_mb": 1545, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "516d3432cf2845eaee420656305e8f36bdfac08271856d3a777aeb6913a46088", "bytes_checked": 30, "prover_sha256": "59f43e7a9647606324c13c148e0c06540fbc841f6f226c21c132174231923b87", "prover_commit": "0c92e60e16df727e70a26dc907bc85f34514db56", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 200, "memory_mb": 6144}} /tmp/tmp.g26OV6GuTJ/join_ok/Proof/Image_meets.lean

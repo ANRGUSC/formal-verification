@@ -1,0 +1,8 @@
+=== stamp_ok
+loops: 2 summaries, 3 trial runs, at most 2 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+/tmp/tmp.g26OV6GuTJ/stamp_ok/Proof/Image_callable.lean:10:5: error: no allowed input among those tried
+'Proof.Image.callable' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 8.8, "peak_mb": 1614, "callable": false, "label": "inconclusive", "cause": "proved, but no allowed input is known, so the theorem might be empty", "elf_sha256": "6c22206637324c301eb375d3cb9871eb1d013282ce50c9c0c0a42b935c7b1daf", "bytes_checked": 79, "prover_sha256": "59f43e7a9647606324c13c148e0c06540fbc841f6f226c21c132174231923b87", "prover_commit": "0c92e60e16df727e70a26dc907bc85f34514db56", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 200, "memory_mb": 6144}} /tmp/tmp.g26OV6GuTJ/stamp_ok/Proof/Image_meets.lean
