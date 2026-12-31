@@ -1,0 +1,2 @@
+KeyError: 'ADHOC_IMAGES'
+[4 lines with terms left out]

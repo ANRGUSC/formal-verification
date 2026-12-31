@@ -1,0 +1,35 @@
+{
+ "name": "wd45-t2",
+ "tool": "wasm2lean",
+ "tool_commit": "85da2f668f7440ca98633926d5979da5403442a7",
+ "script": "scratch/bd.sh",
+ "stage": "script",
+ "args": [
+  "D45"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 88.7,
+ "lines_total": 5,
+ "output_bytes_total": 215,
+ "memory_limit_mb": 6144,
+ "peak_mb": 885,
+ "cgroup_peak_mb": 1270,
+ "oom_kills": 0,
+ "lines_left_out": 4,
+ "lines_published": 2,
+ "files": [
+  "errors.txt",
+  "notes.txt",
+  "rounds.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53045911139,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53045911139",
+ "runner_result": "success"
+}
