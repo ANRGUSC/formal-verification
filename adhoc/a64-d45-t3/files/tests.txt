@@ -1,0 +1,14 @@
+test_rounds (tests.test_prove.Prove.test_rounds)
+The run by rounds is for a recursive precondition and a loop, and nothing else, and it comes after the proof without rounds. ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 158.623s
+
+OK
+test_rounds_refuse (tests.test_prove.Prove.test_rounds_refuse)
+Contracts of `first_digit` that are wrong, by rounds alone (`prove_contract_rounds`): the true one is proved that way. ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 107.988s
+
+OK
