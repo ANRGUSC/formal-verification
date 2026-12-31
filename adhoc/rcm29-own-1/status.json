@@ -1,0 +1,39 @@
+{
+ "name": "rcm29-own-1",
+ "tool": "cortexm2lean",
+ "tool_commit": "fb9e37823d4544f3342327a424a1143f748d8767",
+ "script": "scratch/r29.sh",
+ "stage": "script",
+ "args": [
+  "1b2fcbcb04a2ea961d8c947bf5dba56c80fda2a3",
+  "keys_ok",
+  "keys_exit",
+  "keys_end",
+  "coat_ok",
+  "coat_bad"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) 6973P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 179.4,
+ "lines_total": 22,
+ "output_bytes_total": 3523,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2327,
+ "cgroup_peak_mb": 2510,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 22,
+ "files": [
+  "all.txt",
+  "b.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53051409319,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53051409319",
+ "runner_result": "success"
+}

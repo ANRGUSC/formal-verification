@@ -1,0 +1,22 @@
+model name	: Intel(R) Xeon(R) 6973P-C
+head keys_ok armv6m exit 0 "seconds": 5.4 "peak_mb": 1585 "label": "unconditional" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+head keys_ok armv7m exit 0 "seconds": 5.1 "peak_mb": 1578 "label": "unconditional" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+head keys_exit armv6m exit 1 "seconds": 6.6 "peak_mb": 1571 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  starts 0 proof 0 fails 0 summaries 1 joined after its end 0
+head keys_exit armv7m exit 1 "seconds": 6.3 "peak_mb": 1565 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  starts 0 proof 0 fails 0 summaries 1 joined after its end 0
+head keys_end armv6m exit 1 "seconds": 6.9 "peak_mb": 1566 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  starts 0 proof 0 fails 0 summaries 1 joined after its end 0
+head keys_end armv7m exit 1 "seconds": 6.5 "peak_mb": 1559 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  starts 0 proof 0 fails 0 summaries 1 joined after its end 0
+head coat_ok armv6m exit 0 "seconds": 2.4 "peak_mb": 1591 "label": "unconditional" "seconds": 300  starts 0 proof 0 fails 0 summaries 1 joined after its end 0
+head coat_ok armv7m exit 0 "seconds": 2.5 "peak_mb": 1585 "label": "unconditional" "seconds": 300  starts 0 proof 0 fails 0 summaries 1 joined after its end 0
+head coat_bad armv6m exit 1 "seconds": 2.2 "peak_mb": 1566 "label": "contradicted" "seconds": 300  starts 0 proof 0 fails 0 summaries 1 joined after its end 0
+head coat_bad armv7m exit 1 "seconds": 2.4 "peak_mb": 1566 "label": "contradicted" "seconds": 300  starts 0 proof 0 fails 0 summaries 1 joined after its end 0
+base build 0
+base keys_ok armv6m exit 0 "seconds": 5.3 "peak_mb": 1575 "label": "unconditional" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+base keys_ok armv7m exit 0 "seconds": 5.3 "peak_mb": 1562 "label": "unconditional" "seconds": 300  starts 0 proof 0 fails 0 summaries 0 joined after its end 0
+base keys_exit armv6m exit 1 "seconds": 6.7 "peak_mb": 1569 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  starts 0 proof 0 fails 0 summaries 1 joined after its end 0
+base keys_exit armv7m exit 1 "seconds": 6.5 "peak_mb": 1563 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  starts 0 proof 0 fails 0 summaries 1 joined after its end 0
+base keys_end armv6m exit 1 "seconds": 6.9 "peak_mb": 1567 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  starts 0 proof 0 fails 0 summaries 1 joined after its end 0
+base keys_end armv7m exit 1 "seconds": 6.5 "peak_mb": 1559 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 300  starts 0 proof 0 fails 0 summaries 1 joined after its end 0
+base coat_ok armv6m exit 0 "seconds": 2.4 "peak_mb": 1577 "label": "unconditional" "seconds": 300  starts 0 proof 0 fails 0 summaries 1 joined after its end 0
+base coat_ok armv7m exit 0 "seconds": 2.4 "peak_mb": 1578 "label": "unconditional" "seconds": 300  starts 0 proof 0 fails 0 summaries 1 joined after its end 0
+base coat_bad armv6m exit 1 "seconds": 2.4 "peak_mb": 1566 "label": "contradicted" "seconds": 300  starts 0 proof 0 fails 0 summaries 1 joined after its end 0
+base coat_bad armv7m exit 1 "seconds": 2.4 "peak_mb": 1566 "label": "contradicted" "seconds": 300  starts 0 proof 0 fails 0 summaries 1 joined after its end 0
