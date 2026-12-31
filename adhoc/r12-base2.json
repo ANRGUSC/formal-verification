@@ -1,0 +1,20 @@
+{
+ "tool": "arm2lean",
+ "commit": "278b1055b56ca1426755f89aa999230c9d72be35",
+ "script": "scratch/r12/run.sh",
+ "args": [
+  "base2",
+  "8fd8150f9a83560f7fb0c2bb20de9fb9376511da",
+  "long_all_600",
+  "long_cond_600",
+  "long_coat_600",
+  "long_all_1200",
+  "long_cond_1200",
+  "long_coat_1200",
+  "long_all_1900",
+  "long_cond_1900",
+  "long_all_3500"
+ ],
+ "build": true,
+ "minutes": 40
+}
