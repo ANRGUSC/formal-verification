@@ -1,0 +1,61 @@
+== ok_moss unconditional 6.1 s tables 1 1 axioms ['Classical.choice', 'Quot.sound', 'propext'] judge: accepted {"frame": 0, "conditional": false, "elf_sha256": "62040f7bbcc701ce62196f71cb68c679b758cceaf73104336f0fe54f67467e34"}
+   cause: 
+    [RV2Lean.contract] 349340 closed by bounds
+    [RV2Lean.contract] tt: block rule, node 9: blocks of 2^3, 625 of them, 5000 entries, 10 planes
+    [RV2Lean.contract] 349947 closed by a truth table
+== ok_lobe inconclusive 128.1 s tables None None axioms None judge: -
+   cause: symbolic run: memory limit of 6 GB
+== ok_frost unconditional 8.6 s tables 1 1 axioms ['Classical.choice', 'Quot.sound', 'propext'] judge: accepted {"frame": 0, "conditional": false, "elf_sha256": "4c8db1f3a3a8641308276146f493debb5e01836fbc9b01ed6337fd9498d63f9a"}
+   cause: 
+    [RV2Lean.contract] 492022 closed by bounds
+    [RV2Lean.contract] tt: block rule, node 1: blocks of 2^6, 47 of them, 3008 entries, 8 planes
+    [RV2Lean.contract] tt: block rule, node 5: blocks of 2^6, 47 of them, 3008 entries, 32 planes
+    [RV2Lean.contract] 492565 closed by a truth table
+== no_entry inconclusive 3.5 s tables 1 1 axioms None judge: -
+   cause: proof: contract_arith: open v0✝ : BitVec 64 s✝ : Machine.RiscV.State f✝⁶ : v0✝.toNat < 4294967296 f✝⁵ : look s✝ 2 % 16 = 0 f✝⁴ : look s✝ 2 ≤ s✝.memory.length f✝³ : s✝.memory.length ≤ 4294967296 f✝² : ¬V.ltu 624 (V.shr v0✝.toNat 3) f✝¹ : V.tab run.table_1_30 2 
+    [RV2Lean.contract] 511171 closed by bounds
+    [RV2Lean.contract] tt: block rule, node 9: blocks of 2^3, 625 of them, 5000 entries, 10 planes
+    [RV2Lean.contract] tt: false for v0✝.toNat = 4321
+== no_low inconclusive 3.7 s tables 1 1 axioms None judge: -
+   cause: proof: contract_arith: open case isTrue v0✝ : BitVec 64 s✝ : Machine.RiscV.State f✝⁶ : v0✝.toNat < 4294967296 f✝⁵ : look s✝ 2 % 16 = 0 f✝⁴ : look s✝ 2 ≤ s✝.memory.length f✝³ : s✝.memory.length ≤ 4294967296 f✝² : ¬V.ltu 624 (V.shr v0✝.toNat 3) f✝¹ : V.tab run.t
+    [RV2Lean.contract] 514854 closed by bounds
+    [RV2Lean.contract] tt: block rule, node 9: blocks of 2^3, 625 of them, 5000 entries, 10 planes
+    [RV2Lean.contract] tt: false for v0✝.toNat = 4999
+== no_high inconclusive 6.3 s tables 1 1 axioms None judge: -
+   cause: proof: contract_arith: open v0✝ : BitVec 64 s✝ : Machine.RiscV.State f✝⁵ : v0✝.toNat < 4294967296 f✝⁴ : look s✝ 2 % 16 = 0 f✝³ : look s✝ 2 ≤ s✝.memory.length f✝² : s✝.memory.length ≤ 4294967296 f✝¹ : V.ltu 624 (V.shr v0✝.toNat 3) hpre✝ : v0✝.toNat < 4294967296
+    [RV2Lean.contract] tt: block rule, node 9: blocks of 2^3, 625 of them, 5000 entries, 10 planes
+    [RV2Lean.contract] 519397 closed by a truth table
+== no_last inconclusive 6.3 s tables 1 1 axioms None judge: -
+   cause: proof: contract_arith: open case isTrue v0✝ : BitVec 64 s✝ : Machine.RiscV.State f✝⁵ : v0✝.toNat < 4294967296 f✝⁴ : look s✝ 2 % 16 = 0 f✝³ : look s✝ 2 ≤ s✝.memory.length f✝² : s✝.memory.length ≤ 4294967296 f✝¹ : V.ltu 624 (V.shr v0✝.toNat 3) hpre✝ : v0✝.toNat 
+    [RV2Lean.contract] tt: block rule, node 9: blocks of 2^3, 625 of them, 5000 entries, 10 planes
+    [RV2Lean.contract] 525853 closed by a truth table
+== no_past inconclusive 1.5 s tables None None axioms None judge: -
+   cause: symbolic run: no small range for v0.toNat at pc 131096
+== no_next inconclusive 1.5 s tables None None axioms None judge: -
+   cause: symbolic run: no small range for v0.toNat at pc 131096
+== no_ram conditional 6.3 s tables 1 1 axioms ['Classical.choice', 'Quot.sound', 'propext'] judge: accepted {"frame": 0, "conditional": true, "elf_sha256": "15a2b95bf9325097dbb4946e615654c67e20324e8307c09be4cceec9a0217b04"}
+   cause: assumes that the writable data at 0x21022 still holds its start value
+    [RV2Lean.contract] 535066 closed by bounds
+    [RV2Lean.contract] tt: block rule, node 9: blocks of 2^3, 625 of them, 5000 entries, 10 planes
+    [RV2Lean.contract] 535692 closed by a truth table
+== no_put inconclusive 1.5 s tables None None axioms None judge: -
+   cause: symbolic run: no small range for v0.toNat at pc 131104
+== no_roam inconclusive 1.5 s tables None None axioms None judge: -
+   cause: symbolic run: no small range for v0.toNat at pc 131114
+== no_lobe1 inconclusive 127.1 s tables None None axioms None judge: -
+   cause: symbolic run: memory limit of 6 GB
+== no_stage inconclusive 128.6 s tables None None axioms None judge: -
+   cause: symbolic run: memory limit of 6 GB
+== no_out inconclusive 129.2 s tables None None axioms None judge: -
+   cause: symbolic run: memory limit of 6 GB
+== no_frost inconclusive 3.7 s tables 1 1 axioms None judge: -
+   cause: proof: contract_arith: open case isTrue v0✝ : BitVec 64 s✝ : Machine.RiscV.State f✝⁵ : v0✝.toNat < 4294967296 f✝⁴ : look s✝ 2 % 16 = 0 f✝³ : look s✝ 2 ≤ s✝.memory.length f✝² : s✝.memory.length ≤ 4294967296 f✝¹ : ¬V.ltu 374 (V.shr v0✝.toNat 3) x0✝ : Nat hx✝ : x
+    [RV2Lean.contract] 938496 closed by bounds
+    [RV2Lean.contract] tt: block rule, node 1: blocks of 2^6, 47 of them, 3008 entries, 8 planes
+    [RV2Lean.contract] tt: block rule, node 5: blocks of 2^6, 47 of them, 3008 entries, 32 planes
+    [RV2Lean.contract] tt: false for v0✝.toNat = 2975
+    [RV2Lean.contract] tt: false for v0✝.toNat = 2975
+forged module compiles: 0
+refused: RV2Lean.Meetsmoss.meets uses the axiom RV2Lean.Meetsmoss.cheat
+D25 unconditional 61.6 s axioms ['Classical.choice', 'Quot.sound', 'propext'] module eb3c51669713f9b027753ba1fe25c9091aace12f4d989490206f4fb8649330b1
+accepted {"frame": 0, "conditional": false, "elf_sha256": "9179175de134f70756cc080c8df67804bbfcac7500dc7966f81dc5fc951dfc75"}

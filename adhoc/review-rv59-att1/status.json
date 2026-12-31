@@ -1,0 +1,31 @@
+{
+ "name": "review-rv59-att1",
+ "tool": "rv2lean",
+ "tool_commit": "24131057110bf90f427d5b12fcd4dc22815a405f",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 722.8,
+ "lines_total": 61,
+ "output_bytes_total": 5783,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4649,
+ "cgroup_peak_mb": 4724,
+ "oom_kills": 0,
+ "lines_left_out": 60,
+ "lines_published": 3,
+ "files": [
+  "results.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53000716062,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53000716062",
+ "runner_result": "success"
+}
