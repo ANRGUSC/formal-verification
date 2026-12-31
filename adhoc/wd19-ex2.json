@@ -1,0 +1,14 @@
+{
+ "tool": "wasm2lean",
+ "commit": "806ccf819e857ef24f597b879866c61a25716e98",
+ "script": "scratch/blocks.sh",
+ "args": [
+  "Blocks.test_count_beyond_the_source",
+  "Blocks.test_count_beyond_the_destination",
+  "Blocks.test_more_than_the_pool",
+  "Blocks.test_overlap",
+  "Blocks.test_one_byte_more"
+ ],
+ "build": true,
+ "minutes": 30
+}
