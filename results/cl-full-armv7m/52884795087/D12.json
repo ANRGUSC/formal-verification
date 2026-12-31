@@ -1,0 +1,35 @@
+{
+ "bytes_checked": 5766,
+ "cause": "time limit",
+ "contract_sha256": "5bfddace0ac99d4864d3b98b2ad01ada072798529ac13608b60870cfac3a06e8",
+ "elf_sha256": "92a2a2e214a9169cdd4cf6f6df915185ffcf0e858f89fc50f56966ea9229afac",
+ "label": "inconclusive",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 2003,
+ "prover_commit": "7cbf8e196926335495c8f8e23df57f84ee08a452",
+ "prover_sha256": "55f6313a2b5279157442c26c72184d2a9a6051c11c860c9ea4e251c2152371a9",
+ "runner_commit": "98099b1723a5b02fe885ae6012c26a249cddfd5c",
+ "runner_sha256": "81a32479fa3cde263a2b76850d9685c5453ec084960db28bbad0182e89fd846a",
+ "seconds": 286.0,
+ "signature_sha256": "be4b5ec3af980191c79e88707c2ffe7768924f70327d9e1872be08f2a50fd4f7",
+ "writable_data": false,
+ "hosted": {
+  "id": "D12",
+  "tool": "cortexm2lean",
+  "profile": "armv7m",
+  "tool_commit": "7cbf8e196926335495c8f8e23df57f84ee08a452",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 286.0,
+  "judge_seconds": null,
+  "peak_mb": 2003,
+  "image_sha256": "92a2a2e214a9169cdd4cf6f6df915185ffcf0e858f89fc50f56966ea9229afac",
+  "wall_seconds": 287.0,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": []
+ }
+}
