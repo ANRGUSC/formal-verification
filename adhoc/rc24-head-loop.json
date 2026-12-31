@@ -1,0 +1,13 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "c780c02c99b4d9724d1de04920ad72e713c9d7f4",
+ "script": "scratch/try.sh",
+ "args": [
+  "loop3_ok",
+  "loop3_bad",
+  "loopn_ok",
+  "loopn_bad"
+ ],
+ "build": true,
+ "minutes": 45
+}
