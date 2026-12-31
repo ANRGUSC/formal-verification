@@ -1,0 +1,46 @@
+158092 note tree leaves 1 bad [2] fixed 0
+158095 note tables: the cases first (few values: true)
+158095 note tree leaves 1 bad [2] fixed 0
+158096 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+158112 note tree leaves 1 bad [] fixed 2
+158112 note any contents of the data segments: leaves 2, only steer: true
+158113 note finish
+158133 note tree leaves 1 bad [] fixed 1
+158133 note any contents of the data segments: leaves 2, only steer: true
+158134 note finish
+158172 note tree leaves 1 bad [] fixed 1
+158172 note any contents of the data segments: leaves 2, only steer: true
+158172 note finish
+158206 note tree leaves 1 bad [] fixed 1
+158206 note any contents of the data segments: leaves 2, only steer: true
+158206 note finish
+158241 note tree leaves 1 bad [] fixed 1
+158241 note any contents of the data segments: leaves 2, only steer: true
+158241 note finish
+158277 note tree leaves 1 bad [] fixed 1
+158277 note any contents of the data segments: leaves 2, only steer: true
+158277 note finish
+158313 note tree leaves 1 bad [] fixed 1
+158313 note any contents of the data segments: leaves 2, only steer: true
+158313 note finish
+158349 note tree leaves 1 bad [] fixed 1
+158349 note any contents of the data segments: leaves 2, only steer: true
+158349 note finish
+158385 note tree leaves 1 bad [] fixed 1
+158386 note any contents of the data segments: leaves 2, only steer: true
+158386 note finish
+158424 note tree leaves 1 bad [] fixed 1
+158425 note any contents of the data segments: leaves 2, only steer: true
+158425 note finish
+158464 note tree leaves 1 bad [] fixed 1
+158464 note any contents of the data segments: leaves 2, only steer: true
+158464 note finish
+158502 note tree leaves 1 bad [] fixed 1
+158503 note any contents of the data segments: leaves 2, only steer: true
+158503 note finish
+158541 note tree leaves 1 bad [] fixed 1
+158542 note any contents of the data segments: leaves 2, only steer: true
+158542 note finish
+158580 note tree leaves 1 bad [] fixed 1
+158580 note any contents of the data segments: leaves 2, only steer: true
+158580 note finish

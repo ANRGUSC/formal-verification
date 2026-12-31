@@ -1,0 +1,29 @@
+161282 note tree leaves 2 bad [2] fixed 0
+161287 note tree leaves 1 bad [] fixed 1
+161287 note any contents of the data segments: leaves 1, only steer: false
+161287 note data changes the end: stops 2 at Wasm2Lean.Contract.T.o32
+161288 note the case 0 needs the data segments
+161456 note tree leaves 2 bad [2] fixed 0
+161457 note constant tables under conditions of the path: 4 leaves
+161457 note finish
+bounds: 5 facts, lower #[98304, 98304], upper #[18446744073709551615, 4294967295, 4294967295], of x0.toNat
+161468 note table index: at most 191, table to 191
+161472 note table index: at most 12471, table to 12671
+161475 note block rule: 17 bits
+tt: bits 17, nodes 66, facts 1
+tt: block: 66 nodes, stretches #[9, 12, 6, 14, 7, 8], tables #[10, 30]
+tt: block: 2^9, table 10: index 0 + 1 high + 0 low + 0 entry, shift 0
+tt: block: 2^9, table 30: index 0 + 0 high + 1 low + 520 entry, shift 0
+161479 tt: block: start, table node 30
+161594 tt: block: first entries of 192 blocks
+161608 tt: block: values of 12472 entries
+161663 tt: block: tables
+161664 tt: block: planes checked
+161664 tt: block: blocks checked
+161686 tt: block: done
+tt: block rule, node 33: blocks of 2^9, 192 of them, 12472 entries, 8 planes
+tt: block: 2^12, table 10: index 0 + 0 high + 0 low + 0 entry, shift 9
+tt: block: 2^14, table 10: index 0 + 0 high + 0 low + 0 entry, shift 9
+161692 note time block rule 220 ms
+161692 note time leaf 220 ms
+161694 note time finish 237 ms

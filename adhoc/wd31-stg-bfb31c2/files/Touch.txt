@@ -1,0 +1,59 @@
+155302 note tree leaves 2 bad [2] fixed 0
+155302 note tables: the cases first (few values: true)
+155302 note tree leaves 2 bad [2] fixed 0
+155302 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+155313 note tree leaves 1 bad [] fixed 1
+155313 note any contents of the data segments: leaves 1, only steer: true
+155313 note finish
+155324 note tree leaves 1 bad [] fixed 1
+155324 note any contents of the data segments: leaves 1, only steer: true
+155324 note finish
+155331 note tree leaves 1 bad [] fixed 1
+155331 note any contents of the data segments: leaves 1, only steer: true
+155331 note finish
+155338 note tree leaves 1 bad [] fixed 1
+155338 note any contents of the data segments: leaves 1, only steer: true
+155338 note finish
+155345 note tree leaves 1 bad [] fixed 1
+155345 note any contents of the data segments: leaves 1, only steer: true
+155345 note finish
+155353 note tree leaves 1 bad [] fixed 1
+155353 note any contents of the data segments: leaves 1, only steer: true
+155353 note finish
+155364 note tree leaves 1 bad [] fixed 1
+155364 note any contents of the data segments: leaves 1, only steer: true
+155364 note finish
+155374 note tree leaves 1 bad [] fixed 1
+155374 note any contents of the data segments: leaves 1, only steer: true
+155374 note finish
+155384 note tree leaves 1 bad [] fixed 1
+155384 note any contents of the data segments: leaves 1, only steer: true
+155384 note finish
+155395 note tree leaves 1 bad [] fixed 1
+155395 note any contents of the data segments: leaves 1, only steer: true
+155395 note finish
+155407 note tree leaves 1 bad [] fixed 1
+155407 note any contents of the data segments: leaves 1, only steer: true
+155407 note finish
+155420 note tree leaves 1 bad [] fixed 1
+155420 note any contents of the data segments: leaves 1, only steer: true
+155420 note finish
+155432 note tree leaves 1 bad [] fixed 1
+155432 note any contents of the data segments: leaves 1, only steer: true
+155432 note finish
+155447 note tree leaves 1 bad [] fixed 1
+155447 note any contents of the data segments: leaves 1, only steer: true
+155447 note finish
+155461 note tree leaves 1 bad [] fixed 1
+155461 note any contents of the data segments: leaves 1, only steer: true
+155461 note finish
+155476 note tree leaves 1 bad [] fixed 1
+155476 note any contents of the data segments: leaves 1, only steer: true
+155476 note finish
+155489 note tree leaves 1 bad [] fixed 1
+155489 note any contents of the data segments: leaves 1, only steer: true
+155489 note finish
+155497 note tree leaves 1 bad [] fixed 0
+155497 note any contents of the data segments: leaves 1, only steer: true
+155497 note finish
+155546 note time finish 48 ms
