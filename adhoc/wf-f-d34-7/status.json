@@ -1,0 +1,35 @@
+{
+ "name": "wf-f-d34-7",
+ "tool": "arm2lean",
+ "tool_commit": "ab1900e9a118ed2780d750f97b52ba895da5c105",
+ "script": "scratch/d34pair.sh",
+ "stage": "script",
+ "args": [
+  "D34",
+  "2",
+  "7763"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 1267.6,
+ "lines_total": 7,
+ "output_bytes_total": 338,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3194,
+ "cgroup_peak_mb": 4667,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 7,
+ "files": [
+  "summary.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53054243423,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53054243423",
+ "runner_result": "success"
+}
