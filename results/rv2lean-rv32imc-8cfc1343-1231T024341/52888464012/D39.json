@@ -1,0 +1,50 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 200,
+ "label": "unconditional",
+ "cause": "",
+ "seconds": {
+  "build": 0.0,
+  "import": 2.7,
+  "contract": 0.2,
+  "load": 2.1,
+  "compare": 0.5,
+  "prove": 1.9,
+  "together": 1.9,
+  "judge": 3.2,
+  "admit": 0.2
+ },
+ "elf_sha256": "c6bdc46bd58e4a02f37b1eb7b7d721fab4be8a02438ee0b1c300301ace1d7ac3",
+ "theorem": "RV2Lean.MeetsD39.meets",
+ "module_sha256": "917183ee4470ec6a9faf280712c2b502b615fcffade04500877b8465f35ef024",
+ "frame": 0,
+ "hosted": {
+  "id": "D39",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "8cfc13432cdf9aecfb02e5e67d1675d8658a8883",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 1.9,
+  "judge_seconds": 3.2,
+  "peak_mb": 3358,
+  "image_sha256": "c6bdc46bd58e4a02f37b1eb7b7d721fab4be8a02438ee0b1c300301ace1d7ac3",
+  "wall_seconds": 11.0,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": [
+   "-- D39.log",
+   "contract-run frame 0 leaf_ms 78 ms 104 omega 7 omega_ms 17 paths 1 steps 7",
+   "[2 lines with terms left out]",
+   "-- D39.probe.log",
+   "contract-run frame 0 leaf_ms 0 ms 15 omega 6 omega_ms 12 paths 1 steps 7",
+   "ProbeD39.lean:24: warning: declaration uses `sorry`",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]",
+   "-- judge.log",
+   "accepted"
+  ]
+ }
+}
