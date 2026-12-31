@@ -1,0 +1,41 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "inconclusive",
+ "cause": "symbolic run: an address is not in a region, the frame or the data of the file",
+ "seconds": {
+  "build": 0.0,
+  "import": 7.5,
+  "contract": 0.4,
+  "load": 7.1,
+  "compare": 2.0,
+  "prove": 123.1,
+  "together": 209.4,
+  "search": 86.3
+ },
+ "elf_sha256": "bca8e1db5b28b8102efaa58e6746299550e2f5a8a8e05879606d9df0982a4584",
+ "searched": 10254,
+ "hosted": {
+  "id": "D07",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "b1c36a1afdd7060679432708c640a36028747d82",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 209.4,
+  "judge_seconds": null,
+  "peak_mb": 5090,
+  "image_sha256": "bca8e1db5b28b8102efaa58e6746299550e2f5a8a8e05879606d9df0982a4584",
+  "wall_seconds": 226.5,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- D07.probe.log",
+   "ProbeD07.lean:28: error: address 4 is outside the file's data at pc 268443056",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]"
+  ]
+ }
+}

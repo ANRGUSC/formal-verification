@@ -1,0 +1,42 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "contradicted",
+ "cause": "the original code breaks its documentation on an intended input",
+ "seconds": {
+  "build": 0.0,
+  "import": 1.5,
+  "contract": 0.4,
+  "load": 0.9,
+  "compare": 0.9,
+  "prove": 3.0,
+  "together": 7.3,
+  "search": 2.6,
+  "refute": 1.7,
+  "judge": 4.1
+ },
+ "elf_sha256": "2cae41355cee1a9c2f08d8cbd3eb58d27cf5383238831c6e0075d22e4806003c",
+ "searched": 10,
+ "input": "searched",
+ "lean_refuted": true,
+ "theorem": "RV2Lean.RefutesD35.refuted",
+ "module_sha256": "a05a12c91e64238c2f1f05e3ac49061a2ea1dc370e508805569de3711f4a0101",
+ "frame": 4096,
+ "hosted": {
+  "id": "D35",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "b1c36a1afdd7060679432708c640a36028747d82",
+  "label": "contradicted",
+  "judge": "accepted",
+  "seconds": 7.3,
+  "judge_seconds": 4.1,
+  "peak_mb": 3400,
+  "image_sha256": "2cae41355cee1a9c2f08d8cbd3eb58d27cf5383238831c6e0075d22e4806003c",
+  "wall_seconds": 15.3,
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "cores": "0,2",
+  "log_tail": []
+ }
+}
