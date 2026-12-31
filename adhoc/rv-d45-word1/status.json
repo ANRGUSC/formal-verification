@@ -1,0 +1,33 @@
+{
+ "name": "rv-d45-word1",
+ "tool": "rv2lean",
+ "tool_commit": "fc0b3f89da4c3b04ddd9c890199b1ee2046c0d39",
+ "script": "scratch/lean.sh",
+ "stage": "script",
+ "args": [
+  "Word"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 2.5,
+ "lines_total": 2,
+ "output_bytes_total": 29,
+ "memory_limit_mb": 6144,
+ "peak_mb": 193,
+ "cgroup_peak_mb": 256,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "Word.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52965890538,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52965890538",
+ "runner_result": "success"
+}

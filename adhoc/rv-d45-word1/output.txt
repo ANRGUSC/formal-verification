@@ -1,0 +1,2 @@
+real	0m2.443s
+Word: 2 errors
