@@ -1,0 +1,40 @@
+{
+ "name": "a64-table-ex9",
+ "tool": "arm2lean",
+ "tool_commit": "683666aad5b8b09bb4fc9f8a71acf7155095e400",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "tier_of",
+  "shade_of",
+  "grade_of"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 51.0,
+ "lines_total": 6,
+ "output_bytes_total": 296,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2999,
+ "cgroup_peak_mb": 3061,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 6,
+ "files": [
+  "grade_of.out",
+  "grade_of.short",
+  "shade_of.out",
+  "shade_of.short",
+  "tier_of.out",
+  "tier_of.short"
+ ],
+ "files_skipped": [],
+ "run_id": 52962276319,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52962276319",
+ "runner_result": "success"
+}
