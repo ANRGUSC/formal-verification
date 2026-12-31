@@ -1,0 +1,630 @@
+122549 pc 268435456 steps 0
+122560 pc 268435460 steps 1
+122566 pc 268435464 steps 2
+122568 pc 268435468 steps 3
+tt: bits 8, nodes 5, facts 0
+122578 tt: nodes done
+tt: bits 8, nodes 4, facts 0
+122579 tt: nodes done
+122620 pc 268435472 steps 4
+122624 pc 268435476 steps 5
+122625 pc 0 steps 6
+tt: bits 8, nodes 5, facts 0
+tt: bits 8, nodes 4, facts 0
+122632 tt: nodes done
+122632 tt: nodes done
+tt: bits 8, nodes 4, facts 0
+tt: too many input bits: BitVec.toNat a0
+122633 tt: nodes done
+tt: too many input bits: BitVec.toNat B0b1
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 : Byte
+right✝¹ : first_used.used [B0b0, B0b1, B0b2, B0b3] = true
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝ : BitVec.toNat a0 + 4 < 2 ^ 64
+hbnd : 1 ≤ BitVec.toNat B0b0
+⊢ first_used.contract.post { scalars := [], regions := [[B0b0, B0b1, B0b2, B0b3]] }
+      { ret := BitVec.setWidth 64 B0b0, regions := [[B0b0, B0b1, B0b2, B0b3]] } =
+    true
+bounds: 7 facts, lower #[1], upper #[255], of { ret := BitVec.setWidth 64 B0b0, regions := [[B0b0, B0b1, B0b2, B0b3]] }.ret.toNat
+122716 value 0 (¬B0b0 = 0#8 ∨     B0b0 = 0#8 ∧       (¬B0b1 = 0#8 ∧ B0b1 = B0b0 ∨ B0b1 = 0#8 ∧ (¬B0b2 = 0#8 ∧ B0b2 = B0b0 ∨ B0b2 = 0#8 ∧ ¬B0b3 = 0#8 ∧ B0b3 = B0b0))) ∧   BitVe
+122718 value 0 ¬B0b0 = 0#8 ∨   B0b0 = 0#8 ∧     (¬B0b1 = 0#8 ∧ B0b1 = B0b0 ∨ B0b1 = 0#8 ∧ (¬B0b2 = 0#8 ∧ B0b2 = B0b0 ∨ B0b2 = 0#8 ∧ ¬B0b3 = 0#8 ∧ B0b3 = B0b0))
+tt: too many input bits: BitVec.toNat B0b2
+tt: too many input bits: BitVec.toNat B0b2
+122737 value 0 BitVec.toNat B0b0 < 256
+tt: bits 8, nodes 5, facts 1
+122739 tt: nodes done
+loop 268435460: no summary: a condition that gives no bound: [0#8, B0b1, B0b2, B0b3].getD (BitVec.setWidth 32 i + 1#32).toNat 0#8 = 0#8
+122781 pc 268435460 steps 4
+122784 pc 268435464 steps 5
+122785 pc 268435468 steps 6
+tt: bits 8, nodes 5, facts 0
+122789 tt: nodes done
+tt: bits 8, nodes 4, facts 0
+122789 tt: nodes done
+122821 pc 268435472 steps 7
+122826 pc 268435476 steps 8
+122826 pc 0 steps 9
+tt: bits 8, nodes 5, facts 0
+122830 tt: nodes done
+tt: bits 8, nodes 4, facts 0
+122831 tt: nodes done
+tt: bits 8, nodes 4, facts 0
+122833 tt: nodes done
+tt: too many input bits: BitVec.toNat B0b2
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+post goal case refine_1
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b1 B0b2 B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝¹ : BitVec.toNat a0 + 4 < 2 ^ 64
+right✝ : first_used.used [0#8, B0b1, B0b2, B0b3] = true
+hbnd : 1 ≤ BitVec.toNat B0b1
+⊢ ∀ (j : Nat), j < 1 + 1 + 1 + 1 → [0#8, B0b1, B0b2, B0b3].getD j 0#8 = [0#8, B0b1, B0b2, B0b3].getD j 0
+tt: quantifier
+tt: quantifier
+tt: quantifier
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b1 B0b2 B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝¹ : BitVec.toNat a0 + 4 < 2 ^ 64
+right✝ : first_used.used [0#8, B0b1, B0b2, B0b3] = true
+hbnd : 1 ≤ BitVec.toNat B0b1
+⊢ first_used.contract.post { scalars := [], regions := [[0#8, B0b1, B0b2, B0b3]] }
+      { ret := BitVec.setWidth 64 B0b1, regions := [[0#8, B0b1, B0b2, B0b3]] } =
+    true
+tt: equation List.find? (fun x => x != 0) [0#8, B0b1, B0b2, B0b3] =
+  some (BitVec.setWidth 8 { ret := BitVec.setWidth 64 B0b1, regions := [[0#8, B0b1, B0b2, B0b3]] }.ret)
+tt: equation List.find? (fun x => x != 0) [0#8, B0b1, B0b2, B0b3] =
+  some (BitVec.setWidth 8 { ret := BitVec.setWidth 64 B0b1, regions := [[0#8, B0b1, B0b2, B0b3]] }.ret)
+tt: equation List.find? (fun x => x != 0) [0#8, 0#5 ++ y, B0b2, B0b3] =
+  some (BitVec.setWidth 8 { ret := BitVec.setWidth 64 (0#5 ++ y), regions := [[0#8, 0#5 ++ y, B0b2, B0b3]] }.ret)
+bounds: 7 facts, lower #[1], upper #[255], of { ret := BitVec.setWidth 64 B0b1, regions := [[0#8, B0b1, B0b2, B0b3]] }.ret.toNat
+122938 value 0 (¬B0b1 = 0#8 ∨ B0b1 = 0#8 ∧ (¬B0b2 = 0#8 ∧ B0b2 = B0b1 ∨ B0b2 = 0#8 ∧ ¬B0b3 = 0#8 ∧ B0b3 = B0b1)) ∧   BitVec.toNat B0b1 < 256
+122940 value 0 ¬B0b1 = 0#8 ∨ B0b1 = 0#8 ∧ (¬B0b2 = 0#8 ∧ B0b2 = B0b1 ∨ B0b2 = 0#8 ∧ ¬B0b3 = 0#8 ∧ B0b3 = B0b1)
+tt: too many input bits: BitVec.toNat B0b3
+tt: too many input bits: BitVec.toNat B0b3
+tt: bits 19, nodes 28, facts 0
+122968 tt: nodes done
+loop 268435460: no summary: a condition that gives no bound: [0#8, 0#8, B0b2, B0b3].getD (BitVec.setWidth 32 i + 2#32).toNat 0#8 = 0#8
+122980 pc 268435460 steps 7
+122983 value 0 BitVec.toNat B0b1 < 256
+122983 pc 268435464 steps 8
+tt: bits 8, nodes 5, facts 1
+122985 pc 268435468 steps 9
+122985 tt: nodes done
+tt: bits 8, nodes 5, facts 0
+122989 tt: nodes done
+tt: bits 8, nodes 4, facts 0
+122990 tt: nodes done
+123023 pc 268435472 steps 10
+123028 pc 268435476 steps 11
+123029 pc 0 steps 12
+tt: bits 8, nodes 4, facts 0
+123035 tt: nodes done
+tt: too many input bits: BitVec.toNat B0b3
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: bits 8, nodes 29, facts 1
+123038 tt: nodes done
+123040 pc 268435460 steps 10
+123042 pc 268435464 steps 11
+123044 pc 268435468 steps 12
+tt: bits 8, nodes 29, facts 1
+123048 tt: nodes done
+123050 pc 268435472 steps 13
+123054 pc 268435476 steps 14
+123055 pc 0 steps 15
+tt: bits 8, nodes 27, facts 0
+123061 tt: nodes done
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat a0
+post goal case refine_1
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b2 B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝¹ : BitVec.toNat a0 + 4 < 2 ^ 64
+right✝ : first_used.used [0#8, 0#8, B0b2, B0b3] = true
+hbnd : 1 ≤ BitVec.toNat B0b2
+⊢ ∀ (j : Nat), j < 1 + 1 + 1 + 1 → [0#8, 0#8, B0b2, B0b3].getD j 0#8 = [0#8, 0#8, B0b2, B0b3].getD j 0
+tt: quantifier
+tt: quantifier
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b2 B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝¹ : BitVec.toNat a0 + 4 < 2 ^ 64
+right✝ : first_used.used [0#8, 0#8, B0b2, B0b3] = true
+hbnd : 1 ≤ BitVec.toNat B0b2
+⊢ first_used.contract.post { scalars := [], regions := [[0#8, 0#8, B0b2, B0b3]] }
+      { ret := BitVec.setWidth 64 B0b2, regions := [[0#8, 0#8, B0b2, B0b3]] } =
+    true
+tt: equation List.find? (fun x => x != 0) [0#8, 0#8, B0b2, B0b3] =
+  some (BitVec.setWidth 8 { ret := BitVec.setWidth 64 B0b2, regions := [[0#8, 0#8, B0b2, B0b3]] }.ret)
+tt: equation List.find? (fun x => x != 0) [0#8, 0#8, B0b2, B0b3] =
+  some (BitVec.setWidth 8 { ret := BitVec.setWidth 64 B0b2, regions := [[0#8, 0#8, B0b2, B0b3]] }.ret)
+bounds: 7 facts, lower #[1], upper #[255], of { ret := BitVec.setWidth 64 B0b2, regions := [[0#8, 0#8, B0b2, B0b3]] }.ret.toNat
+post goal case refine_1
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝¹ : BitVec.toNat a0 + 4 < 2 ^ 64
+right✝ : first_used.used [0#8, 0#8, 0#8, B0b3] = true
+⊢ ∀ (j : Nat), j < 1 + 1 + 1 + 1 → [0#8, 0#8, 0#8, B0b3].getD j 0#8 = [0#8, 0#8, 0#8, B0b3].getD j 0
+tt: quantifier
+tt: quantifier
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝¹ : BitVec.toNat a0 + 4 < 2 ^ 64
+right✝ : first_used.used [0#8, 0#8, 0#8, B0b3] = true
+⊢ first_used.contract.post { scalars := [], regions := [[0#8, 0#8, 0#8, B0b3]] }
+      { ret := BitVec.setWidth 64 B0b3, regions := [[0#8, 0#8, 0#8, B0b3]] } =
+    true
+tt: equation List.find? (fun x => x != 0) [0#8, 0#8, 0#8, B0b3] =
+  some (BitVec.setWidth 8 { ret := BitVec.setWidth 64 B0b3, regions := [[0#8, 0#8, 0#8, B0b3]] }.ret)
+tt: equation List.find? (fun x => x != 0) [0#8, 0#8, 0#8, B0b3] =
+  some (BitVec.setWidth 8 { ret := BitVec.setWidth 64 B0b3, regions := [[0#8, 0#8, 0#8, B0b3]] }.ret)
+bounds: 6 facts, lower #[], upper #[255], of { ret := BitVec.setWidth 64 B0b3, regions := [[0#8, 0#8, 0#8, B0b3]] }.ret.toNat
+123131 value 0 (¬B0b2 = 0#8 ∨ B0b2 = 0#8 ∧ ¬B0b3 = 0#8 ∧ B0b3 = B0b2) ∧ BitVec.toNat B0b2 < 256
+123132 value 0 ¬B0b2 = 0#8 ∨ B0b2 = 0#8 ∧ ¬B0b3 = 0#8 ∧ B0b3 = B0b2
+tt: bits 16, nodes 44, facts 2
+123138 tt: nodes done
+123140 value 0 BitVec.toNat B0b2 < 256
+tt: bits 8, nodes 5, facts 1
+123143 tt: nodes done
+123149 value 0 ¬B0b3 = 0#8 ∧ BitVec.toNat B0b3 < 256
+123150 value 0 ¬B0b3 = 0#8
+tt: bits 8, nodes 29, facts 1
+123154 tt: nodes done
+123155 value 0 BitVec.toNat B0b3 < 256
+tt: bits 8, nodes 28, facts 1
+123158 tt: nodes done
+
+======
+122549 pc 268435456 steps 0
+122560 pc 268435460 steps 1
+122566 pc 268435464 steps 2
+122568 pc 268435468 steps 3
+tt: bits 8, nodes 5, facts 0
+122578 tt: nodes done
+tt: bits 8, nodes 4, facts 0
+122579 tt: nodes done
+122620 pc 268435472 steps 4
+122624 pc 268435476 steps 5
+122625 pc 0 steps 6
+tt: bits 8, nodes 5, facts 0
+tt: bits 8, nodes 4, facts 0
+122632 tt: nodes done
+122632 tt: nodes done
+tt: bits 8, nodes 4, facts 0
+tt: too many input bits: BitVec.toNat a0
+122633 tt: nodes done
+tt: too many input bits: BitVec.toNat B0b1
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b0 B0b1 B0b2 B0b3 : Byte
+right✝¹ : first_used.used [B0b0, B0b1, B0b2, B0b3] = true
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝ : BitVec.toNat a0 + 4 < 2 ^ 64
+hbnd : 1 ≤ BitVec.toNat B0b0
+⊢ first_used.contract.post { scalars := [], regions := [[B0b0, B0b1, B0b2, B0b3]] }
+      { ret := BitVec.setWidth 64 B0b0, regions := [[B0b0, B0b1, B0b2, B0b3]] } =
+    true
+bounds: 7 facts, lower #[1], upper #[255], of { ret := BitVec.setWidth 64 B0b0, regions := [[B0b0, B0b1, B0b2, B0b3]] }.ret.toNat
+122716 value 0 (¬B0b0 = 0#8 ∨     B0b0 = 0#8 ∧       (¬B0b1 = 0#8 ∧ B0b1 = B0b0 ∨ B0b1 = 0#8 ∧ (¬B0b2 = 0#8 ∧ B0b2 = B0b0 ∨ B0b2 = 0#8 ∧ ¬B0b3 = 0#8 ∧ B0b3 = B0b0))) ∧   BitVe
+122718 value 0 ¬B0b0 = 0#8 ∨   B0b0 = 0#8 ∧     (¬B0b1 = 0#8 ∧ B0b1 = B0b0 ∨ B0b1 = 0#8 ∧ (¬B0b2 = 0#8 ∧ B0b2 = B0b0 ∨ B0b2 = 0#8 ∧ ¬B0b3 = 0#8 ∧ B0b3 = B0b0))
+tt: too many input bits: BitVec.toNat B0b2
+tt: too many input bits: BitVec.toNat B0b2
+122737 value 0 BitVec.toNat B0b0 < 256
+tt: bits 8, nodes 5, facts 1
+122739 tt: nodes done
+loop 268435460: no summary: a condition that gives no bound: [0#8, B0b1, B0b2, B0b3].getD (BitVec.setWidth 32 i + 1#32).toNat 0#8 = 0#8
+122781 pc 268435460 steps 4
+122784 pc 268435464 steps 5
+122785 pc 268435468 steps 6
+tt: bits 8, nodes 5, facts 0
+122789 tt: nodes done
+tt: bits 8, nodes 4, facts 0
+122789 tt: nodes done
+122821 pc 268435472 steps 7
+122826 pc 268435476 steps 8
+122826 pc 0 steps 9
+tt: bits 8, nodes 5, facts 0
+122830 tt: nodes done
+tt: bits 8, nodes 4, facts 0
+122831 tt: nodes done
+tt: bits 8, nodes 4, facts 0
+122833 tt: nodes done
+tt: too many input bits: BitVec.toNat B0b2
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+post goal case refine_1
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b1 B0b2 B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝¹ : BitVec.toNat a0 + 4 < 2 ^ 64
+right✝ : first_used.used [0#8, B0b1, B0b2, B0b3] = true
+hbnd : 1 ≤ BitVec.toNat B0b1
+⊢ ∀ (j : Nat), j < 1 + 1 + 1 + 1 → [0#8, B0b1, B0b2, B0b3].getD j 0#8 = [0#8, B0b1, B0b2, B0b3].getD j 0
+tt: quantifier
+tt: quantifier
+tt: quantifier
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b1 B0b2 B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝¹ : BitVec.toNat a0 + 4 < 2 ^ 64
+right✝ : first_used.used [0#8, B0b1, B0b2, B0b3] = true
+hbnd : 1 ≤ BitVec.toNat B0b1
+⊢ first_used.contract.post { scalars := [], regions := [[0#8, B0b1, B0b2, B0b3]] }
+      { ret := BitVec.setWidth 64 B0b1, regions := [[0#8, B0b1, B0b2, B0b3]] } =
+    true
+tt: equation List.find? (fun x => x != 0) [0#8, B0b1, B0b2, B0b3] =
+  some (BitVec.setWidth 8 { ret := BitVec.setWidth 64 B0b1, regions := [[0#8, B0b1, B0b2, B0b3]] }.ret)
+tt: equation List.find? (fun x => x != 0) [0#8, B0b1, B0b2, B0b3] =
+  some (BitVec.setWidth 8 { ret := BitVec.setWidth 64 B0b1, regions := [[0#8, B0b1, B0b2, B0b3]] }.ret)
+tt: equation List.find? (fun x => x != 0) [0#8, 0#5 ++ y, B0b2, B0b3] =
+  some (BitVec.setWidth 8 { ret := BitVec.setWidth 64 (0#5 ++ y), regions := [[0#8, 0#5 ++ y, B0b2, B0b3]] }.ret)
+bounds: 7 facts, lower #[1], upper #[255], of { ret := BitVec.setWidth 64 B0b1, regions := [[0#8, B0b1, B0b2, B0b3]] }.ret.toNat
+122938 value 0 (¬B0b1 = 0#8 ∨ B0b1 = 0#8 ∧ (¬B0b2 = 0#8 ∧ B0b2 = B0b1 ∨ B0b2 = 0#8 ∧ ¬B0b3 = 0#8 ∧ B0b3 = B0b1)) ∧   BitVec.toNat B0b1 < 256
+122940 value 0 ¬B0b1 = 0#8 ∨ B0b1 = 0#8 ∧ (¬B0b2 = 0#8 ∧ B0b2 = B0b1 ∨ B0b2 = 0#8 ∧ ¬B0b3 = 0#8 ∧ B0b3 = B0b1)
+tt: too many input bits: BitVec.toNat B0b3
+tt: too many input bits: BitVec.toNat B0b3
+tt: bits 19, nodes 28, facts 0
+122968 tt: nodes done
+loop 268435460: no summary: a condition that gives no bound: [0#8, 0#8, B0b2, B0b3].getD (BitVec.setWidth 32 i + 2#32).toNat 0#8 = 0#8
+122980 pc 268435460 steps 7
+122983 value 0 BitVec.toNat B0b1 < 256
+122983 pc 268435464 steps 8
+tt: bits 8, nodes 5, facts 1
+122985 pc 268435468 steps 9
+122985 tt: nodes done
+tt: bits 8, nodes 5, facts 0
+122989 tt: nodes done
+tt: bits 8, nodes 4, facts 0
+122990 tt: nodes done
+123023 pc 268435472 steps 10
+123028 pc 268435476 steps 11
+123029 pc 0 steps 12
+tt: bits 8, nodes 4, facts 0
+123035 tt: nodes done
+tt: too many input bits: BitVec.toNat B0b3
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: bits 8, nodes 29, facts 1
+123038 tt: nodes done
+123040 pc 268435460 steps 10
+123042 pc 268435464 steps 11
+123044 pc 268435468 steps 12
+tt: bits 8, nodes 29, facts 1
+123048 tt: nodes done
+123050 pc 268435472 steps 13
+123054 pc 268435476 steps 14
+123055 pc 0 steps 15
+tt: bits 8, nodes 27, facts 0
+123061 tt: nodes done
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat a0
+post goal case refine_1
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b2 B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝¹ : BitVec.toNat a0 + 4 < 2 ^ 64
+right✝ : first_used.used [0#8, 0#8, B0b2, B0b3] = true
+hbnd : 1 ≤ BitVec.toNat B0b2
+⊢ ∀ (j : Nat), j < 1 + 1 + 1 + 1 → [0#8, 0#8, B0b2, B0b3].getD j 0#8 = [0#8, 0#8, B0b2, B0b3].getD j 0
+tt: quantifier
+tt: quantifier
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b2 B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝¹ : BitVec.toNat a0 + 4 < 2 ^ 64
+right✝ : first_used.used [0#8, 0#8, B0b2, B0b3] = true
+hbnd : 1 ≤ BitVec.toNat B0b2
+⊢ first_used.contract.post { scalars := [], regions := [[0#8, 0#8, B0b2, B0b3]] }
+      { ret := BitVec.setWidth 64 B0b2, regions := [[0#8, 0#8, B0b2, B0b3]] } =
+    true
+tt: equation List.find? (fun x => x != 0) [0#8, 0#8, B0b2, B0b3] =
+  some (BitVec.setWidth 8 { ret := BitVec.setWidth 64 B0b2, regions := [[0#8, 0#8, B0b2, B0b3]] }.ret)
+tt: equation List.find? (fun x => x != 0) [0#8, 0#8, B0b2, B0b3] =
+  some (BitVec.setWidth 8 { ret := BitVec.setWidth 64 B0b2, regions := [[0#8, 0#8, B0b2, B0b3]] }.ret)
+bounds: 7 facts, lower #[1], upper #[255], of { ret := BitVec.setWidth 64 B0b2, regions := [[0#8, 0#8, B0b2, B0b3]] }.ret.toNat
+post goal case refine_1
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝¹ : BitVec.toNat a0 + 4 < 2 ^ 64
+right✝ : first_used.used [0#8, 0#8, 0#8, B0b3] = true
+⊢ ∀ (j : Nat), j < 1 + 1 + 1 + 1 → [0#8, 0#8, 0#8, B0b3].getD j 0#8 = [0#8, 0#8, 0#8, B0b3].getD j 0
+tt: quantifier
+tt: quantifier
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+a0 : Word
+hnn : ¬a0 = 0#64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝¹ : BitVec.toNat a0 + 4 < 2 ^ 64
+right✝ : first_used.used [0#8, 0#8, 0#8, B0b3] = true
+⊢ first_used.contract.post { scalars := [], regions := [[0#8, 0#8, 0#8, B0b3]] }
+      { ret := BitVec.setWidth 64 B0b3, regions := [[0#8, 0#8, 0#8, B0b3]] } =
+    true
+tt: equation List.find? (fun x => x != 0) [0#8, 0#8, 0#8, B0b3] =
+  some (BitVec.setWidth 8 { ret := BitVec.setWidth 64 B0b3, regions := [[0#8, 0#8, 0#8, B0b3]] }.ret)
+tt: equation List.find? (fun x => x != 0) [0#8, 0#8, 0#8, B0b3] =
+  some (BitVec.setWidth 8 { ret := BitVec.setWidth 64 B0b3, regions := [[0#8, 0#8, 0#8, B0b3]] }.ret)
+bounds: 6 facts, lower #[], upper #[255], of { ret := BitVec.setWidth 64 B0b3, regions := [[0#8, 0#8, 0#8, B0b3]] }.ret.toNat
+123131 value 0 (¬B0b2 = 0#8 ∨ B0b2 = 0#8 ∧ ¬B0b3 = 0#8 ∧ B0b3 = B0b2) ∧ BitVec.toNat B0b2 < 256
+123132 value 0 ¬B0b2 = 0#8 ∨ B0b2 = 0#8 ∧ ¬B0b3 = 0#8 ∧ B0b3 = B0b2
+tt: bits 16, nodes 44, facts 2
+123138 tt: nodes done
+123140 value 0 BitVec.toNat B0b2 < 256
+tt: bits 8, nodes 5, facts 1
+123143 tt: nodes done
+123149 value 0 ¬B0b3 = 0#8 ∧ BitVec.toNat B0b3 < 256
+123150 value 0 ¬B0b3 = 0#8
+tt: bits 8, nodes 29, facts 1
+123154 tt: nodes done
+123155 value 0 BitVec.toNat B0b3 < 256
+tt: bits 8, nodes 28, facts 1
+123158 tt: nodes done
