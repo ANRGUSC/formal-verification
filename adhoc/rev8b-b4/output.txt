@@ -1,0 +1,3 @@
+[6 lines with terms left out]
+example gain_add: exit status 1
+[1 lines with terms left out]

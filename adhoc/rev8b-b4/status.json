@@ -1,0 +1,39 @@
+{
+ "name": "rev8b-b4",
+ "tool": "arm2lean",
+ "tool_commit": "d5554a906bf890fe5ad0431f74457d97b1cef293",
+ "script": "scratch/review-a64-8b/run.sh",
+ "stage": "script",
+ "args": [
+  "gain_halves",
+  "gain_cancel",
+  "gain_three",
+  "gain_add"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 66.0,
+ "lines_total": 8,
+ "output_bytes_total": 2868,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2357,
+ "cgroup_peak_mb": 2457,
+ "oom_kills": 0,
+ "lines_left_out": 7,
+ "lines_published": 3,
+ "files": [
+  "gain_add.txt",
+  "gain_cancel.txt",
+  "gain_halves.txt",
+  "gain_three.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53015243786,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53015243786",
+ "runner_result": "success"
+}
