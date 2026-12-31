@@ -1,0 +1,4 @@
+/tmp/tmpshzvo58v/Proof/Image_meets.lean:10:67: error: step limit: no end of the rounds in sight
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+seconds 22.3 peak 1662 error
