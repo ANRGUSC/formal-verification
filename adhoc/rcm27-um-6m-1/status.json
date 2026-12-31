@@ -1,0 +1,35 @@
+{
+ "name": "rcm27-um-6m-1",
+ "tool": "cortexm2lean",
+ "tool_commit": "d8b4a289edd59cd14fe0af5c81436d4894779c84",
+ "script": "scratch/cm27/run.sh",
+ "stage": "script",
+ "args": [
+  "armv6m",
+  "1",
+  "names2"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 441.5,
+ "lines_total": 1,
+ "output_bytes_total": 3,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2252,
+ "cgroup_peak_mb": 2357,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53002953372,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53002953372",
+ "runner_result": "success"
+}

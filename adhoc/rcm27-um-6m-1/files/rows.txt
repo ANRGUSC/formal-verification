@@ -1,0 +1,20 @@
+climb_equal_bad armv6m inconclusive time limit 150.1 3682  
+     4 loop 134217732: no summary: stores are not next to each other 
+     3 loop 134217732: a way through: #[¬BitVec.setWidth 32 
+     1 loop 134217732: a way through: #[¬BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 l✝ + 1#32)) + 1#32)) = 
+     1 loop 134217732: no summary with a counter in memory: a bound that is not kept: (i + 1#32).toNat ≤ (BitVec.setWidth 32 x0 - l✝ + 4294967294#32).toNat 
+     1 loop 134217732: no summary with a counter in memory: a bound that is not kept: (i + 1#32).toNat ≤ (BitVec.setWidth 32 x0 - l✝ + 4294967293#32).toNat 
+     end:  {"seconds": 150.1, "peak_mb": 3682, "label": "inconclusive", "cause": "time limit", "elf_sha256": "9aae0f36fd33ef2b35e5f1573026a2ea5d36b881c7f1a0f043eb4f3fd0e2ae93", "bytes_checked": 20, "prover_sha256": "8d2a71f8052e97f9b5c07aad8db535f3b9e2dd567525f480cbe8f14cfeba7115", "prover_commit": "a4e2cb094abab8d50f2716ad7b5ba2943b6fd42a", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds"
+climb_255_bad armv6m inconclusive time limit 150.1 3652  
+     4 loop 134217732: no summary: stores are not next to each other 
+     3 loop 134217732: a way through: #[¬BitVec.setWidth 32 
+     1 loop 134217732: a way through: #[¬BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 l✝ + 1#32)) + 1#32)) = 
+     1 loop 134217732: no summary with a counter in memory: a bound that is not kept: (i + 1#32).toNat ≤ (BitVec.setWidth 32 x0 - l✝ + 4294967294#32).toNat 
+     1 loop 134217732: no summary with a counter in memory: a bound that is not kept: (i + 1#32).toNat ≤ (BitVec.setWidth 32 x0 - l✝ + 4294967293#32).toNat 
+     end:  {"seconds": 150.1, "peak_mb": 3652, "label": "inconclusive", "cause": "time limit", "elf_sha256": "9aae0f36fd33ef2b35e5f1573026a2ea5d36b881c7f1a0f043eb4f3fd0e2ae93", "bytes_checked": 20, "prover_sha256": "8d2a71f8052e97f9b5c07aad8db535f3b9e2dd567525f480cbe8f14cfeba7115", "prover_commit": "a4e2cb094abab8d50f2716ad7b5ba2943b6fd42a", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds"
+climb2_bad armv6m inconclusive time limit 136.3 1592  
+     4 loop 134217732: no summary: stores are not next to each other 
+     3 loop 134217732: a way through: #[¬BitVec.setWidth 32 
+     2 loop 134217732: no summary with a counter in memory: no bound 
+     1 loop 134217732: a way through: #[¬BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 l✝ + 2#32)) + 2#32)) = 
+     end:  /tmp/tmp.4favDeth6U/climb2_bad-armv6m/Proof/Image_fails.lean:10:74: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 136.3, "peak_mb": 1592, "label": "inconclusive", "cause": "time limit", "elf_sha256": "7b6edea03cbb17d6888aa4453ac1ac6e7daffb100f999b2140aae3c755ba2af2", "bytes_checked": 20, "prover_sha256": "8d2a71f8052e97f9b5c07aad8db535f3b9e2dd567525f480cbe8f14cfeba7115", "prover_commit": "a4
