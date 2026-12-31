@@ -1,0 +1,19 @@
+{
+ "tool": "arm2lean",
+ "commit": "89105783ee4ab40b4d07b18b3b11a76fafd2006f",
+ "script": "scratch/run.sh",
+ "args": [
+  "300",
+  "k_fixed",
+  "k_few",
+  "k_side",
+  "k_side_start",
+  "k_reg",
+  "k_back",
+  "k_open",
+  "k_excl",
+  "note_bytes"
+ ],
+ "build": true,
+ "minutes": 45
+}
