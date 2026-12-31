@@ -1,0 +1,20 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "35ac0a182cc26b587f463347b217b8400c9f98aa",
+ "script": "scratch/ex.sh",
+ "args": [
+  "tier_small",
+  "tier_staged",
+  "ctl_small",
+  "ctl_mask",
+  "seat_zone",
+  "train_calls",
+  "crane_reach",
+  "seat_price",
+  "gauge_volume",
+  "organ_wind",
+  "organ_puffs"
+ ],
+ "build": true,
+ "minutes": 40
+}
