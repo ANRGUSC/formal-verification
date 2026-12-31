@@ -1,0 +1,18 @@
+['armv7m D45 inconclusive load from a table at an unknown index 5.5 s 1658 MB, check 0 s']
+steps 48 last step at 1.6 0x80000f0
+visits of the most visited [('0x80000f0', 2), ('0x8000000', 1), ('0x8000002', 1)]
+slow steps (start s, pc, ms) []
+event 0.1 named 14
+event 0.3 round: proved in 27 ms 1
+event 0.3 round: proved in 37 ms 1
+event 0.3 round: OPEN in 518 ms 1
+event 0.3 round: OPEN in 514 ms 1
+event 1.6 round: OPEN in 513 ms 1
+event 1.6 round: OPEN in 512 ms 1
+event 1.6 round: OPEN in 498 ms 1
+event 1.6 round: OPEN in 507 ms 1
+event 1.6 round: OPEN in 174 ms 1
+event 1.6 round: OPEN in 78 ms 1
+event 1.6 round: OPEN in 72 ms 1
+event 1.6 condition: open in 64 ms 2
+event 1.6 premise in 3702 ms 1
