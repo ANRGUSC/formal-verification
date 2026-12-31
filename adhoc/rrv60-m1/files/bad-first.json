@@ -1,0 +1,35 @@
+{
+ "id": "walk",
+ "elf_sha256": "0b25dc2bb404248ceeacf010af89ff4bdd767a5faa8153a580a1b0f6a21e0c3d",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case isTrue r0\u271d : List (BitVec 8) p0\u271d : Nat s\u271d : Machine.RiscV.State i\u271d : Nat f\u271d\u00b9\u2070 : List.idxOf (0#8) r0\u271d + 1 = r0\u271d.length f\u271d\u2079 : r0\u271d.length \u2264 500 f\u271d\u2078 : look s\u271d 2 % 16 = 0 f\u271d\u2077 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u2076 : s\u271d.memory.length \u2264 4294967296 f\u271d\u2075 : p0\u271d + r0\u271d.length < 4294967296 f\u271d\u2074 : 0 < p0\u271d f\u271d\u00b3 : i\u271d \u2264 4096 f\u271d\u00b2 : i\u271d + 1 = V.add (List.idxOf (0#8) r0\u271d) 1 x0\u271d : Nat hx\u271d : x0\u271d = i\u271d ",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 200,
+  "omega": 59,
+  "omega_ms": 112,
+  "paths": 1,
+  "steps": 7,
+  "tables": 0,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 136,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 369,
+  "omega": 67,
+  "omega_ms": 139,
+  "paths": 1,
+  "steps": 7,
+  "tables": 0,
+  "written": []
+ },
+ "seconds": 3.2
+}

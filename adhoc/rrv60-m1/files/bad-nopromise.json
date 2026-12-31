@@ -1,0 +1,7 @@
+{
+ "id": "walk",
+ "elf_sha256": "0b25dc2bb404248ceeacf010af89ff4bdd767a5faa8153a580a1b0f6a21e0c3d",
+ "label": "inconclusive",
+ "cause": "symbolic run: region 0 may be shorter than 2 bytes at pc 131078",
+ "seconds": 1.5
+}

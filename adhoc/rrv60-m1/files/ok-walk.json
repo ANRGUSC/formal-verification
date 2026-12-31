@@ -1,0 +1,41 @@
+{
+ "id": "walk",
+ "elf_sha256": "0b25dc2bb404248ceeacf010af89ff4bdd767a5faa8153a580a1b0f6a21e0c3d",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 201,
+  "omega": 59,
+  "omega_ms": 115,
+  "paths": 1,
+  "steps": 7,
+  "tables": 0,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 97,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 334,
+  "omega": 67,
+  "omega_ms": 134,
+  "paths": 1,
+  "steps": 7,
+  "tables": 0,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "39b4ff5c9f00d89e429c180ad3c1fc29cdfa4bfd9228eee7d72dd9be19e66adb",
+ "seconds": 3.3
+}
