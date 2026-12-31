@@ -1,0 +1,17 @@
+Build completed successfully (23 jobs).
+{
+ "id": "piece",
+ "elf_sha256": "ff48bda66e1444fd41bd275716cf1841beb47571368b996a3d38da3f6a69099d",
+ "label": "inconclusive",
+ "cause": "symbolic run: time limit",
+ "seconds": 280.2
+}
+{
+ "id": "piece",
+ "elf_sha256": "ff48bda66e1444fd41bd275716cf1841beb47571368b996a3d38da3f6a69099d",
+ "label": "inconclusive",
+ "cause": "symbolic run: time limit",
+ "seconds": 280.2
+}
+== build/rounds/piece/out/piece.contract.log
+== build/rounds/piece/out/piece.probe.log
