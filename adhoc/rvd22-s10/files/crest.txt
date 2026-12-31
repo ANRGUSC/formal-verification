@@ -1,0 +1,59 @@
+Build completed successfully (23 jobs).
+accepted {"frame": 4096, "conditional": false, "elf_sha256": "0a794b0a6425e2d1bee0590bd24ff8a50e4f09021c3132bd0e336f151e01c7d8"}
+
+== json
+{
+ "id": "crest",
+ "elf_sha256": "0a794b0a6425e2d1bee0590bd24ff8a50e4f09021c3132bd0e336f151e01c7d8",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 4096,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 1876,
+  "omega": 274,
+  "omega_ms": 1434,
+  "paths": 1,
+  "steps": 45,
+  "written": []
+ },
+ "run": {
+  "frame": 4096,
+  "leaf_ms": 10270,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 12422,
+  "omega": 283,
+  "omega_ms": 1648,
+  "paths": 1,
+  "steps": 45,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "161cdfcda76ac5ee510896633da48915fbca31e489ba95033f4523d9cb00f84e",
+ "seconds": 29.8
+}
+== trace Probe
+contract-run {"frame":4096,"leaf_ms":0,"loaded":[],"loop_trials":3,"loops":3,"ms":1932,"omega":274,"omega_ms":1471,"paths":1,"steps":45,"written":[]}
+[RV2Lean.loop] loop at 131340: a store met recorded values: the run with summaries first is asked for
+[RV2Lean.loop] the run with summaries first starts
+[RV2Lean.loop] loop at 131302: literal count 31, long
+[RV2Lean.loop] loop at 131370: literal count 31, long
+TProbecrest.lean:24:8: warning: declaration uses `sorry`
+== trace Meets
+contract-run {"frame":4096,"leaf_ms":10512,"loaded":[],"loop_trials":3,"loops":3,"ms":12729,"omega":283,"omega_ms":1674,"paths":1,"steps":45,"written":[]}
+[RV2Lean.loop] loop at 131340: a store met recorded values: the run with summaries first is asked for
+[RV2Lean.loop] the run with summaries first starts
+[RV2Lean.loop] loop at 131302: literal count 31, long
+[RV2Lean.loop] loop at 131370: literal count 31, long
+[RV2Lean.loop] leaf 1: 10512 ms
+'RV2Lean.Meetscrest.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RV2Lean.Meetscrest.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]

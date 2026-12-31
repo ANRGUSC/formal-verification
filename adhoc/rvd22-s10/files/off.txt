@@ -1,0 +1,84 @@
+Build completed successfully (23 jobs).
+off refused: proof: contract_arith: open r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat f✝¹² : List.idxOf (59#8) r0✝ < r0✝.length f✝¹¹ : look s✝ 2 % 16 = 0 f✝¹⁰ : look s✝ 2 ≤ s✝.memory.length f✝
+
+== json
+{
+ "id": "seek",
+ "elf_sha256": "716ac2b35fc5602aa51964e4fe00edcf6ad240a11caa03a44528446ae6ea1c92",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open r0\u271d : List (BitVec 8) p0\u271d : Nat s\u271d : Machine.RiscV.State i\u271d : Nat f\u271d\u00b9\u00b2 : List.idxOf (59#8) r0\u271d < r0\u271d.length f\u271d\u00b9\u00b9 : look s\u271d 2 % 16 = 0 f\u271d\u00b9\u2070 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u2079 : s\u271d.memory.length \u2264 4294967296 f\u271d\u2078 : p0\u271d + r0\u271d.length < 4294967296 f\u271d\u2077 : 0 < p0\u271d f\u271d\u2076 : List.idxOf (59#8) r0\u271d < r0\u271d.length f\u271d\u2075 : i\u271d < 4294967296 f\u271d\u2074 : i\u271d \u2264 List.idxOf (59#8) r0\u271d f\u271d\u00b3 : List.idxOf (59#8) r0\u271d",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 103,
+  "omega": 30,
+  "omega_ms": 86,
+  "paths": 1,
+  "steps": 12,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 52,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 365,
+  "omega": 40,
+  "omega_ms": 101,
+  "paths": 1,
+  "steps": 12,
+  "written": []
+ },
+ "seconds": 2.3
+}
+== trace Probe
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":1,"loops":1,"ms":104,"omega":30,"omega_ms":89,"paths":1,"steps":12,"written":[]}
+TProbeseek.lean:24:8: warning: declaration uses `sorry`
+== trace Meets
+TMeetsseek.lean:29:33: error: contract_arith: open
+r0✝ : List (BitVec 8)
+p0✝ : Nat
+s✝ : Machine.RiscV.State
+i✝ : Nat
+f✝¹² : List.idxOf (59#8) r0✝ < r0✝.length
+f✝¹¹ : look s✝ 2 % 16 = 0
+f✝¹⁰ : look s✝ 2 ≤ s✝.memory.length
+f✝⁹ : s✝.memory.length ≤ 4294967296
+f✝⁸ : p0✝ + r0✝.length < 4294967296
+f✝⁷ : 0 < p0✝
+f✝⁶ : List.idxOf (59#8) r0✝ < r0✝.length
+f✝⁵ : i✝ < 4294967296
+f✝⁴ : i✝ ≤ List.idxOf (59#8) r0✝
+f✝³ : List.idxOf (59#8) r0✝ ≤ i✝
+x0✝ : Nat
+hx✝ : x0✝ = i✝
+hpre✝ : List.idxOf (59#8) r0✝ < r0✝.length
+f✝² : True
+f✝¹ : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝ : (r0✝[i✝]?.getD 0#8).toNat = 59
+⊢ x0✝ = List.idxOf (59#8) r0✝ + 1
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ e ≤ 268435455
+  0 ≤ d ≤ 4294967296
+  d - 16*e ≥ 0
+  0 ≤ c ≤ 4294967295
+  b ≥ 1
+  a ≥ 0
+  a - c ≥ 1
+  a + b ≤ 4294967295
+where
+ a := ↑x3
+ b := ↑x5
+ c := ↑x9
+ d := ↑x16
+ e := ↑x18 / 16
+contract-run {"frame":0,"leaf_ms":52,"loaded":[],"loop_trials":1,"loops":1,"ms":358,"omega":40,"omega_ms":101,"paths":1,"steps":12,"written":[]}
+[RV2Lean.loop] the run with summaries first starts
+[RV2Lean.loop] leaf 1: 52 ms
+'RV2Lean.Meetsseek.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RV2Lean.Meetsseek.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]

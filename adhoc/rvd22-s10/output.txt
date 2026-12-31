@@ -1,0 +1,12 @@
+build 0
+[2 lines with terms left out]
+seek exit 0
+line exit 0
+blank exit 0
+bare exit 0
+peek exit 0
+short exit 0
+wide exit 0
+[1 lines with terms left out]
+off exit 0
+less exit 0

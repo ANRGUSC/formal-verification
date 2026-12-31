@@ -1,0 +1,15 @@
+Build completed successfully (23 jobs).
+wide refused: symbolic run: region 1 may be shorter than 18 bytes at pc 131242
+
+== json
+{
+ "id": "stamp",
+ "elf_sha256": "275f09cee972303b3974476aa3ef8d845f4872dac8f318b1edc3a0c6638db8d3",
+ "label": "inconclusive",
+ "cause": "symbolic run: region 1 may be shorter than 18 bytes at pc 131242",
+ "seconds": 4.7
+}
+== trace Probe
+TProbestamp.lean:29:12: error: region 1 may be shorter than 18 bytes at pc 131242
+[RV2Lean.loop] the run with summaries first starts
+[RV2Lean.loop] loop at 131226: literal count 39, long

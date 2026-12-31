@@ -1,0 +1,14 @@
+Build completed successfully (23 jobs).
+bare refused: symbolic run: region 0 may be shorter than 2 bytes at pc 131082
+
+== json
+{
+ "id": "seek",
+ "elf_sha256": "716ac2b35fc5602aa51964e4fe00edcf6ad240a11caa03a44528446ae6ea1c92",
+ "label": "inconclusive",
+ "cause": "symbolic run: region 0 may be shorter than 2 bytes at pc 131082",
+ "seconds": 1.1
+}
+== trace Probe
+TProbeseek.lean:29:12: error: region 0 may be shorter than 2 bytes at pc 131082
+[RV2Lean.loop] the run with summaries first starts

@@ -1,0 +1,14 @@
+Build completed successfully (23 jobs).
+blot refused: symbolic run: region 0 may be shorter than 3 bytes at pc 131192
+
+== json
+{
+ "id": "blot",
+ "elf_sha256": "a4258212b1de1e2f554b077ba2c0753baf10bba840146013fb21a0a49292f3ee",
+ "label": "inconclusive",
+ "cause": "symbolic run: region 0 may be shorter than 3 bytes at pc 131192",
+ "seconds": 1.5
+}
+== trace Probe
+TProbeblot.lean:29:12: error: region 0 may be shorter than 3 bytes at pc 131192
+[RV2Lean.loop] the run with summaries first starts

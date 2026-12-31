@@ -1,0 +1,84 @@
+Build completed successfully (23 jobs).
+less refused: proof: contract_arith: open case refine_2.isTrue.isFalse r0✝ r1✝ : List (BitVec 8) p0✝ p1✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat f✝¹⁶ : List.idxOf (10#8) r1✝ < r1✝.length f✝¹⁵ : List.idxOf (10#8) r1
+
+== json
+{
+ "id": "line",
+ "elf_sha256": "bc71587ec8224b53cf36a86441546bf4d926b5a4bed13feee234037679afc514",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case refine_2.isTrue.isFalse r0\u271d r1\u271d : List (BitVec 8) p0\u271d p1\u271d : Nat s\u271d : Machine.RiscV.State i\u271d : Nat f\u271d\u00b9\u2076 : List.idxOf (10#8) r1\u271d < r1\u271d.length f\u271d\u00b9\u2075 : List.idxOf (10#8) r1\u271d < r0\u271d.length f\u271d\u00b9\u2074 : look s\u271d 2 % 16 = 0 f\u271d\u00b9\u00b3 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u00b9\u00b2 : s\u271d.memory.length \u2264 4294967296 f\u271d\u00b9\u00b9 : p0\u271d + r0\u271d.length < 4294967296 f\u271d\u00b9\u2070 : p1\u271d + r1\u271d.length < 4294967296 f\u271d\u2079 : 0 < p0\u271d f\u271d\u2078 :",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 228,
+  "omega": 50,
+  "omega_ms": 208,
+  "paths": 1,
+  "steps": 14,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 437,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 1367,
+  "omega": 62,
+  "omega_ms": 193,
+  "paths": 1,
+  "steps": 14,
+  "written": []
+ },
+ "seconds": 3.8
+}
+== trace Probe
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":1,"loops":1,"ms":237,"omega":50,"omega_ms":214,"paths":1,"steps":14,"written":[]}
+TProbeline.lean:24:8: warning: declaration uses `sorry`
+== trace Meets
+TMeetsline.lean:29:33: error: contract_arith: open
+case refine_2.isTrue.isFalse
+r0✝ r1✝ : List (BitVec 8)
+p0✝ p1✝ : Nat
+s✝ : Machine.RiscV.State
+i✝ : Nat
+f✝¹⁶ : List.idxOf (10#8) r1✝ < r1✝.length
+f✝¹⁵ : List.idxOf (10#8) r1✝ < r0✝.length
+f✝¹⁴ : look s✝ 2 % 16 = 0
+f✝¹³ : look s✝ 2 ≤ s✝.memory.length
+f✝¹² : s✝.memory.length ≤ 4294967296
+f✝¹¹ : p0✝ + r0✝.length < 4294967296
+f✝¹⁰ : p1✝ + r1✝.length < 4294967296
+f✝⁹ : 0 < p0✝
+f✝⁸ : 0 < p1✝
+f✝⁷ : List.idxOf (10#8) r1✝ < r1✝.length
+f✝⁶ : i✝ < 4294967296
+f✝⁵ : i✝ ≤ List.idxOf (10#8) r1✝
+f✝⁴ : List.idxOf (10#8) r1✝ ≤ i✝
+hpre✝ : List.idxOf (10#8) r1✝ < r1✝.length ∧ List.idxOf (10#8) r1✝ < r0✝.length
+f✝³ : True
+f✝² : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝¹ : r1✝ = [] ∨ p1✝ + r1✝.length ≤ s✝.memory.length
+f✝ : (r1✝[i✝]?.getD 0#8).toNat = 10
+j : Nat
+hj : j < r0✝.length
+h✝¹ : 0 ≤ j ∧ j < 0 + (i✝ + 1)
+h✝ : ¬j < min (List.idxOf (10#8) r1✝) r1✝.length
+⊢ (r1✝[j - 0]?.getD 0#8).toNat =
+    (r0✝[List.idxOf (10#8) r1✝ + (j - min (List.idxOf (10#8) r1✝) r1✝.length)]?.getD 0#8).toNat
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ b ≤ 255
+  0 ≤ a ≤ 255
+  a - b ≤ -1
+where
+ a := ↑x0
+ b := ↑x2
+contract-run {"frame":0,"leaf_ms":449,"loaded":[],"loop_trials":1,"loops":1,"ms":1402,"omega":62,"omega_ms":198,"paths":1,"steps":14,"written":[]}
+[RV2Lean.loop] the run with summaries first starts
+[RV2Lean.loop] leaf 1: 449 ms
+'RV2Lean.Meetsline.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RV2Lean.Meetsline.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
