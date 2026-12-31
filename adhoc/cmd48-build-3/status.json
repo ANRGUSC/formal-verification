@@ -1,0 +1,31 @@
+{
+ "name": "cmd48-build-3",
+ "tool": "cortexm2lean",
+ "tool_commit": "5af05344b7ba022d5fee8651f26986fcf2f10cf7",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 38.1,
+ "lines_total": 2,
+ "output_bytes_total": 22,
+ "memory_limit_mb": 6144,
+ "peak_mb": 434,
+ "cgroup_peak_mb": 808,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53008964327,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53008964327",
+ "runner_result": "success"
+}
