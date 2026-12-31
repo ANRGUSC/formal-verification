@@ -1,0 +1,147 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+bounds: 12 facts, lower #[], upper #[4294967295], of (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat
+bounds fact: (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat =   if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then     (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat   else 0
+bounds fact: 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then       (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat     else 0) =     (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat
+bounds fact: ¬2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then       (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat     else 0) =     0
+bounds fact: (BitVec.setWidth 32 (BitVec.setWidth 64 x0)).toNat = (BitVec.setWidth 64 x0).toNat % 2 ^ 32
+bounds fact: (BitVec.setWidth 64 x0).toNat = x0.toNat % 2 ^ 64
+bounds fact: x0.toNat < 2 ^ 32
+bounds fact: (BitVec.toNat b + 8192) % 16 = 0
+bounds fact: BitVec.toNat b + 8192 < 2 ^ 64
+bounds fact: (u0 ++ x0).toNat / 2147483648 % 2 = 1
+bounds fact: 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt = ↑(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat
+bounds fact: ¬2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt = ↑(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat - ↑(2 ^ 32)
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt < 0
+bounds: 13 facts, lower #[], upper #[4294967295], of (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat
+bounds fact: (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat =   if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then     (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat   else 0
+bounds fact: 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then       (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat     else 0) =     (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat
+bounds fact: ¬2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then       (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat     else 0) =     0
+bounds fact: (BitVec.setWidth 32 (BitVec.setWidth 64 x0)).toNat = (BitVec.setWidth 64 x0).toNat % 2 ^ 32
+bounds fact: (BitVec.setWidth 64 x0).toNat = x0.toNat % 2 ^ 64
+bounds fact: x0.toNat < 2 ^ 32
+bounds fact: (BitVec.toNat b + 8192) % 16 = 0
+bounds fact: BitVec.toNat b + 8192 < 2 ^ 64
+bounds fact: (u0 ++ x0).toNat / 2147483648 % 2 = 1
+bounds fact: 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt = ↑(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat
+bounds fact: ¬2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt = ↑(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat - ↑(2 ^ 32)
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt < 0
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat < 1200
+bounds: 14 facts, lower #[], upper #[4294967295], of (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat
+bounds fact: (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat =   if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then     (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat   else 0
+bounds fact: 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then       (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat     else 0) =     (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat
+bounds fact: ¬2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then       (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat     else 0) =     0
+bounds fact: (BitVec.setWidth 32 (BitVec.setWidth 64 x0)).toNat = (BitVec.setWidth 64 x0).toNat % 2 ^ 32
+bounds fact: (BitVec.setWidth 64 x0).toNat = x0.toNat % 2 ^ 64
+bounds fact: x0.toNat < 2 ^ 32
+bounds fact: (BitVec.toNat b + 8192) % 16 = 0
+bounds fact: BitVec.toNat b + 8192 < 2 ^ 64
+bounds fact: (u0 ++ x0).toNat / 2147483648 % 2 = 1
+bounds fact: 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt = ↑(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat
+bounds fact: ¬2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt = ↑(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat - ↑(2 ^ 32)
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt < 0
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat < 1200
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat < 2500
+bounds: 15 facts, lower #[], upper #[4294967295], of (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat
+bounds fact: (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat =   if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then     (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat   else 0
+bounds fact: 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then       (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat     else 0) =     (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat
+bounds fact: ¬2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then       (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat     else 0) =     0
+bounds fact: (BitVec.setWidth 32 (BitVec.setWidth 64 x0)).toNat = (BitVec.setWidth 64 x0).toNat % 2 ^ 32
+bounds fact: (BitVec.setWidth 64 x0).toNat = x0.toNat % 2 ^ 64
+bounds fact: x0.toNat < 2 ^ 32
+bounds fact: (BitVec.toNat b + 8192) % 16 = 0
+bounds fact: BitVec.toNat b + 8192 < 2 ^ 64
+bounds fact: (u0 ++ x0).toNat / 2147483648 % 2 = 1
+bounds fact: 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt = ↑(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat
+bounds fact: ¬2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt = ↑(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat - ↑(2 ^ 32)
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt < 0
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat < 1200
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat < 2500
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat < 3500
+tt: bits 12, nodes 4, facts 0
+229816 tt: nodes done
+tt: too many input bits: u0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: bits 12, nodes 49, facts 1
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+bounds: 13 facts, lower #[4096], upper #[4294967295], of (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat
+bounds fact: (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat =   if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then     (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat   else 0
+bounds fact: 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then       (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat     else 0) =     (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat
+bounds fact: ¬2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then       (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat     else 0) =     0
+bounds fact: (BitVec.setWidth 32 (BitVec.setWidth 64 x0)).toNat = (BitVec.setWidth 64 x0).toNat % 2 ^ 32
+bounds fact: (BitVec.setWidth 64 x0).toNat = x0.toNat % 2 ^ 64
+bounds fact: x0.toNat < 2 ^ 32
+bounds fact: (BitVec.toNat b + 8192) % 16 = 0
+bounds fact: BitVec.toNat b + 8192 < 2 ^ 64
+bounds fact: ¬(u0 ++ x0).toNat / 2147483648 % 2 = 1
+bounds fact: 4096 ≤ x0.toNat
+bounds fact: 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt = ↑(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat
+bounds fact: ¬2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt = ↑(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat - ↑(2 ^ 32)
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt < 0
+omega over facts: omega could not prove the goal: a possible counterexample may satisfy the constraints   0 ≤ i ≤ 18446744073709551615   -2147483647 ≤ 4294967296*g - i ≤ 0   0 ≤ d ≤ 4294967295   0 ≤ d ≤ 4294967295   0 ≤ d + 4294967296*e ≤ 18446744073709551615   4096 ≤ 184467440
+bounds: 14 facts, lower #[4096], upper #[4294967295], of (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat
+bounds fact: (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat =   if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then     (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat   else 0
+bounds fact: 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then       (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat     else 0) =     (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat
+bounds fact: ¬2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then       (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat     else 0) =     0
+bounds fact: (BitVec.setWidth 32 (BitVec.setWidth 64 x0)).toNat = (BitVec.setWidth 64 x0).toNat % 2 ^ 32
+bounds fact: (BitVec.setWidth 64 x0).toNat = x0.toNat % 2 ^ 64
+bounds fact: x0.toNat < 2 ^ 32
+bounds fact: (BitVec.toNat b + 8192) % 16 = 0
+bounds fact: BitVec.toNat b + 8192 < 2 ^ 64
+bounds fact: ¬(u0 ++ x0).toNat / 2147483648 % 2 = 1
+bounds fact: 4096 ≤ x0.toNat
+bounds fact: 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt = ↑(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat
+bounds fact: ¬2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt = ↑(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat - ↑(2 ^ 32)
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt < 0
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat < 1200
+omega over facts: omega could not prove the goal: a possible counterexample may satisfy the constraints   0 ≤ j ≤ 18446744073709551615   -2147483647 ≤ 4294967296*i - j ≤ 0   1200 ≤ g ≤ 4095   0 ≤ d ≤ 4294967295   0 ≤ d ≤ 4294967295   0 ≤ d + 4294967296*e ≤ 1844674407370955161
+bounds: 15 facts, lower #[4096], upper #[4294967295], of (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat
+bounds fact: (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat =   if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then     (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat   else 0
+bounds fact: 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then       (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat     else 0) =     (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat
+bounds fact: ¬2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then       (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat     else 0) =     0
+bounds fact: (BitVec.setWidth 32 (BitVec.setWidth 64 x0)).toNat = (BitVec.setWidth 64 x0).toNat % 2 ^ 32
+bounds fact: (BitVec.setWidth 64 x0).toNat = x0.toNat % 2 ^ 64
+bounds fact: x0.toNat < 2 ^ 32
+bounds fact: (BitVec.toNat b + 8192) % 16 = 0
+bounds fact: BitVec.toNat b + 8192 < 2 ^ 64
+bounds fact: ¬(u0 ++ x0).toNat / 2147483648 % 2 = 1
+bounds fact: 4096 ≤ x0.toNat
+bounds fact: 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt = ↑(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat
+bounds fact: ¬2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt = ↑(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat - ↑(2 ^ 32)
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt < 0
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat < 1200
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat < 2500
+omega over facts: omega could not prove the goal: a possible counterexample may satisfy the constraints   0 ≤ j ≤ 18446744073709551615   -2147483647 ≤ 4294967296*i - j ≤ 0   2500 ≤ g ≤ 4095   0 ≤ d ≤ 4294967295   0 ≤ d ≤ 4294967295   0 ≤ d + 4294967296*e ≤ 1844674407370955161
+bounds: 16 facts, lower #[4096], upper #[4294967295], of (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat
+bounds fact: (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat =   if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then     (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat   else 0
+bounds fact: 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then       (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat     else 0) =     (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat
+bounds fact: ¬2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (if 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 then       (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat     else 0) =     0
+bounds fact: (BitVec.setWidth 32 (BitVec.setWidth 64 x0)).toNat = (BitVec.setWidth 64 x0).toNat % 2 ^ 32
+bounds fact: (BitVec.setWidth 64 x0).toNat = x0.toNat % 2 ^ 64
+bounds fact: x0.toNat < 2 ^ 32
+bounds fact: (BitVec.toNat b + 8192) % 16 = 0
+bounds fact: BitVec.toNat b + 8192 < 2 ^ 64
+bounds fact: ¬(u0 ++ x0).toNat / 2147483648 % 2 = 1
+bounds fact: 4096 ≤ x0.toNat
+bounds fact: 2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt = ↑(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat
+bounds fact: ¬2 * (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat < 2 ^ 32 →   (BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt = ↑(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toNat - ↑(2 ^ 32)
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt < 0
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat < 1200
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat < 2500
+bounds fact: ¬(BitVec.truncate 32 (BitVec.setWidth 64 x0)).toInt.toNat < 3500
+omega over facts: omega could not prove the goal: a possible counterexample may satisfy the constraints   0 ≤ j ≤ 18446744073709551615   -2147483647 ≤ 4294967296*i - j ≤ 0   3500 ≤ g ≤ 4095   0 ≤ d ≤ 4294967295   0 ≤ d ≤ 4294967295   0 ≤ d + 4294967296*e ≤ 1844674407370955161
+kernel 20 ms path
+kernel 366 ms path
+231880 tt: nodes done
+kernel 4261 ms goal by truth table
+kernel 8 ms path
+kernel 40 ms path

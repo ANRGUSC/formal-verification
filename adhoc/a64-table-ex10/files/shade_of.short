@@ -1,0 +1,63 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+bounds: 5 facts, lower #[16384], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+bounds fact: (BitVec.setWidth 64 x0).toNat = x0.toNat % 2 ^ 64
+bounds fact: x0.toNat < 2 ^ 32
+bounds fact: (BitVec.toNat b + 8192) % 16 = 0
+bounds fact: BitVec.toNat b + 8192 < 2 ^ 64
+bounds fact: 1 ≤ x0.toNat / 2 ^ 14
+kernel 19 ms path
+tt: bits 14, nodes 7, facts 0
+207958 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: bits 14, nodes 26, facts 1
+tt: table index of 14 bits
+tt: bits 14, nodes 26, facts 1
+208024 tt: block: start, table node 3
+208040 tt: block: first entries of 64 blocks
+kernel 4 ms packed
+209128 tt: block: values of 16384 entries
+209237 tt: block: tables
+kernel 255 ms planes
+kernel 240 ms planes
+kernel 251 ms planes
+kernel 255 ms planes
+kernel 245 ms planes
+kernel 234 ms planes
+kernel 239 ms planes
+kernel 250 ms planes
+kernel 245 ms planes
+kernel 235 ms planes
+kernel 234 ms planes
+kernel 241 ms planes
+kernel 243 ms planes
+kernel 230 ms planes
+kernel 233 ms planes
+kernel 230 ms planes
+kernel 239 ms planes
+kernel 228 ms planes
+kernel 227 ms planes
+kernel 227 ms planes
+kernel 241 ms planes
+kernel 239 ms planes
+kernel 232 ms planes
+kernel 232 ms planes
+kernel 237 ms planes
+kernel 238 ms planes
+kernel 232 ms planes
+kernel 228 ms planes
+kernel 236 ms planes
+kernel 238 ms planes
+kernel 232 ms planes
+kernel 223 ms planes
+216836 tt: block: planes checked
+kernel 26 ms blocks
+216862 tt: block: blocks checked
+kernel 31 ms block value
+216895 tt: block: done
+tt: block rule, node 9: blocks of 2^8, 64 of them, 16384 entries, 8 planes
+216897 tt: nodes done
+kernel 47 ms goal by truth table
+kernel 20 ms path

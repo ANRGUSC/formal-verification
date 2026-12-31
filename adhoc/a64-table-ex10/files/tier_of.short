@@ -1,0 +1,58 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+bounds: 5 facts, lower #[65536], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+bounds fact: (BitVec.setWidth 64 x0).toNat = x0.toNat % 2 ^ 64
+bounds fact: x0.toNat < 2 ^ 32
+bounds fact: (BitVec.toNat b + 8192) % 16 = 0
+bounds fact: BitVec.toNat b + 8192 < 2 ^ 64
+bounds fact: 1 ≤ x0.toNat / 2 ^ 16
+kernel 14 ms path
+kernel 0 ms packed
+kernel 29 ms largest entry
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: bits 16, nodes 54, facts 2
+tt: table index of 13 bits
+tt: bits 16, nodes 53, facts 1
+192843 tt: block: start, table node 22
+kernel 0 ms packed
+omega over facts: omega could not prove the goal: a possible counterexample may satisfy the constraints   0 ≤ c ≤ 63   0 ≤ c ≤ 63   64 ≤ c + 64*d ≤ 65535   0 ≤ c + 64*d ≤ 65535 where  c := ↑(BitVec.setWidth 6 x0).toNat  d := ↑x0.toNat / 64
+192988 tt: block: first entries of 1024 blocks
+kernel 0 ms packed
+193534 tt: block: values of 8064 entries
+193593 tt: block: tables
+kernel 241 ms planes
+kernel 240 ms planes
+kernel 230 ms planes
+kernel 244 ms planes
+kernel 232 ms planes
+kernel 232 ms planes
+kernel 234 ms planes
+kernel 241 ms planes
+kernel 236 ms planes
+kernel 238 ms planes
+kernel 229 ms planes
+kernel 234 ms planes
+kernel 234 ms planes
+kernel 228 ms planes
+kernel 225 ms planes
+kernel 152 ms planes
+197269 tt: block: planes checked
+kernel 64 ms blocks
+kernel 65 ms blocks
+kernel 67 ms blocks
+kernel 67 ms blocks
+kernel 62 ms blocks
+kernel 63 ms blocks
+kernel 58 ms blocks
+kernel 60 ms blocks
+197778 tt: block: blocks checked
+kernel 151 ms block value
+197937 tt: block: done
+tt: block rule, node 28: blocks of 2^6, 1024 of them, 8064 entries, 8 planes
+197941 tt: nodes done
+kernel 35 ms goal by truth table
+kernel 50 ms path
