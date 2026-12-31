@@ -1,0 +1,10 @@
+{
+ "tool": "wasm2lean",
+ "commit": "762c9377913187fa11297da1369d3953f6086bde",
+ "script": "scratch/bd.sh",
+ "args": [
+  "D45"
+ ],
+ "build": true,
+ "minutes": 20
+}
