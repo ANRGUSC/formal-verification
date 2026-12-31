@@ -1,0 +1,9 @@
+/tmp/adhoc-layer_weight/Proof/Image_meets.lean:10:74: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/adhoc-layer_weight/Proof/Image_fails.lean:10:76: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 7.8, "peak_mb": 1763, "label": "inconclusive", "cause": "a proof step failed", "elf_sha256": "853b84b9dcd0736d45e028c85d1cc996dd555daaeee5474a920e654549d77a6c", "bytes_checked": 100052, "prover_sha256": "a9bd16b67e5d09af09c882f342f45b6f0a2c9c05e83925ce3dc4dbe56dfcc72b", "prover_commit": "52f5dd3cc454e25597b4609894e97b475918b04f", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e

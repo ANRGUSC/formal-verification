@@ -1,0 +1,18 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat a0
+post goal case refine_2
+bounds: 6 facts, lower #[100000], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+bounds: numbers of the contract [4294967295]
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat a0
+post goal case refine_2
+615074 cut: 1 values of tables
+615119 cut: values [10, 35, 14, 46, 25, 57, 36, 15]
