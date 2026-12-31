@@ -1,0 +1,36 @@
+{
+ "name": "rc24-head-loop",
+ "tool": "cortexm2lean",
+ "tool_commit": "c780c02c99b4d9724d1de04920ad72e713c9d7f4",
+ "script": "scratch/try.sh",
+ "stage": "script",
+ "args": [
+  "loop3_ok",
+  "loop3_bad",
+  "loopn_ok",
+  "loopn_bad"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 33.4,
+ "lines_total": 92,
+ "output_bytes_total": 7924,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2300,
+ "cgroup_peak_mb": 2375,
+ "oom_kills": 0,
+ "lines_left_out": 40,
+ "lines_published": 40,
+ "files": [
+  "all.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52971279633,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52971279633",
+ "runner_result": "success"
+}

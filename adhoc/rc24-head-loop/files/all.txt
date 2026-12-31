@@ -1,0 +1,92 @@
+loop3_ok armv6m exit 1 seconds 3
+      3 call joined: 4 paths, result leading zeros
++ BitVec.clz (7#32 &&& x0 >>> 6)).toNat
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmp.iL1MRCWKP4/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 2.2, "peak_mb": 1534, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "a420c01ec8b9520008680c7e24e4d6ed86cffa63153a6819ad956a2294a792a0", "bytes_checked": 64, "prover_sha256": "983df1ef9d8bd626dec28d729437b5d137df786264dddcb947c37d4dc553628e", "prover_commit": "16a8ccc9e32270f5bd710bd8a17a1c457c9c19b6", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.iL1MRCWKP4/Proof/Image_meets.lean
+
+----
+loop3_ok armv7m exit 1 seconds 2
+      3 call joined: 4 paths, result leading zeros
++ BitVec.clz (x0 >>> 6 &&& 7#32)).toNat
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmp.WWxA6oRFnW/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 2.2, "peak_mb": 1534, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "570218f1f447110abe3c808d99e1d67cff7cc66f2ce4a45ddaebaaf6ec5d5c54", "bytes_checked": 68, "prover_sha256": "983df1ef9d8bd626dec28d729437b5d137df786264dddcb947c37d4dc553628e", "prover_commit": "16a8ccc9e32270f5bd710bd8a17a1c457c9c19b6", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.WWxA6oRFnW/Proof/Image_meets.lean
+
+----
+loop3_bad armv6m exit 1 seconds 6
+      3 call joined: 4 paths, result leading zeros
+x0 >>> 6)).toNat
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 2.2, "peak_mb": 1534, "check_seconds": 2.5, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "2b74a9c4614d900a1dbdc5bc6a6995746bc335c808f676a6c2445388f54fa2c5", "bytes_checked": 64, "prover_sha256": "983df1ef9d8bd626dec28d729437b5d137df786264dddcb947c37d4dc553628e", "prover_commit": "16a8ccc9e32270f5bd710bd8a17a1c457c9c19b6", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.XoA9cTlggI/Proof/Image_fails.lean
+
+----
+loop3_bad armv7m exit 1 seconds 5
+      3 call joined: 4 paths, result leading zeros
+&&& 7#32)).toNat
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 2.2, "peak_mb": 1534, "check_seconds": 2.6, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "e06913be962eda01ae5f76dac1093a5fde1bcdf247a12e0883518fb970fb4b46", "bytes_checked": 68, "prover_sha256": "983df1ef9d8bd626dec28d729437b5d137df786264dddcb947c37d4dc553628e", "prover_commit": "16a8ccc9e32270f5bd710bd8a17a1c457c9c19b6", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.eDcg5oH1kZ/Proof/Image_fails.lean
+
+----
+loopn_ok armv6m exit 1 seconds 4
+      1 call joined: 4 paths, result leading zeros
+(BitVec.clz (7#32 &&& x0)).toNat ≤ 32
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmp.Uly5gOwJ9h/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 2.8, "peak_mb": 1534, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "8ed8b5f0c237922ce960a2a3c4cfced0fc2b4677bdc88d935a547c05416a2366", "bytes_checked": 70, "prover_sha256": "983df1ef9d8bd626dec28d729437b5d137df786264dddcb947c37d4dc553628e", "prover_commit": "16a8ccc9e32270f5bd710bd8a17a1c457c9c19b6", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.Uly5gOwJ9h/Proof/Image_meets.lean
+
+----
+loopn_ok armv7m exit 1 seconds 3
+      1 call joined: 4 paths, result leading zeros
+(BitVec.clz (x0 &&& 7#32)).toNat ≤ 32
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmp.1JgcPzxF7n/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 2.7, "peak_mb": 1535, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "3815839180134af75dfacaa71414f58019caeffbecb06a274675ba9730308ef8", "bytes_checked": 72, "prover_sha256": "983df1ef9d8bd626dec28d729437b5d137df786264dddcb947c37d4dc553628e", "prover_commit": "16a8ccc9e32270f5bd710bd8a17a1c457c9c19b6", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.1JgcPzxF7n/Proof/Image_meets.lean
+
+----
+loopn_bad armv6m exit 1 seconds 5
+      1 call joined: 4 paths, result leading zeros
+0)).toNat ≤ 31
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.8, "peak_mb": 1537, "check_seconds": 2.5, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "94de68319233d05551a206d57095a1a808693e2c67c2152873ca1d28a32e2c20", "bytes_checked": 70, "prover_sha256": "983df1ef9d8bd626dec28d729437b5d137df786264dddcb947c37d4dc553628e", "prover_commit": "16a8ccc9e32270f5bd710bd8a17a1c457c9c19b6", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.hOTSOGnWtW/Proof/Image_fails.lean
+
+----
+loopn_bad armv7m exit 1 seconds 5
+      1 call joined: 4 paths, result leading zeros
+2)).toNat ≤ 31
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+'Proof.Image.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+fails; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.8, "peak_mb": 1537, "check_seconds": 2.5, "label": "contradicted", "claim": "fails", "axioms": ["Classical.choice", "Quot.sound", "propext"], "input": "found", "elf_sha256": "01923292004526054ae77e2be5753222db60a3feb17031a119e700dafce3b0a4", "bytes_checked": 72, "prover_sha256": "983df1ef9d8bd626dec28d729437b5d137df786264dddcb947c37d4dc553628e", "prover_commit": "16a8ccc9e32270f5bd710bd8a17a1c457c9c19b6", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.etV929sqyF/Proof/Image_fails.lean
+
+----
