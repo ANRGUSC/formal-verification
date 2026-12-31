@@ -1,0 +1,15 @@
+loops: 0 summaries, 6 trial runs, at most 84 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets any data; data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 25.9, "peak_mb": 2428, "callable": true, "check_seconds": 9.1, "label": "unconditional", "claim": "meets any data", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "184504c2df9856c1224b0e7a490508ec80994b22359cb56d9e9a6b7286f5a90e", "bytes_checked": 61, "prover_sha256": "5c7adbe07cb843759878f93e2b8a38cf0ed1bf6f466c9ab9a89e72e064c0846b", "prover_commit": "b4b5c40b34d4e5cd9afd08c70ab55ab1c815ef44", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.rBUi8n8fF7/hash_start/Proof/Image_callable.lean
+---- trace
+loop 268435480: no summary: a loop reads what it stores
+loop 268435480: a way through: #[¬253#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base (fD 0), Arm64.Prove.Mm.base fS,
+loop 268435480: a way through: #[¬252#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base (fD 0), Arm64.Prove.Mm.base fS,
+loop 268435480: no summary with a counter in memory: a register depends on its value before
+loop 268435480: a way through: #[¬251#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base (fD 0), Arm64.Prove.Mm.base fS,
