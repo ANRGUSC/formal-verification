@@ -1,0 +1,33 @@
+{
+ "name": "rv-d45-piece10",
+ "tool": "rv2lean",
+ "tool_commit": "9512be4f09bb9b64888d002a9bb9d92aef8b1068",
+ "script": "scratch/rounds.sh",
+ "stage": "script",
+ "args": [
+  "piece"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 280.4,
+ "lines_total": 2,
+ "output_bytes_total": 229,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1346,
+ "cgroup_peak_mb": 1920,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 2,
+ "files": [
+  "piece.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52967272437,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52967272437",
+ "runner_result": "success"
+}
