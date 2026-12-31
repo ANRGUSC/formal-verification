@@ -1,0 +1,35 @@
+{
+ "name": "a64-d45-t1",
+ "tool": "arm2lean",
+ "tool_commit": "36436171225f2440b71dd8a2023be036fa433075",
+ "script": "scratch/tests.sh",
+ "stage": "script",
+ "args": [
+  "test_rounds",
+  "test_rounds_refuse"
+ ],
+ "build": false,
+ "minutes": 25,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 289.4,
+ "lines_total": 5,
+ "output_bytes_total": 77,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2356,
+ "cgroup_peak_mb": 2835,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 5,
+ "files": [
+  "e.txt",
+  "tests.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53049209009,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53049209009",
+ "runner_result": "success"
+}

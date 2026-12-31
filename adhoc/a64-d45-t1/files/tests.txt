@@ -1,0 +1,46 @@
+test_rounds (tests.test_prove.Prove.test_rounds)
+The run by rounds is for a recursive precondition and a loop, and nothing else, and it comes after the proof without rounds. ... 
+  test_rounds (tests.test_prove.Prove.test_rounds) [a loop, but no recursion]
+The run by rounds is for a recursive precondition and a loop, and nothing else, and it comes after the proof without rounds. ... FAIL
+
+======================================================================
+FAIL: test_rounds (tests.test_prove.Prove.test_rounds) [a loop, but no recursion]
+The run by rounds is for a recursive precondition and a loop, and nothing else, and it comes after the proof without rounds.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/formal-verification/formal-verification/tool/tests/test_prove.py", line 478, in test_rounds
+    self.assertEqual((row['label'], kind in out), ('unconditional', False), out)
+AssertionError: Tuples differ: ('unconditional', True) != ('unconditional', False)
+
+First differing element 1:
+True
+False
+
+- ('unconditional', True)
+?                   ^^^
+
++ ('unconditional', False)
+?                   ^^^^
+ : recursive precondition and a loop: 40 s or 3000 MB for the proof without rounds
+loops: 0 summaries, 0 trial runs, at most 0 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 1.8, "peak_mb": 1575, "callable": true, "check_seconds": 3.6, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "cef804ba6ed2c8f97da6d85425902e288cf9174ebd7c4ad6639dda028c9441c9", "bytes_checked": 36, "prover_sha256": "c3e66e3b3885eb722267ef063d91597d855e0a693d44957e602612ac01d1f48e", "prover_commit": "36436171225f2440b71dd8a2023be036fa433075", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp9wqjbzf5/Proof/Image_callable.lean
+
+
+----------------------------------------------------------------------
+Ran 1 test in 115.153s
+
+FAILED (failures=1)
+test_rounds_refuse (tests.test_prove.Prove.test_rounds_refuse)
+Contracts of `first_digit` that are wrong, by rounds alone (`prove_contract_rounds`): the true one is proved that way. ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 101.798s
+
+OK
