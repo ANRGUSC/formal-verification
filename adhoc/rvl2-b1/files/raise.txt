@@ -1,0 +1,41 @@
+Build completed successfully (22 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "95432ec7ce3d91718839baf1b9cede632223287e92f317c8d6993b3b813ed892"}
+{
+ "id": "raise",
+ "elf_sha256": "95432ec7ce3d91718839baf1b9cede632223287e92f317c8d6993b3b813ed892",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 594,
+  "omega": 50,
+  "omega_ms": 573,
+  "paths": 2,
+  "steps": 14,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 207,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 841,
+  "omega": 53,
+  "omega_ms": 598,
+  "paths": 2,
+  "steps": 14,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "a317a8a0d4b45aec3cae4271939928ecba456a103398f14e4e8f4c7c05240b26",
+ "seconds": 4.3
+}

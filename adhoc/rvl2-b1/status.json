@@ -1,0 +1,38 @@
+{
+ "name": "rvl2-b1",
+ "tool": "rv2lean",
+ "tool_commit": "01051844f57f23d9b807ea298fe3ac1f90e0e6c7",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [
+  "tail",
+  "raise",
+  "parts"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 146.1,
+ "lines_total": 4,
+ "output_bytes_total": 46,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2138,
+ "cgroup_peak_mb": 2536,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 4,
+ "files": [
+  "build.txt",
+  "parts.txt",
+  "raise.txt",
+  "tail.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52940806585,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52940806585",
+ "runner_result": "success"
+}
