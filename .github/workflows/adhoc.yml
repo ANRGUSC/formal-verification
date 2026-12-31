@@ -1,0 +1,137 @@
+# A script from an agent's branch of one of the four CC2Lean tools, on a hosted runner. A pushed file adhoc/NAME.json is the request:
+# see HOSTED-ROWS.md, "Scripts on hosted runners". For own examples, attack functions, traces and builds of the development campaign.
+#
+# Rules of this mode:
+# - This repository is PUBLIC, and so are requests, script paths, the job's log and everything that comes back. A script must not print
+#   or write anything that should not be public: no secrets (the job has none), nothing from held-out data (it is not in this repository
+#   and must never be fetched), and no input that a search found for a function other than the five known contract conflicts
+#   (D12, D13, D14, D15, D35): such an input may show a fault of another project (the rule of ci/rows.py).
+# - The job `run` executes code from a branch of ANRGUSC/<tool>, which only campaign agents can push to. It has `contents: read`, gets no
+#   token and no secret in any step, and does not write its script's output to the log. The job `publish` is the only one that may write,
+#   only to the branch cc2lean-dev-results, and it never runs code from a tool's branch: it treats the result as data.
+# - The only trigger is a push to cc2lean-dev-kit, which only collaborators can make. Never add `pull_request`, `pull_request_target` or
+#   `workflow_dispatch` with free inputs here, and never make it runnable from a fork.
+# - Proof rows of the cohort stay with rows.yml. Results of this mode are for diagnosis and for own examples; they are never scorecard evidence.
+name: adhoc
+on:
+  push:
+    branches: [cc2lean-dev-kit]
+    paths: ['adhoc/**']
+permissions:
+  contents: read
+defaults:
+  run:
+    shell: bash
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    permissions:
+      contents: read
+    outputs:
+      name: ${{ steps.plan.outputs.name }}
+      tool: ${{ steps.plan.outputs.tool }}
+      commit: ${{ steps.plan.outputs.commit }}
+      script: ${{ steps.plan.outputs.script }}
+    env:
+      RESULTS: results/adhoc
+    steps:
+      - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5.0.1
+        with:
+          persist-credentials: false
+      - name: The request that this push added
+        id: plan
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          git fetch -q --depth 1 origin "$BEFORE"
+          git diff -z --name-only --diff-filter=A "$BEFORE" "$AFTER" -- adhoc/ > "$RUNNER_TEMP/files"
+          python3 ci/adhoc.py plan "$RUNNER_TEMP/files"
+      - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5.0.1
+        with:
+          repository: ANRGUSC/${{ steps.plan.outputs.tool }}
+          ref: ${{ steps.plan.outputs.commit }}
+          path: tool
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+      - name: Compiled prover and images of this commit, if a row run made them (read only)
+        id: rows-cache
+        if: steps.plan.outputs.build == 'true'
+        uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        with:
+          path: |
+            tool/${{ steps.plan.outputs.lake }}
+            images
+          key: rows-${{ steps.plan.outputs.tool }}-${{ steps.plan.outputs.commit }}-${{ hashFiles('ci/build.sh', 'ci/images.py', 'ci/setup.sh', 'dev-v1/SHA256SUMS') }}
+      - name: The same, if an earlier script run made them
+        id: own-cache
+        if: steps.plan.outputs.build == 'true' && steps.rows-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        with:
+          path: |
+            tool/${{ steps.plan.outputs.lake }}
+            images
+          key: adhoc-${{ steps.plan.outputs.tool }}-${{ steps.plan.outputs.commit }}-${{ hashFiles('ci/build.sh', 'ci/images.py', 'ci/setup.sh', 'dev-v1/SHA256SUMS') }}
+      - name: Toolchains
+        env:
+          TOOL: ${{ steps.plan.outputs.tool }}
+        run: ci/step.sh toolchains ci/setup.sh "$TOOL" tool
+      - name: Build the prover and the images as the row jobs do, check the image hashes
+        if: steps.plan.outputs.build == 'true'
+        env:
+          TOOL: ${{ steps.plan.outputs.tool }}
+        run: ci/step.sh build ci/build.sh "$TOOL" tool
+      # saved before the script runs, and under a key that rows.yml never reads: a script cannot change what a row job uses
+      - name: Keep the build for later script runs of this commit
+        if: steps.plan.outputs.build == 'true' && steps.rows-cache.outputs.cache-hit != 'true' && steps.own-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        with:
+          path: |
+            tool/${{ steps.plan.outputs.lake }}
+            images
+          key: adhoc-${{ steps.plan.outputs.tool }}-${{ steps.plan.outputs.commit }}-${{ hashFiles('ci/build.sh', 'ci/images.py', 'ci/setup.sh', 'dev-v1/SHA256SUMS') }}
+      # no token and no secret in this step. The script's output stays in a file on the runner: only the cleaned end of it is shown and uploaded
+      - name: Run the script on two cores
+        env:
+          TOOL: ${{ steps.plan.outputs.tool }}
+          TOOL_COMMIT: ${{ steps.plan.outputs.commit }}
+          ADHOC_NAME: ${{ steps.plan.outputs.name }}
+          ADHOC_SCRIPT: ${{ steps.plan.outputs.script }}
+          ADHOC_ARGS: ${{ steps.plan.outputs.args }}
+          ADHOC_BUILD: ${{ steps.plan.outputs.build }}
+          ADHOC_MINUTES: ${{ steps.plan.outputs.minutes }}
+        run: python3 ci/adhoc.py run tool "$RESULTS"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always() && steps.plan.outputs.name != ''
+        with:
+          name: adhoc-${{ steps.plan.outputs.name }}
+          path: results/adhoc
+          if-no-files-found: ignore
+          retention-days: 30
+  publish:
+    # The only job that may write, and only to the branch cc2lean-dev-results. It runs no code from a tool's branch.
+    needs: run
+    if: always() && needs.run.outputs.name != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@634f93cb2916e3fdff6788551b99b062d0335ce0 # v5.0.0
+        continue-on-error: true
+        with:
+          name: adhoc-${{ needs.run.outputs.name }}
+          path: artifact
+      - run: mkdir -p artifact && ci/adhoc_publish.sh artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ADHOC_NAME: ${{ needs.run.outputs.name }}
+          TOOL: ${{ needs.run.outputs.tool }}
+          TOOL_COMMIT: ${{ needs.run.outputs.commit }}
+          ADHOC_SCRIPT: ${{ needs.run.outputs.script }}
+          RUN_RESULT: ${{ needs.run.result }}
