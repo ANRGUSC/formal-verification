@@ -1,0 +1,8 @@
+# cb-room-7b
+
+cortexm2lean armv7m at `0d1e33d6936a76452f350634141cb1fdad7c2e58`, [run 52908705651](https://github.com/ANRGUSC/formal-verification/actions/runs/52908705651). Hosted times are from another CPU than the local scorecard runs.
+
+| id | label | judge | seconds | judge s | peak MB | cause |
+|---|---|---|---|---|---|---|
+| D01 | no row | | | | | the setup or the driver failed |
+| D42 | no row | | | | | the setup or the driver failed |
