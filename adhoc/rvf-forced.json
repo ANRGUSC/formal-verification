@@ -1,0 +1,17 @@
+{
+ "tool": "rv2lean",
+ "commit": "ef5aaf837cff773e64197d5ee0cf25934cbc6f07",
+ "script": "scratch/ctl.sh",
+ "args": [
+  "forced",
+  "pennant",
+  "blind",
+  "knit",
+  "join",
+  "even",
+  "tape",
+  "badge"
+ ],
+ "build": true,
+ "minutes": 20
+}
