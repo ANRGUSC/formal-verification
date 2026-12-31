@@ -1,0 +1,36 @@
+{
+ "name": "a64d31-mem2",
+ "tool": "arm2lean",
+ "tool_commit": "b205a4eb9329e9a1df033f7ed459aca727b7f2c9",
+ "script": "scratch/mem.sh",
+ "stage": "script",
+ "args": [
+  "D31",
+  "sync"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 291.1,
+ "lines_total": 2,
+ "output_bytes_total": 11,
+ "memory_limit_mb": 6144,
+ "peak_mb": 995,
+ "cgroup_peak_mb": 1114,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "mem.txt",
+  "row.txt",
+  "steps.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53010119310,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53010119310",
+ "runner_result": "success"
+}

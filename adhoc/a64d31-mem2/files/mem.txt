@@ -1,0 +1,143 @@
+at 0 s 0 MB step  log 0 lines kernel 0  last 
+at 2 s 314 MB step  log 0 lines kernel 0  last 
+at 4 s 1421 MB step  log 0 lines kernel 0  last 
+at 6 s 1567 MB step 12 log 77 lines kernel 1 kernel 17 ms path last 
+at 8 s 1708 MB step 12 log 83 lines kernel 7 kernel 6 ms largest entry last 
+at 10 s 1694 MB step 15 log 93 lines kernel 7 kernel 6 ms largest entry last 
+at 12 s 1700 MB step 15 log 93 lines kernel 7 kernel 6 ms largest entry last 
+at 14 s 1895 MB step 15 log 111 lines kernel 25 kernel 53 ms largest entry last 
+at 16 s 1892 MB step 15 log 143 lines kernel 55 kernel 8 ms largest entry last 
+at 18 s 1893 MB step 23 log 152 lines kernel 55 kernel 8 ms largest entry last 
+at 20 s 1967 MB step 23 log 159 lines kernel 62 kernel 97 ms largest entry last 
+at 22 s 1971 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 24 s 1978 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 26 s 1981 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 28 s 1989 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 31 s 1993 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 33 s 1993 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 35 s 2000 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 37 s 2003 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 39 s 2006 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 41 s 2012 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 43 s 2015 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 45 s 2014 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 47 s 2013 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 49 s 2017 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 51 s 2017 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 53 s 2019 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 55 s 2019 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 57 s 2023 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 59 s 2025 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 61 s 2025 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 63 s 2030 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 65 s 2031 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 67 s 2032 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 69 s 2032 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 71 s 2034 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 73 s 2037 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 75 s 2038 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 77 s 2040 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 79 s 2040 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 81 s 2043 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 83 s 2048 MB step 39 log 305 lines kernel 65 kernel 16 ms largest entry last 
+at 85 s 2057 MB step 39 log 306 lines kernel 65 kernel 16 ms largest entry last 
+at 87 s 2060 MB step 39 log 306 lines kernel 65 kernel 16 ms largest entry last 
+at 90 s 2074 MB step 39 log 306 lines kernel 65 kernel 16 ms largest entry last 
+at 92 s 2095 MB step 39 log 306 lines kernel 65 kernel 16 ms largest entry last 
+at 94 s 2157 MB step 39 log 306 lines kernel 65 kernel 16 ms largest entry last 
+at 96 s 2155 MB step 39 log 306 lines kernel 65 kernel 16 ms largest entry last 
+at 98 s 2147 MB step 39 log 306 lines kernel 65 kernel 16 ms largest entry last 
+at 100 s 2141 MB step 39 log 306 lines kernel 65 kernel 16 ms largest entry last 
+at 102 s 2134 MB step 39 log 306 lines kernel 65 kernel 16 ms largest entry last 
+at 104 s 2128 MB step 39 log 306 lines kernel 65 kernel 16 ms largest entry last 
+at 106 s 2122 MB step 39 log 306 lines kernel 65 kernel 16 ms largest entry last 
+at 108 s 2117 MB step 39 log 306 lines kernel 65 kernel 16 ms largest entry last 
+at 110 s 2110 MB step 39 log 306 lines kernel 65 kernel 16 ms largest entry last 
+at 112 s 2108 MB step 39 log 306 lines kernel 65 kernel 16 ms largest entry last 
+at 114 s 2106 MB step 39 log 306 lines kernel 65 kernel 16 ms largest entry last 
+at 116 s 2004 MB step 39 log 333 lines kernel 66 kernel 0 ms packed last tt block first entries of 4352 blocks
+at 118 s 2060 MB step 39 log 335 lines kernel 68 kernel 298 ms packed last tt block first entries of 4352 blocks
+at 120 s 2133 MB step 39 log 335 lines kernel 68 kernel 298 ms packed last tt block first entries of 4352 blocks
+at 122 s 2103 MB step 39 log 335 lines kernel 68 kernel 298 ms packed last tt block first entries of 4352 blocks
+at 124 s 2089 MB step 39 log 335 lines kernel 68 kernel 298 ms packed last tt block first entries of 4352 blocks
+at 126 s 2089 MB step 39 log 335 lines kernel 68 kernel 298 ms packed last tt block first entries of 4352 blocks
+at 128 s 2082 MB step 39 log 335 lines kernel 68 kernel 298 ms packed last tt block first entries of 4352 blocks
+at 130 s 2063 MB step 39 log 335 lines kernel 68 kernel 298 ms packed last tt block first entries of 4352 blocks
+at 132 s 2094 MB step 39 log 337 lines kernel 68 kernel 298 ms packed last tt block tables
+at 134 s 2231 MB step 39 log 344 lines kernel 75 kernel 233 ms planes last tt block tables
+at 136 s 2202 MB step 39 log 352 lines kernel 83 kernel 232 ms planes last tt block tables
+at 138 s 2166 MB step 39 log 360 lines kernel 91 kernel 220 ms planes last tt block tables
+at 140 s 2170 MB step 39 log 369 lines kernel 100 kernel 211 ms planes last tt block tables
+at 142 s 2167 MB step 39 log 378 lines kernel 110 kernel 264 ms planes last tt block tables
+at 144 s 2169 MB step 39 log 387 lines kernel 118 kernel 252 ms planes last tt block tables
+at 147 s 2167 MB step 39 log 396 lines kernel 127 kernel 252 ms planes last tt block tables
+at 149 s 2168 MB step 39 log 405 lines kernel 136 kernel 221 ms planes last tt block tables
+at 151 s 2171 MB step 39 log 414 lines kernel 145 kernel 224 ms planes last tt block tables
+at 153 s 2174 MB step 39 log 424 lines kernel 155 kernel 198 ms planes last tt block tables
+at 155 s 2155 MB step 39 log 445 lines kernel 175 kernel 67 ms blocks last tt block planes checked
+at 157 s 2211 MB step 39 log 469 lines kernel 196 kernel 129 ms block value last tt block rule
+at 159 s 2210 MB step 39 log 469 lines kernel 196 kernel 129 ms block value last tt block rule
+at 161 s 2163 MB step 39 log 469 lines kernel 196 kernel 129 ms block value last tt block rule
+at 163 s 2178 MB step 39 log 469 lines kernel 196 kernel 129 ms block value last tt block rule
+at 165 s 2189 MB step 39 log 469 lines kernel 196 kernel 129 ms block value last tt block rule
+at 167 s 2190 MB step 39 log 469 lines kernel 196 kernel 129 ms block value last tt block rule
+at 169 s 2191 MB step 39 log 469 lines kernel 196 kernel 129 ms block value last tt block rule
+at 171 s 2189 MB step 39 log 470 lines kernel 196 kernel 129 ms block value last tt block values of 47360 entries
+at 173 s 2189 MB step 39 log 470 lines kernel 196 kernel 129 ms block value last tt block values of 47360 entries
+at 175 s 2189 MB step 39 log 470 lines kernel 196 kernel 129 ms block value last tt block values of 47360 entries
+at 177 s 2189 MB step 39 log 470 lines kernel 196 kernel 129 ms block value last tt block values of 47360 entries
+at 179 s 2188 MB step 39 log 471 lines kernel 196 kernel 129 ms block value last tt block values of 47360 entries
+at 181 s 2446 MB step 39 log 472 lines kernel 197 kernel 1262 ms planes last tt block tables
+at 183 s 2410 MB step 39 log 474 lines kernel 199 kernel 1198 ms planes last tt block tables
+at 185 s 2407 MB step 39 log 475 lines kernel 200 kernel 1249 ms planes last tt block tables
+at 187 s 2352 MB step 39 log 477 lines kernel 202 kernel 1269 ms planes last tt block tables
+at 189 s 2406 MB step 39 log 479 lines kernel 204 kernel 1188 ms planes last tt block tables
+at 191 s 2408 MB step 39 log 480 lines kernel 205 kernel 1213 ms planes last tt block tables
+at 193 s 2407 MB step 39 log 482 lines kernel 207 kernel 1212 ms planes last tt block tables
+at 195 s 2405 MB step 39 log 484 lines kernel 209 kernel 1212 ms planes last tt block tables
+at 197 s 2409 MB step 39 log 485 lines kernel 210 kernel 1261 ms planes last tt block tables
+at 199 s 2357 MB step 39 log 487 lines kernel 212 kernel 1214 ms planes last tt block tables
+at 201 s 2408 MB step 39 log 489 lines kernel 214 kernel 1236 ms planes last tt block tables
+at 204 s 2409 MB step 39 log 490 lines kernel 215 kernel 1175 ms planes last tt block tables
+at 206 s 2441 MB step 39 log 492 lines kernel 217 kernel 1184 ms planes last tt block tables
+at 208 s 2408 MB step 39 log 494 lines kernel 219 kernel 1200 ms planes last tt block tables
+at 210 s 2406 MB step 39 log 496 lines kernel 221 kernel 1183 ms planes last tt block tables
+at 212 s 2407 MB step 39 log 497 lines kernel 222 kernel 1183 ms planes last tt block tables
+at 214 s 2407 MB step 39 log 499 lines kernel 224 kernel 1241 ms planes last tt block tables
+at 216 s 2405 MB step 39 log 501 lines kernel 226 kernel 1196 ms planes last tt block tables
+at 218 s 2408 MB step 39 log 502 lines kernel 227 kernel 1203 ms planes last tt block tables
+at 220 s 2408 MB step 39 log 504 lines kernel 229 kernel 1113 ms planes last tt block tables
+at 222 s 2408 MB step 39 log 506 lines kernel 231 kernel 1124 ms planes last tt block tables
+at 224 s 2406 MB step 39 log 508 lines kernel 233 kernel 1153 ms planes last tt block tables
+at 226 s 2410 MB step 39 log 509 lines kernel 234 kernel 1153 ms planes last tt block tables
+at 228 s 2407 MB step 39 log 511 lines kernel 236 kernel 1180 ms planes last tt block tables
+at 230 s 2407 MB step 39 log 513 lines kernel 238 kernel 1154 ms planes last tt block tables
+at 232 s 2405 MB step 39 log 515 lines kernel 240 kernel 1185 ms planes last tt block tables
+at 234 s 2408 MB step 39 log 516 lines kernel 241 kernel 1151 ms planes last tt block tables
+at 236 s 2408 MB step 39 log 518 lines kernel 243 kernel 1150 ms planes last tt block tables
+at 238 s 2407 MB step 39 log 520 lines kernel 245 kernel 1183 ms planes last tt block tables
+at 240 s 2405 MB step 39 log 522 lines kernel 247 kernel 1182 ms planes last tt block tables
+at 242 s 2408 MB step 39 log 523 lines kernel 248 kernel 1143 ms planes last tt block tables
+at 244 s 2412 MB step 39 log 525 lines kernel 250 kernel 1154 ms planes last tt block tables
+at 246 s 2408 MB step 39 log 527 lines kernel 252 kernel 1168 ms planes last tt block tables
+at 248 s 2406 MB step 39 log 529 lines kernel 254 kernel 1176 ms planes last tt block tables
+at 250 s 2407 MB step 39 log 530 lines kernel 255 kernel 1191 ms planes last tt block tables
+at 252 s 2407 MB step 39 log 532 lines kernel 257 kernel 1200 ms planes last tt block tables
+at 254 s 2405 MB step 39 log 534 lines kernel 259 kernel 1195 ms planes last tt block tables
+at 256 s 2408 MB step 39 log 535 lines kernel 260 kernel 1163 ms planes last tt block tables
+at 258 s 2407 MB step 39 log 537 lines kernel 262 kernel 1177 ms planes last tt block tables
+at 261 s 2407 MB step 39 log 539 lines kernel 264 kernel 1211 ms planes last tt block tables
+at 263 s 2408 MB step 39 log 540 lines kernel 265 kernel 1206 ms planes last tt block tables
+at 265 s 2408 MB step 39 log 542 lines kernel 267 kernel 1176 ms planes last tt block tables
+at 267 s 2408 MB step 39 log 544 lines kernel 269 kernel 1260 ms planes last tt block tables
+at 269 s 2406 MB step 39 log 545 lines kernel 270 kernel 1216 ms planes last tt block tables
+at 271 s 2423 MB step 39 log 547 lines kernel 272 kernel 1188 ms planes last tt block tables
+at 273 s 2431 MB step 39 log 549 lines kernel 274 kernel 1200 ms planes last tt block tables
+at 275 s 2429 MB step 39 log 551 lines kernel 276 kernel 1192 ms planes last tt block tables
+at 277 s 2430 MB step 39 log 552 lines kernel 277 kernel 1196 ms planes last tt block tables
+at 279 s 2430 MB step 39 log 554 lines kernel 279 kernel 1192 ms planes last tt block tables
+at 281 s 2429 MB step 39 log 556 lines kernel 281 kernel 1204 ms planes last tt block tables
+at 283 s 2391 MB step 39 log 557 lines kernel 282 kernel 1198 ms planes last tt block tables
+at 285 s 2391 MB step 39 log 559 lines kernel 284 kernel 1208 ms planes last tt block tables
+at 287 s 2391 MB step 39 log 561 lines kernel 286 kernel 1199 ms planes last tt block tables
+at 289 s 658 MB step 39 log 562 lines kernel 287 kernel 1234 ms planes last tt block tables
