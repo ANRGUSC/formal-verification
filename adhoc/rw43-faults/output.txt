@@ -1,0 +1,17 @@
+[2 lines with terms left out]
+fault own before unconditional
+fault own none accepted ok
+fault own drop refused ok
+fault own rename refused ok
+fault own type refused ok
+fault own value refused ok
+fault own sorry refused ok
+fault own axiom refused ok
+fault D22 before start-data
+fault D22 none accepted ok
+fault D22 drop refused ok
+fault D22 rename refused ok
+fault D22 type refused ok
+fault D22 value refused ok
+fault D22 sorry refused ok
+fault D22 axiom refused ok

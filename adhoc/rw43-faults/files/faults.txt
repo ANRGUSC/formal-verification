@@ -1,0 +1,112 @@
+[
+ [
+  "own",
+  "none",
+  "87 auxiliary theorems, none",
+  {
+   "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "label": "unconditional",
+   "premises": [],
+   "written": [
+    [
+     1032,
+     1036
+    ]
+   ]
+  }
+ ],
+ [
+  "own",
+  "drop",
+  "87 auxiliary theorems, drop",
+  {
+   "refused": "while checking 'M_Route.decode_eq': unknown constant M_Route.chain0"
+  }
+ ],
+ [
+  "own",
+  "rename",
+  "87 auxiliary theorems, rename",
+  {
+   "refused": "while checking 'M_Route.decode_eq': unknown constant M_Route.chain0"
+  }
+ ],
+ [
+  "own",
+  "type",
+  "87 auxiliary theorems, type",
+  {
+   "refused": "while checking 'M_Route.chain0': wrong type"
+  }
+ ],
+ [
+  "own",
+  "value",
+  "87 auxiliary theorems, value",
+  {
+   "refused": "while checking 'M_Route.chain0': wrong type"
+  }
+ ],
+ [
+  "own",
+  "sorry",
+  "87 auxiliary theorems, sorry",
+  {
+   "refused": "Route.fulfilled uses the axiom sorryAx"
+  }
+ ],
+ [
+  "own",
+  "axiom",
+  "87 auxiliary theorems, axiom",
+  {
+   "refused": "Route.fulfilled uses the axiom M_Route.chain0"
+  }
+ ],
+ [
+  "D22",
+  "none",
+  "932 auxiliary theorems, none",
+  "start-data"
+ ],
+ [
+  "D22",
+  "drop",
+  "932 auxiliary theorems, drop",
+  "refused: while checking 'P_D22': unknown constant _private.Proof.0._proof_532"
+ ],
+ [
+  "D22",
+  "rename",
+  "932 auxiliary theorems, rename",
+  "refused: while checking 'P_D22': unknown constant _private.Proof.0._proof_532"
+ ],
+ [
+  "D22",
+  "type",
+  "932 auxiliary theorems, type",
+  "refused: while checking '_private.Proof.0._proof_532': wrong type"
+ ],
+ [
+  "D22",
+  "value",
+  "932 auxiliary theorems, value",
+  "refused: while checking '_private.Proof.0._proof_532': wrong type"
+ ],
+ [
+  "D22",
+  "sorry",
+  "932 auxiliary theorems, sorry",
+  "refused: D22.fulfilled uses the axiom sorryAx"
+ ],
+ [
+  "D22",
+  "axiom",
+  "932 auxiliary theorems, axiom",
+  "refused: D22.fulfilled uses the axiom _private.Proof.0._proof_532"
+ ]
+]

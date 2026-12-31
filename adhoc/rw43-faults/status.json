@@ -1,0 +1,33 @@
+{
+ "name": "rw43-faults",
+ "tool": "wasm2lean",
+ "tool_commit": "a0fb2b9f37061f25e2f56b91a35c0bcf6c0ec7fb",
+ "script": "scratch/rv44/run.sh",
+ "stage": "script",
+ "args": [
+  "faults"
+ ],
+ "build": true,
+ "minutes": 44,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 166.3,
+ "lines_total": 18,
+ "output_bytes_total": 481,
+ "memory_limit_mb": 6144,
+ "peak_mb": 786,
+ "cgroup_peak_mb": 952,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 17,
+ "files": [
+  "faults.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52968876956,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52968876956",
+ "runner_result": "success"
+}
