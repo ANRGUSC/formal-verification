@@ -1,0 +1,49 @@
+{
+ "label": "inconclusive",
+ "sha256": "c5faa12f49a1981deb9588a465ee4535bb080fbd1b09806467224b362633ed5e",
+ "seconds": 293.6,
+ "cpu": 293.8,
+ "rss_mb": 2136.18359375,
+ "stages": {
+  "prove": 293.6,
+  "search": 3.3,
+  "prepare": 0.5
+ },
+ "together": 297.4,
+ "peak_mb": 2136.18359375,
+ "check_clock": "inside the limit",
+ "id": "D01",
+ "cause": "time limit",
+ "commit": "60ad9dd8a539e27f50e876807db0d00ad7f27479",
+ "limit": 300,
+ "search": {
+  "tested": 20000,
+  "intended": 16212,
+  "cause": "no counterexample"
+ },
+ "hosted": {
+  "id": "D01",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "60ad9dd8a539e27f50e876807db0d00ad7f27479",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 293.6,
+  "judge_seconds": null,
+  "peak_mb": 2136,
+  "image_sha256": "c5faa12f49a1981deb9588a465ee4535bb080fbd1b09806467224b362633ed5e",
+  "wall_seconds": 297.7,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- lean.log",
+   "Proof.lean:131: error: time limit",
+   "[1 lines with terms left out]",
+   "note time hyps 75 ms",
+   "[1 lines with terms left out]",
+   "note time search 287273 ms",
+   "[4 lines with terms left out]",
+   "Proof.lean:133: error: [text left out]"
+  ]
+ }
+}
