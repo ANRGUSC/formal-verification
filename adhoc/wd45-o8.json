@@ -1,0 +1,12 @@
+{
+ "tool": "wasm2lean",
+ "commit": "99502ac547e8d05ea7f184ba5e03c5d1c3cfd53c",
+ "script": "scratch/own.sh",
+ "args": [
+  "rounds",
+  "Rounds.test_account",
+  "Rounds.test_table_at_the_end"
+ ],
+ "build": false,
+ "minutes": 20
+}
