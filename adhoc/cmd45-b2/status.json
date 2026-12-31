@@ -1,0 +1,36 @@
+{
+ "name": "cmd45-b2",
+ "tool": "cortexm2lean",
+ "tool_commit": "fbb9bff1fa7c94bf25ab1beb0376b5b6eae6aa97",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [
+  "tank_fill",
+  "armv7m",
+  "scratch/prove.tac",
+  "200"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 40.6,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 451,
+ "cgroup_peak_mb": 825,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53044780165,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53044780165",
+ "runner_result": "success"
+}
