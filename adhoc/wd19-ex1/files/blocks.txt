@@ -1,0 +1,109 @@
+test_clip (__main__.Blocks.test_clip) ... /home/runner/work/formal-verification/formal-verification/tool/bench/test_blocks.py:59: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpkp25vgkh/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(TEXT.format(**f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_blocks.py:61: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpkp25vgkh/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': RETURNS.get(i, 'void')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/formal-verification/formal-verification/tool/bench/contracts/example-lengths/blocks.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpkp25vgkh/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpkp25vgkh/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpkp25vgkh/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:180: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpkp25vgkh/out/check.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'check.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_blocks.py:74: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpkp25vgkh/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(os.path.join(out, 'lean.log')).read() if os.path.exists(os.path.join(out, 'lean.log')) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Clip {'id': 'Clip', 'label': 'unconditional', 'cause': '', 'seconds': 18.8, 'cpu': 20.1, 'rss_mb': 2138.00390625, 'all_lengths': True, 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'premises': [], 'written': [[1024, 1032], [1040, 5040]]}
+ok
+test_length_kept_in_memory (__main__.Blocks.test_length_kept_in_memory) ... /home/runner/work/formal-verification/formal-verification/tool/bench/test_blocks.py:59: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6rpinq7d/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(TEXT.format(**f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_blocks.py:61: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6rpinq7d/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': RETURNS.get(i, 'void')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/formal-verification/formal-verification/tool/bench/contracts/example-lengths/blocks.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6rpinq7d/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6rpinq7d/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6rpinq7d/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:180: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6rpinq7d/out/check.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'check.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_blocks.py:74: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6rpinq7d/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(os.path.join(out, 'lean.log')).read() if os.path.exists(os.path.join(out, 'lean.log')) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Frame {'id': 'Frame', 'label': 'unconditional', 'cause': '', 'seconds': 4.4, 'cpu': 4.9, 'rss_mb': 2015.94140625, 'all_lengths': True, 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'premises': [], 'written': [[1032, 1036]]}
+ok
+test_parts_apart (__main__.Blocks.test_parts_apart) ... /home/runner/work/formal-verification/formal-verification/tool/bench/test_blocks.py:59: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp81sotejm/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(TEXT.format(**f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_blocks.py:61: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp81sotejm/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': RETURNS.get(i, 'void')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/formal-verification/formal-verification/tool/bench/contracts/example-lengths/blocks.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp81sotejm/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp81sotejm/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp81sotejm/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:180: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp81sotejm/out/check.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'check.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_blocks.py:74: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp81sotejm/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(os.path.join(out, 'lean.log')).read() if os.path.exists(os.path.join(out, 'lean.log')) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Slide {'id': 'Slide', 'label': 'unconditional', 'cause': '', 'seconds': 2.8, 'cpu': 3.3, 'rss_mb': 1994.65625, 'all_lengths': True, 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'premises': [], 'written': []}
+ok
+test_two_of_three_ways (__main__.Blocks.test_two_of_three_ways) ... /home/runner/work/formal-verification/formal-verification/tool/bench/test_blocks.py:59: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6_kd_tzr/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(TEXT.format(**f))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_blocks.py:61: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6_kd_tzr/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': RETURNS.get(i, 'void')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/formal-verification/formal-verification/tool/bench/contracts/example-lengths/blocks.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6_kd_tzr/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6_kd_tzr/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6_kd_tzr/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:180: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6_kd_tzr/out/check.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'check.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_blocks.py:74: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6_kd_tzr/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(os.path.join(out, 'lean.log')).read() if os.path.exists(os.path.join(out, 'lean.log')) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Hook {'id': 'Hook', 'label': 'unconditional', 'cause': '', 'seconds': 3.2, 'cpu': 3.6, 'rss_mb': 1981.265625, 'all_lengths': True, 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'premises': [], 'written': [[1036, 1040]]}
+ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 30.628s
+
+OK

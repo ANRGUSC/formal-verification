@@ -1,0 +1,36 @@
+{
+ "name": "wd19-ex1",
+ "tool": "wasm2lean",
+ "tool_commit": "806ccf819e857ef24f597b879866c61a25716e98",
+ "script": "scratch/blocks.sh",
+ "stage": "script",
+ "args": [
+  "Blocks.test_clip",
+  "Blocks.test_length_kept_in_memory",
+  "Blocks.test_parts_apart",
+  "Blocks.test_two_of_three_ways"
+ ],
+ "build": true,
+ "minutes": 25,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 30.7,
+ "lines_total": 10,
+ "output_bytes_total": 2023,
+ "memory_limit_mb": 6144,
+ "peak_mb": 707,
+ "cgroup_peak_mb": 776,
+ "oom_kills": 0,
+ "lines_left_out": 8,
+ "lines_published": 3,
+ "files": [
+  "blocks.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52943582413,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52943582413",
+ "runner_result": "success"
+}
