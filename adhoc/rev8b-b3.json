@@ -1,0 +1,11 @@
+{
+ "tool": "arm2lean",
+ "commit": "9b83e7fa0433e855536b749267ae3c2692d67e0c",
+ "script": "scratch/review-a64-8b/run.sh",
+ "args": [
+  "long_plain",
+  "long_lamp"
+ ],
+ "build": true,
+ "minutes": 35
+}
