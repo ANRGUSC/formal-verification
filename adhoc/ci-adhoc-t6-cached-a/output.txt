@@ -1,0 +1,7 @@
+lean version
+[1 lines with terms left out]
+cohort folder set yes images set yes given inputs set yes
+processors 2
+driver exit status 0
+example sum8 profiles proved 2
+2 of 2 proved

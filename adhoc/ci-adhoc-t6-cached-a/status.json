@@ -1,0 +1,33 @@
+{
+ "name": "ci-adhoc-t6-cached-a",
+ "tool": "cortexm2lean",
+ "tool_commit": "f6e9d99799da11acaf90fb718b1bb1419153aa38",
+ "script": "scratch/ci-adhoc/run.sh",
+ "stage": "script",
+ "args": [
+  "sum8"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 5.7,
+ "lines_total": 7,
+ "output_bytes_total": 256,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4383,
+ "cgroup_peak_mb": 4720,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 7,
+ "files": [
+  "driver.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52936321431,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52936321431",
+ "runner_result": "success"
+}
