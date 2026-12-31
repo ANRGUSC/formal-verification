@@ -1,0 +1,35 @@
+{
+ "name": "cmd45-f1-D45-armv6m",
+ "tool": "cortexm2lean",
+ "tool_commit": "704ab00576c1277dfa8a99fc6163c58cb4348b53",
+ "script": "scratch/many.sh",
+ "stage": "script",
+ "args": [
+  "60",
+  "D45:armv6m"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 19.0,
+ "lines_total": 29,
+ "output_bytes_total": 1047,
+ "memory_limit_mb": 6144,
+ "peak_mb": 408,
+ "cgroup_peak_mb": 486,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 29,
+ "files": [
+  "armv6m-D45.txt",
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53054147511,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53054147511",
+ "runner_result": "success"
+}

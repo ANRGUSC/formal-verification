@@ -1,0 +1,29 @@
+['armv6m D45 inconclusive a proof step failed 17.8 s 1901 MB, check 0 s']
+steps 383 last step at 7.0 0x0
+[1 lines with terms left out]
+slow steps (start s, pc, ms) []
+event 0.1 named 20
+event 4.0 round: proved in 32 ms 1
+event 4.2 named 1
+event 6.0 round: OPEN in 2350 ms 1
+event 7.0 named 13
+event 7.0 round: OPEN in 1242 ms 1
+event 7.0 round: proved in 27 ms 1
+event 7.0 round: proved in 53 ms 1
+event 7.0 round: proved in 73 ms 1
+event 7.0 round: proved in 36 ms 1
+event 7.0 round: proved in 63 ms 1
+event 7.0 round: proved in 65 ms 1
+event 7.0 round: proved in 30 ms 1
+event 7.0 round: proved in 282 ms 1
+event 7.0 round: proved in 294 ms 1
+event 7.0 round: OPEN in 2233 ms 1
+event 7.0 round: OPEN in 2237 ms 1
+event 7.0 round: OPEN in 1129 ms 1
+event 7.0 round: OPEN in 1135 ms 1
+event 7.0 round: proved in 77 ms 1
+event 7.0 round: proved in 79 ms 1
+event 7.0 round: proved in 22 ms 1
+event 7.0 round: proved in 28 ms 1
+event 7.0 round: proved in 22 ms 1
+event 7.0 round: proved in 26 ms 1
