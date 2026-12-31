@@ -1,0 +1,31 @@
+{
+ "name": "ci-adhoc-t10-args-a",
+ "tool": "cortexm2lean",
+ "tool_commit": "e450e0ce5a2c84b3d316db4fc2446ac612227c30",
+ "script": "scratch/ci-adhoc/lines.sh",
+ "stage": "script",
+ "args": [
+  "12"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 0.0,
+ "lines_total": 13,
+ "output_bytes_total": 329,
+ "memory_limit_mb": 6144,
+ "peak_mb": 0,
+ "cgroup_peak_mb": 1,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 13,
+ "files": [],
+ "files_skipped": [],
+ "run_id": 52937144868,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52937144868",
+ "runner_result": "success"
+}
