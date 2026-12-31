@@ -1,0 +1,10 @@
+{
+ "tool": "arm2lean",
+ "commit": "719ee71411d5610b10502f4a03a09f3fe7287812",
+ "script": "scratch/ex.sh",
+ "args": [
+  "seat_zone"
+ ],
+ "build": false,
+ "minutes": 20
+}
