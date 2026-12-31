@@ -1,0 +1,41 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "inconclusive",
+ "cause": "proof: time limit",
+ "seconds": {
+  "build": 0.0,
+  "import": 2.7,
+  "contract": 0.2,
+  "load": 2.3,
+  "compare": 0.9,
+  "prove": 300.1,
+  "together": 300.1
+ },
+ "elf_sha256": "ed0450412e066784f0a4b18f25938540e89b8c88f8f4136fc36421cae8150d77",
+ "searched": "search: time limit",
+ "hosted": {
+  "id": "D42",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "51ee69c89b30878b7c97cbc88adfcad388a40110",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 300.1,
+  "judge_seconds": null,
+  "peak_mb": 2361,
+  "image_sha256": "ed0450412e066784f0a4b18f25938540e89b8c88f8f4136fc36421cae8150d77",
+  "wall_seconds": 306.4,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": [
+   "-- D42.probe.log",
+   "contract-run frame 84 leaf_ms 0 ms 3871 omega 736 omega_ms 3115 paths 33 steps 17579",
+   "ProbeD42.lean:23: warning: declaration uses `sorry`",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]"
+  ]
+ }
+}

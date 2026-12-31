@@ -1,0 +1,41 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "inconclusive",
+ "cause": "symbolic run: more than 400000 symbolic steps",
+ "seconds": {
+  "build": 0.0,
+  "import": 1.7,
+  "contract": 0.4,
+  "load": 1.1,
+  "compare": 2.8,
+  "prove": 79.3,
+  "together": 165.6,
+  "search": 86.3
+ },
+ "elf_sha256": "72e2128a066e692df7b874611f58d4603f2d74b24612586a20ecc0dafe634dec",
+ "searched": 6182,
+ "hosted": {
+  "id": "D04",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "51ee69c89b30878b7c97cbc88adfcad388a40110",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 165.6,
+  "judge_seconds": null,
+  "peak_mb": 4070,
+  "image_sha256": "72e2128a066e692df7b874611f58d4603f2d74b24612586a20ecc0dafe634dec",
+  "wall_seconds": 171.9,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- D04.probe.log",
+   "ProbeD04.lean:28: error: more than 400000 symbolic steps (660 paths done, 4945 calls to omega in 51992 ms)",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]"
+  ]
+ }
+}
