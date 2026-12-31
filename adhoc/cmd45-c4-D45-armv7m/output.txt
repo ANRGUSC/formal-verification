@@ -1,0 +1,130 @@
+steps 1573 last step at 10.8 0x80000c4
+[1 lines with terms left out]
+slow steps (start s, pc, ms) []
+event 0.4 named 9
+event 0.4 dbg 9 names, 11 words, 8 with values, 52 numbers, not understood [] 1
+event 0.4 premise: open in 170 ms 1
+[1 lines with terms left out]
+event 0.4 premise: open in 160 ms 1
+event 0.8 named 7
+[1 lines with terms left out]
+event 0.9 named 7
+[1 lines with terms left out]
+event 1.1 named 7
+[1 lines with terms left out]
+event 1.2 named 7
+[1 lines with terms left out]
+event 1.3 named 7
+[1 lines with terms left out]
+event 1.4 named 7
+[1 lines with terms left out]
+event 1.5 named 7
+[1 lines with terms left out]
+event 1.7 named 7
+[1 lines with terms left out]
+event 1.8 named 7
+[1 lines with terms left out]
+event 1.9 named 7
+[1 lines with terms left out]
+event 2.0 named 7
+[1 lines with terms left out]
+event 2.2 named 7
+[1 lines with terms left out]
+event 2.3 named 7
+[1 lines with terms left out]
+event 2.4 named 7
+[1 lines with terms left out]
+event 2.6 named 7
+[1 lines with terms left out]
+event 2.7 named 7
+[1 lines with terms left out]
+event 2.9 named 7
+[1 lines with terms left out]
+event 3.0 named 7
+[1 lines with terms left out]
+event 3.1 named 7
+[1 lines with terms left out]
+event 3.3 named 7
+[1 lines with terms left out]
+event 3.4 named 7
+[1 lines with terms left out]
+event 3.6 named 7
+[1 lines with terms left out]
+event 3.7 named 7
+[1 lines with terms left out]
+event 3.9 named 7
+[1 lines with terms left out]
+event 4.0 named 7
+[1 lines with terms left out]
+event 4.2 named 7
+[1 lines with terms left out]
+event 4.3 named 7
+[1 lines with terms left out]
+event 4.5 named 7
+[1 lines with terms left out]
+event 4.6 named 7
+[1 lines with terms left out]
+event 4.8 named 7
+[1 lines with terms left out]
+event 4.9 named 7
+[1 lines with terms left out]
+event 5.1 named 7
+[1 lines with terms left out]
+event 5.3 named 7
+[1 lines with terms left out]
+event 5.4 named 7
+[1 lines with terms left out]
+event 5.6 named 7
+[1 lines with terms left out]
+event 5.8 named 7
+[1 lines with terms left out]
+event 5.9 named 7
+[1 lines with terms left out]
+event 6.1 named 7
+[1 lines with terms left out]
+event 6.3 named 7
+[1 lines with terms left out]
+event 6.5 named 7
+[1 lines with terms left out]
+event 6.6 named 7
+[1 lines with terms left out]
+event 6.8 named 7
+[1 lines with terms left out]
+event 7.0 named 7
+[1 lines with terms left out]
+event 7.2 named 7
+[1 lines with terms left out]
+event 7.4 named 7
+[1 lines with terms left out]
+event 7.6 named 7
+[1 lines with terms left out]
+event 7.8 named 7
+[1 lines with terms left out]
+event 8.0 named 7
+[1 lines with terms left out]
+event 8.2 named 7
+[1 lines with terms left out]
+event 8.4 named 7
+[1 lines with terms left out]
+event 8.6 named 7
+[1 lines with terms left out]
+event 8.8 named 7
+[1 lines with terms left out]
+event 9.0 named 7
+[1 lines with terms left out]
+event 9.2 named 7
+[1 lines with terms left out]
+event 9.4 named 7
+[1 lines with terms left out]
+event 9.6 named 7
+[1 lines with terms left out]
+event 9.9 named 7
+[1 lines with terms left out]
+event 10.1 named 7
+[1 lines with terms left out]
+event 10.3 named 7
+[1 lines with terms left out]
+event 10.5 named 7
+[1 lines with terms left out]
+event 10.8 named 7
+[1 lines with terms left out]
