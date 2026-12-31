@@ -1,0 +1,43 @@
+{
+ "bytes_checked": 5176,
+ "cause": "memory limit",
+ "contract_sha256": "bdfd6a3fb8e129254c024a7b0ef0ab68d84964379997d9ed9b6e9b284383e751",
+ "elf_sha256": "ad2be1bc07e93ebe4e9ffce35a35f55f738715ea157dadcc79328f6815649212",
+ "label": "inconclusive",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 6146,
+ "prover_commit": "956324e391adfff9211acb457a32753132ca10f4",
+ "prover_sha256": "476a6e09df02f710e33701f1da0b8c0cfe9008a8fe1bc2e7f2308970018734e5",
+ "runner_commit": "2533ac83420e9cecadc5709901bb37e79d70c1e8",
+ "runner_sha256": "c4f3ec9969bcca1506227ed1fe43ecdee9173d6857268d9ed4cb788ed1c18ae1",
+ "seconds": 211.8,
+ "signature_sha256": "f3db217cf2049135742761c6a836f0eee3a53d41946bc83f62ae760c839d0fd2",
+ "writable_data": true,
+ "hosted": {
+  "id": "D34",
+  "tool": "cortexm2lean",
+  "profile": "armv6m",
+  "tool_commit": "235794f2e192db0405a78bd9dbee0d6cfb1147ca",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 211.8,
+  "judge_seconds": null,
+  "peak_mb": 6146,
+  "image_sha256": "ad2be1bc07e93ebe4e9ffce35a35f55f738715ea157dadcc79328f6815649212",
+  "wall_seconds": 212.7,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- messages.txt",
+   "D34_meets_any.lean:10: error: [text left out]",
+   "[36 lines with terms left out]",
+   "'Cohort.Armv6m.D34.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "[1 lines with terms left out]",
+   "D34_fails.lean:10: error: no counterexample at the edges of the types",
+   "'Cohort.Armv6m.D34.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ]
+ }
+}
