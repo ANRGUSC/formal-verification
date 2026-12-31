@@ -1,0 +1,50 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 200,
+ "label": "unconditional",
+ "cause": "",
+ "seconds": {
+  "build": 0.0,
+  "import": 1.7,
+  "contract": 0.4,
+  "load": 1.1,
+  "compare": 2.8,
+  "prove": 63.5,
+  "together": 63.5,
+  "judge": 8.6,
+  "admit": 0.3
+ },
+ "elf_sha256": "72e2128a066e692df7b874611f58d4603f2d74b24612586a20ecc0dafe634dec",
+ "theorem": "RV2Lean.MeetsD04.meets",
+ "module_sha256": "b0e69a890f99f75b3a9cfbf25b3ea3da9b25c87fb663e4d04b5f8f8fc99051ad",
+ "frame": 32,
+ "hosted": {
+  "id": "D04",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "01051844f57f23d9b807ea298fe3ac1f90e0e6c7",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 63.5,
+  "judge_seconds": 8.6,
+  "peak_mb": 3405,
+  "image_sha256": "72e2128a066e692df7b874611f58d4603f2d74b24612586a20ecc0dafe634dec",
+  "wall_seconds": 78.5,
+  "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+  "cores": "0,2",
+  "log_tail": [
+   "-- D04.log",
+   "contract-run frame 24 leaf_ms 2989 loop_trials 7 loops 7 ms 26744 omega 1385 omega_ms 21984 paths 3 steps 1202",
+   "[2 lines with terms left out]",
+   "-- D04.probe.log",
+   "contract-run frame 24 leaf_ms 0 loop_trials 7 loops 7 ms 21439 omega 1364 omega_ms 19987 paths 3 steps 1202",
+   "ProbeD04.lean:23: warning: declaration uses `sorry`",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]",
+   "-- judge.log",
+   "accepted"
+  ]
+ }
+}

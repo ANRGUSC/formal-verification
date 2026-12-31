@@ -1,0 +1,50 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 200,
+ "label": "unconditional",
+ "cause": "",
+ "seconds": {
+  "build": 0.0,
+  "import": 1.7,
+  "contract": 0.4,
+  "load": 1.1,
+  "compare": 0.7,
+  "prove": 4.1,
+  "together": 4.1,
+  "judge": 4.7,
+  "admit": 0.3
+ },
+ "elf_sha256": "4ff1c78940b909b1ecfcbb55639e9c52ecc86009e07423fbb4953fd2e70480b4",
+ "theorem": "RV2Lean.MeetsD32.meets",
+ "module_sha256": "2277bf8d4b3615fb62c056061941c9dda1412094e65fa7bd51d5c0c3c7821bb5",
+ "frame": 80,
+ "hosted": {
+  "id": "D32",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "01051844f57f23d9b807ea298fe3ac1f90e0e6c7",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 4.1,
+  "judge_seconds": 4.7,
+  "peak_mb": 3395,
+  "image_sha256": "4ff1c78940b909b1ecfcbb55639e9c52ecc86009e07423fbb4953fd2e70480b4",
+  "wall_seconds": 13.2,
+  "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+  "cores": "0,2",
+  "log_tail": [
+   "-- D32.log",
+   "contract-run frame 72 leaf_ms 774 loop_trials 0 loops 0 ms 1022 omega 31 omega_ms 130 paths 4 steps 235",
+   "[2 lines with terms left out]",
+   "-- D32.probe.log",
+   "contract-run frame 72 leaf_ms 0 loop_trials 0 loops 0 ms 90 omega 19 omega_ms 52 paths 4 steps 235",
+   "ProbeD32.lean:23: warning: declaration uses `sorry`",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]",
+   "-- judge.log",
+   "accepted"
+  ]
+ }
+}
