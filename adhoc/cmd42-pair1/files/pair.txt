@@ -1,0 +1,11 @@
+model name	: AMD EPYC 9V74 80-Core Processor
+build fb724dcb7b87688c71bb679ea5160cb42caf03b9 exit 0
+build 9f92d8737713abbe5d37ab2175016c0ff78dd476 exit 0
+fb724dc round 1 armv6m D48 unconditional  125.4 s 2212 MB, check 9.6 s
+9f92d87 round 1 armv6m D48 unconditional  125.1 s 2222 MB, check 10.5 s
+fb724dc round 1 armv6m D22 unconditional  132.2 s 4613 MB, check 12.7 s
+9f92d87 round 1 armv6m D22 unconditional  178.3 s 4568 MB, check 12.8 s
+fb724dc round 2 armv6m D48 unconditional  133.2 s 2213 MB, check 10.9 s
+9f92d87 round 2 armv6m D48 unconditional  130.8 s 2204 MB, check 10.6 s
+fb724dc round 2 armv6m D22 unconditional  135.0 s 4615 MB, check 12.7 s
+9f92d87 round 2 armv6m D22 unconditional  179.5 s 4576 MB, check 12.8 s
