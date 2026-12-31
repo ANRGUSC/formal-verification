@@ -1,0 +1,10 @@
+{
+ "tool": "wasm2lean",
+ "commit": "f2a2bf60e086e334465ef14e8b4c722921fc616c",
+ "script": "scratch/tst.sh",
+ "args": [
+  "bench/test_runs.py"
+ ],
+ "build": true,
+ "minutes": 40
+}
