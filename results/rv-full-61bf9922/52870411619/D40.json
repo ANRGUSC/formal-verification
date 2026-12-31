@@ -1,0 +1,42 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "inconclusive",
+ "cause": "proof: memory limit of 6 GB",
+ "seconds": {
+  "build": 0.0,
+  "import": 2.3,
+  "contract": 0.2,
+  "load": 1.9,
+  "compare": 0.5,
+  "prove": 150.7,
+  "together": 236.3,
+  "search": 85.6
+ },
+ "elf_sha256": "9d1aabf860f98062d4f9b7e7f9690478cb621cd1decd44a202c764431de5d72b",
+ "searched": 54345,
+ "hosted": {
+  "id": "D40",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "61bf9922b5e259e4b182decf835198cf257920bd",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 236.3,
+  "judge_seconds": null,
+  "peak_mb": 6169,
+  "image_sha256": "9d1aabf860f98062d4f9b7e7f9690478cb621cd1decd44a202c764431de5d72b",
+  "wall_seconds": 241.3,
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- D40.probe.log",
+   "contract-run frame 24 leaf_ms 0 ms 36 omega 16 omega_ms 25 paths 1 steps 273",
+   "ProbeD40.lean:23: warning: declaration uses `sorry`",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]"
+  ]
+ }
+}

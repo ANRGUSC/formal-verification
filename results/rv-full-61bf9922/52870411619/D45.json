@@ -1,0 +1,38 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "inconclusive",
+ "cause": "symbolic run: time limit",
+ "seconds": {
+  "build": 0.0,
+  "import": 1.5,
+  "contract": 0.4,
+  "load": 1.1,
+  "compare": 0.7,
+  "prove": 300.1,
+  "together": 300.1
+ },
+ "elf_sha256": "8632f9874477fd603104e9f056990d2e978801d8b516af20a8585c56c98e04bb",
+ "searched": "search: time limit",
+ "hosted": {
+  "id": "D45",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "61bf9922b5e259e4b182decf835198cf257920bd",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 300.1,
+  "judge_seconds": null,
+  "peak_mb": 5452,
+  "image_sha256": "8632f9874477fd603104e9f056990d2e978801d8b516af20a8585c56c98e04bb",
+  "wall_seconds": 303.9,
+  "cpu": "Intel(R) Xeon(R) 6973P-C",
+  "cores": "0,2",
+  "log_tail": [
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]"
+  ]
+ }
+}

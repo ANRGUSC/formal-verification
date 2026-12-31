@@ -1,0 +1,42 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "inconclusive",
+ "cause": "symbolic run: no small range for a value that is used as an address or a bound",
+ "seconds": {
+  "build": 0.0,
+  "import": 7.4,
+  "contract": 0.4,
+  "load": 7.0,
+  "compare": 3.0,
+  "prove": 1.5,
+  "together": 87.7,
+  "search": 86.2
+ },
+ "elf_sha256": "f3e5d0e566eb81d1da86ed3f347feafbeaffcfa7de868a83c16ca28fb03681f3",
+ "searched": 5122,
+ "hosted": {
+  "id": "D18",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "61bf9922b5e259e4b182decf835198cf257920bd",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 87.7,
+  "judge_seconds": null,
+  "peak_mb": 1918,
+  "image_sha256": "f3e5d0e566eb81d1da86ed3f347feafbeaffcfa7de868a83c16ca28fb03681f3",
+  "wall_seconds": 105.6,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": [
+   "-- D18.probe.log",
+   "ProbeD18.lean:28: error: [text left out]",
+   "[1 lines with terms left out]",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]"
+  ]
+ }
+}
