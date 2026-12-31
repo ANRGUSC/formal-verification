@@ -1,0 +1,4 @@
+armv7m D01 inconclusive memory limit 93.4 s 6146 MB, check 0 s
+[4 lines with terms left out]
+armv6m D01 inconclusive memory limit 104.6 s 6146 MB, check 0 s
+[4 lines with terms left out]
