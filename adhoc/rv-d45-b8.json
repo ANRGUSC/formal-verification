@@ -1,0 +1,8 @@
+{
+ "tool": "rv2lean",
+ "commit": "a19d9a74dea2ad6c32d45675ebfe4016a8b998f9",
+ "script": "scratch/build.sh",
+ "args": [],
+ "build": false,
+ "minutes": 20
+}
