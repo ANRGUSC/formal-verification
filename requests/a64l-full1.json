@@ -1,0 +1,7 @@
+{
+ "tool": "arm2lean",
+ "commit": "479b14c02474752afa5bcb7bfa8510364afd17a1",
+ "profile": "a64",
+ "ids": "all",
+ "shards": 10
+}
