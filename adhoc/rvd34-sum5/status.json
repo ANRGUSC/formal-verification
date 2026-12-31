@@ -1,0 +1,37 @@
+{
+ "name": "rvd34-sum5",
+ "tool": "rv2lean",
+ "tool_commit": "c1a57ff5fd75c16500f0dee442ba86126a70fa9a",
+ "script": "scratch/rv-d34/diag.sh",
+ "stage": "script",
+ "args": [
+  "D34",
+  "400",
+  "RVSUMM=1",
+  "RVADMIT=1",
+  "RVDATA=1"
+ ],
+ "build": true,
+ "minutes": 15,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 182.7,
+ "lines_total": 1,
+ "output_bytes_total": 5,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2995,
+ "cgroup_peak_mb": 3284,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "D34.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53049372426,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53049372426",
+ "runner_result": "success"
+}
