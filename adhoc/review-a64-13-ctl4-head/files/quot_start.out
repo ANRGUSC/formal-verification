@@ -1,0 +1,36 @@
+right✝¹ : (BitVec.setWidth 8 (BitVec.setWidth 32 (BitVec.setWidth 8 (255#64 - i)) + 4294967295#32)).toNat < 255
+right✝ : 170 ≤ (BitVec.setWidth 8 (BitVec.setWidth 32 (BitVec.setWidth 8 (255#64 - i)) + 4294967295#32)).toNat
+hinv :
+  i.toNat ≤
+    (254#64 -
+        BitVec.setWidth 64
+          (BitVec.setWidth 8 (BitVec.setWidth 32 (BitVec.setWidth 8 (255#64 - i)) + 4294967295#32))).toNat
+left✝ : True
+⊢ BitVec.toNat ((BitVec.setWidth 32 i + 1#32) * (BitVec.setWidth 32 i + 2#32)) / (BitVec.setWidth 32 i + 2#32).toNat =
+    255 - (BitVec.setWidth 8 (BitVec.setWidth 32 (BitVec.setWidth 8 (255#64 - i)) + 4294967295#32)).toNat
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+loops: 0 summaries, 7 trial runs, at most 84 open conditions at one branch of a path
+the run with loop summaries started after 1097 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets start data; data; start-data; -; Classical.choice, Quot.sound, propext
+meets; data; conditional; premise: start values of the ranges that this function reaches, not of every writable section; Classical.choice, Quot.sound, propext
+callable start data; data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 26.6, "peak_mb": 2500, "callable": true, "check_seconds": 7.5, "label": "start-data", "claim": "meets start data", "axioms": ["Classical.choice", "Quot.sound", "propext"], "any_data": "contract goal not solved", "elf_sha256": "635cd81ab933ce04db02b62cc069c57aacab9932e49887e2979101b220cd9845", "bytes_checked": 61, "prover_sha256": "f78ee03d67b08e2a81b7221d71b7903583b827034427be9e280c2722cfab0574", "prover_commit": "9ba3dce9ce873e3ad39f1677c66a4dc6b96bc6a5", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.PARoOzUbH8/quot_start/Pro
+---- trace
+loop 268435472: no summary: a loop reads what it stores
+loop 268435472: a way through: #[¬253#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base (fD 0), Arm64.Prove.Mm.base fS,
+loop 268435472: a way through: #[¬252#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base (fD 0), Arm64.Prove.Mm.base fS,
+loop 268435472: counter in memory, steps #[some { width := 64, by_ := 0, free := false }, some { width := 64, by_ := 0, free := false },
+with loop summaries, since: a loop with a summary
+loop 268435472: a way through: #[¬254#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base (fD 0), Arm64.Prove.Mm.base fS,
+loop 268435472: a way through: #[¬253#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base { base := 536870912#64, size := 1, blocks := [55] }.byte, Arm64.Prove.Mm.base fS,
+loop 268435472: a way through: #[¬252#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base { base := 536870912#64, size := 1, blocks := [55] }.byte, Arm64.Prove.Mm.base fS,
+loop 268435472: a way through: #[¬254#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base { base := 536870912#64, size := 1, blocks := [55] }.byte, Arm64.Prove.Mm.base fS,
+without loop summaries and without the rule for later loops, since: not solved: case refine_2
