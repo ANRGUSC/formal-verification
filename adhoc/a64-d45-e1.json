@@ -1,0 +1,17 @@
+{
+ "tool": "arm2lean",
+ "commit": "a3b865fd3dd846ebd2a22fc38a80f8518d90beee",
+ "script": "scratch/build.sh",
+ "args": [
+  "dice_reroll",
+  "tile_square",
+  "scarf_rows",
+  "pond_days",
+  "ball_drop",
+  "echo_count",
+  "ctl_peel",
+  "ctl_coins"
+ ],
+ "build": false,
+ "minutes": 40
+}
