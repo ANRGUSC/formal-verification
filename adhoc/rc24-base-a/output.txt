@@ -1,0 +1,132 @@
+cnt_ok armv6m exit 0 seconds 6
+[2 lines with terms left out]
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+cnt_ok armv7m exit 0 seconds 6
+[2 lines with terms left out]
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+cnt_bad armv6m exit 1 seconds 5
+[4 lines with terms left out]
+fails; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+cnt_bad armv7m exit 1 seconds 5
+[4 lines with terms left out]
+fails; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+cntw_ok armv6m exit 0 seconds 5
+[2 lines with terms left out]
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+cntw_ok armv7m exit 0 seconds 5
+[2 lines with terms left out]
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+cntw_bad armv6m exit 1 seconds 4
+[4 lines with terms left out]
+fails; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+cntw_bad armv7m exit 1 seconds 5
+[4 lines with terms left out]
+fails; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+keep1_ok armv6m exit 0 seconds 4
+[2 lines with terms left out]
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+keep1_ok armv7m exit 0 seconds 4
+[2 lines with terms left out]
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+keep1_bad armv6m exit 1 seconds 4
+[3 lines with terms left out]
+fails; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+keep1_bad armv7m exit 1 seconds 5
+[3 lines with terms left out]
+fails; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+keep4_ok armv6m exit 0 seconds 4
+[2 lines with terms left out]
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+keep4_ok armv7m exit 0 seconds 4
+[2 lines with terms left out]
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+keep4_bad armv6m exit 1 seconds 4
+[3 lines with terms left out]
+fails; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+keep4_bad armv7m exit 1 seconds 4
+[3 lines with terms left out]
+fails; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+high_ok armv6m exit 1 seconds 2
+[2 lines with terms left out]
+Image_fails.lean:10: error: no counterexample at the edges of the types
+[2 lines with terms left out]
+----
+high_ok armv7m exit 1 seconds 2
+[2 lines with terms left out]
+Image_fails.lean:10: error: no counterexample at the edges of the types
+[2 lines with terms left out]
+----
+high_bad armv6m exit 1 seconds 4
+[3 lines with terms left out]
+fails; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+high_bad armv7m exit 1 seconds 5
+[3 lines with terms left out]
+fails; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+poke_ok armv6m exit 0 seconds 4
+[2 lines with terms left out]
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+poke_ok armv7m exit 0 seconds 4
+[2 lines with terms left out]
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+poke_bad armv6m exit 1 seconds 5
+t
+[3 lines with terms left out]
+fails; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+poke_bad armv7m exit 1 seconds 4
+t
+[3 lines with terms left out]
+fails; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
