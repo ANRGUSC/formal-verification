@@ -1,0 +1,12 @@
+stamp_ok armv6m inconclusive proved, but no allowed input is known, so the theorem might be empty 9.2 1613  loops: 2 summaries
+stamp_swap_bad armv6m inconclusive contract goal not solved 8.6 1583 
+stamp_src_short armv6m inconclusive memory bound not proved 9.0 1571 
+lop_zero_bad armv6m inconclusive contract goal not solved 3.6 1584 
+lop_empty_bad armv6m inconclusive memory bound not proved 2.2 1548 
+pick_last_bad armv6m inconclusive contract goal not solved 1.7 1546 
+skip_bad armv6m inconclusive contract goal not solved 1.8 1541 
+turned_out_bad armv6m contradicted  1.8 1541 ['Classical.choice', 'Quot.sound', 'propext']
+join_bad armv6m inconclusive contract goal not solved 2.0 1545 
+both_at_bad armv6m inconclusive contract goal not solved 3.5 1550 
+late_unsafe armv6m inconclusive memory bound not proved 2.3 1543 
+folds_bad armv6m inconclusive contract goal not solved 3.6 1541 
