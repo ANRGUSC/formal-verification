@@ -1,0 +1,8 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "e450e0ce5a2c84b3d316db4fc2446ac612227c30",
+ "script": "scratch/ci-adhoc/build.sh",
+ "args": [],
+ "build": false,
+ "minutes": 20
+}
