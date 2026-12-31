@@ -1,0 +1,7 @@
+steps 1598 last step at 10.6 0x80000c4
+visits of the most visited [('0x8000072', 62), ('0x8000076', 62), ('0x8000078', 62)]
+slow steps (start s, pc, ms) []
+event 0.4 named 9
+event 0.4 premise: open in 167 ms 1
+event 0.4 premise: open in 155 ms 1
+event 0.8 named 434

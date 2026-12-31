@@ -1,0 +1,7 @@
+steps 1598 last step at 10.6 0x80000c4
+[1 lines with terms left out]
+slow steps (start s, pc, ms) []
+event 0.4 named 9
+event 0.4 premise: open in 167 ms 1
+event 0.4 premise: open in 155 ms 1
+event 0.8 named 434
