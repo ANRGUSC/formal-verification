@@ -1,0 +1,13 @@
+{
+ "tool": "arm2lean",
+ "commit": "d5554a906bf890fe5ad0431f74457d97b1cef293",
+ "script": "scratch/review-a64-8b/run.sh",
+ "args": [
+  "gain_halves",
+  "gain_cancel",
+  "gain_three",
+  "gain_add"
+ ],
+ "build": true,
+ "minutes": 40
+}
