@@ -1,0 +1,21 @@
+{
+ "tool": "arm2lean",
+ "commit": "d68fc6d1d1d055c3cc695babcb9f6fc8d3fed699",
+ "script": "scratch/run.sh",
+ "args": [
+  "w_two2",
+  "w_long2",
+  "w_entry2",
+  "w_out_free2",
+  "w_longbad2",
+  "w_range2",
+  "w_off_free2",
+  "w_rw2",
+  "shade_mut",
+  "shade_mut2",
+  "shade_range",
+  "tier_of"
+ ],
+ "build": true,
+ "minutes": 40
+}
