@@ -1,0 +1,14 @@
+{
+ "tool": "wasm2lean",
+ "commit": "dc6ec7d184fac6e06f0c977fa5a4b968d611f27f",
+ "script": "scratch/run.sh",
+ "args": [
+  "bad_outside",
+  "past_wrong",
+  "past_silent",
+  "past_far",
+  "stage_past"
+ ],
+ "build": true,
+ "minutes": 40
+}
