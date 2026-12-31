@@ -1,0 +1,32 @@
+0.0 note a return
+0.0 note regions done
+0.0 note simp done
+0.0 note simp 2 done
+0.1 note return done
+0.1 note plan: steps [some (1), some (1), none], bounds [List.idxOf (10#8) l0], filled from [P 1]
+0.3 note loop: steps [some (1), some (1), none], at most List.idxOf (10#8) l0 times, filled from [P 1]
+0.4 note a return
+0.4 note regions done
+0.4 note simp done
+0.4 note simp 2 done
+0.6 note return done
+0.6 note clock [(omega near, (98, 228097)),
+ (decided, (2, 81)),
+ (post, (2, 198201)),
+ (omega no, (14, 0)),
+ (simp post, (2, 8099)),
+ (byte, (4, 159273)),
+ (omega all, (46, 234206)),
+ (len, (3, 1918)),
+ (tac, (5, 38147)),
+ (frame, (2, 3542)),
+ (alone, (12, 0)),
+ (simp post 2, (2, 1238)),
+ (rule, (179, 14248)),
+ (lget, (5, 88212)),
+ (close, (12, 25585))]
+0.6 note loops: 1 summaries, 1 trial runs, 0 rounds unrolled, 114 steps
+0.6 note run done
+0.6 note proof of 12445 terms
+0.6 note ranges put in
+0.6 note time loops 650 ms

@@ -1,0 +1,43 @@
+{
+ "name": "wl2-t6",
+ "tool": "wasm2lean",
+ "tool_commit": "7be86999d7a18aeecfc4fc4270e6c7043916d61c",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "only",
+  "D04",
+  "Join",
+  "Split",
+  "Head",
+  "Pad"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 20.9,
+ "lines_total": 5,
+ "output_bytes_total": 255,
+ "memory_limit_mb": 6144,
+ "peak_mb": 707,
+ "cgroup_peak_mb": 773,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 4,
+ "files": [
+  "D04.txt",
+  "Head.txt",
+  "Join.txt",
+  "Pad.txt",
+  "Split.txt",
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52942921121,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52942921121",
+ "runner_result": "success"
+}

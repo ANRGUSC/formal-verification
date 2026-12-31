@@ -1,0 +1,14 @@
+0.0 note plan: steps
+0.1 note loop: steps
+0.3 note plan: steps
+0.4 note loop: steps
+0.7 note plan: steps
+0.9 note loop: steps
+1.1 note a return
+2.0 note regions done
+2.0 note simp done
+2.0 note simp 2 done
+2.1 note return done
+2.1 note open: true [anonymous]
+2.1 note open type: BitVec.ofNat 8
+2.1 note no proof with loops: open part

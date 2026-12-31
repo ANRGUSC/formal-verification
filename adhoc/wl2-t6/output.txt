@@ -1,0 +1,4 @@
+D04 inconclusive 3.6 seconds 2047.24609375 MB None
+[1 lines with terms left out]
+Split unconditional 3.9 seconds 2034.6328125 MB None
+[2 lines with terms left out]

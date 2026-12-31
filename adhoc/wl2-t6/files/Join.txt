@@ -1,0 +1,82 @@
+0.0 note a return
+0.0 note regions done
+0.0 note simp done
+0.0 note simp 2 done
+0.0 note return done
+0.1 note plan: steps [some (0),
+ some (-1),
+ some (1),
+ some (1),
+ some (0),
+ some (0),
+ some (0)], bounds [x1.toNat], filled from [P 2 + x0.toNat]
+0.2 note loop: steps [some (0),
+ some (-1),
+ some (1),
+ some (1),
+ some (0),
+ some (0),
+ some (0)], at most x1.toNat times, filled from [P 2 + x0.toNat]
+0.3 note a return
+0.3 note regions done
+0.4 note simp done
+0.4 note simp 2 done
+0.5 note return done
+0.5 note plan: steps [some (0),
+ some (0),
+ some (1),
+ some (0),
+ some (0),
+ some (1),
+ some (-1)], bounds [x0.toNat], filled from [P 2]
+0.6 note loop: steps [some (0),
+ some (0),
+ some (1),
+ some (0),
+ some (0),
+ some (1),
+ some (-1)], at most x0.toNat times, filled from [P 2]
+0.8 note a return
+0.8 note regions done
+0.8 note simp done
+0.8 note simp 2 done
+0.9 note return done
+0.9 note plan: steps [some (0),
+ some (-1),
+ some (1),
+ some (1),
+ some (0),
+ some (0),
+ some (0)], bounds [x1.toNat], filled from [P 2 + x0.toNat]
+1.1 note loop: steps [some (0),
+ some (-1),
+ some (1),
+ some (1),
+ some (0),
+ some (0),
+ some (0)], at most x1.toNat times, filled from [P 2 + x0.toNat]
+1.4 note a return
+1.5 note regions done
+1.5 note simp done
+1.5 note simp 2 done
+1.8 note return done
+1.9 note clock [(omega near, (189, 774289)),
+ (decided, (4, 121)),
+ (post, (4, 604911)),
+ (omega no, (26, 0)),
+ (simp post, (4, 16852)),
+ (byte, (12, 545723)),
+ (omega all, (84, 751649)),
+ (len, (5, 2263)),
+ (tac, (14, 73933)),
+ (frame, (4, 38096)),
+ (alone, (26, 0)),
+ (simp post 2, (4, 2205)),
+ (rule, (388, 30529)),
+ (lget, (13, 46743)),
+ (close, (26, 145499))]
+1.9 note loops: 3 summaries, 3 trial runs, 0 rounds unrolled, 248 steps
+1.9 note run done
+1.9 note proof of 32868 terms
+2.0 note ranges put in
+2.0 note time loops 2015 ms
