@@ -1,0 +1,2 @@
+loops: 0 summaries, 6 trial runs, at most 10 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]

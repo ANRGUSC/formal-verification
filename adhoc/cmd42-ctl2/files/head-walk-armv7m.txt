@@ -1,0 +1,32 @@
+/home/runner/work/formal-verification/formal-verification/tool/t/head/walkarmv7m/Proof/Image_meets.lean:10:66: error: not solved: case refine_3.left.isTrue.isTrue.isTrue.isTrue
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+a0 : Word
+x0 : BitVec 8
+hnn : ¬a0 = 0#32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 32
+B0b0 B0b1 B0b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, 3)]
+right✝ : BitVec.toNat a0 + 3 < 2 ^ 32
+hbnd✝² : 1 ≤ (BitVec.setWidth 32 x0 <<< 31).toNat
+hbnd✝¹ : 1 ≤ (BitVec.setWidth 32 x0 >>> 1 <<< 31).toNat
+h✝⁴ : BitVec.setWidth 32 x0 >>> 2 <<< 31 = 0#32
+hbnd✝ : (BitVec.setWidth 32 x0 >>> 3 <<< 31).toNat ≤ 4294967295
+hbnd : 0 ≤ (BitVec.setWidth 32 x0 >>> 3 <<< 31).toNat
+h✝³ : BitVec.setWidth 32 x0 >>> 3 <<< 31 = 0#32
+h✝² : x0[0] = true
+h✝¹ : x0[1] = true
+h✝ : x0[2] = true
+h : x0[3] = true
+⊢ BitVec.extractLsb' 0 8 (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 B0b0 + 1#32)) + 1#32) = B0b0 + 4#8
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

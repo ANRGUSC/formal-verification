@@ -1,0 +1,223 @@
+⚠ [23/71] Replayed CortexM.Prove.Linear
+warning: CortexM/Prove/Linear.lean:103:33: This simp argument is unused:
+  BitVec.add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pev, m1, pev_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [29/71] Replayed CortexM.Prove.Start
+warning: CortexM/Prove/Start.lean:185:91: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: CortexM/Prove/Start.lean:187:80: Variable name `hj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [46/71] Built CortexM.Prove.Values (2.5s)
+warning: CortexM/Prove/Values.lean:73:51: This simp argument is unused:
+  BitVec.getLsbD_rotateRight
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Values.lean:274:8: This simp argument is unused:
+  BitVec.getLsbD_extractLsb'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, show s + i < n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Values.lean:279:8: This simp argument is unused:
+  BitVec.getLsbD_extractLsb'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, Nat.add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Values.lean:281:51: This simp argument is unused:
+  BitVec.getLsbD_extractLsb'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BitVec.getLsbD_setWidth, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Values.lean:281:79: This simp argument is unused:
+  BitVec.getLsbD_setWidth
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BitVec.getLsbD_extractLsb', hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [48/71] Built CortexM.Prove.Lists (1.7s)
+warning: CortexM/Prove/Lists.lean:92:60: This simp argument is unused:
+  List.getElem?_range
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.getD_eq_getElem?_getD, List.getElem?_map]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Lists.lean:99:13: This simp argument is unused:
+  List.getElem?_eq_none (Nat.not_lt.1 h)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [50/71] Built CortexM.Prove.Wire (5.8s)
+warning: CortexM/Prove/Wire.lean:568:21: This simp argument is unused:
+  wireAnd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireExt, wireSet, wireShl, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Wire.lean:568:39: This simp argument is unused:
+  wireSet
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireShl, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Wire.lean:568:48: This simp argument is unused:
+  wireShl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireSet, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Wire.lean:570:13: This simp argument is unused:
+  wireOr
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireAnd, wireExt, wireSet, wireShl, wireShr, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Wire.lean:570:30: This simp argument is unused:
+  wireExt
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireSet, wireShl, wireShr, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Wire.lean:570:39: This simp argument is unused:
+  wireSet
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireShl, wireShr, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Wire.lean:570:48: This simp argument is unused:
+  wireShl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireSet, wireShr, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Wire.lean:570:66: This simp argument is unused:
+  wireApp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireSet, wireShl, wireShr]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Wire.lean:573:13: This simp argument is unused:
+  wireOr
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireAnd, wireExt, wireSet, wireShl, wireShr, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Wire.lean:573:21: This simp argument is unused:
+  wireAnd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireExt, wireSet, wireShl, wireShr, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Wire.lean:573:30: This simp argument is unused:
+  wireExt
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireSet, wireShl, wireShr, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Wire.lean:573:48: This simp argument is unused:
+  wireShl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireSet, wireShr, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Wire.lean:577:30: This simp argument is unused:
+  wireExt
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireSet, wireShl, wireShr, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Wire.lean:577:39: This simp argument is unused:
+  wireSet
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireShl, wireShr, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Wire.lean:577:57: This simp argument is unused:
+  wireShr
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wireOr, wireAnd, wireExt, wireSet, wireShl, wireApp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [52/71] Built CortexM.Prove.Truth (6.2s)
+warning: CortexM/Prove/Truth.lean:102:42: This simp argument is unused:
+  Nat.testBit_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_zero, Nat.add_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Truth.lean:110:42: This simp argument is unused:
+  Nat.testBit_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_zero, Nat.add_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Truth.lean:118:42: This simp argument is unused:
+  Nat.testBit_xor
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_zero, Nat.add_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: CortexM/Prove/Truth.lean:472:20: This simp argument is unused:
+  Nat.mod_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BitVec.of_length_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [54/71] Built CortexM.Prove.Exec (3.8s)
+✔ [56/71] Built CortexM.Prove.Floor (8.6s)
+✔ [58/71] Built CortexM.Prove.Chunks (3.2s)
+✔ [60/71] Built CortexM.Prove.TruthTac (5.4s)
+⚠ [62/71] Built CortexM.Prove.Drive (9.0s)
+warning: CortexM/Prove/Drive.lean:331:4: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [64/71] Built CortexM.Prove.LoopTac (3.4s)
+✔ [66/71] Built CortexM.Prove.LoopCell (1.8s)
+✔ [68/71] Built CortexM.Prove.Main (13s)
+✔ [70/71] Built CortexM.Prove (662ms)
+Build completed successfully (71 jobs).
