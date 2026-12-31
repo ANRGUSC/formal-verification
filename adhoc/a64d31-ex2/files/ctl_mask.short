@@ -1,0 +1,5 @@
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+tt: too many input bits: x0.toNat
+open: case refine_2
+tt: too many input bits: BitVec.toNat b

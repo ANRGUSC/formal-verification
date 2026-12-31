@@ -1,0 +1,48 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat a0
+post goal case refine_2
+bounds: numbers of the contract [19]
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat a0
+post goal case refine_2
+302128 cut: 3 values of tables
+302279 cut: values [20533, 20533, 22585, 21044, 21043, 18487, 21043, 19257]
+302908 cut: values [19, 19, 26, 22, 6, 3, 6, 16]
+303009 cut: inputs only inside numbers
+kernel 17 ms cut: small goal
+tt: bits 21, nodes 54, facts 1
+303103 tt: block: start, table node 20
+305543 tt: block: first entries of 46495 blocks
+307566 tt: block: values of 54784 entries
+311965 tt: block: tables
+320526 tt: block: planes checked
+340591 tt: block: blocks checked
+340663 tt: block: done
+tt: block rule used by [48, 50]
+tt: block rule, node 21: blocks of 2^5, 46495 of them, 54784 entries, 5 planes
+341364 tt: runs: start, 24 stretches
+kernel 12 ms runs
+kernel 24 ms runs
+kernel 19 ms runs
+kernel 20 ms runs
+kernel 19 ms runs
+kernel 18 ms runs
+kernel 19 ms runs
+kernel 18 ms runs
+kernel 19 ms runs
+kernel 18 ms runs
+kernel 19 ms runs
+kernel 18 ms runs
+kernel 19 ms runs
+kernel 18 ms runs
+kernel 19 ms runs
+341929 tt: runs: checked
+kernel 244 ms runs value
+342315 tt: nodes done
+kernel 5 ms cut: equal values
+cut: one number below 27
+kernel 1 ms cut: evaluated goal
+342324 cut: evaluated goal checked
+kernel 0 ms cut: goal
