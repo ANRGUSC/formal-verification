@@ -1,0 +1,7 @@
+D34 ['RVSUMM=1', 'RVADMIT=1'] inconclusive 211.0
+stages [('D34.contract.log', 0.2, 0), ('D34.probe.log', 210.8, 'memory limit of 6 GB')]
+probe None
+run None
+writable segments 1 data segments 2
+D34.probe.log bytes 0 open leaves 0 leaves 0 leaf ms 0 longest []
+D34.log bytes 0 open leaves 0 leaves 0 leaf ms 0 longest []
