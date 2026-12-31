@@ -1,0 +1,3 @@
+[2 lines with terms left out]
+D34 MeetsContract: error / a proof step failed, 213.3 s, 3558 MB
+[22 lines with terms left out]

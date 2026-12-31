@@ -1,0 +1,39 @@
+{
+ "name": "cmd34-wire-armv6m",
+ "tool": "cortexm2lean",
+ "tool_commit": "5c5978395b4a102a0728edc0db50900467a8814c",
+ "script": "scratch/cm-d34/diag.sh",
+ "stage": "script",
+ "args": [
+  "armv6m",
+  "D34",
+  "400",
+  "CMSUMM=1",
+  "CMADMIT=1",
+  "CMWIRE=1",
+  "MeetsContract"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 213.9,
+ "lines_total": 25,
+ "output_bytes_total": 1534,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2080,
+ "cgroup_peak_mb": 2443,
+ "oom_kills": 0,
+ "lines_left_out": 24,
+ "lines_published": 3,
+ "files": [
+  "diag.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53047667678,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53047667678",
+ "runner_result": "success"
+}
