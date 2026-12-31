@@ -1,0 +1,8 @@
+exit status 1
+base64ct 5c1cd0e4565d18f5dec08143a086a9011a97f390
+[13 lines with terms left out]
+utf8proc f72a4023617e2d879f2ca93086fd02bc7e3149fe
+[2 lines with terms left out]
+Some required targets logged failures:
+[1 lines with terms left out]
+error: build failed

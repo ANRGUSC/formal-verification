@@ -1,0 +1,13 @@
+{
+ "name": "wd45-p2",
+ "tool": "wasm2lean",
+ "tool_commit": "0bd479db054f3903e3aedcbe2627504a0c7e9580",
+ "script": "scratch/x.sh",
+ "stage": "build",
+ "note": "the step build failed: failed-build.txt",
+ "files": [],
+ "run_id": 53048518827,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53048518827",
+ "runner_result": "failure"
+}
