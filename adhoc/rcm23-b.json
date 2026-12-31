@@ -1,0 +1,13 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "fa7420f19a83577c170e5e1276a91b0cb50b07ac",
+ "script": "scratch/rcm23/run.sh",
+ "args": [
+  "band_ok",
+  "band_w_nostore",
+  "band_w_value",
+  "band_w_place"
+ ],
+ "build": true,
+ "minutes": 40
+}
