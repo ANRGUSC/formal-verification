@@ -1,0 +1,39 @@
+{
+ "bytes_checked": 600,
+ "cause": "memory limit",
+ "contract_sha256": "1e4719985c830c6858248c9a5135527383282e3ff8c87edcc3b82383d6981b9d",
+ "elf_sha256": "70db352d760f6bd491f9153e7907f84df7868e3b212d64fc30f37187e9bd5ef1",
+ "label": "inconclusive",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 6146,
+ "prover_commit": "b33cd4d0bd641a03af927a7391463286ae5275cc",
+ "prover_sha256": "75f9b5c37bfb794735fdb35be305e221d72535c649af9323df24ee50a07a31c4",
+ "runner_commit": "de2d93da7e9443ad076a342b12ebe3afe103d4e3",
+ "runner_sha256": "dcbc8b85146d232d291368c70eb79429cf56a610f79b8d3265543a43501f0be2",
+ "seconds": 72.3,
+ "signature_sha256": "9f174c185a92d21eb5c9dc505bd6da03c62525c6549dc4e704a555760f7cfe7d",
+ "writable_data": false,
+ "hosted": {
+  "id": "D45",
+  "tool": "arm2lean",
+  "profile": "a64",
+  "tool_commit": "b33cd4d0bd641a03af927a7391463286ae5275cc",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 72.3,
+  "judge_seconds": null,
+  "peak_mb": 6146,
+  "image_sha256": "70db352d760f6bd491f9153e7907f84df7868e3b212d64fc30f37187e9bd5ef1",
+  "wall_seconds": 73.1,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": [
+   "-- messages.txt",
+   "D45_fails.lean:10: error: no counterexample at the edges of the types",
+   "'Cohort.A64.D45.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ]
+ }
+}
