@@ -1,0 +1,103 @@
+344713 note tree leaves 1 bad [2] fixed 0
+344713 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+344719 note tree leaves 1 bad [] fixed 1
+344719 note any contents of the data segments: leaves 1, only steer: false
+344719 note data changes the end: the outcome has data in it
+345808 note tree leaves 1 bad [2] fixed 0
+345808 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+345812 note tree leaves 1 bad [] fixed 1
+345812 note finish
+345825 note tree leaves 1 bad [] fixed 1
+345825 note finish
+345833 note tree leaves 1 bad [] fixed 1
+345833 note finish
+345841 note tree leaves 1 bad [] fixed 1
+345841 note finish
+345850 note tree leaves 1 bad [] fixed 1
+345850 note finish
+345859 note tree leaves 1 bad [] fixed 1
+345859 note finish
+345870 note tree leaves 1 bad [] fixed 1
+345870 note finish
+345880 note tree leaves 1 bad [] fixed 1
+345880 note finish
+345892 note tree leaves 1 bad [] fixed 1
+345892 note finish
+345904 note tree leaves 1 bad [] fixed 1
+345904 note finish
+345916 note tree leaves 1 bad [] fixed 1
+345916 note finish
+345930 note tree leaves 1 bad [] fixed 1
+345930 note finish
+345944 note tree leaves 1 bad [] fixed 1
+345944 note finish
+345959 note tree leaves 1 bad [] fixed 1
+345959 note finish
+345975 note tree leaves 1 bad [] fixed 1
+345975 note finish
+345991 note tree leaves 1 bad [] fixed 1
+345991 note finish
+346008 note tree leaves 1 bad [] fixed 1
+346008 note finish
+346026 note tree leaves 1 bad [] fixed 1
+346026 note finish
+346044 note tree leaves 1 bad [] fixed 1
+346044 note finish
+346063 note tree leaves 1 bad [] fixed 1
+346063 note finish
+346082 note tree leaves 1 bad [] fixed 1
+346082 note finish
+346103 note tree leaves 1 bad [] fixed 1
+346103 note finish
+346124 note tree leaves 1 bad [] fixed 1
+346124 note finish
+346146 note tree leaves 1 bad [] fixed 1
+346146 note finish
+346168 note tree leaves 1 bad [] fixed 1
+346168 note finish
+346191 note tree leaves 1 bad [] fixed 1
+346191 note finish
+346214 note tree leaves 1 bad [] fixed 1
+346214 note finish
+346238 note tree leaves 1 bad [] fixed 1
+346238 note finish
+346263 note tree leaves 1 bad [] fixed 1
+346263 note finish
+346290 note tree leaves 1 bad [] fixed 1
+346290 note finish
+346317 note tree leaves 1 bad [] fixed 1
+346317 note finish
+346344 note tree leaves 1 bad [] fixed 1
+346344 note finish
+346372 note tree leaves 1 bad [] fixed 1
+346372 note finish
+346400 note tree leaves 1 bad [] fixed 1
+346400 note finish
+346430 note tree leaves 1 bad [] fixed 1
+346430 note finish
+346461 note tree leaves 1 bad [] fixed 1
+346461 note finish
+346491 note tree leaves 1 bad [] fixed 1
+346491 note finish
+346522 note tree leaves 1 bad [] fixed 1
+346522 note finish
+346554 note tree leaves 1 bad [] fixed 1
+346554 note finish
+346588 note tree leaves 1 bad [] fixed 1
+346588 note finish
+346622 note tree leaves 1 bad [] fixed 1
+346622 note finish
+346657 note tree leaves 1 bad [] fixed 1
+346657 note finish
+346693 note tree leaves 1 bad [] fixed 1
+346693 note finish
+346730 note tree leaves 1 bad [] fixed 1
+346730 note finish
+346767 note tree leaves 1 bad [] fixed 1
+346767 note finish
+346805 note tree leaves 1 bad [] fixed 1
+346805 note finish
+346846 note tree leaves 1 bad [] fixed 1
+346846 note finish
+346881 note tree leaves 1 bad [] fixed 1
+346881 note finish

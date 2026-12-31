@@ -1,0 +1,5 @@
+353229 note constant table at an unknown index
+353229 note tree leaves 1 bad [] fixed 0
+353229 note finish
+353234 note truth table: 16 bits
+tt: bits 16, nodes 24, facts 0

@@ -1,0 +1,42 @@
+{
+ "name": "wd31-ctrl4-base",
+ "tool": "wasm2lean",
+ "tool_commit": "89bf51151f22ad5f86d8c82d2c3d476100472be9",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "bench/contracts/example-runs",
+  "runs",
+  "seat_zone",
+  "west_class",
+  "ctl_small",
+  "ctl_mask"
+ ],
+ "build": true,
+ "minutes": 25,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 39.3,
+ "lines_total": 4,
+ "output_bytes_total": 1004,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1296,
+ "cgroup_peak_mb": 1375,
+ "oom_kills": 0,
+ "lines_left_out": 4,
+ "lines_published": 1,
+ "files": [
+  "ctl_mask.txt",
+  "ctl_small.txt",
+  "rows.txt",
+  "seat_zone.txt",
+  "west_class.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53040100585,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53040100585",
+ "runner_result": "success"
+}
