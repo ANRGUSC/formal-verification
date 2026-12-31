@@ -1,0 +1,10 @@
+{
+ "tool": "rv2lean",
+ "commit": "14c06543a88e6251c53de3aa483face579af211c",
+ "script": "scratch/prof.sh",
+ "args": [
+  "D25"
+ ],
+ "build": true,
+ "minutes": 20
+}
