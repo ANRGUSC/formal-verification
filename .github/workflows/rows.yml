@@ -61,12 +61,12 @@ jobs:
         if: steps.cache.outputs.cache-hit != 'true'
         env:
           TOOL: ${{ matrix.job.tool }}
-        run: ci/setup.sh "$TOOL" tool
+        run: ci/step.sh ci/setup.sh "$TOOL" tool
       - name: Build the prover and the images, check the image hashes
         if: steps.cache.outputs.cache-hit != 'true'
         env:
           TOOL: ${{ matrix.job.tool }}
-        run: ci/build.sh "$TOOL" tool
+        run: ci/step.sh ci/build.sh "$TOOL" tool
   rows:
     needs: [plan, build]
     strategy:
@@ -97,11 +97,11 @@ jobs:
       - name: Toolchains
         env:
           TOOL: ${{ matrix.job.tool }}
-        run: ci/setup.sh "$TOOL" tool
+        run: ci/step.sh ci/setup.sh "$TOOL" tool
       - name: Prover and images (from the cache, or built here), image hashes checked again
         env:
           TOOL: ${{ matrix.job.tool }}
-        run: ci/build.sh "$TOOL" tool
+        run: ci/step.sh ci/build.sh "$TOOL" tool
       - name: Rows
         env:
           TOOL: ${{ matrix.job.tool }}

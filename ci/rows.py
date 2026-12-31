@@ -108,6 +108,11 @@ for i in ids:
     logs(i, row)
     table.append(f"| {i} | {row['label']} | {judge} | {secs} | {'' if check is None else check} | {mb} | {row.get('cause', '')} |")
     print(table[-1], flush=True)
+# the rows as annotations too: the GitHub API serves these directly, and artifacts only from a storage host that some networks block
+done = [json.dumps(json.loads(p.read_text()), separators=(',', ':')) for p in sorted((out / 'rows').glob('*.json'))]
+size = max(1, -(-len(done) // 9))      # a step may leave 10 notices
+for k in range(0, len(done), size):
+    print('::notice title=rows::' + ('[' + ','.join(done[k:k + size]) + ']').replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A'), flush=True)
 text = '\n'.join([f'### {tool} {profile}', f'{os.environ.get("TOOL_COMMIT", "")}, one function at a time on cores {CPUS} of {cpu}', '', *table, ''])
 if os.environ.get('GITHUB_STEP_SUMMARY'):
     with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
