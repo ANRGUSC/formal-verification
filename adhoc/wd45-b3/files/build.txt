@@ -1,0 +1,334 @@
+warning: Wasm2Lean/Contract/Truth.lean:113:42: This simp argument is unused:
+  Nat.testBit_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_zero, Nat.add_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Wasm2Lean/Contract/Truth.lean:121:42: This simp argument is unused:
+  Nat.testBit_or
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_zero, Nat.add_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Wasm2Lean/Contract/Truth.lean:129:42: This simp argument is unused:
+  Nat.testBit_xor
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_zero, Nat.add_mod]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Wasm2Lean/Contract/Truth.lean:483:20: This simp argument is unused:
+  Nat.mod_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [BitVec.of_length_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Wasm2Lean/Fuel.lean:192:0: 'Wasm2Lean.Fuel.invoke_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wasm2Lean/Fuel.lean:193:0: 'Wasm2Lean.Fuel.equivalent_if_completed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Wasm2Lean/Fuel.lean:194:0: 'Wasm2Lean.Fuel.equivalent_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: Wasm2Lean/Contract/Sound3.lean:155:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Wasm2Lean/Contract/Witness.lean:75:20: This simp argument is unused:
+  List.getD_cons_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [off, List.flatten_cons, Nat.zero_add, List.getD_eq_getElem?_getD, List.getElem?_append_left h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Wasm2Lean/Contract/Witness.lean:79:20: This simp argument is unused:
+  List.getD_cons_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [off, List.flatten_cons, List.getD_eq_getElem?_getD] at this ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Wasm2Lean/Contract/BigData.lean:51:34: exponent 2048 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Wasm2Lean/Contract/BigData.lean:66:4: exponent 2048 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+warning: Wasm2Lean/Contract/TruthTac.lean:1020:44: `Lean.levelOne` has been deprecated: Use `Lean.Level.one` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.levelOne` to `Level.one x`).
+
+Hint: Replace the deprecated name:
+  l̵e̵v̵e̵l̵O̵n̵e̵L̲e̲v̲e̲l̲.̲o̲n̲e̲
+warning: Wasm2Lean/Contract/Names.lean:49:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Wasm2Lean/Contract/Names.lean:50:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Wasm2Lean/Contract/Names.lean:56:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Wasm2Lean/Contract/Names.lean:57:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Wasm2Lean/Contract/Names.lean:231:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Wasm2Lean/Contract/Names.lean:232:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✖ [79/82] Building Wasm2Lean.Contract.LoopTac (11s)
+trace: .> LEAN_PATH=/home/runner/work/formal-verification/formal-verification/tool/lean/.lake/build/lib/lean /home/runner/.elan/toolchains/leanprover--lean4---v4.37.1/bin/lean /home/runner/work/formal-verification/formal-verification/tool/lean/Wasm2Lean/Contract/LoopTac.lean -o /home/runner/work/formal-verification/formal-verification/tool/lean/.lake/build/lib/lean/Wasm2Lean/Contract/LoopTac.olean -i /home/runner/work/formal-verification/formal-verification/tool/lean/.lake/build/lib/lean/Wasm2Lean/Contract/LoopTac.ilean -c /home/runner/work/formal-verification/formal-verification/tool/lean/.lake/build/ir/Wasm2Lean/Contract/LoopTac.c --setup /home/runner/work/formal-verification/formal-verification/tool/lean/.lake/build/ir/Wasm2Lean/Contract/LoopTac.setup.json --json
+warning: Wasm2Lean/Contract/LoopTac.lean:39:37: This simp argument is unused:
+  show k + (i - k) = i by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, h2, Nat.not_lt.mpr h, show i - k + k = i by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Wasm2Lean/Contract/LoopTac.lean:41:18: This simp argument is unused:
+  show k + (i - k) = i by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [this, show i - k + k = i by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Wasm2Lean/Contract/LoopTac.lean:77:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:78:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:81:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:81:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:82:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:82:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:100:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:100:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:101:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:101:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:101:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:125:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:126:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:133:114: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:135:16: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:138:98: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:139:76: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:141:84: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:142:84: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:143:126: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:144:104: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:146:16: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:147:119: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:159:18: This simp argument is unused:
+  List.getElem?_range
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Wasm2Lean/Contract/LoopTac.lean:1508:16: Variable name `σ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _σ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Wasm2Lean/Contract/LoopTac.lean:1508:19: Variable name `C` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _C
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+error: Wasm2Lean/Contract/LoopTac.lean:2240:4: `Wasm2Lean.Contract.Lp.B8` has already been declared
+warning: Wasm2Lean/Contract/LoopTac.lean:2329:97: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Wasm2Lean/Contract/LoopTac.lean:2331:97: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+error: Wasm2Lean/Contract/LoopTac.lean:2341:58: Application type mismatch: The argument
+  B8
+has type
+  Nat → List Nat
+but is expected to have type
+  Expr
+in the application
+  mkApp2 (mkConst `List.length [0]) B8
+error: Wasm2Lean/Contract/LoopTac.lean:2375:131: Application type mismatch: The argument
+  B8
+has type
+  Nat → List Nat
+but is expected to have type
+  Expr
+in the application
+  mkApp4 (mkConst `List.getD [0]) B8
+error: Wasm2Lean/Contract/LoopTac.lean:2381:21: Application type mismatch: The argument
+  B8
+has type
+  Nat → List Nat
+but is expected to have type
+  Expr
+in the application
+  mkL B8
+error: Wasm2Lean/Contract/LoopTac.lean:2382:92: Application type mismatch: The argument
+  B8
+has type
+  Nat → List Nat
+but is expected to have type
+  Expr
+in the application
+  mkApp2 (mkConst `List.length [0]) B8
+error: Wasm2Lean/Contract/LoopTac.lean:2383:152: Application type mismatch: The argument
+  B8
+has type
+  Nat → List Nat
+but is expected to have type
+  Expr
+in the application
+  mkApp4 (mkConst `List.getD [0]) B8
+error: Wasm2Lean/Contract/LoopTac.lean:2427:46: Application type mismatch: The argument
+  B8
+has type
+  Nat → List Nat
+but is expected to have type
+  Expr
+in the application
+  mkApp4 (mkConst `List.getD [0]) B8
+error: Wasm2Lean/Contract/LoopTac.lean:2429:46: Application type mismatch: The argument
+  B8
+has type
+  Nat → List Nat
+but is expected to have type
+  Expr
+in the application
+  mkApp4 (mkConst `List.getD [0]) B8
+warning: Wasm2Lean/Contract/LoopTac.lean:2536:20: Variable name `r` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+error: Wasm2Lean/Contract/LoopTac.lean:2687:27: Application type mismatch: The argument
+  B8
+has type
+  Nat → List Nat
+but is expected to have type
+  Expr
+in the application
+  mkL B8
+error: Wasm2Lean/Contract/LoopTac.lean:2699:61: Application type mismatch: The argument
+  B8
+has type
+  Nat → List Nat
+but is expected to have type
+  Expr
+in the application
+  mkApp3 (mkConst `List.cons [0]) B8
+error: Wasm2Lean/Contract/LoopTac.lean:2742:52: Application type mismatch: The argument
+  B8
+has type
+  Nat → List Nat
+but is expected to have type
+  Expr
+in the application
+  mkApp2 (mkConst `List.length [0]) B8
+error: Wasm2Lean/Contract/LoopTac.lean:2754:19: Application type mismatch: The argument
+  B8
+has type
+  Nat → List Nat
+but is expected to have type
+  Expr
+in the application
+  mkL B8
+error: Wasm2Lean/Contract/LoopTac.lean:2816:149: Application type mismatch: The argument
+  B8
+has type
+  Nat → List Nat
+but is expected to have type
+  Expr
+in the application
+  mkApp2 (mkConst `List.length [0]) B8
+error: Wasm2Lean/Contract/LoopTac.lean:2831:92: Application type mismatch: The argument
+  B8
+has type
+  Nat → List Nat
+but is expected to have type
+  Expr
+in the application
+  mkApp4 (mkConst `List.getD [0]) B8
+Some required targets logged failures:
+- Wasm2Lean.Contract.LoopTac
+error: build failed
+
+real	1m2.146s
+user	1m43.576s
+sys	0m5.834s

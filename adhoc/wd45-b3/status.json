@@ -1,0 +1,33 @@
+{
+ "name": "wd45-b3",
+ "tool": "wasm2lean",
+ "tool_commit": "c759aec50af6fcab12fb5d21eed85c8d04152d8d",
+ "script": "scratch/b.sh",
+ "stage": "script",
+ "args": [
+  "Wasm2Lean.Contract.Auto"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 62.2,
+ "lines_total": 1,
+ "output_bytes_total": 3,
+ "memory_limit_mb": 6144,
+ "peak_mb": 423,
+ "cgroup_peak_mb": 646,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53045172145,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53045172145",
+ "runner_result": "success"
+}
