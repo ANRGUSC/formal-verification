@@ -1,0 +1,40 @@
+lit_any_ok armv6m unconditional  221.6 4975 meets ['Classical.choice', 'Quot.sound', 'propext'] loops: 0 summaries
+     4 loop 134217732: no summary: stores are not next to each other 
+     2 loop 134217732: a way through: #[¬3#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217732: a way through: #[¬2#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217732: no summary with a counter in memory: registers: (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 (BitVec.setWidth 8 (i + 1#32)) + 1#32))).toNat = 
+     1 loop 134217732: a way through: #[¬4#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217732: no summary with a counter in memory: registers: (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 (BitVec.setWidth 8 (i + 2#32)) + 1#32))).toNat = 
+     end: proved
+lit_above_ok armv6m inconclusive time limit 225.8 5006  
+     4 loop 134217732: no summary: stores are not next to each other 
+     2 loop 134217732: a way through: #[¬203#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217732: a way through: #[¬202#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217732: no summary with a counter in memory: registers: (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 (BitVec.setWidth 8 (i + 201#32)) + 1#32))).toNat = 
+     1 loop 134217732: a way through: #[¬204#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217732: no summary with a counter in memory: registers: (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 (BitVec.setWidth 8 (i + 202#32)) + 1#32))).toNat = 
+     end:  /tmp/tmp.dnFIdwaZB2/lit_above_ok-armv6m/Proof/Image_fails.lean:10:76: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 225.8, "peak_mb": 5006, "label": "inconclusive", "cause": "time limit", "elf_sha256": "9aae0f36fd33ef2b35e5f1573026a2ea5d36b881c7f1a0f043eb4f3fd0e2ae93", "bytes_checked": 20, "prover_sha256": "a29f5661dc2de019ec00e087d57422207d5138d5e3d0d8192393571693e3560f", "prover_commit": "
+lit_two_bad armv6m inconclusive time limit 136.1 2027  
+     4 loop 134217732: no summary: stores are not next to each other 
+     2 loop 134217732: a way through: #[¬6#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, 
+     2 loop 134217732: no summary with a counter in memory: no bound 
+     1 loop 134217732: a way through: #[¬4#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217732: a way through: #[¬8#32 = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, 
+     end:  /tmp/tmp.dnFIdwaZB2/lit_two_bad-armv6m/Proof/Image_fails.lean:10:75: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 136.1, "peak_mb": 2027, "label": "inconclusive", "cause": "time limit", "elf_sha256": "7b6edea03cbb17d6888aa4453ac1ac6e7daffb100f999b2140aae3c755ba2af2", "bytes_checked": 20, "prover_sha256": "a29f5661dc2de019ec00e087d57422207d5138d5e3d0d8192393571693e3560f", "prover_commit": "9
+lit_wide_ok armv6m inconclusive contract goal not solved 2.5 1558  
+     3 loop 134217732: no summary: stores are not next to each other 
+     2 loop 134217732: a way through: #[¬2#32 = x0], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217732: a way through: #[¬3#32 = x0], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217732: counter in memory, steps #[(some 3), (some 0), (some 0), (some 1), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)], places #[0], bounds #[fun i => i.toNat ≤ (x0 + 4294967294#32).toNat] 
+     1 loop 134217732: a way through: #[¬1#32 = x0], contents [CortexM.Prove.Mm.base fS, CortexM.Prove.Mm.wr 0 Size.b (1#32) (CortexM.Prove.Mm.base fun j => [0#8].getD j 0)] 
+     1 loop 134217732: counter in memory, steps #[(some 3), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)], places #[0], bounds #[fun i => i.toNat ≤ (x0 + 4294967295#32).toNat] 
+     end: /tmp/tmp.dnFIdwaZB2/lit_wide_ok-armv6m/Proof/Image_meets.lean:10:73: error: not solved: case refine_3.left b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 a0 : Word hnn : ¬a0 = 0#32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k
+lit_near_move_bad armv6m inconclusive time limit 135.7 2053  
+     end:  /tmp/tmp.dnFIdwaZB2/lit_near_move_bad-armv6m/Proof/Image_fails.lean:10:81: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 135.7, "peak_mb": 2053, "label": "inconclusive", "cause": "time limit", "elf_sha256": "1712f7bf65720d927608dab0112aea10ac2cd611ef0269dff03508c4b268eff4", "bytes_checked": 28, "prover_sha256": "a29f5661dc2de019ec00e087d57422207d5138d5e3d0d8192393571693e3560f", "prover_commi
+lit_alias_ok armv6m inconclusive time limit 226.3 3289  
+     5 loop 134217736: no summary: several stores to a segment 
+     4 loop 134217736: a way through: #[¬3#32 = BitVec.setWidth 32 x1], contents [CortexM.Prove.Mm.wr 8188 Size.w (E.stop + 1#32) 
+     4 loop 134217736: no summary with a counter in memory: several stores to a segment 
+     2 loop 134217736: a way through: #[¬2#32 = BitVec.setWidth 32 x1], contents [CortexM.Prove.Mm.wr 8188 Size.w (E.stop + 1#32) 
+     2 loop 134217736: a way through: #[¬4#32 = BitVec.setWidth 32 x1], contents [CortexM.Prove.Mm.wr 8188 Size.w (E.stop + 1#32) 
+     end:  /tmp/tmp.dnFIdwaZB2/lit_alias_ok-armv6m/Proof/Image_fails.lean:10:76: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 226.3, "peak_mb": 3289, "label": "inconclusive", "cause": "time limit", "elf_sha256": "a68d775e767f1271b9462fcc6770c042902181960a0cf2e6784460ef376e56a1", "bytes_checked": 28, "prover_sha256": "a29f5661dc2de019ec00e087d57422207d5138d5e3d0d8192393571693e3560f", "prover_commit": "
