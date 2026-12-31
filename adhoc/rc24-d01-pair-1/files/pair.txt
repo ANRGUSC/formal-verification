@@ -1,0 +1,6 @@
+build 5cd0f047878c78cfc0da7b2526b38dc891a72e9c exit 0
+build 5262c6bc64f820f413fe11f1fc2bc7355274aa00 exit 0
+5cd0f047878c78cfc0da7b2526b38dc891a72e9c round 1 armv7m D01 unconditional  213.0 s 4175 MB, check 60.4 s
+5262c6bc64f820f413fe11f1fc2bc7355274aa00 round 1 armv7m D01 unconditional  223.0 s 4200 MB, check 64.1 s
+5cd0f047878c78cfc0da7b2526b38dc891a72e9c round 2 armv7m D01 unconditional  216.7 s 4140 MB, check 62.8 s
+5262c6bc64f820f413fe11f1fc2bc7355274aa00 round 2 armv7m D01 unconditional  206.9 s 4159 MB, check 62.0 s

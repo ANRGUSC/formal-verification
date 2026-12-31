@@ -1,0 +1,36 @@
+{
+ "name": "rc24-d01-pair-1",
+ "tool": "cortexm2lean",
+ "tool_commit": "c780c02c99b4d9724d1de04920ad72e713c9d7f4",
+ "script": "scratch/pair.sh",
+ "stage": "script",
+ "args": [
+  "armv7m/D01",
+  "5cd0f047878c78cfc0da7b2526b38dc891a72e9c",
+  "5262c6bc64f820f413fe11f1fc2bc7355274aa00",
+  "2"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 1148.0,
+ "lines_total": 6,
+ "output_bytes_total": 528,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2727,
+ "cgroup_peak_mb": 3844,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 6,
+ "files": [
+  "pair.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52971303412,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52971303412",
+ "runner_result": "success"
+}
