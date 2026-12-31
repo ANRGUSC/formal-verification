@@ -1,0 +1,90 @@
+{
+ "label": "unconditional",
+ "sha256": "6b27990892fb224a5deffe9c14f08dff08a65c123ef22d760b0e1d5805672afa",
+ "seconds": 6.9,
+ "cpu": 9.8,
+ "rss_mb": 1988.48828125,
+ "premises": [
+  "global 0 (the stack pointer) has its start value 66944; every function of the module puts it back before it returns, but a call that traps may not"
+ ],
+ "written": [
+  [
+   66880,
+   66944
+  ]
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "stages": {
+  "prove": 3.2,
+  "check": 3.7,
+  "prepare": 0.3
+ },
+ "together": 7.2,
+ "peak_mb": 1988.48828125,
+ "check_clock": "inside the limit",
+ "id": "D41",
+ "cause": "",
+ "commit": "44fd383391b34c7522d7a0dbc06a8a683e3119c8",
+ "limit": 300,
+ "hosted": {
+  "id": "D41",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "44fd383391b34c7522d7a0dbc06a8a683e3119c8",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 6.9,
+  "judge_seconds": null,
+  "peak_mb": 1988,
+  "image_sha256": "6b27990892fb224a5deffe9c14f08dff08a65c123ef22d760b0e1d5805672afa",
+  "wall_seconds": 7.4,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [0], data segments: false",
+   "[2 lines with terms left out]",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "[1 lines with terms left out]",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true",
+   "note any contents of the data segments: leaves 1, only steer: true"
+  ]
+ }
+}
