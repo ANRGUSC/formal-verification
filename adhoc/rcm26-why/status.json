@@ -1,0 +1,36 @@
+{
+ "name": "rcm26-why",
+ "tool": "cortexm2lean",
+ "tool_commit": "9b77ab1e2c4c8085bbbb1866ea7273290e32234e",
+ "script": "scratch/why.sh",
+ "stage": "script",
+ "args": [
+  "fills40_ok",
+  "mix_ok",
+  "lay_ok",
+  "sum9_ok"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 690.8,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2329,
+ "cgroup_peak_mb": 2406,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "why.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52971533328,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52971533328",
+ "runner_result": "success"
+}

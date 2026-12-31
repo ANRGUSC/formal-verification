@@ -1,0 +1,141 @@
+== fills40_ok 1: "seconds": 105.6 "label": "inconclusive" "cause": "time limit" "seconds": 120 
+plans found 8, no summary 0, instructions 547
+34:loop 134217738: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967294#32).toNat]
+39:loop 134217752: steps #[(some 0), (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967294#32).toNat]
+44:loop 134217738: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967293#32).toNat]
+49:loop 134217752: steps #[(some 0), (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967293#32).toNat]
+54:loop 134217738: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967292#32).toNat]
+59:loop 134217752: steps #[(some 0), (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967292#32).toNat]
+60:loop 134217738: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967291#32).toNat]
+146:loop 134217752: steps #[(some 0), (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967291#32).toNat]
+== mix_ok 1: "seconds": 9.7 "label": "unconditional" "seconds": 120 
+plans found 11, no summary 0, instructions 494
+40:loop 134217738: steps #[(some 1), (some 4294967295), (some 1), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967294#32).toNat]
+47:loop 134217754: steps #[none, none, (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967294#32).toNat]
+55:loop 134217738: steps #[(some 1), (some 4294967295), (some 1), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967293#32).toNat]
+62:loop 134217754: steps #[none, none, (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967293#32).toNat]
+70:loop 134217738: steps #[(some 1), (some 4294967295), (some 1), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967292#32).toNat]
+77:loop 134217754: steps #[none, none, (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967292#32).toNat]
+85:loop 134217738: steps #[(some 1), (some 4294967295), (some 1), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967291#32).toNat]
+152:loop 134217754: steps #[none, none, (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967291#32).toNat]
+544:with loop summaries, since: not solved: b : Word
+605:loop 134217738: steps #[(some 1), (some 4294967295), (some 1), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967295#32).toNat]
+606:plan 134217738 134217748 453 ms
+613:loop 134217754: steps #[none, none, (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967295#32).toNat]
+614:plan 134217754 134217766 459 ms
+632:267307 filled 1
+633:267307 condition 64 0 ≤ j ∧ j < 0 + x0.toNat
+646:267499 filled 1
+647:267499 condition 64 0 ≤ j ∧ j < 0 + x1.toNat
+652:loop 134217754: steps #[none, none, (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967295#32).toNat]
+653:plan 134217754 134217766 432 ms
+667:268286 filled 1
+668:268286 condition 64 0 ≤ j ∧ j < 0 + x0.toNat
+670:268381 filled 1
+671:268381 condition 64 0 ≤ j ∧ j < 0 + x1.toNat
+== lay_ok 1: "seconds": 105.6 "label": "inconclusive" "cause": "time limit" "seconds": 120 
+plans found 4, no summary 0, instructions 599
+42:loop 134217758: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967294#32).toNat]
+47:loop 134217758: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967294#32).toNat]
+52:loop 134217758: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967293#32).toNat]
+111:loop 134217758: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967293#32).toNat]
+== sum9_ok 1: "seconds": 2.3 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 120 
+plans found 2, no summary 0, instructions 22
+57:loop 134217736: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967294#32).toNat]
+59:with loop summaries, since: not solved: case refine_3.left
+139:loop 134217736: steps #[(some 1), (some 4294967295), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967295#32).toNat]
+140:plan 134217736 134217744 324 ms
+== fills40_ok 2: "seconds": 105.6 "label": "inconclusive" "cause": "time limit" "seconds": 120 
+plans found 8, no summary 0, instructions 547
+34:loop 134217738: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967294#32).toNat]
+39:loop 134217752: steps #[(some 0), (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967294#32).toNat]
+44:loop 134217738: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967293#32).toNat]
+49:loop 134217752: steps #[(some 0), (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967293#32).toNat]
+54:loop 134217738: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967292#32).toNat]
+59:loop 134217752: steps #[(some 0), (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967292#32).toNat]
+60:loop 134217738: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967291#32).toNat]
+149:loop 134217752: steps #[(some 0), (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967291#32).toNat]
+== mix_ok 2: "seconds": 9.8 "label": "unconditional" "seconds": 120 
+plans found 11, no summary 0, instructions 505
+40:loop 134217738: steps #[(some 1), (some 4294967295), (some 1), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967294#32).toNat]
+47:loop 134217754: steps #[none, none, (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967294#32).toNat]
+55:loop 134217738: steps #[(some 1), (some 4294967295), (some 1), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967293#32).toNat]
+62:loop 134217754: steps #[none, none, (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967293#32).toNat]
+70:loop 134217738: steps #[(some 1), (some 4294967295), (some 1), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967292#32).toNat]
+77:loop 134217754: steps #[none, none, (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967292#32).toNat]
+85:loop 134217738: steps #[(some 1), (some 4294967295), (some 1), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967291#32).toNat]
+158:loop 134217754: steps #[none, none, (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967291#32).toNat]
+555:with loop summaries, since: not solved: b : Word
+616:loop 134217738: steps #[(some 1), (some 4294967295), (some 1), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967295#32).toNat]
+617:plan 134217738 134217748 448 ms
+624:loop 134217754: steps #[none, none, (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967295#32).toNat]
+625:plan 134217754 134217766 457 ms
+643:497516 filled 1
+644:497516 condition 64 0 ≤ j ∧ j < 0 + x0.toNat
+657:497720 filled 1
+659:497720 condition 64 0 ≤ j ∧ j < 0 + x1.toNat
+663:loop 134217754: steps #[none, none, (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967295#32).toNat]
+664:plan 134217754 134217766 431 ms
+678:498493 filled 1
+679:498493 condition 64 0 ≤ j ∧ j < 0 + x0.toNat
+681:498588 filled 1
+682:498588 condition 64 0 ≤ j ∧ j < 0 + x1.toNat
+== lay_ok 2: "seconds": 105.6 "label": "inconclusive" "cause": "time limit" "seconds": 120 
+plans found 4, no summary 0, instructions 599
+42:loop 134217758: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967294#32).toNat]
+47:loop 134217758: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967294#32).toNat]
+52:loop 134217758: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967293#32).toNat]
+110:loop 134217758: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967293#32).toNat]
+== sum9_ok 2: "seconds": 2.3 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 120 
+plans found 2, no summary 0, instructions 22
+57:loop 134217736: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967294#32).toNat]
+59:with loop summaries, since: not solved: case refine_3.left
+139:loop 134217736: steps #[(some 1), (some 4294967295), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967295#32).toNat]
+140:plan 134217736 134217744 319 ms
+== fills40_ok 3: "seconds": 105.6 "label": "inconclusive" "cause": "time limit" "seconds": 120 
+plans found 8, no summary 0, instructions 547
+34:loop 134217738: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967294#32).toNat]
+39:loop 134217752: steps #[(some 0), (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967294#32).toNat]
+44:loop 134217738: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967293#32).toNat]
+49:loop 134217752: steps #[(some 0), (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967293#32).toNat]
+54:loop 134217738: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967292#32).toNat]
+59:loop 134217752: steps #[(some 0), (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967292#32).toNat]
+60:loop 134217738: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967291#32).toNat]
+146:loop 134217752: steps #[(some 0), (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967291#32).toNat]
+== mix_ok 3: "seconds": 9.8 "label": "unconditional" "seconds": 120 
+plans found 11, no summary 0, instructions 488
+40:loop 134217738: steps #[(some 1), (some 4294967295), (some 1), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967294#32).toNat]
+47:loop 134217754: steps #[none, none, (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967294#32).toNat]
+55:loop 134217738: steps #[(some 1), (some 4294967295), (some 1), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967293#32).toNat]
+62:loop 134217754: steps #[none, none, (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967293#32).toNat]
+70:loop 134217738: steps #[(some 1), (some 4294967295), (some 1), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967292#32).toNat]
+77:loop 134217754: steps #[none, none, (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967292#32).toNat]
+85:loop 134217738: steps #[(some 1), (some 4294967295), (some 1), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967291#32).toNat]
+147:loop 134217754: steps #[none, none, (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967291#32).toNat]
+538:with loop summaries, since: not solved: b : Word
+599:loop 134217738: steps #[(some 1), (some 4294967295), (some 1), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967295#32).toNat]
+600:plan 134217738 134217748 459 ms
+607:loop 134217754: steps #[none, none, (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967295#32).toNat]
+608:plan 134217754 134217766 473 ms
+626:727798 filled 1
+627:727798 condition 64 0 ≤ j ∧ j < 0 + x0.toNat
+640:727992 filled 1
+641:727992 condition 64 0 ≤ j ∧ j < 0 + x1.toNat
+646:loop 134217754: steps #[none, none, (some 0), (some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967295#32).toNat]
+647:plan 134217754 134217766 438 ms
+661:728787 filled 1
+662:728787 condition 64 0 ≤ j ∧ j < 0 + x0.toNat
+664:728884 filled 1
+665:728884 condition 64 0 ≤ j ∧ j < 0 + x1.toNat
+== lay_ok 3: "seconds": 105.6 "label": "inconclusive" "cause": "time limit" "seconds": 120 
+plans found 4, no summary 0, instructions 599
+42:loop 134217758: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967294#32).toNat]
+47:loop 134217758: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967294#32).toNat]
+52:loop 134217758: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967293#32).toNat]
+109:loop 134217758: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x1 + 4294967293#32).toNat]
+== sum9_ok 3: "seconds": 2.3 "label": "inconclusive" "cause": "contract goal not solved" "seconds": 120 
+plans found 2, no summary 0, instructions 22
+57:loop 134217736: steps #[(some 1), (some 4294967295), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967294#32).toNat]
+59:with loop summaries, since: not solved: case refine_3.left
+139:loop 134217736: steps #[(some 1), (some 4294967295), (some 0), (some 0), none, (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0), (some 0)] invariants #[fun i => i.toNat ≤ (x0 + 4294967295#32).toNat]
+140:plan 134217736 134217744 317 ms
