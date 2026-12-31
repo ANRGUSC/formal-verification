@@ -1,0 +1,41 @@
+at 0 s 0 MB step  log 0 lines kernel 0  last 
+at 2 s 344 MB step  log 0 lines kernel 0  last 
+at 4 s 1565 MB step 12 log 72 lines kernel 0  last 
+at 6 s 1680 MB step 12 log 75 lines kernel 0  last 
+at 8 s 1655 MB step 15 log 91 lines kernel 6 kernel 6 ms largest entry last 
+at 10 s 1789 MB step 15 log 91 lines kernel 6 kernel 6 ms largest entry last 
+at 12 s 1808 MB step 15 log 115 lines kernel 30 kernel 43 ms largest entry last 
+at 14 s 1801 MB step 23 log 150 lines kernel 54 kernel 7 ms largest entry last 
+at 16 s 1807 MB step 12 log 383 lines kernel 54 kernel 7 ms largest entry last 
+at 18 s 1822 MB step 29 log 417 lines kernel 54 kernel 7 ms largest entry last 
+at 20 s 1849 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 22 s 1851 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 24 s 1862 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 26 s 1864 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 29 s 1872 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 31 s 1881 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 33 s 1886 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 35 s 1896 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 37 s 1898 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 39 s 1905 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 41 s 1898 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 43 s 1906 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 45 s 1915 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 47 s 1917 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 49 s 1920 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 51 s 1926 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 53 s 1931 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 55 s 1931 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 57 s 1935 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 59 s 1935 MB step 29 log 447 lines kernel 54 kernel 7 ms largest entry last 
+at 61 s 1969 MB step 29 log 456 lines kernel 61 kernel 6 ms largest entry last 
+at 63 s 1875 MB step 15 log 466 lines kernel 61 kernel 6 ms largest entry last 
+at 66 s 1994 MB step 15 log 466 lines kernel 61 kernel 6 ms largest entry last 
+at 68 s 2481 MB step 15 log 466 lines kernel 61 kernel 6 ms largest entry last 
+at 70 s 2968 MB step 15 log 466 lines kernel 61 kernel 6 ms largest entry last 
+at 72 s 3428 MB step 15 log 466 lines kernel 61 kernel 6 ms largest entry last 
+at 74 s 3926 MB step 15 log 466 lines kernel 61 kernel 6 ms largest entry last 
+at 76 s 4536 MB step 15 log 466 lines kernel 61 kernel 6 ms largest entry last 
+at 78 s 4838 MB step 15 log 468 lines kernel 61 kernel 6 ms largest entry last 
+at 80 s 5393 MB step 15 log 469 lines kernel 62 kernel 54 ms path last 
+at 82 s 5841 MB step 15 log 469 lines kernel 62 kernel 54 ms path last 
