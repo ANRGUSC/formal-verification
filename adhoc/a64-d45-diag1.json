@@ -1,0 +1,10 @@
+{
+ "tool": "arm2lean",
+ "commit": "f61c1d06c0579f661b9b37f5c8bbef0e6c1e8993",
+ "script": "scratch/diag.sh",
+ "args": [
+  "D45"
+ ],
+ "build": true,
+ "minutes": 15
+}
