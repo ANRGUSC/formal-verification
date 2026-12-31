@@ -1,0 +1,15 @@
+{
+ "tool": "wasm2lean",
+ "commit": "c5cfa3f142bcdbd98799bfc5dd8b48bdcd5cc267",
+ "script": "scratch/run.sh",
+ "args": [
+  "dn_small",
+  "dn_steer",
+  "dn_ranges",
+  "dn_large",
+  "dn_rel",
+  "dn_value"
+ ],
+ "build": true,
+ "minutes": 45
+}
