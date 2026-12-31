@@ -1,0 +1,17 @@
+{
+ "tool": "arm2lean",
+ "commit": "c159c2968472ef5df9b4a413b7fcddeab5c529be",
+ "script": "scratch/review-a64-8/run.sh",
+ "args": [
+  "pad_words",
+  "pad_plain",
+  "pad_words_bad",
+  "peek_flip",
+  "peek_flip_bad",
+  "tint_two",
+  "tint_two_last",
+  "pad_long"
+ ],
+ "build": true,
+ "minutes": 40
+}
