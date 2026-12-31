@@ -1,0 +1,36 @@
+{
+ "name": "wd45-o5",
+ "tool": "wasm2lean",
+ "tool_commit": "d672ca8695bac657e13ad11201a6def9633b3f9e",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "rounds",
+  "Rounds.test_account",
+  "Rounds.test_table_at_the_end"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 321.8,
+ "lines_total": 6,
+ "output_bytes_total": 743,
+ "memory_limit_mb": 6144,
+ "peak_mb": 948,
+ "cgroup_peak_mb": 1193,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 5,
+ "files": [
+  "log2.txt",
+  "test.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53048827492,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53048827492",
+ "runner_result": "success"
+}
