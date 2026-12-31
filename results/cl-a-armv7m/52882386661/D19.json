@@ -1,0 +1,51 @@
+{
+ "bytes_checked": 5062,
+ "cause": "contract goal not solved",
+ "contract_sha256": "ab1bf0993a8a8996db7ed5d419bacaa3bca0715c8a0ed4e36be8d94549e1a1a7",
+ "elf_sha256": "6e49be6d1738e956adaed4fc159982bc48484b70951fed3e4680237a9c9bc05d",
+ "label": "inconclusive",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 2593,
+ "prover_commit": "7cbf8e196926335495c8f8e23df57f84ee08a452",
+ "prover_sha256": "55f6313a2b5279157442c26c72184d2a9a6051c11c860c9ea4e251c2152371a9",
+ "runner_commit": "98099b1723a5b02fe885ae6012c26a249cddfd5c",
+ "runner_sha256": "81a32479fa3cde263a2b76850d9685c5453ec084960db28bbad0182e89fd846a",
+ "seconds": 72.0,
+ "signature_sha256": "06afe62a0d52b8263e02cb5cc18bf2f466b3019210f7b2644f3200caf4bbb048",
+ "writable_data": true,
+ "hosted": {
+  "id": "D19",
+  "tool": "cortexm2lean",
+  "profile": "armv7m",
+  "tool_commit": "7cbf8e196926335495c8f8e23df57f84ee08a452",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 72.0,
+  "judge_seconds": null,
+  "peak_mb": 2593,
+  "image_sha256": "6e49be6d1738e956adaed4fc159982bc48484b70951fed3e4680237a9c9bc05d",
+  "wall_seconds": 72.9,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- messages.txt",
+   "[204 lines with terms left out]",
+   "D19_meets_any.lean:10: error: [text left out]",
+   "[39 lines with terms left out]",
+   "D19_meets_any.lean:10: error: open goals",
+   "[204 lines with terms left out]",
+   "'Cohort.Armv7m.D19.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "[204 lines with terms left out]",
+   "D19_meets.lean:10: error: [text left out]",
+   "[38 lines with terms left out]",
+   "D19_meets.lean:10: error: open goals",
+   "[204 lines with terms left out]",
+   "'Cohort.Armv7m.D19.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "D19_fails.lean:10: error: no counterexample at the edges of the types",
+   "'Cohort.Armv7m.D19.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ]
+ }
+}
