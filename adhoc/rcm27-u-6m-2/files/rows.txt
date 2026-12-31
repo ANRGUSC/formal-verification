@@ -1,0 +1,20 @@
+climb_above_ok armv6m inconclusive time limit 225.8 1690  
+     4 loop 134217732: no summary: stores are not next to each other 
+     3 loop 134217732: a way through: #[¬BitVec.setWidth 32 
+     1 loop 134217732: a way through: #[¬BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 l✝ + 1#32)) + 1#32)) = 
+     1 loop 134217732: no summary with a counter in memory: a bound that is not kept: (i + 1#32).toNat ≤ (BitVec.setWidth 32 x0 - l✝ + 4294967294#32).toNat 
+     1 loop 134217732: no summary with a counter in memory: a bound that is not kept: (i + 1#32).toNat ≤ (BitVec.setWidth 32 x0 - l✝ + 4294967293#32).toNat 
+     end:  /tmp/tmp.nY9OvrFW0Q/climb_above_ok-armv6m/Proof/Image_fails.lean:10:78: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 225.8, "peak_mb": 1690, "label": "inconclusive", "cause": "time limit", "elf_sha256": "9aae0f36fd33ef2b35e5f1573026a2ea5d36b881c7f1a0f043eb4f3fd0e2ae93", "bytes_checked": 20, "prover_sha256": "a29f5661dc2de019ec00e087d57422207d5138d5e3d0d8192393571693e3560f", "prover_commit":
+climb_last_bad armv6m contradicted  2.3 1548 fails ['Classical.choice', 'Quot.sound', 'propext']
+     2 loop 134217732: no summary: stores are not next to each other 
+     2 loop 134217732: a way through: #[¬BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 l✝ + 1#32)) + 1#32)) = 
+     1 loop 134217732: a way through: #[¬BitVec.setWidth 32 
+     1 loop 134217732: no summary with a counter in memory: a bound that is not kept: (i + 1#32).toNat ≤ (BitVec.setWidth 32 x0 - l✝ + 4294967294#32).toNat 
+     1 loop 134217732: a way through: #[¬BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 l✝ + 1#32)) = BitVec.setWidth 32 x0], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217732: no summary with a counter in memory: a bound that is not kept: (i + 1#32).toNat ≤ (BitVec.setWidth 32 x0 - l✝ + 4294967295#32).toNat 
+     end: /tmp/tmp.nY9OvrFW0Q/climb_last_bad-armv6m/Proof/Image_meets.lean:10:76: error: not solved: case refine_3.right b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 a0 : Word x0 : BitVec 8 hnn : ¬a0 = 0#32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b +
+alias_reg_bad armv6m inconclusive time limit 136.3 2465  
+     2 loop 134217736: a way through: #[], contents [CortexM.Prove.Mm.wr 8188 Size.w (E.stop + 1#32) 
+     1 loop 134217736: no summary: several stores to a segment 
+     1 loop 134217736: no summary with a counter in memory: stores 
+     end:  /tmp/tmp.nY9OvrFW0Q/alias_reg_bad-armv6m/Proof/Image_fails.lean:10:77: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 136.3, "peak_mb": 2465, "label": "inconclusive", "cause": "time limit", "elf_sha256": "a68d775e767f1271b9462fcc6770c042902181960a0cf2e6784460ef376e56a1", "bytes_checked": 28, "prover_sha256": "a29f5661dc2de019ec00e087d57422207d5138d5e3d0d8192393571693e3560f", "prover_commit": 
