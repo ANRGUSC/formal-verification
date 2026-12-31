@@ -1,0 +1,11 @@
+{
+ "tool": "rv2lean",
+ "commit": "a86fd1534e2815020f07d2be376e813fd934d927",
+ "script": "scratch/own.sh",
+ "args": [
+  "ok",
+  "bad"
+ ],
+ "build": true,
+ "minutes": 45
+}
