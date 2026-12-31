@@ -1,0 +1,11 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "31027f26eb97e9b2569ab7f7f0bd5089f49382ff",
+ "script": "scratch/mem.sh",
+ "args": [
+  "armv7m",
+  "D31"
+ ],
+ "build": true,
+ "minutes": 20
+}
