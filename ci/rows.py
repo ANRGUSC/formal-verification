@@ -12,7 +12,7 @@ coh = pathlib.Path(os.environ['CC2LEAN_COHORT'])
 work = pathlib.Path('/home/claude/run/work')
 os.environ.pop('CC2LEAN_COUNTEREXAMPLES', None)
 CONFLICTS = {'D12', 'D13', 'D14', 'D15', 'D35'}
-PROVED, broken = ('unconditional', 'conditional'), []
+PROVED, broken = ('unconditional', 'conditional', 'start-data'), []  # 'start-data': scorecard v1.1 class, proved from the image's start data
 for d in ('rows', 'logs'):
     (out / d).mkdir(parents=True, exist_ok=True)
 work.mkdir(parents=True, exist_ok=True)
