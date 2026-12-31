@@ -1,0 +1,36 @@
+{
+ "name": "cmd45-c5-save_up-armv7m",
+ "tool": "cortexm2lean",
+ "tool_commit": "489ae14d846c543d6b4cf74eaf31a106443d75ea",
+ "script": "scratch/many.sh",
+ "stage": "script",
+ "args": [
+  "100",
+  "save_up:armv7m"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 85.6,
+ "lines_total": 2,
+ "output_bytes_total": 37,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4559,
+ "cgroup_peak_mb": 5016,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "build.txt",
+  "save_up-armv7m.key.txt",
+  "save_up-armv7m.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53048189822,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53048189822",
+ "runner_result": "success"
+}
