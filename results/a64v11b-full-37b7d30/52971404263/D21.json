@@ -1,0 +1,45 @@
+{
+ "bytes_checked": 8333,
+ "cause": "store at an unknown distance",
+ "contract_sha256": "931a475d0bb69d6f84d8ae5b0860afe122a8cda815bb1ccf84e844139fd2a40d",
+ "elf_sha256": "f08ace6810ceb6809a91b87e31a41576da0bcf43ba6046878bdc769e03d458b3",
+ "label": "inconclusive",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 1556,
+ "prover_commit": "37b7d307fbc58a416d688b79b43bca0f92e80965",
+ "prover_sha256": "4e0a8bd3d3762ef456b9bef98566a32d0d74db2b8589cb7865d38dada4d86dbc",
+ "runner_commit": "b46f5ee173a5683806a075502a7dd0d84c4f57ba",
+ "runner_sha256": "db77b4bcbaa8a9848a2ba0e58c677c06f1b66d9ce328c46e2e3109367cddeb90",
+ "seconds": 5.6,
+ "signature_sha256": "53a697d5062e538a3338a4e8645cb7fd6ac734535d7ef95c8eb91a62422ced9e",
+ "writable_data": true,
+ "hosted": {
+  "id": "D21",
+  "tool": "arm2lean",
+  "profile": "a64",
+  "tool_commit": "37b7d307fbc58a416d688b79b43bca0f92e80965",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 5.6,
+  "judge_seconds": null,
+  "peak_mb": 1556,
+  "image_sha256": "f08ace6810ceb6809a91b87e31a41576da0bcf43ba6046878bdc769e03d458b3",
+  "wall_seconds": 6.6,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- messages.txt",
+   "D21_meets_any.lean:10: error: [text left out]",
+   "[116 lines with terms left out]",
+   "'Cohort.A64.D21.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "D21_meets.lean:10: error: [text left out]",
+   "[118 lines with terms left out]",
+   "'Cohort.A64.D21.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "D21_fails.lean:10: error: no counterexample at the edges of the types",
+   "'Cohort.A64.D21.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ]
+ }
+}
