@@ -1,0 +1,9 @@
+loops: 0 summaries, 0 trial runs, at most 1 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+
+{"seconds": 5.8, "peak_mb": 1647, "callable": true, "check_seconds": 5.5, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "8030ef34db9fc32a3bcb2995951aa1f824662a217508f3c6e9db3c0955ad4389", "bytes_checked": 5944, "prover_sha256": "0089b179159215fa9dcf4a7d11fbda8045be47f78fc074a939975faee67f3722", "prover_commit": "ec85aca6b80e12b52

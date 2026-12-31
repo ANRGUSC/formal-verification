@@ -1,0 +1,6 @@
+[1 lines with terms left out]
+example row label unconditional cause None seconds 5.8 peak 1647 check 5.5
+[1 lines with terms left out]
+example row label unconditional cause None seconds 9.6 peak 1658 check 9.9
+[1 lines with terms left out]
+example row label unconditional cause None seconds 2.1 peak 1575 check 3.7

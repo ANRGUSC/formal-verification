@@ -1,0 +1,39 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: bits 16, nodes 16, facts 3
+224568 tt: nodes done
+kernel 1 ms packed
+kernel 7 ms largest entry
+tt: too many input bits: x0.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: bits 16, nodes 40, facts 2
+tt: table index of 13 bits
+tt: bits 16, nodes 38, facts 1
+226316 tt: block: start, table node 19
+kernel 0 ms packed
+226386 tt: block: first entries of 256 blocks
+kernel 0 ms packed
+226668 tt: block: values of 5376 entries
+226697 tt: block: tables
+kernel 178 ms planes
+kernel 179 ms planes
+kernel 165 ms planes
+kernel 166 ms planes
+kernel 156 ms planes
+kernel 162 ms planes
+kernel 167 ms planes
+kernel 153 ms planes
+kernel 149 ms planes
+kernel 151 ms planes
+kernel 70 ms planes
+228399 tt: block: planes checked
+kernel 49 ms blocks
+kernel 49 ms blocks
+228497 tt: block: blocks checked
+kernel 83 ms block value
+228586 tt: block: done
+tt: block rule, node 22: blocks of 2^8, 256 of them, 5376 entries, 7 planes
+228589 tt: nodes done

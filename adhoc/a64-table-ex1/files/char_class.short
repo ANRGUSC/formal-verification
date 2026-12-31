@@ -1,0 +1,17 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+kernel 0 ms packed
+kernel 0 ms largest entry
+tt: bits 7, nodes 12, facts 1
+257912 tt: nodes done
+tt: bits 7, nodes 12, facts 1
+257922 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+tt: bits 7, nodes 17, facts 2
+258008 tt: nodes done
+tt: bits 7, nodes 16, facts 2
+258018 tt: nodes done
+tt: bits 7, nodes 54, facts 2
+258055 tt: nodes done
