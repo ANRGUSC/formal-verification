@@ -1,0 +1,6 @@
+libc++abi: terminating due to uncaught exception of type lean::memory_exception: excessive memory consumption detected at 'interpreter' (potential solution: increase memory consumption threshold)
+
+/home/runner/work/formal-verification/formal-verification/tool/out/first_digit/Proof/Image_fails.lean:10:75: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 97.8, "peak_mb": 6146, "label": "inconclusive", "cause": "memory limit", "elf_sha256": "7f0e5f9224a960f8c5179f0c8d5975e60a8360f2e60f5b0878cae84e426a3fb5", "bytes_checked": 70, "prover_sha256": "f9c4c993e88c7eed8c8ae1e2f33359479d1a1109f61dc13c74070a54072f2f58", "prover_commit": "cce8302e3cc2af43bdb3e3668902ebb60da14c28", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/formal-verification/formal-verification/tool/out/first_digit/Proof/Image_meets.lean
