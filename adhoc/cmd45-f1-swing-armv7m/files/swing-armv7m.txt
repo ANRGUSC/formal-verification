@@ -1,0 +1,3 @@
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+seconds 5.9 peak 1655 None
