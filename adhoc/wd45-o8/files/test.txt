@@ -1,0 +1,137 @@
+test_account (__main__.Rounds.test_account) ... /home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:80: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpm4c7glir/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:81: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpm4c7glir/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': [{'name': r, 'kind': 'region'} for r in rg], 'returns': 'u32'}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/formal-verification/formal-verification/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpm4c7glir/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpm4c7glir/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpm4c7glir/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:84: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpm4c7glir/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Years {'id': 'Years', 'label': 'inconclusive', 'cause': 'no proof by rounds steps [(hyps, (2, 60))] note time hyps 46 ms note round 0 note round 1 note rounds: a value of the code that was not proved: ∀ (w w_1 : Nat → BitVec 8) (x x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8 x_9 x_10 x_11 x_12 x_13 x_14 x_15 x_16 : Nat), x_16 < 1000000000000000 → Wasm2Lean.Contract.Lp', 'seconds': 6.8, 'cpu': 6.9, 'rss_mb': 2112.51171875, 'all_lengths': False, 'by_rounds': False}
+FAIL
+test_table_at_the_end (__main__.Rounds.test_table_at_the_end) ... /home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:80: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpdmw10xu5/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:81: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpdmw10xu5/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': [{'name': r, 'kind': 'region'} for r in rg], 'returns': 'u32'}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/formal-verification/formal-verification/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpdmw10xu5/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpdmw10xu5/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpdmw10xu5/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:84: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpdmw10xu5/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Tank {'id': 'Tank', 'label': 'inconclusive', 'cause': 'no proof by rounds steps [(hyps, (2, 362))] note time hyps 207 ms note time hyps 155 ms note no proof by rounds: needs a start value: the data segments steps [(hyps, (2, 314))] note time hyps 157 ms note time hyps 157 ms note a table of 8 bytes note a return note regions done note rounds: the postco', 'seconds': 1.7, 'cpu': 1.9, 'rss_mb': 1952.765625, 'all_lengths': False, 'by_rounds': False}
+FAIL
+
+======================================================================
+FAIL: test_account (__main__.Rounds.test_account)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 102, in test_account
+    def test_account(self): self.assertTrue(self.proved('Years', 'unconditional')['by_rounds'])
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 91, in proved
+    self.assertEqual(r['label'], label, r['cause'] + '\n' + r['log'][-3000:])
+AssertionError: 'inconclusive' != 'unconditional'
+- inconclusive
++ unconditional
+ : no proof by rounds steps [(hyps, (2, 60))] note time hyps 46 ms note round 0 note round 1 note rounds: a value of the code that was not proved: ∀ (w w_1 : Nat → BitVec 8) (x x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8 x_9 x_10 x_11 x_12 x_13 x_14 x_15 x_16 : Nat), x_16 < 1000000000000000 → Wasm2Lean.Contract.Lp
+15) % 18446744073709551616)
+                                        18446744073709551615 →
+                                      (x_1 + x_1 * 1106804644422573097 / 18446744073709551616 + x) %
+                                          18446744073709551616 =
+                                        x_16
+note rounds: a value of the code that was not proved: ∀ (w w_1 : Nat → BitVec 8)
+  (x x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8 x_9 x_10 x_11 x_12 x_13 x_14 x_15 x_16 : Nat),
+  x_16 < 1000000000000000 →
+    Wasm2Lean.Contract.Lp.Nm x
+        ((w_1 0).toNat + 256 * (w_1 1).toNat + 65536 * (w_1 2).toNat + 16777216 * (w_1 3).toNat +
+                4294967296 * (w_1 4).toNat +
+              1099511627776 * (w_1 5).toNat +
+            281474976710656 * (w_1 6).toNat +
+          72057594037927936 * (w_1 7).toNat)
+        18446744073709551615 →
+      Wasm2Lean.Contract.Lp.Nm x_1
+          ((w 0).toNat + 256 * (w 1).toNat + 65536 * (w 2).toNat + 16777216 * (w 3).toNat + 4294967296 * (w 4).toNat +
+                1099511627776 * (w 5).toNat +
+              281474976710656 * (w 6).toNat +
+            72057594037927936 * (w 7).toNat)
+          18446744073709551615 →
+        Wasm2Lean.Contract.Lp.Nm x_2 ((x_1 + x) % 18446744073709551616) 18446744073709551615 →
+          Wasm2Lean.Contract.Lp.Nm x_3 (x_1 / 4294967296) 4294967295 →
+            Wasm2Lean.Contract.Lp.Nm x_4 (x_3 * 257698037) 1106804640900699915 →
+              Wasm2Lean.Contract.Lp.Nm x_5 ((x_2 + x_4) % 18446744073709551616) 18446744073709551615 →
+                Wasm2Lean.Contract.Lp.Nm x_6 (x_3 * 3264175145) 14019525492926882775 →
+                  Wasm2Lean.Contract.Lp.Nm x_7 (x_1 % 4294967296) 4294967295 →
+                    Wasm2Lean.Contract.Lp.Nm x_8 (x_7 * 257698037) 1106804640900699915 →
+                      Wasm2Lean.Contract.Lp.Nm x_9 (x_6 + x_8) 15126330133827582690 →
+                        Wasm2Lean.Contract.Lp.Nm x_10 (x_9 / 4294967296) 3521873181 →
+                          Wasm2Lean.Contract.Lp.Nm x_11 ((x_5 + x_10) % 18446744073709551616) 18446744073709551615 →
+                            Wasm2Lean.Contract.Lp.Nm x_12 (x_9 % 4294967296 * 4294967296) 18446744069414584320 →
+                              Wasm2Lean.Contract.Lp.Nm x_13 (x_7 * 3264175145) 14019525492926882775 →
+                                Wasm2Lean.Contract.Lp.Nm x_14 (18446744073709551615 - x_13) 18446744073709551615 →
+                                  Wasm2Lean.Contract.Lp.Nm x_15 (if x_14 < x_12 then 1 else 0) 1 →
+                                    Wasm2Lean.Contract.Lp.Nm x_16 ((x_11 + x_15) % 18446744073709551616)
+                                        18446744073709551615 →
+                                      (x_1 + x_1 * 1106804644422573097 / 18446744073709551616 + x) %
+                                          18446744073709551616 =
+                                        x_16
+note no proof by rounds: too many rounds of a loop without a summary
+/tmp/tmpm4c7glir/out/Proof.lean:106:0: error: P_Years is not proved
+
+
+======================================================================
+FAIL: test_table_at_the_end (__main__.Rounds.test_table_at_the_end)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 103, in test_table_at_the_end
+    def test_table_at_the_end(self): self.assertTrue(self.proved('Tank', 'start-data')['by_rounds'])
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 91, in proved
+    self.assertEqual(r['label'], label, r['cause'] + '\n' + r['log'][-3000:])
+AssertionError: 'inconclusive' != 'start-data'
+- inconclusive
++ start-data
+ : no proof by rounds steps [(hyps, (2, 362))] note time hyps 207 ms note time hyps 155 ms note no proof by rounds: needs a start value: the data segments steps [(hyps, (2, 314))] note time hyps 157 ms note time hyps 157 ms note a table of 8 bytes note a return note regions done note rounds: the postco
+/tmp/tmpdmw10xu5/out/Proof.lean:104:0: error: no proof by rounds
+steps [(hyps, (2, 362))]
+note time hyps 207 ms
+note time hyps 155 ms
+note no proof by rounds: needs a start value: the data segments
+steps [(hyps, (2, 314))]
+note time hyps 157 ms
+note time hyps 157 ms
+note a table of 8 bytes
+note a return
+note regions done
+note rounds: the postcondition is evaluated
+note no proof by rounds: postcondition: w✝ 0 = BitVec.ofNat 8 x✝²
+/tmp/tmpdmw10xu5/out/Proof.lean:106:0: error: P_Tank is not proved
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 9.198s
+
+FAILED (failures=2)
