@@ -1,0 +1,13 @@
+{
+ "name": "cmd48-own-1",
+ "tool": "cortexm2lean",
+ "tool_commit": "2fbd8fc57f711b55977e0e6c32ffc8e4507abbeb",
+ "script": "scratch/try.sh",
+ "stage": "build",
+ "note": "the step build failed: failed-build.txt",
+ "files": [],
+ "run_id": 53005613073,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53005613073",
+ "runner_result": "failure"
+}
