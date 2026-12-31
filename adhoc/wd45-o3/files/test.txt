@@ -1,0 +1,81 @@
+test_account (__main__.Rounds.test_account) ... /home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:80: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpojzcc2m3/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:81: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpojzcc2m3/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': [{'name': r, 'kind': 'region'} for r in rg], 'returns': 'u32'}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/formal-verification/formal-verification/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpojzcc2m3/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpojzcc2m3/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpojzcc2m3/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:84: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpojzcc2m3/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Years {'id': 'Years', 'label': 'inconclusive', 'cause': 'time limit', 'seconds': 149.8, 'cpu': 149.9, 'rss_mb': 1943.22265625, 'all_lengths': False, 'by_rounds': False}
+FAIL
+test_table_at_the_end (__main__.Rounds.test_table_at_the_end) ... /home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:80: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpz5vy_5sm/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:81: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpz5vy_5sm/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': [{'name': r, 'kind': 'region'} for r in rg], 'returns': 'u32'}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/formal-verification/formal-verification/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpz5vy_5sm/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpz5vy_5sm/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpz5vy_5sm/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:84: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpz5vy_5sm/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Tank {'id': 'Tank', 'label': 'inconclusive', 'cause': 'time limit', 'seconds': 149.8, 'cpu': 149.9, 'rss_mb': 1952.21875, 'all_lengths': False, 'by_rounds': False}
+FAIL
+
+======================================================================
+FAIL: test_account (__main__.Rounds.test_account)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 102, in test_account
+    def test_account(self): self.assertTrue(self.proved('Years', 'unconditional')['by_rounds'])
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 91, in proved
+    self.assertEqual(r['label'], label, r['cause'] + '\n' + r['log'][-3000:])
+AssertionError: 'inconclusive' != 'unconditional'
+- inconclusive
++ unconditional
+ : time limit
+
+
+======================================================================
+FAIL: test_table_at_the_end (__main__.Rounds.test_table_at_the_end)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 103, in test_table_at_the_end
+    def test_table_at_the_end(self): self.assertTrue(self.proved('Tank', 'start-data')['by_rounds'])
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 91, in proved
+    self.assertEqual(r['label'], label, r['cause'] + '\n' + r['log'][-3000:])
+AssertionError: 'inconclusive' != 'start-data'
+- inconclusive
++ start-data
+ : time limit
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 300.237s
+
+FAILED (failures=2)

@@ -1,0 +1,36 @@
+{
+ "name": "wd45-o3",
+ "tool": "wasm2lean",
+ "tool_commit": "b1d5f21c9b63591a944920a08c944365890bac84",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "rounds",
+  "Rounds.test_account",
+  "Rounds.test_table_at_the_end"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 300.4,
+ "lines_total": 4,
+ "output_bytes_total": 377,
+ "memory_limit_mb": 6144,
+ "peak_mb": 94,
+ "cgroup_peak_mb": 150,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 3,
+ "files": [
+  "log2.txt",
+  "test.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53048012018,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53048012018",
+ "runner_result": "success"
+}

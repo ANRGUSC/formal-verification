@@ -1,0 +1,33 @@
+371711 note time hyps 45 ms
+521949 note time hyps 210 ms
+522108 note time hyps 158 ms
+524070 note no proof by rounds: load outside the memory: x + 1 ≤ sz
+from [List (Nat × Nat),
+ Wasm2Lean.Contract.Lp.Kept
+   (Tank.contract.pre { scalars := [], regions := [[w✝ 0, w✝ 1, w✝ 2, w✝ 3, w✝ 4, w✝ 5, w✝ 6, w✝ 7]] } = true),
+ Type,
+ Wasm2Lean.Host σ,
+ Wasm2Lean.World σ,
+ Nat,
+ Nat,
+ host.indirect = none,
+ 66576 ≤ sz,
+ sz ≤ 4294967296,
+ 66576 ≤ P 0,
+ P 0 + 8 ≤ sz,
+ P 0 < 4294967296,
+ Nat,
+ Wasm2Lean.Contract.Lp.Nm x✝¹
+   ((w✝ 0).toNat + 256 * (w✝ 1).toNat + 65536 * (w✝ 2).toNat + 16777216 * (w✝ 3).toNat + 4294967296 * (w✝ 4).toNat +
+         1099511627776 * (w✝ 5).toNat +
+       281474976710656 * (w✝ 6).toNat +
+     72057594037927936 * (w✝ 7).toNat)
+   18446744073709551615,
+ x✝¹ < 35184372088832,
+ Nat,
+ Wasm2Lean.Contract.Lp.Nm x✝ (x✝¹ / 4398046511104) 4194303,
+ Nat,
+ Wasm2Lean.Contract.Lp.Nm x (x✝ + 1024) 4195327,
+ x ≤ 4195327]
+524143 note time hyps 64 ms
+582288 note terms that grow with every round: now by rounds
