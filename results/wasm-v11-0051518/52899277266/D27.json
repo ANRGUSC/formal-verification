@@ -1,0 +1,85 @@
+{
+ "label": "unconditional",
+ "sha256": "6e26fbe00a003ff6c131949fd2e71d007171e46f29ca7c08f7cc6d8949a37697",
+ "seconds": 3.6,
+ "cpu": 3.9,
+ "rss_mb": 1926.265625,
+ "premises": [],
+ "written": [
+  [
+   1024,
+   1028
+  ],
+  [
+   1040,
+   1048
+  ],
+  [
+   1132,
+   1136
+  ]
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "stages": {
+  "prove": 2.1,
+  "check": 1.6,
+  "prepare": 0.4
+ },
+ "together": 4.1,
+ "peak_mb": 1926.265625,
+ "check_clock": "inside the limit",
+ "id": "D27",
+ "cause": "",
+ "commit": "00515180f7f8bc9f2c9bd87f4fc8751195833536",
+ "limit": 300,
+ "hosted": {
+  "id": "D27",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "00515180f7f8bc9f2c9bd87f4fc8751195833536",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 3.6,
+  "judge_seconds": null,
+  "peak_mb": 1926,
+  "image_sha256": "6e26fbe00a003ff6c131949fd2e71d007171e46f29ca7c08f7cc6d8949a37697",
+  "wall_seconds": 4.3,
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [], data segments: false",
+   "[1 lines with terms left out]",
+   "note time condNorm 135 ms",
+   "note time splitGoal 74 ms",
+   "note time leaf 246 ms",
+   "note time condNorm 62 ms",
+   "note time splitGoal 52 ms",
+   "note time leaf 138 ms",
+   "note time condNorm 62 ms",
+   "note time splitGoal 55 ms",
+   "note time leaf 140 ms",
+   "note time condNorm 46 ms",
+   "note time splitGoal 43 ms",
+   "note time leaf 108 ms",
+   "note time condNorm 61 ms",
+   "note time splitGoal 52 ms",
+   "note time leaf 136 ms",
+   "note time condNorm 48 ms",
+   "note time splitGoal 42 ms",
+   "note time leaf 110 ms",
+   "note time condNorm 46 ms",
+   "note time splitGoal 42 ms",
+   "note time leaf 107 ms",
+   "note time leaf 84 ms",
+   "note time finish 1082 ms"
+  ]
+ }
+}

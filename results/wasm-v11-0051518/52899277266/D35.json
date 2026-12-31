@@ -1,0 +1,48 @@
+{
+ "label": "contradicted",
+ "sha256": "5583e51d5e25964a41e2341735b4b0da196bff002e70e72286c0741d3803339c",
+ "seconds": 9.5,
+ "cpu": 1.4,
+ "rss_mb": 1919.6875,
+ "tested": 20000,
+ "intended": 20000,
+ "confirmed_by": [
+  "node",
+  "Lean model",
+  "Lean proof"
+ ],
+ "input": "search",
+ "lean_refuted": true,
+ "refute_seconds": 2.5,
+ "refute_rss_mb": 1791.19140625,
+ "stages": {
+  "prove": 1.2,
+  "search": 4.8,
+  "refute": 0.8,
+  "check": 1.8,
+  "prepare": 0.9
+ },
+ "together": 9.5,
+ "peak_mb": 1919.6875,
+ "check_clock": "inside the limit",
+ "id": "D35",
+ "cause": "",
+ "commit": "00515180f7f8bc9f2c9bd87f4fc8751195833536",
+ "limit": 300,
+ "hosted": {
+  "id": "D35",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "00515180f7f8bc9f2c9bd87f4fc8751195833536",
+  "label": "contradicted",
+  "judge": "accepted",
+  "seconds": 9.5,
+  "judge_seconds": null,
+  "peak_mb": 1920,
+  "image_sha256": "5583e51d5e25964a41e2341735b4b0da196bff002e70e72286c0741d3803339c",
+  "wall_seconds": 9.7,
+  "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+  "cores": "0,2",
+  "log_tail": []
+ }
+}
