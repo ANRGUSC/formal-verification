@@ -1,0 +1,11 @@
+loops: 0 summaries, 4 trial runs, at most 5 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 4.5, "peak_mb": 1608, "callable": true, "check_seconds": 3.0, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "7ad577bcccb8b57b273695bc2c6172e31d656b9e6437bb7f255f3c099fc89c98", "bytes_checked": 64, "prover_sha256": "4e2e25d5d99878240d9f32b86812364fdb75f064b8c316bb679add2943ec0554", "prover_commit": "3d64bce8091e54830f8c9ddd83700975ffaa40d0", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.WjmPUyQLBo/k_open_few/Proof/Image_callable.lean
+---- trace
+loop 268435484: no summary: a loop reads what it stores
