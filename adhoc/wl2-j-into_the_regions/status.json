@@ -1,0 +1,34 @@
+{
+ "name": "wl2-j-into_the_regions",
+ "tool": "wasm2lean",
+ "tool_commit": "2891bf81c0db19e4b3a83d1ac44cb0c25973ab8f",
+ "script": "scratch/blocks_trace.sh",
+ "stage": "script",
+ "args": [
+  "default",
+  "into_the_regions"
+ ],
+ "build": true,
+ "minutes": 12,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 15.4,
+ "lines_total": 1,
+ "output_bytes_total": 376,
+ "memory_limit_mb": 6144,
+ "peak_mb": 244,
+ "cgroup_peak_mb": 310,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 1,
+ "files": [
+  "into_the_regions.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52957325850,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52957325850",
+ "runner_result": "success"
+}
