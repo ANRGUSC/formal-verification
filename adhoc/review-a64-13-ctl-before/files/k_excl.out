@@ -1,0 +1,29 @@
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+right✝² : x0.toNat ≤ 12
+right✝¹ : 0 < x0.toNat
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝ : BitVec.toNat a0 + 4 < 2 ^ 64
+⊢ Arm64.Prove.WP E [(b, 8192), (a0, 4)]
+    (Arm64.Prove.regs a0 (u1 ++ x0) r2 r3 r4 r5 r6 r7 (5#64) r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23
+      r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+    (268435464#64) f [Arm64.Prove.Mm.base fS, Arm64.Prove.Mm.base fun j => [0#8, 0#8, 0#8, 0#8].getD j 0]
+    (Arm64.Prove.Post image
+      { params := [Param.region true, Param.int 4 false], result := some (4, false), stack := 8192 } k_excl.contract
+      [BitVec.setWidth 64 x0] [[0#8, 0#8, 0#8, 0#8]]
+      (Arm64.Prove.regs a0 (u1 ++ x0) r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23
+        r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32))
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmp.2rcobYxm1D/k_excl/Proof/Image_fails.lean:10:70: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 1.5, "peak_mb": 1543, "label": "inconclusive", "cause": "alignment of an atomic access not proved", "elf_sha256": "7ee95e30a0cb6a29c459f8c816050f62ba1b211318c3537913d66ea007a8875c", "bytes_checked": 40, "prover_sha256": "43d3ef3730635c27d1534268a83bf8f9906b5e200ed303a8e0151422648611a9", "prover_commit": "468001c00e776c79da0833d8df8884f371b089d0", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.2rcobYxm1D/k_excl/Proof/Image_meets.lean
+---- trace
+with loop summaries, since: at 268435464#64: alignment not proved: BitVec.toNat a0 % 4 = 0
+loop 268435460: no summary: alignment not proved: BitVec.toNat a0 % 4 = 0
+loop 268435464: no summary: alignment not proved: BitVec.toNat a0 % 4 = 0

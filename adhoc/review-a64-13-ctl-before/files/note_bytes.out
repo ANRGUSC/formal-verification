@@ -1,0 +1,14 @@
+loops: 0 summaries, 7 trial runs, at most 10 open conditions at one branch of a path
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets any data; data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 11.8, "peak_mb": 1755, "callable": true, "check_seconds": 4.1, "label": "unconditional", "claim": "meets any data", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "b953734355637bc744bdb7b9720595ccc3c51eb6fdd851470259bef9824c1705", "bytes_checked": 85, "prover_sha256": "43d3ef3730635c27d1534268a83bf8f9906b5e200ed303a8e0151422648611a9", "prover_commit": "468001c00e776c79da0833d8df8884f371b089d0", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.2rcobYxm1D/note_bytes/Proof/Image_callable.lean
+---- trace
+loop 268435484: steps #[some { width := 64, by_ := 0, free := false }, some { width := 64, by_ := 1, free := false },
+loop 268435512: steps #[some { width := 64, by_ := 4, free := false }, some { width := 64, by_ := 0, free := false },
+later loop 268435512: a summary is due after 8 paths and 9 turns
+without loop summaries and without the rule for later loops, since: a loop with a summary, after one that was unrolled

@@ -1,0 +1,7 @@
+
+/tmp/tmp.2rcobYxm1D/k_open/Proof/Image_fails.lean:10:70: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 285.6, "peak_mb": 1956, "label": "inconclusive", "cause": "time limit", "elf_sha256": "7ad577bcccb8b57b273695bc2c6172e31d656b9e6437bb7f255f3c099fc89c98", "bytes_checked": 64, "prover_sha256": "43d3ef3730635c27d1534268a83bf8f9906b5e200ed303a8e0151422648611a9", "prover_commit": "468001c00e776c79da0833d8df8884f371b089d0", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.2rcobYxm1D/k_open/Proof/Image_meets.lean
+---- trace
+loop 268435484: no summary: a loop reads what it stores
