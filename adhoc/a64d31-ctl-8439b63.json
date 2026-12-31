@@ -1,0 +1,8 @@
+{
+ "tool": "arm2lean",
+ "commit": "e128cc341bcd7db8e58ea2460bc8bbe57ed58e1b",
+ "script": "scratch/ctl.sh",
+ "args": [],
+ "build": false,
+ "minutes": 45
+}
