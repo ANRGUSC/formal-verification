@@ -1,0 +1,59 @@
+200890 note tree leaves 1 bad [2] fixed 0
+200894 note tables: the cases first (few values: true)
+200894 note tree leaves 1 bad [2] fixed 0
+200895 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+200920 note tree leaves 1 bad [] fixed 2
+200921 note any contents of the data segments: leaves 2, only steer: true
+200921 note finish
+200954 note tree leaves 1 bad [] fixed 1
+200954 note any contents of the data segments: leaves 2, only steer: true
+200954 note finish
+201010 note time finish 56 ms
+201017 note tree leaves 1 bad [] fixed 1
+201018 note any contents of the data segments: leaves 2, only steer: true
+201018 note finish
+201066 note time finish 48 ms
+201074 note tree leaves 1 bad [] fixed 1
+201075 note any contents of the data segments: leaves 2, only steer: true
+201075 note finish
+201124 note time finish 49 ms
+201133 note tree leaves 1 bad [] fixed 1
+201133 note any contents of the data segments: leaves 2, only steer: true
+201133 note finish
+201184 note time finish 51 ms
+201193 note tree leaves 1 bad [] fixed 1
+201194 note any contents of the data segments: leaves 2, only steer: true
+201194 note finish
+201244 note time finish 50 ms
+201254 note tree leaves 1 bad [] fixed 1
+201255 note any contents of the data segments: leaves 2, only steer: true
+201255 note finish
+201304 note time finish 49 ms
+201316 note tree leaves 1 bad [] fixed 1
+201316 note any contents of the data segments: leaves 2, only steer: true
+201316 note finish
+201366 note time finish 50 ms
+201378 note tree leaves 1 bad [] fixed 1
+201378 note any contents of the data segments: leaves 2, only steer: true
+201378 note finish
+201427 note time finish 49 ms
+201440 note tree leaves 1 bad [] fixed 1
+201441 note any contents of the data segments: leaves 2, only steer: true
+201441 note finish
+201491 note time finish 50 ms
+201505 note tree leaves 1 bad [] fixed 1
+201505 note any contents of the data segments: leaves 2, only steer: true
+201505 note finish
+201556 note time finish 51 ms
+201571 note tree leaves 1 bad [] fixed 1
+201571 note any contents of the data segments: leaves 2, only steer: true
+201571 note finish
+201621 note time finish 50 ms
+201638 note tree leaves 1 bad [] fixed 1
+201638 note any contents of the data segments: leaves 2, only steer: true
+201638 note finish
+201690 note time finish 52 ms
+201705 note tree leaves 1 bad [] fixed 1
+201706 note any contents of the data segments: leaves 2, only steer: true
+201706 note finish
+201753 note time finish 47 ms

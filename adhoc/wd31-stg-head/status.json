@@ -1,0 +1,40 @@
+{
+ "name": "wd31-stg-head",
+ "tool": "wasm2lean",
+ "tool_commit": "8c1cdfaaba9b5ab888130440289f4e6d8fe231c5",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "bench/contracts/example-stages",
+  "cells",
+  "Touch",
+  "Near",
+  "Cell"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 12.9,
+ "lines_total": 3,
+ "output_bytes_total": 753,
+ "memory_limit_mb": 6144,
+ "peak_mb": 849,
+ "cgroup_peak_mb": 934,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 1,
+ "files": [
+  "Cell.txt",
+  "Near.txt",
+  "Touch.txt",
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53036528369,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53036528369",
+ "runner_result": "success"
+}
