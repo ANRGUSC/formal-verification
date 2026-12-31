@@ -1,0 +1,29 @@
+{
+ "tool": "rv2lean",
+ "commit": "921de89dab8cc70a686708da7d65f0e80dd7936e",
+ "script": "scratch/build.sh",
+ "args": [
+  "tail",
+  "raise",
+  "veil",
+  "parts",
+  "join",
+  "clip",
+  "trail",
+  "either",
+  "relay",
+  "slots",
+  "ask",
+  "gate",
+  "value",
+  "early",
+  "over",
+  "comb",
+  "leap",
+  "root",
+  "each",
+  "cross"
+ ],
+ "build": false,
+ "minutes": 30
+}
