@@ -1,0 +1,34 @@
+=== stamp_ok
+/tmp/tmp.AnuuzddxIj/stamp_ok/Proof/Image_meets.lean:10:70: error: not solved: b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+B0 : List Byte
+a0 : Word
+B1 : List Byte
+a1 : Word
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, B1.length)]
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+left✝³ : ¬a0 = 0#32
+right✝² : ¬a1 = 0#32
+left✝² : BitVec.toNat b + 8192 < 2 ^ 32
+left✝¹ : B0.length = 96
+right✝¹ : B1.length = 101
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 32
+right✝ : BitVec.toNat a1 + B1.length < 2 ^ 32
+hj : 100 < B1.length
+⊢ BitVec.extractLsb' 0 8 (BitVec.setWidth 32 (B0.getD 95 0#8) ^^^ 33#32) =
+    (List.map (fun x => x ^^^ 33#8) B0).getD 95 0#8
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmp.AnuuzddxIj/stamp_ok/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 10.0, "peak_mb": 1572, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "6c22206637324c301eb375d3cb9871eb1d013282ce50c9c0c0a42b935c7b1daf", "bytes_checked": 79, "prover_sha256": "42ebb955ca2a69b628b71ce61ff45e2c6d8613e97d1b8b6a5d7430e48380ff7e", "prover_commit": "b492b26f6a3fc02863382507a5e6b6597c1a4488", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 200, "memory_mb": 6144}} /tmp/tmp.AnuuzddxIj/stamp_ok/Proof/Image_meets.lean

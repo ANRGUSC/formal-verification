@@ -1,0 +1,32 @@
+=== turned_ok
+/tmp/tmp.AnuuzddxIj/turned_ok/Proof/Image_meets.lean:10:71: error: not solved: case refine_3.right
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+B0 : List Byte
+a0 : Word
+x0 x1 : BitVec 32
+hE : E.Ok image [(b, 8192), (a0, B0.length)]
+hnn : ¬a0 = 0#32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 32
+right✝¹ : BitVec.toNat a0 + B0.length < 2 ^ 32
+left✝ : B0.length = x0.toNat
+right✝ : x1.toNat ≤ 100000
+h : ¬x0 ≤ x1
+⊢ (BitVec.setWidth 64 (B0.getD x1.toNat 0#8) ^^^ 33#64).toNat =
+    ((List.map (fun x => x ^^^ 33#8) B0).getD x1.toNat 0#8).toNat
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmp.AnuuzddxIj/turned_ok/Proof/Image_fails.lean:10:73: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 2.0, "peak_mb": 1542, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "be2a69fb91d2a580597ce42643f282f77d7b26b43ef14884c864199358734741", "bytes_checked": 14, "prover_sha256": "42ebb955ca2a69b628b71ce61ff45e2c6d8613e97d1b8b6a5d7430e48380ff7e", "prover_commit": "b492b26f6a3fc02863382507a5e6b6597c1a4488", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 200, "memory_mb": 6144}} /tmp/tmp.AnuuzddxIj/turned_ok/Proof/Image_meets.lean
