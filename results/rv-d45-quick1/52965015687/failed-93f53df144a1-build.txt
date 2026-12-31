@@ -1,0 +1,14 @@
+exit status 1
+base64ct 5c1cd0e4565d18f5dec08143a086a9011a97f390
+[3 lines with terms left out]
+heatshrink 7d419e1fa4830d0b919b9b6a91fe2fb786cf3280
+[2 lines with terms left out]
+jansson f45949628af4dedf148f3d806407f44eb17d8872
+libcanard ca285a4426ac51ad96fad2b64e9db52ba36bfee5
+libmodbus a9b025d12289855490b10d77461c99e001abfc0f
+[4 lines with terms left out]
+utf8proc f72a4023617e2d879f2ca93086fd02bc7e3149fe
+[3 lines with terms left out]
+Some required targets logged failures:
+[1 lines with terms left out]
+error: build failed
