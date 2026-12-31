@@ -1,0 +1,11 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "7cbf8e196926335495c8f8e23df57f84ee08a452",
+ "profile": "armv7m",
+ "ids": [
+  "D04",
+  "D19",
+  "D22"
+ ],
+ "shards": 3
+}
