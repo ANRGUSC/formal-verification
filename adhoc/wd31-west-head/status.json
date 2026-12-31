@@ -1,0 +1,40 @@
+{
+ "name": "wd31-west-head",
+ "tool": "wasm2lean",
+ "tool_commit": "f2a2bf60e086e334465ef14e8b4c722921fc616c",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "bench/contracts/example-runs",
+  "runs",
+  "west_class",
+  "ctl_small",
+  "ctl_mask"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 32.2,
+ "lines_total": 3,
+ "output_bytes_total": 753,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1244,
+ "cgroup_peak_mb": 1326,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 1,
+ "files": [
+  "ctl_mask.txt",
+  "ctl_small.txt",
+  "rows.txt",
+  "west_class.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53037378548,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53037378548",
+ "runner_result": "success"
+}
