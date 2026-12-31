@@ -1,0 +1,39 @@
+{
+ "name": "cmd34-near-armv7m",
+ "tool": "cortexm2lean",
+ "tool_commit": "ccbfaf4a2515ed2c3115cb076fdcbce0d8fe19fd",
+ "script": "scratch/cm-d34/diag.sh",
+ "stage": "script",
+ "args": [
+  "armv7m",
+  "D34",
+  "400",
+  "CMSUMM=1",
+  "CMADMIT=1",
+  "CMWIRE=1",
+  "MeetsContract"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 307.8,
+ "lines_total": 24,
+ "output_bytes_total": 1642,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2864,
+ "cgroup_peak_mb": 3198,
+ "oom_kills": 0,
+ "lines_left_out": 23,
+ "lines_published": 3,
+ "files": [
+  "diag.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53054207926,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53054207926",
+ "runner_result": "success"
+}
