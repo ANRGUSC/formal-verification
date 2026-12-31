@@ -1,0 +1,17 @@
+{
+ "tool": "arm2lean",
+ "commit": "4ef6875bf706fac009e3ae332c36cdeeabd730b1",
+ "script": "scratch/run.sh",
+ "args": [
+  "300",
+  "pump_season",
+  "pump_yard",
+  "yard_pump",
+  "quot_start",
+  "quot_wide",
+  "quot_late",
+  "g_few"
+ ],
+ "build": true,
+ "minutes": 40
+}
