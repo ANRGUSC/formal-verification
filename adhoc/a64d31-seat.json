@@ -1,0 +1,11 @@
+{
+ "tool": "arm2lean",
+ "commit": "e936c9fc4ff9c8838990d3db8a21ef688c0c4040",
+ "script": "scratch/ex.sh",
+ "args": [
+  "seat_zone",
+  "valve_frame"
+ ],
+ "build": false,
+ "minutes": 20
+}
