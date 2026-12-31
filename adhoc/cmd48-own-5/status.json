@@ -1,0 +1,39 @@
+{
+ "name": "cmd48-own-5",
+ "tool": "cortexm2lean",
+ "tool_commit": "b8a7e777abd4f323ed0eecf13dd2a2592a186959",
+ "script": "scratch/try.sh",
+ "stage": "script",
+ "args": [
+  "own",
+  "all_short",
+  "spare_pair",
+  "spare_lanes",
+  "two_gears",
+  "two_prices"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 130.1,
+ "lines_total": 10,
+ "output_bytes_total": 412,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2420,
+ "cgroup_peak_mb": 2497,
+ "oom_kills": 0,
+ "lines_left_out": 9,
+ "lines_published": 2,
+ "files": [
+  "all.txt",
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53013637973,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53013637973",
+ "runner_result": "success"
+}
