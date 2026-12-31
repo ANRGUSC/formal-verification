@@ -1,0 +1,2 @@
+this script fails on purpose
+a message on standard error
