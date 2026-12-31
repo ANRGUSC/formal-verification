@@ -1,0 +1,12 @@
+w_two2 wanted proved label inconclusive seconds 2.4 peak_mb 1556 cause contract goal not solved
+w_long2 wanted proved label inconclusive seconds 1.5 peak_mb 1553 cause contract goal not solved
+w_entry2 wanted open label inconclusive seconds 2.3 peak_mb 1556 cause contract goal not solved
+w_out_free2 wanted open label inconclusive seconds 1.7 peak_mb 1554 cause load from a table at an unknown index
+w_longbad2 wanted open label inconclusive seconds 1.5 peak_mb 1553 cause contract goal not solved
+w_range2 wanted open label inconclusive seconds 1.4 peak_mb 1552 cause contract goal not solved
+w_off_free2 wanted open label inconclusive seconds 1.4 peak_mb 1548 cause load from a table at an unknown index
+w_rw2 wanted open label inconclusive seconds 2.2 peak_mb 1554 cause contract goal not solved
+shade_mut wanted open label inconclusive seconds 3.1 peak_mb 1657 cause contract goal not solved
+shade_mut2 wanted open label inconclusive seconds 3.1 peak_mb 1656 cause contract goal not solved
+shade_range wanted open label inconclusive seconds 2.2 peak_mb 1634 cause contract goal not solved
+tier_of wanted proved label unconditional seconds 5.5 peak_mb 1627 cause 
