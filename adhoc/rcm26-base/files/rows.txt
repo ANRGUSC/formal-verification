@@ -1,0 +1,10 @@
+fills40_ok armv7m inconclusive time limit 285.8 5848 
+fills8_ok armv7m unconditional  73.6 1794 ['Classical.choice', 'Quot.sound', 'propext'] loops: 0 summaries
+lay_ok armv7m inconclusive time limit 285.7 2578 
+sum9_ok armv7m inconclusive contract goal not solved 2.1 1552 
+mix_ok armv7m unconditional  8.1 1629 ['Classical.choice', 'Quot.sound', 'propext'] loops: 3 summaries
+fills40_ok armv6m inconclusive time limit 285.7 5861 
+fills8_ok armv6m unconditional  74.9 1819 ['Classical.choice', 'Quot.sound', 'propext'] loops: 0 summaries
+lay_ok armv6m inconclusive time limit 285.7 2592 
+sum9_ok armv6m inconclusive contract goal not solved 2.2 1556 
+mix_ok armv6m unconditional  8.4 1638 ['Classical.choice', 'Quot.sound', 'propext'] loops: 3 summaries
