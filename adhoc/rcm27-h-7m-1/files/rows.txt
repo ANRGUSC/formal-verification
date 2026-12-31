@@ -1,0 +1,44 @@
+drain_wrap_ok armv7m inconclusive time limit 226.3 1601  
+     4 loop 134217732: a way through: #[¬BitVec.setWidth 32 
+     3 loop 134217732: no summary: stores are not next to each other 
+     1 loop 134217732: no summary with a counter in memory: a bound that is not kept: (i + 1#32).toNat ≤ (l✝ - BitVec.setWidth 32 x0 + 4294967294#32).toNat 
+     1 loop 134217732: no summary with a counter in memory: a bound that is not kept: (i + 1#32).toNat ≤ (l✝ - BitVec.setWidth 32 x0 + 4294967293#32).toNat 
+     end:  /tmp/tmp.9PalSomoTf/drain_wrap_ok-armv7m/Proof/Image_fails.lean:10:77: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 226.3, "peak_mb": 1601, "label": "inconclusive", "cause": "time limit", "elf_sha256": "a5b7e27add162394757e00c631a3617919e6bbf564cecdd3c83f1656ef067a40", "bytes_checked": 20, "prover_sha256": "a29f5661dc2de019ec00e087d57422207d5138d5e3d0d8192393571693e3560f", "prover_commit": 
+drain_255_bad armv7m inconclusive time limit 135.7 1640  
+     4 loop 134217732: no summary: stores are not next to each other 
+     4 loop 134217732: a way through: #[¬BitVec.setWidth 32 
+     1 loop 134217732: no summary with a counter in memory: a bound that is not kept: (i + 1#32).toNat ≤ (l✝ - BitVec.setWidth 32 x0 + 4294967294#32).toNat 
+     1 loop 134217732: no summary with a counter in memory: a bound that is not kept: (i + 1#32).toNat ≤ (l✝ - BitVec.setWidth 32 x0 + 4294967293#32).toNat 
+     end:  /tmp/tmp.9PalSomoTf/drain_255_bad-armv7m/Proof/Image_fails.lean:10:77: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 135.7, "peak_mb": 1640, "label": "inconclusive", "cause": "time limit", "elf_sha256": "a5b7e27add162394757e00c631a3617919e6bbf564cecdd3c83f1656ef067a40", "bytes_checked": 20, "prover_sha256": "a29f5661dc2de019ec00e087d57422207d5138d5e3d0d8192393571693e3560f", "prover_commit": 
+step2_even_ok armv7m NO ROW ce this warning:
+  [apply] _m
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/tmp.9PalSomoTf/step2_even_ok-armv7m/Proof/Contract.lean:11:66: error: Tactic `decide` proved that the proposition
+  contract.pre { scalars := [2], regions := [[9]] } = true
+is false
+
+  None None  
+     end: Lean refuses the contract: /tmp/tmp.9PalSomoTf/step2_even_ok-armv7m/Proof/Contract.lean:8:5: warning: Variable name `f` is not explicitly referenced. Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning: [apply] _f Note: This linter can be disabled with `set_option linter.unusedVariables false` /tmp/tmp.9PalSomoTf/step2_even_ok-armv7m/Proof/Contract.lean:8:11: warning: Variable name `l` is not explicitly r
+wide_ok armv7m inconclusive time limit 225.7 1634  
+     4 loop 134217732: no summary: stores are not next to each other 
+     3 loop 134217732: a way through: #[¬BitVec.setWidth 32 
+     1 loop 134217732: a way through: #[¬BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 (BitVec.setWidth 8 (BitVec.setWidth 32 l✝ + 1#32)) + 1#32)) = 
+     1 loop 134217732: no summary with a counter in memory: a bound that is not kept: (i + 1#32).toNat ≤ (x0 - l✝ + 4294967294#32).toNat 
+     1 loop 134217732: no summary with a counter in memory: a bound that is not kept: (i + 1#32).toNat ≤ (x0 - l✝ + 4294967293#32).toNat 
+     end:  /tmp/tmp.9PalSomoTf/wide_ok-armv7m/Proof/Image_fails.lean:10:71: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 225.7, "peak_mb": 1634, "label": "inconclusive", "cause": "time limit", "elf_sha256": "f2429db61eba610d9086e472bd8a5075ca59008246be0b6b68f196eab659c5a8", "bytes_checked": 20, "prover_sha256": "a29f5661dc2de019ec00e087d57422207d5138d5e3d0d8192393571693e3560f", "prover_commit": "99503
+alias_ok armv7m inconclusive time limit 226.5 1706  
+     4 loop 134217740: no summary: several stores to a segment 
+     4 loop 134217740: a way through: #[¬BitVec.setWidth 32 
+     2 loop 134217740: no summary with a counter in memory: several stores to a segment 
+     end:  /tmp/tmp.9PalSomoTf/alias_ok-armv7m/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 226.5, "peak_mb": 1706, "label": "inconclusive", "cause": "time limit", "elf_sha256": "a6155e310ddae8a2544bde74c0400efbad5bcbdc3efa2b6c1cc2ea13d8f1a801", "bytes_checked": 38, "prover_sha256": "a29f5661dc2de019ec00e087d57422207d5138d5e3d0d8192393571693e3560f", "prover_commit": "9950
+pace_bad armv7m inconclusive time limit 135.6 1867  
+     2 loop 134217732: a way through: #[], contents [CortexM.Prove.Mm.base fS, 
+     1 loop 134217732: no summary: stores are not next to each other 
+     1 loop 134217732: no summary with a counter in memory: no bound 
+     end:  /tmp/tmp.9PalSomoTf/pace_bad-armv7m/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 135.6, "peak_mb": 1867, "label": "inconclusive", "cause": "time limit", "elf_sha256": "7db3a08c5f41f0b5b286998af945a86489fe9b14c3a27671305251784daf3a35", "bytes_checked": 34, "prover_sha256": "a29f5661dc2de019ec00e087d57422207d5138d5e3d0d8192393571693e3560f", "prover_commit": "9950
+flipback_bad armv7m inconclusive time limit 136.8 1569  
+     2 loop 134217732: a way through: #[¬BitVec.setWidth 32 
+     1 loop 134217732: no summary: several stores to a segment 
+     1 loop 134217732: no summary with a counter in memory: stores 
+     end:  /tmp/tmp.9PalSomoTf/flipback_bad-armv7m/Proof/Image_fails.lean:10:76: error: no counterexample at the edges of the types 'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound] {"seconds": 136.8, "peak_mb": 1569, "label": "inconclusive", "cause": "time limit", "elf_sha256": "217b36b32067536b0d672c6684c2d205609d0b5c20f507019780c4b49ebe88c5", "bytes_checked": 28, "prover_sha256": "a29f5661dc2de019ec00e087d57422207d5138d5e3d0d8192393571693e3560f", "prover_commit": "
