@@ -1,0 +1,3 @@
+/home/claude/run/adhoc/out/Wrong.lean:6:36: error: Tactic `decide` proved that the proposition
+  within a d = true
+is false

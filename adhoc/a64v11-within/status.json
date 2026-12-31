@@ -1,0 +1,33 @@
+{
+ "name": "a64v11-within",
+ "tool": "arm2lean",
+ "tool_commit": "23262a01d58b8d180e496c661070141672e1f729",
+ "script": "scratch/a64-v11/within.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 15,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 43.8,
+ "lines_total": 3,
+ "output_bytes_total": 125,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3553,
+ "cgroup_peak_mb": 3580,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 3,
+ "files": [
+  "Middle.head.txt",
+  "Whole.head.txt",
+  "Wrong.head.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52941508619,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52941508619",
+ "runner_result": "success"
+}
