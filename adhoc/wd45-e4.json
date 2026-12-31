@@ -1,0 +1,10 @@
+{
+ "tool": "wasm2lean",
+ "commit": "c7765e5c518479259da0254a378f052adb8bc816",
+ "script": "scratch/own.sh",
+ "args": [
+  "rounds"
+ ],
+ "build": false,
+ "minutes": 20
+}
