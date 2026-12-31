@@ -1,0 +1,30 @@
+[1 lines with terms left out]
+cut2 build exit 0 seconds 20
+cut2 D34 start-data  157.2 s 4610 MB, check 30.5 s
+[3 lines with terms left out]
+cut2   cores per 10 s: 1.9
+[1 lines with terms left out]
+cut2   cores per 10 s: 1.9 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 1.6 1.0
+[3 lines with terms left out]
+cut2   cores per 10 s: 1.9 2.0 2.0 2.0 2.0
+[1 lines with terms left out]
+cut2   cores per 10 s: 1.0 1.0 1.0
+cut2 file MB 68
+cut2 constants 3574 objects as stored 2053387
+cut2 objects shared 1677863 in 1544 ms
+cut2 largest [29962, 29489, 28711, 28499, 27495, 21372, 21260, 21170, 21037, 20047, 20013, 19925]
+cut3 build exit 0 seconds 21
+cut3 D34 start-data  156.1 s 4621 MB, check 29.8 s
+[3 lines with terms left out]
+cut3   cores per 10 s: 1.9
+[1 lines with terms left out]
+cut3   cores per 10 s: 1.9 2.0 2.0 2.0 2.0 2.0 2.0 2.0 2.0 1.7 1.0
+[3 lines with terms left out]
+cut3   cores per 10 s: 1.9 2.0 2.0 2.0 -75.9
+[1 lines with terms left out]
+cut3   cores per 10 s: 1.0 1.0 1.0
+cut3 file MB 68
+cut3 constants 3574 objects as stored 2054556
+cut3 objects shared 1677968 in 1522 ms
+cut3 largest [29962, 29489, 28711, 28499, 27495, 21372, 21260, 21170, 21037, 20047, 20013, 19925]
+[149 lines with terms left out]
