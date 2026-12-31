@@ -1,0 +1,41 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "inconclusive",
+ "cause": "proof: time limit",
+ "seconds": {
+  "build": 0.0,
+  "import": 1.5,
+  "contract": 4.1,
+  "load": 0.7,
+  "compare": 2.9,
+  "prove": 300.3,
+  "together": 300.3
+ },
+ "elf_sha256": "f564b812992b4582d48ac412ca2d01fe415942dfef01651bf785a1d8403192a0",
+ "searched": "search: time limit",
+ "hosted": {
+  "id": "D31",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "cace7d390a24884f6b80c3e5eae4a3a131b63fa5",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 300.3,
+  "judge_seconds": null,
+  "peak_mb": 2515,
+  "image_sha256": "f564b812992b4582d48ac412ca2d01fe415942dfef01651bf785a1d8403192a0",
+  "wall_seconds": 309.6,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- D31.probe.log",
+   "contract-run frame 0 leaf_ms 0 loop_trials 0 loops 0 ms 1074 omega 136 omega_ms 802 paths 2 steps 69 tables 6",
+   "ProbeD31.lean:23: warning: declaration uses `sorry`",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]"
+  ]
+ }
+}
