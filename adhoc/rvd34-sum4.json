@@ -1,0 +1,14 @@
+{
+ "tool": "rv2lean",
+ "commit": "dfd1580b19b1efb718923e21023b051de5c21543",
+ "script": "scratch/rv-d34/diag.sh",
+ "args": [
+  "D34",
+  "240",
+  "RVSUMM=1",
+  "RVADMIT=1",
+  "RVDATA=1"
+ ],
+ "build": true,
+ "minutes": 15
+}
