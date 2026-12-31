@@ -1,0 +1,23 @@
+tier_small armv6m proved {'seconds': 51.5, 'peak_mb': 1636, 'label': 'unconditional'
+tier_small armv7m proved {'seconds': 42.2, 'peak_mb': 1653, 'label': 'unconditional'
+tier_staged armv6m NOT PROVED {'seconds': 285.7, 'peak_mb': 2004, 'label': 'inconclusive', 'cause': 'time limit', 
+tier_staged armv7m proved {'seconds': 49.1, 'peak_mb': 1690, 'label': 'unconditional'
+ctl_small armv6m proved {'seconds': 2.2, 'peak_mb': 1569, 'label': 'unconditional'
+ctl_small armv7m proved {'seconds': 2.7, 'peak_mb': 1575, 'label': 'unconditional'
+ctl_mask armv6m NOT PROVED {'seconds': 1.9, 'peak_mb': 1545, 'label': 'inconclusive', 'cause': 'contract goal not solved', 
+ctl_mask armv7m NOT PROVED {'seconds': 2.0, 'peak_mb': 1546, 'label': 'inconclusive', 'cause': 'contract goal not solved', 
+seat_zone armv6m proved {'seconds': 63.9, 'peak_mb': 1783, 'label': 'unconditional'
+seat_zone armv7m proved {'seconds': 68.6, 'peak_mb': 1833, 'label': 'unconditional'
+train_calls armv6m NOT PROVED {'seconds': 8.6, 'peak_mb': 1577, 'label': 'inconclusive', 'cause': 'contract goal not solved', 
+train_calls armv7m NOT PROVED {'seconds': 5.7, 'peak_mb': 1564, 'label': 'inconclusive', 'cause': 'contract goal not solved', 
+crane_reach armv6m proved {'seconds': 5.2, 'peak_mb': 1797, 'label': 'unconditional'
+crane_reach armv7m proved {'seconds': 5.3, 'peak_mb': 1795, 'label': 'unconditional'
+seat_price armv6m proved {'seconds': 10.6, 'peak_mb': 1659, 'label': 'unconditional'
+seat_price armv7m proved {'seconds': 11.0, 'peak_mb': 1646, 'label': 'unconditional'
+gauge_volume armv6m proved {'seconds': 14.6, 'peak_mb': 1680, 'label': 'unconditional'
+gauge_volume armv7m proved {'seconds': 15.2, 'peak_mb': 1685, 'label': 'unconditional'
+organ_wind armv6m proved {'seconds': 10.1, 'peak_mb': 1618, 'label': 'unconditional'
+organ_wind armv7m proved {'seconds': 9.4, 'peak_mb': 1622, 'label': 'unconditional'
+organ_puffs armv6m proved {'seconds': 10.3, 'peak_mb': 1654, 'label': 'unconditional'
+organ_puffs armv7m proved {'seconds': 8.4, 'peak_mb': 1631, 'label': 'unconditional'
+17 of 22 proved

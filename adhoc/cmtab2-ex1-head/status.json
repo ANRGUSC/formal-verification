@@ -1,0 +1,43 @@
+{
+ "name": "cmtab2-ex1-head",
+ "tool": "cortexm2lean",
+ "tool_commit": "35ac0a182cc26b587f463347b217b8400c9f98aa",
+ "script": "scratch/ex.sh",
+ "stage": "script",
+ "args": [
+  "tier_small",
+  "tier_staged",
+  "ctl_small",
+  "ctl_mask",
+  "seat_zone",
+  "train_calls",
+  "crane_reach",
+  "seat_price",
+  "gauge_volume",
+  "organ_wind",
+  "organ_puffs"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 502.6,
+ "lines_total": 23,
+ "output_bytes_total": 2077,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4898,
+ "cgroup_peak_mb": 5084,
+ "oom_kills": 0,
+ "lines_left_out": 22,
+ "lines_published": 2,
+ "files": [
+  "examples.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53050958029,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53050958029",
+ "runner_result": "success"
+}
