@@ -1,0 +1,20 @@
+0 |  | 0
+1556 | 212120 pc 134222108 steps 13 | 41
+1625 | 212590 pc 134222108 steps 14 | 54
+1772 | kernel 30 ms bound of an entry | 61
+1759 | 215060 pc 134222120 steps 18 | 84
+1840 | kernel 46 ms largest entry | 103
+1831 | kernel 41 ms largest entry | 124
+1829 | 220131 pc 134222140 steps 24 | 153
+1822 | 220548 pc 134222140 steps 25 | 160
+1825 | stride 2 from 0 | 161
+2010 | stride 24 from 0 | 163
+6121 | stride 24 from 0 | 163
+kernel 332 ms packed
+kernel 288 ms packed
+kernel 95 ms largest entry
+kernel 94 ms largest entry
+kernel 89 ms largest entry
+kernel 85 ms largest entry
+kernel 82 ms largest entry
+kernel 77 ms largest entry
