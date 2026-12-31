@@ -1,0 +1,48 @@
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat a0
+post goal case refine_2
+bounds: 6 facts, lower #[100000], upper #[4294967295], of (BitVec.setWidth 64 x0).toNat
+bounds: numbers of the contract [4294967295]
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat a0
+post goal case refine_2
+237114 cut: 1 values of tables
+237143 cut: values [10, 35, 14, 46, 25, 57, 36, 15]
+cut: maximum recursion depth has been reached
+bounds: 6 facts, lower #[], upper #[4294967295, 99999], of (BitVec.setWidth 64 x0).toNat
+cases: the facts decide one
+239976 cut: 1 values of tables
+240001 cut: values [10, 35, 14, 46, 25, 57, 36, 15]
+240097 cut: inputs only inside numbers
+kernel 15 ms cut: small goal
+tt: bits 17, nodes 15, facts 1
+240133 tt: block: start, table node 3
+240198 tt: block: first entries of 3125 blocks
+245786 tt: block: values of 100000 entries
+246683 tt: block: tables
+267942 tt: block: planes checked
+268616 tt: block: blocks checked
+268635 tt: block: done
+tt: block rule used by [7, 9]
+tt: block rule, node 4: blocks of 2^5, 3125 of them, 100000 entries, 6 planes
+268641 tt: runs: start, 4 stretches
+kernel 3 ms runs
+kernel 20 ms runs
+kernel 19 ms runs
+268718 tt: runs: checked
+kernel 19 ms runs value
+268737 tt: nodes done
+kernel 10 ms cut: equal values
+cut: one number below 64
+kernel 0 ms cut: evaluated goal
+268753 cut: evaluated goal checked
+kernel 0 ms cut: goal
+kernel 10 ms cases: goal

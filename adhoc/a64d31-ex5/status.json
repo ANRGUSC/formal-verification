@@ -1,0 +1,38 @@
+{
+ "name": "a64d31-ex5",
+ "tool": "arm2lean",
+ "tool_commit": "5436ad73769862de5abed8fa0d2095ed6a1f0599",
+ "script": "scratch/ex.sh",
+ "stage": "script",
+ "args": [
+  "layer_weight",
+  "tier_small"
+ ],
+ "build": false,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 126.7,
+ "lines_total": 5,
+ "output_bytes_total": 219,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2425,
+ "cgroup_peak_mb": 2913,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 5,
+ "files": [
+  "errors.txt",
+  "layer_weight.out",
+  "layer_weight.short",
+  "tier_small.out",
+  "tier_small.short"
+ ],
+ "files_skipped": [],
+ "run_id": 53034216246,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53034216246",
+ "runner_result": "success"
+}
