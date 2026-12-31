@@ -1,0 +1,36 @@
+{
+ "name": "rrv60-b59",
+ "tool": "rv2lean",
+ "tool_commit": "eb7e5f17ee36614b044777b04b35784d1ed7e032",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "m-only",
+  "w-only"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 4.2,
+ "lines_total": 2,
+ "output_bytes_total": 624,
+ "memory_limit_mb": 6144,
+ "peak_mb": 153,
+ "cgroup_peak_mb": 214,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 1,
+ "files": [
+  "m-only.json",
+  "summary.txt",
+  "w-only.json"
+ ],
+ "files_skipped": [],
+ "run_id": 53020174146,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53020174146",
+ "runner_result": "success"
+}

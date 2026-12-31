@@ -1,0 +1,2 @@
+case m-only exit 1 judge none inconclusive 1.9 loops 0 paths 1 omega 16 cause proof: contract_arith: open case isTrue v0✝ : BitVec 64 s✝ : Machine.RiscV.State f✝⁵ : True f✝⁴ : look s✝ 2 % 16 = 0 f✝³ : look s✝ 2 ≤ s✝.memory.length f✝² : s✝.memory.length ≤ 4294967296 f✝¹ : V.tab 
+case w-only exit 1 judge none inconclusive 1.9 loops 0 paths 1 omega 16 cause proof: contract_arith: open case isTrue v0✝ : BitVec 64 s✝ : Machine.RiscV.State f✝⁵ : True f✝⁴ : look s✝ 2 % 16 = 0 f✝³ : look s✝ 2 ≤ s✝.memory.length f✝² : s✝.memory.length ≤ 4294967296 f✝¹ : V.tab 

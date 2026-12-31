@@ -1,0 +1,39 @@
+{
+ "id": "only",
+ "elf_sha256": "1f7595ffefa3a1a163dd12753989d1e39c3f1c709ea7c5bb14c8c8b3b402c0e4",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case isTrue v0\u271d : BitVec 64 s\u271d : Machine.RiscV.State f\u271d\u2075 : True f\u271d\u2074 : look s\u271d 2 % 16 = 0 f\u271d\u00b3 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u00b2 : s\u271d.memory.length \u2264 4294967296 f\u271d\u00b9 : V.tab run.table_1_18 1 (v0\u271d.toNat % 4096) < 10 x0\u271d : Nat hx\u271d : x0\u271d = V.tab run.table_1_18 1 (v0\u271d.toNat % 4096) hpre\u271d f\u271d : True h\u271d : v0\u271d.toNat % 4096 < 2048 \u22a2 x0\u271d = 3 omega could not prove the goal: a possible coun",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [
+   1
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 27,
+  "omega": 16,
+  "omega_ms": 19,
+  "paths": 1,
+  "steps": 7,
+  "tables": 1,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 123,
+  "loaded": [
+   0
+  ],
+  "loop_trials": 0,
+  "loops": 0,
+  "ms": 155,
+  "omega": 16,
+  "omega_ms": 20,
+  "paths": 1,
+  "steps": 7,
+  "tables": 1,
+  "written": []
+ },
+ "seconds": 1.9
+}
