@@ -1,0 +1,14 @@
+loops: 1 summaries, 2 trial runs, at most 1 open conditions at one branch of a path
+the run with loop summaries started after 359 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 2.5, "peak_mb": 1691, "callable": true, "check_seconds": 2.7, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "b038d222e1fb2bc4ce82c2883d7bb21188f2bd9b2264201156e325e556a646a1", "bytes_checked": 28, "prover_sha256": "4e2e25d5d99878240d9f32b86812364fdb75f064b8c316bb679add2943ec0554", "prover_commit": "3d64bce8091e54830f8c9ddd83700975ffaa40d0", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.u7jJHYYuBn/k_reg/Proof/Image_callable.lean
+---- trace
+loop 268435464: steps #[some { width := 32, by_ := 4294967295, free := false }, some { width := 64, by_ := 0, free := false },
+with loop summaries, since: a loop with a summary
+loop 268435464: steps #[some { width := 32, by_ := 4294967295, free := true }, some { width := 64, by_ := 0, free := false },
