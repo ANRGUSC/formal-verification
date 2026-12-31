@@ -110,10 +110,10 @@ for i in ids:
     accepted = row['label'] in PROVED or row['label'] == 'contradicted' and (row.get('lean_refuted') or row.get('claim') == 'fails')
     judge = 'refused' if refused else 'accepted' if accepted else '-'
     row['hosted'] = {'id': i, 'tool': tool, 'profile': profile, 'tool_commit': os.environ.get('TOOL_COMMIT'), 'label': row['label'], 'judge': judge, 'seconds': secs,
-                     'judge_seconds': check, 'peak_mb': mb, 'image_sha256': elf, 'wall_seconds': round(time.time() - t, 1), 'cpu': cpu, 'cores': CPUS}
+                     'judge_seconds': check, 'peak_mb': mb and round(mb), 'image_sha256': elf, 'wall_seconds': round(time.time() - t, 1), 'cpu': cpu, 'cores': CPUS}
     row['hosted']['log_tail'] = logs(i, row)
     (out / 'rows' / f'{i}.json').write_text(json.dumps(row, indent=1) + '\n')
-    table.append(f"| {i} | {row['label']} | {judge} | {secs} | {'' if check is None else check} | {mb} | {row.get('cause', '')} |")
+    table.append(f"| {i} | {row['label']} | {judge} | {secs} | {'' if check is None else check} | {mb and round(mb)} | {row.get('cause', '')} |")
     print(table[-1], flush=True)
 text = '\n'.join([f'### {tool} {profile}', f'{os.environ.get("TOOL_COMMIT", "")}, one function at a time on cores {CPUS} of {cpu}', '', *table, ''])
 if os.environ.get('GITHUB_STEP_SUMMARY'):
