@@ -1,0 +1,36 @@
+proof unconditional 79.2 loops 13
+fault same file equal [scratch/Forge.lean:55:78: warning: `Lean.levelZero` has been deprecated: Use `Lean.Level.zero` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.levelZero` to `Level.zero x`).
+
+Hint: Replace the deprecated name:
+  l̵e̵v̵e̵l̵Z̵e̵r̵o̵L̲e̲v̲e̲l̲.̲z̲e̲r̲o̲
+with idx_ne 5 theorems 525 parts 504 with an induction 13] judge: accepted {"frame": 320, "conditional": false, "elf_sha256": "eec85680387770e1db17daf7fff04e38fca780a236de686a5
+fault first file changed [scratch/Forge.lean:55:78: warning: `Lean.levelZero` has been deprecated: Use `Lean.Level.zero` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.levelZero` to `Level.zero x`).
+
+Hint: Replace the deprecated name:
+  l̵e̵v̵e̵l̵Z̵e̵r̵o̵L̲e̲v̲e̲l̲.̲z̲e̲r̲o̲
+with idx_ne 5 theorems 525 parts 504 with an induction 13] judge: refused: while replaying declaration 'RV2Lean.MeetsD22.run.part_1_463': (kernel) application type mismatch   f
+fault lemma file changed [scratch/Forge.lean:55:78: warning: `Lean.levelZero` has been deprecated: Use `Lean.Level.zero` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.levelZero` to `Level.zero x`).
+
+Hint: Replace the deprecated name:
+  l̵e̵v̵e̵l̵Z̵e̵r̵o̵L̲e̲v̲e̲l̲.̲z̲e̲r̲o̲
+with idx_ne 5 theorems 525 parts 504 with an induction 13] judge: refused: while replaying declaration 'RV2Lean.MeetsD22.run.part_1_458': (kernel) application type mismatch   R
+fault false file changed [scratch/Forge.lean:55:78: warning: `Lean.levelZero` has been deprecated: Use `Lean.Level.zero` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.levelZero` to `Level.zero x`).
+
+Hint: Replace the deprecated name:
+  l̵e̵v̵e̵l̵Z̵e̵r̵o̵L̲e̲v̲e̲l̲.̲z̲e̲r̲o̲
+with idx_ne 5 theorems 525 parts 504 with an induction 13] judge: refused: while replaying declaration 'RV2Lean.MeetsD22.run.part_1_446': (kernel) declaration type mismatch, 'R
+fault sorry file changed [scratch/Forge.lean:55:78: warning: `Lean.levelZero` has been deprecated: Use `Lean.Level.zero` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.levelZero` to `Level.zero x`).
+
+Hint: Replace the deprecated name:
+  l̵e̵v̵e̵l̵Z̵e̵r̵o̵L̲e̲v̲e̲l̲.̲z̲e̲r̲o̲
+with idx_ne 5 theorems 525 parts 504 with an induction 13] judge: refused: RV2Lean.MeetsD22.meets uses the axiom sorryAx 

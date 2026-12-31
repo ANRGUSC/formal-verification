@@ -1,0 +1,33 @@
+{
+ "name": "rrv60-forge",
+ "tool": "rv2lean",
+ "tool_commit": "ee4ec12ba3b364d56c5e1d52be5570895c97348e",
+ "script": "scratch/forge.sh",
+ "stage": "script",
+ "args": [
+  "D22"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 130.7,
+ "lines_total": 36,
+ "output_bytes_total": 2681,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2181,
+ "cgroup_peak_mb": 2388,
+ "oom_kills": 0,
+ "lines_left_out": 25,
+ "lines_published": 2,
+ "files": [
+  "forge.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53007665607,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53007665607",
+ "runner_result": "success"
+}
