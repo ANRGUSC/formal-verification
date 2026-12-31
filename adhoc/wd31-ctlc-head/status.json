@@ -1,0 +1,38 @@
+{
+ "name": "wd31-ctlc-head",
+ "tool": "wasm2lean",
+ "tool_commit": "8c1cdfaaba9b5ab888130440289f4e6d8fe231c5",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "bench/contracts/example-runs",
+  "runs",
+  "ctl_small",
+  "ctl_mask"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 13.8,
+ "lines_total": 2,
+ "output_bytes_total": 502,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1164,
+ "cgroup_peak_mb": 1227,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 1,
+ "files": [
+  "ctl_mask.txt",
+  "ctl_small.txt",
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53036521120,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53036521120",
+ "runner_result": "success"
+}

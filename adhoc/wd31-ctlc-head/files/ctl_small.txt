@@ -1,0 +1,103 @@
+531386 note tree leaves 1 bad [2] fixed 0
+531387 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+531393 note tree leaves 1 bad [] fixed 1
+531393 note any contents of the data segments: leaves 1, only steer: false
+531393 note data changes the end: the outcome has data in it
+532475 note tree leaves 1 bad [2] fixed 0
+532475 note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 1)
+532479 note tree leaves 1 bad [] fixed 1
+532479 note finish
+532492 note tree leaves 1 bad [] fixed 1
+532492 note finish
+532500 note tree leaves 1 bad [] fixed 1
+532501 note finish
+532509 note tree leaves 1 bad [] fixed 1
+532509 note finish
+532519 note tree leaves 1 bad [] fixed 1
+532519 note finish
+532530 note tree leaves 1 bad [] fixed 1
+532530 note finish
+532541 note tree leaves 1 bad [] fixed 1
+532541 note finish
+532553 note tree leaves 1 bad [] fixed 1
+532553 note finish
+532565 note tree leaves 1 bad [] fixed 1
+532566 note finish
+532579 note tree leaves 1 bad [] fixed 1
+532579 note finish
+532594 note tree leaves 1 bad [] fixed 1
+532594 note finish
+532609 note tree leaves 1 bad [] fixed 1
+532609 note finish
+532624 note tree leaves 1 bad [] fixed 1
+532625 note finish
+532641 note tree leaves 1 bad [] fixed 1
+532641 note finish
+532659 note tree leaves 1 bad [] fixed 1
+532659 note finish
+532677 note tree leaves 1 bad [] fixed 1
+532677 note finish
+532696 note tree leaves 1 bad [] fixed 1
+532696 note finish
+532715 note tree leaves 1 bad [] fixed 1
+532715 note finish
+532735 note tree leaves 1 bad [] fixed 1
+532735 note finish
+532756 note tree leaves 1 bad [] fixed 1
+532756 note finish
+532778 note tree leaves 1 bad [] fixed 1
+532778 note finish
+532801 note tree leaves 1 bad [] fixed 1
+532801 note finish
+532824 note tree leaves 1 bad [] fixed 1
+532824 note finish
+532849 note tree leaves 1 bad [] fixed 1
+532849 note finish
+532873 note tree leaves 1 bad [] fixed 1
+532874 note finish
+532899 note tree leaves 1 bad [] fixed 1
+532899 note finish
+532926 note tree leaves 1 bad [] fixed 1
+532926 note finish
+532953 note tree leaves 1 bad [] fixed 1
+532953 note finish
+532982 note tree leaves 1 bad [] fixed 1
+532982 note finish
+533011 note tree leaves 1 bad [] fixed 1
+533011 note finish
+533041 note tree leaves 1 bad [] fixed 1
+533041 note finish
+533072 note tree leaves 1 bad [] fixed 1
+533072 note finish
+533103 note tree leaves 1 bad [] fixed 1
+533103 note finish
+533135 note tree leaves 1 bad [] fixed 1
+533135 note finish
+533168 note tree leaves 1 bad [] fixed 1
+533168 note finish
+533202 note tree leaves 1 bad [] fixed 1
+533202 note finish
+533237 note tree leaves 1 bad [] fixed 1
+533237 note finish
+533273 note tree leaves 1 bad [] fixed 1
+533273 note finish
+533315 note tree leaves 1 bad [] fixed 1
+533316 note finish
+533353 note tree leaves 1 bad [] fixed 1
+533353 note finish
+533392 note tree leaves 1 bad [] fixed 1
+533392 note finish
+533432 note tree leaves 1 bad [] fixed 1
+533432 note finish
+533472 note tree leaves 1 bad [] fixed 1
+533472 note finish
+533514 note tree leaves 1 bad [] fixed 1
+533514 note finish
+533555 note tree leaves 1 bad [] fixed 1
+533556 note finish
+533603 note tree leaves 1 bad [] fixed 1
+533603 note finish
+533650 note tree leaves 1 bad [] fixed 1
+533650 note finish
+533689 note tree leaves 1 bad [] fixed 1
+533689 note finish
