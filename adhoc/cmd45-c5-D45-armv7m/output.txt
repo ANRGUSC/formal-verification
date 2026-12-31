@@ -1,0 +1,118 @@
+steps 1323 last step at 15.6 0x80000c4
+[1 lines with terms left out]
+slow steps (start s, pc, ms) [(0.6, '0x80000f0', 3410)]
+event 0.5 named 9
+event 0.6 dbg 9 names, 16 words, 11 with values, 55 numbers, not understood [] 1
+event 0.6 round: proved in 1828 ms 1
+event 0.6 round: proved in 168 ms 1
+event 0.6 round: proved in 300 ms 1
+event 0.6 premise: open in 342 ms 1
+event 0.6 dbg advance ok 344 ms 1
+event 0.6 dbg 9 names, 16 words, 11 with values, 55 numbers, not understood [] 1
+event 0.6 round: OPEN in 110 ms 1
+event 0.6 premise: open in 324 ms 1
+event 0.6 dbg advance ok 2 ms 1
+event 4.2 named 7
+event 4.2 dbg 16 names, 19 words, 11 with values, 56 numbers, not understood [] 2
+event 4.2 round: OPEN in 96 ms 1
+event 4.3 dbg 16 names, 19 words, 11 with values, 56 numbers, not understood [] 2
+event 4.4 named 7
+event 4.4 dbg 23 names, 26 words, 12 with values, 56 numbers, not understood [] 4
+event 4.6 named 7
+event 4.6 dbg 30 names, 33 words, 12 with values, 56 numbers, not understood [] 4
+event 4.8 named 7
+event 4.8 dbg 37 names, 40 words, 12 with values, 56 numbers, not understood [] 4
+event 5.0 named 7
+event 5.0 dbg 44 names, 47 words, 12 with values, 56 numbers, not understood [] 4
+event 5.1 named 7
+event 5.1 dbg 51 names, 54 words, 12 with values, 56 numbers, not understood [] 4
+event 5.3 named 7
+event 5.3 dbg 58 names, 61 words, 12 with values, 56 numbers, not understood [] 4
+event 5.5 named 7
+event 5.5 dbg 65 names, 68 words, 12 with values, 56 numbers, not understood [] 4
+event 5.7 named 7
+event 5.7 dbg 72 names, 75 words, 12 with values, 56 numbers, not understood [] 4
+event 5.9 named 7
+event 5.9 dbg 79 names, 82 words, 12 with values, 56 numbers, not understood [] 4
+event 6.1 named 7
+event 6.1 dbg 86 names, 89 words, 12 with values, 56 numbers, not understood [] 4
+event 6.3 named 7
+event 6.3 dbg 93 names, 96 words, 12 with values, 56 numbers, not understood [] 4
+event 6.5 named 7
+event 6.5 dbg 100 names, 103 words, 12 with values, 56 numbers, not understood [] 4
+event 6.7 named 7
+event 6.7 dbg 107 names, 110 words, 12 with values, 56 numbers, not understood [] 4
+event 6.9 named 7
+event 6.9 dbg 114 names, 117 words, 12 with values, 56 numbers, not understood [] 4
+event 7.1 named 7
+event 7.1 dbg 121 names, 124 words, 12 with values, 56 numbers, not understood [] 4
+event 7.3 named 7
+event 7.3 dbg 128 names, 131 words, 12 with values, 56 numbers, not understood [] 4
+event 7.5 named 7
+event 7.5 dbg 135 names, 138 words, 12 with values, 56 numbers, not understood [] 4
+event 7.7 named 7
+event 7.7 dbg 142 names, 145 words, 12 with values, 56 numbers, not understood [] 4
+event 7.9 named 7
+event 7.9 dbg 149 names, 152 words, 12 with values, 56 numbers, not understood [] 4
+event 8.1 named 7
+event 8.1 dbg 156 names, 159 words, 12 with values, 56 numbers, not understood [] 4
+event 8.4 named 7
+event 8.4 dbg 163 names, 166 words, 12 with values, 56 numbers, not understood [] 4
+event 8.6 named 7
+event 8.6 dbg 170 names, 173 words, 12 with values, 56 numbers, not understood [] 4
+event 8.8 named 7
+event 8.8 dbg 177 names, 180 words, 12 with values, 56 numbers, not understood [] 4
+event 9.0 named 7
+event 9.0 dbg 184 names, 187 words, 12 with values, 56 numbers, not understood [] 4
+event 9.2 named 7
+event 9.2 dbg 191 names, 194 words, 12 with values, 56 numbers, not understood [] 4
+event 9.5 named 7
+event 9.5 dbg 198 names, 201 words, 12 with values, 56 numbers, not understood [] 4
+event 9.7 named 7
+event 9.7 dbg 205 names, 208 words, 12 with values, 56 numbers, not understood [] 4
+event 9.9 named 7
+event 9.9 dbg 212 names, 215 words, 12 with values, 56 numbers, not understood [] 4
+event 10.1 named 7
+event 10.1 dbg 219 names, 222 words, 12 with values, 56 numbers, not understood [] 4
+event 10.4 named 7
+event 10.4 dbg 226 names, 229 words, 12 with values, 56 numbers, not understood [] 4
+event 10.6 named 7
+event 10.6 dbg 233 names, 236 words, 12 with values, 56 numbers, not understood [] 4
+event 10.9 named 7
+event 10.9 dbg 240 names, 243 words, 12 with values, 56 numbers, not understood [] 4
+event 11.1 named 7
+event 11.1 dbg 247 names, 250 words, 12 with values, 56 numbers, not understood [] 4
+event 11.3 named 7
+event 11.3 dbg 254 names, 257 words, 12 with values, 56 numbers, not understood [] 4
+event 11.6 named 7
+event 11.6 dbg 261 names, 264 words, 12 with values, 56 numbers, not understood [] 4
+event 11.8 named 7
+event 11.8 dbg 268 names, 271 words, 12 with values, 56 numbers, not understood [] 4
+event 12.1 named 7
+event 12.1 dbg 275 names, 278 words, 12 with values, 56 numbers, not understood [] 4
+event 12.3 named 7
+event 12.3 dbg 282 names, 285 words, 12 with values, 56 numbers, not understood [] 4
+event 12.6 named 7
+event 12.6 dbg 289 names, 292 words, 12 with values, 56 numbers, not understood [] 4
+event 12.8 named 7
+event 12.8 dbg 296 names, 299 words, 12 with values, 56 numbers, not understood [] 4
+event 13.1 named 7
+event 13.1 dbg 303 names, 306 words, 12 with values, 56 numbers, not understood [] 4
+event 13.3 named 7
+event 13.3 dbg 310 names, 313 words, 12 with values, 56 numbers, not understood [] 4
+event 13.6 named 7
+event 13.6 dbg 317 names, 320 words, 12 with values, 56 numbers, not understood [] 4
+event 13.9 named 7
+event 13.9 dbg 324 names, 327 words, 12 with values, 56 numbers, not understood [] 4
+event 14.1 named 7
+event 14.1 dbg 331 names, 334 words, 12 with values, 56 numbers, not understood [] 4
+event 14.4 named 7
+event 14.4 dbg 338 names, 341 words, 12 with values, 56 numbers, not understood [] 4
+event 14.7 named 7
+event 14.7 dbg 345 names, 348 words, 12 with values, 56 numbers, not understood [] 4
+event 15.0 named 7
+event 15.0 dbg 352 names, 355 words, 12 with values, 56 numbers, not understood [] 4
+event 15.2 named 7
+event 15.2 dbg 359 names, 362 words, 12 with values, 56 numbers, not understood [] 4
+event 15.5 named 7
+event 15.5 dbg 366 names, 369 words, 12 with values, 56 numbers, not understood [] 2
