@@ -1,0 +1,41 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "inconclusive",
+ "cause": "symbolic run: the length of a region is not derived",
+ "seconds": {
+  "build": 0.0,
+  "import": 1.7,
+  "contract": 0.4,
+  "load": 1.1,
+  "compare": 5.9,
+  "prove": 2.0,
+  "together": 92.1,
+  "search": 90.1
+ },
+ "elf_sha256": "eec85680387770e1db17daf7fff04e38fca780a236de686a542c82826de692a6",
+ "searched": 3271,
+ "hosted": {
+  "id": "D22",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "70a2e0e3705369ef79b5f1ad500ca5eade0fdb70",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 92.1,
+  "judge_seconds": null,
+  "peak_mb": 1608,
+  "image_sha256": "eec85680387770e1db17daf7fff04e38fca780a236de686a542c82826de692a6",
+  "wall_seconds": 101.3,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- D22.probe.log",
+   "ProbeD22.lean:28: error: region 0 may be shorter than 2 bytes at pc 268436086",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]"
+  ]
+ }
+}
