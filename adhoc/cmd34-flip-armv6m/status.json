@@ -1,0 +1,39 @@
+{
+ "name": "cmd34-flip-armv6m",
+ "tool": "cortexm2lean",
+ "tool_commit": "67b33e76b963a684872ac0d681403136f9a8be75",
+ "script": "scratch/cm-d34/diag.sh",
+ "stage": "script",
+ "args": [
+  "armv6m",
+  "D34",
+  "400",
+  "CMSUMM=1",
+  "CMADMIT=1",
+  "CMWIRE=1",
+  "MeetsContract"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 251.6,
+ "lines_total": 24,
+ "output_bytes_total": 1631,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4260,
+ "cgroup_peak_mb": 4717,
+ "oom_kills": 0,
+ "lines_left_out": 23,
+ "lines_published": 3,
+ "files": [
+  "diag.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53049741104,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53049741104",
+ "runner_result": "success"
+}

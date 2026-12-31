@@ -1,0 +1,23 @@
+  memory of lean in MB every 10 s: 1728 2321 2927 3350 3963 4801 5625 2211 2250 2704 2259 2257 2621 2995 3486 3590 3629 3639 3653 3664 3678 3688 3703 3715 3730
+D34 MeetsContract: error / a proof step failed, 250.9 s, 5738 MB
+  error lines 1, general cause of the first: open goals
+  last step logged at 117.5 s; kinds of records in the last 40: 8 other, 31 omega N, 1 N path
+  MeetsContract: steps logged 2348, path ends (contract goals) 19, splits logged 0
+  path ends at seconds: first 1.1, last 117.5; by 30 s: 16 0 2 1 0 0 0 0 0 0
+  loop 1: a way through: 10 times
+  loop 1: no summary with a counter in memory: 5 times
+  loop 1: no summary: several stores to a segment: 5 times
+  loop 2: plan with 1 bounds: 7 times
+  loop 3: no summary with a counter in memory: 2 times
+  loop 3: plan with 1 bounds: 3 times
+  loop 4: plan with 1 bounds: 3 times
+  loop 1: 5 trial plans, 0.3 s together, longest 0.1 s
+  loop 2: 7 trial plans, 2.9 s together, longest 0.4 s
+  loop 3: 5 trial plans, 5.0 s together, longest 1.9 s
+  loop 4: 3 trial plans, 4.2 s together, longest 1.6 s
+  restart at None s: with loop summaries, since: source message: experiment: summaries from the start
+  slow linear arithmetic calls logged: 75, 130.0 s together, longest 3.7 s
+  contract goals closed: 18, 45.7 s together, longest 29.1 s, median 0.1 s
+  admitted (experiment): 1 x source message: enumeration of , at seconds 117.5
+  open goals logged: 1, kinds: 1
+    1 x (first at 117.5 s): equation | size 50+ | words setWidth:3 | narrowed to widths 5,8 | index hypothesis yes | loop index left no
