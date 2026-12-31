@@ -1,0 +1,15 @@
+{
+ "tool": "wasm2lean",
+ "commit": "7be86999d7a18aeecfc4fc4270e6c7043916d61c",
+ "script": "scratch/run.sh",
+ "args": [
+  "only",
+  "D04",
+  "Join",
+  "Split",
+  "Head",
+  "Pad"
+ ],
+ "build": true,
+ "minutes": 20
+}
