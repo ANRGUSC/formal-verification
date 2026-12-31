@@ -1,0 +1,39 @@
+{
+ "id": "fork",
+ "elf_sha256": "1fdcb261a25a486ecd5a2d2af750a8a2f59ac292819d5497cf43cd9bd0902d9c",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 987,
+  "omega": 133,
+  "omega_ms": 937,
+  "paths": 6,
+  "steps": 38,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 850,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 1786,
+  "omega": 139,
+  "omega_ms": 859,
+  "paths": 6,
+  "steps": 38,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "33adc4c12e455f3c67a24ead2ef2c8b11fb8a8dfe1023749da3f1b636f281fc0",
+ "seconds": 6.3
+}
