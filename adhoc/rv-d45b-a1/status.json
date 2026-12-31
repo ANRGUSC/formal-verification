@@ -1,0 +1,31 @@
+{
+ "name": "rv-d45b-a1",
+ "tool": "rv2lean",
+ "tool_commit": "0dd37d3e7150d24724ee4c1ab116cc0604e2ec44",
+ "script": "scratch/asks.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 524.6,
+ "lines_total": 2,
+ "output_bytes_total": 10,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1676,
+ "cgroup_peak_mb": 1787,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "asks.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53039600496,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53039600496",
+ "runner_result": "success"
+}
