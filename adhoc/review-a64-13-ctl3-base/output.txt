@@ -1,0 +1,8 @@
+cube_few wanted proved label unconditional claim meets seconds 14.3 peak_mb 1843 cause  loops [('12', '16')]
+hash_few wanted proved label unconditional claim meets seconds 14.6 peak_mb 1828 cause  loops [('12', '16')]
+[2 lines with terms left out]
+cube_long wanted proved label unconditional claim meets seconds 21.7 peak_mb 2459 cause  loops [('0', '4')]
+cube_start wanted proved label unconditional claim meets any data seconds 22.4 peak_mb 2498 cause  loops [('0', '4')]
+hash_long wanted proved label unconditional claim meets seconds 22.2 peak_mb 2445 cause  loops [('0', '4')]
+hash_start wanted proved label unconditional claim meets any data seconds 22.8 peak_mb 2409 cause  loops [('0', '4')]
+[2 lines with terms left out]

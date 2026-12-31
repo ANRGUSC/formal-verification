@@ -1,0 +1,29 @@
+right✝² : B1.length = x0.toNat
+right✝¹ : x1.toNat < 255
+right✝ : 243 ≤ x1.toNat
+hE : E.Ok image [(b, 8192), (a0, 1), (a1, B1.length)]
+left✝ : BitVec.toNat a0 + 1 < 2 ^ 64
+h✝⁹ : ¬254#32 = BitVec.setWidth 32 x1
+h✝⁸ : ¬253#32 = BitVec.setWidth 32 x1
+h✝⁷ : ¬252#32 = BitVec.setWidth 32 x1
+h✝⁶ : ¬251#32 = BitVec.setWidth 32 x1
+h✝⁵ : ¬250#32 = BitVec.setWidth 32 x1
+h✝⁴ : ¬249#32 = BitVec.setWidth 32 x1
+h✝³ : ¬248#32 = BitVec.setWidth 32 x1
+h✝² : ¬247#32 = BitVec.setWidth 32 x1
+h✝¹ : ¬246#32 = BitVec.setWidth 32 x1
+h✝ : 245#32 = BitVec.setWidth 32 x1
+hbnd : 1 ≤ x0.toNat
+fl : Flags
+h : BitVec.setWidth 64 x0 - (BitVec.setWidth 64 x0 + 18446744073709551615#64) = 1#64
+⊢ 504 = 5040 / (255 - x1.toNat)
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmp.ssT6OQQLhb/part_few/Proof/Image_fails.lean:10:72: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 8.7, "peak_mb": 1737, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "915699b1d127c7aefbfa247b3b3da4caf8eef3bb6cea1e050f266c0f4d30388d", "bytes_checked": 72, "prover_sha256": "4e2e25d5d99878240d9f32b86812364fdb75f064b8c316bb679add2943ec0554", "prover_commit": "3d64bce8091e54830f8c9ddd83700975ffaa40d0", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.ssT6OQQLhb/part_few/Proof/Image_meets.lean
+---- trace
+loop 268435464: no summary: a loop reads what it stores
+loop 268435504: steps #[some { width := 64, by_ := 0, free := false }, some { width := 64, by_ := 1, free := false },
+with loop summaries, since: a loop with a summary

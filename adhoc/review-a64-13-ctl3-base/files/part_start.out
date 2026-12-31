@@ -1,0 +1,28 @@
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝¹ : (536870912#64).toNat + 1 < 2 ^ 64
+right✝² : x0.toNat < 255
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+right✝¹ : 170 ≤ x0.toNat
+hE : E.Ok image [(536870912#64, 1), (b, 8192), (a0, 1)]
+right✝ : BitVec.toNat a0 + 1 < 2 ^ 64
+h✝⁸ : ¬254#32 = BitVec.setWidth 32 x0
+h✝⁷ : ¬253#32 = BitVec.setWidth 32 x0
+h✝⁶ : ¬252#32 = BitVec.setWidth 32 x0
+h✝⁵ : ¬251#32 = BitVec.setWidth 32 x0
+h✝⁴ : ¬250#32 = BitVec.setWidth 32 x0
+h✝³ : ¬249#32 = BitVec.setWidth 32 x0
+h✝² : ¬248#32 = BitVec.setWidth 32 x0
+h✝¹ : ¬247#32 = BitVec.setWidth 32 x0
+h✝ : ¬246#32 = BitVec.setWidth 32 x0
+h : 245#32 = BitVec.setWidth 32 x0
+⊢ 504 = 5040 / (255 - x0.toNat)
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmp.ssT6OQQLhb/part_start/Proof/Image_fails.lean:10:74: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 8.4, "peak_mb": 1640, "upgrade_seconds": 1.9, "upgrade_needs": 0, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "b3d4185e13223991ec7b9762b9753d8b922f6a4f6c53f877f0368608d4c2756e", "bytes_checked": 57, "prover_sha256": "4e2e25d5d99878240d9f32b86812364fdb75f064b8c316bb679add2943ec0554", "prover_commit": "3d64bce8091e54830f8c9ddd83700975ffaa40d0", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.ssT6OQQLhb/part_start/Proof/Image_meets_any.lean
+---- trace
+loop 268435472: no summary: a loop reads what it stores
+with loop summaries, since: not solved: case refine_2
