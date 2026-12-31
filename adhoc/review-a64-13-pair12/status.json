@@ -1,0 +1,35 @@
+{
+ "name": "review-a64-13-pair12",
+ "tool": "arm2lean",
+ "tool_commit": "461fbbf59ecb4495e36aa052bd86b814ae4e3cb7",
+ "script": "scratch/d34pair.sh",
+ "stage": "script",
+ "args": [
+  "D34",
+  "2",
+  "7763"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 0.0,
+ "lines_total": 2,
+ "output_bytes_total": 61,
+ "memory_limit_mb": 6144,
+ "peak_mb": 0,
+ "cgroup_peak_mb": 2,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 2,
+ "files": [
+  "summary.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53045166130,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53045166130",
+ "runner_result": "success"
+}
