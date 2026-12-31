@@ -1,0 +1,74 @@
+== row
+{"id": "D22", "label": "inconclusive", "seconds": 45.1, "probe": {"frame": 4096, "leaf_ms": 0, "loaded": [1], "loop_trials": 25, "loops": 13, "ms": 15376, "omega": 2630, "omega_ms": 12849, "paths": 4, "steps": 936, "written": []}, "run": null} peak_mb 2175
+== trace Probe
+contract-run {"frame":4096,"leaf_ms":0,"loaded":[1],"loop_trials":25,"loops":13,"ms":16069,"omega":2630,"omega_ms":13370,"paths":4,"steps":936,"written":[]}
+loop at 268436082: the split of a trial run comes before the loop
+loop at 268436272: a store met recorded values: the run with summaries first is asked for
+the run with summaries first starts
+loop at 268435920: literal count 79, long  (x5)
+loop at 268435920: literal count 159, long  (x5)
+1 other lines not shown
+log 0.3 s: plan at 268436082: no
+log 0.3 s: split before the loop at 268436082
+log 0.5 s: plan at 268436082: yes
+log 0.5 s: summary at 268436082
+log 1.0 s: plan at 268436272: no
+log 1.0 s: blocked at 268436272
+log 1.0 s: second run starts
+log 1.3 s: plan at 268435678: no
+log 1.5 s: plan at 268435678: no
+log 1.6 s: plan at 268435678: no
+log 1.9 s: plan at 268435920: yes
+log 1.9 s: literal count at 268435920: 79
+log 1.9 s: summary at 268435920
+log 2.2 s: plan at 268435920: yes
+log 2.2 s: literal count at 268435920: 159
+log 2.2 s: summary at 268435920
+log 2.8 s: plan at 268435822: no
+log 3.3 s: plan at 268435822: no
+log 3.7 s: plan at 268435822: no
+log 4.1 s: plan at 268435822: no
+log 4.7 s: plan at 268435920: yes
+log 4.7 s: literal count at 268435920: 79
+log 4.7 s: summary at 268435920
+log 5.4 s: plan at 268435920: yes
+log 5.4 s: literal count at 268435920: 159
+log 5.4 s: summary at 268435920
+log 5.9 s: plan at 268436082: yes
+log 5.9 s: summary at 268436082
+log 6.2 s: plan at 268435920: no
+log 6.3 s: plan at 268435920: no
+log 6.5 s: plan at 268435920: no
+log 7.0 s: plan at 268436272: yes
+log 7.0 s: summary at 268436272
+log 7.4 s: plan at 268436306: nothing
+log 8.6 s: plan at 268435920: yes
+log 8.6 s: literal count at 268435920: 79
+log 8.6 s: summary at 268435920
+log 9.6 s: plan at 268435920: yes
+log 9.6 s: literal count at 268435920: 159
+log 9.6 s: summary at 268435920
+log 10.8 s: plan at 268436272: yes
+log 10.8 s: summary at 268436272
+log 11.1 s: plan at 268436306: nothing
+log 12.0 s: plan at 268435920: yes
+log 12.0 s: literal count at 268435920: 79
+log 12.0 s: summary at 268435920
+log 12.9 s: plan at 268435920: yes
+log 12.9 s: literal count at 268435920: 159
+log 12.9 s: summary at 268435920
+log 14.8 s: plan at 268435920: yes
+log 14.8 s: literal count at 268435920: 79
+log 14.8 s: summary at 268435920
+log 15.6 s: plan at 268435920: yes
+log 15.6 s: literal count at 268435920: 159
+log 15.6 s: summary at 268435920
+log: 2757 calls to omega; slow ones: []; 15 lines about steps and paths
+log, last lines: ['16.0 s: omega! true', '16.0 s: omega? 14 facts', '16.1 s: omega! true', '16.1 s: omega? 0 facts', '16.1 s: omega! true', '16.1 s: path 4 ends']
+== trace Meets
+0 other lines not shown
+log 0.6 s: leaf 1 starts
+log 0.8 s: leaf 1 took 178 ms
+log 1.3 s: leaf 2 starts
+log: 9080 calls to omega; slow ones: []; 10 lines about steps and paths
+log, last lines: ['225.3 s: omega? 27 facts', '225.3 s: omega! false', '225.3 s: omega? 6 facts', '225.3 s: omega! false', '225.3 s: omega? 27 facts', '225.3 s: omega! false']
