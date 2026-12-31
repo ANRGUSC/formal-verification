@@ -1,0 +1,31 @@
+{
+ "name": "cmd34-low2",
+ "tool": "cortexm2lean",
+ "tool_commit": "46f6429ed3eb4ab2ffd1aa7d60fd16ee17dfc40f",
+ "script": "scratch/cm-d34/low.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 10,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 0.7,
+ "lines_total": 1,
+ "output_bytes_total": 7,
+ "memory_limit_mb": 6144,
+ "peak_mb": 67,
+ "cgroup_peak_mb": 125,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "low.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53057311308,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53057311308",
+ "runner_result": "success"
+}
