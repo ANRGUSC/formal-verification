@@ -1,0 +1,12 @@
+{
+ "tool": "arm2lean",
+ "commit": "67f924baf360b53ec739def1d115778fd98c98c3",
+ "script": "scratch/d34pair.sh",
+ "args": [
+  "D34",
+  "2",
+  "7763"
+ ],
+ "build": true,
+ "minutes": 45
+}
