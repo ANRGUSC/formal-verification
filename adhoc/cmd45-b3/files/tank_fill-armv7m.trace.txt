@@ -1,0 +1,7 @@
+1074992 pc 134217728 steps 0
+1075027 pc 134217730 steps 1
+1075029 pc 134217732 steps 2
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat a0
+tt: too many input bits: BitVec.toNat b

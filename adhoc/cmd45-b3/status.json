@@ -1,0 +1,38 @@
+{
+ "name": "cmd45-b3",
+ "tool": "cortexm2lean",
+ "tool_commit": "c15c61462ef199c35917f8239df45a3ecb8bef2c",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [
+  "tank_fill",
+  "armv7m",
+  "scratch/prove.tac",
+  "200"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 63.1,
+ "lines_total": 3,
+ "output_bytes_total": 117,
+ "memory_limit_mb": 6144,
+ "peak_mb": 440,
+ "cgroup_peak_mb": 838,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 2,
+ "files": [
+  "build.txt",
+  "tank_fill-armv7m.trace.txt",
+  "tank_fill-armv7m.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53044996736,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53044996736",
+ "runner_result": "success"
+}

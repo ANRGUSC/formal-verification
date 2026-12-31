@@ -1,0 +1,32 @@
+/tmp/tmp7nkfq1t_/Proof/Image_meets.lean:10:71: error: at 134217732#32: alignment not proved: (BitVec.toNat a0 + 0) % 4 = 0
+b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+a0 : Word
+x0 : BitVec 32
+hnn : ¬a0 = 0#32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 32
+B0b0 B0b1 B0b2 B0b3 B0b4 B0b5 B0b6 B0b7 : Byte
+hE : E.Ok image [(b, 8192), (a0, 8)]
+right✝ : BitVec.toNat a0 + 8 < 2 ^ 32
+⊢ CortexM.Prove.WP E [(b, 8192), (a0, 8)]
+    (CortexM.Prove.regs a0 x0 r2 r3 r4 r5 r6 (b + 8184#32) r8 r9 r10 r11 r12 (b + 8184#32) (E.stop + 1) r15)
+    (134217732#32) f 0
+    [CortexM.Prove.Mm.wr 8188 Size.w (E.stop + 1#32) (CortexM.Prove.Mm.wr 8184 Size.w r7 (CortexM.Prove.Mm.base fS)),
+      CortexM.Prove.Mm.base fun j => [B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7].getD j 0]
+    (CortexM.Prove.Post image
+      { params := [Param.region true, Param.int 4 false], result := some (4, false), stack := 8192 } tank_fill.contract
+      [BitVec.setWidth 64 x0] [[B0b0, B0b1, B0b2, B0b3, B0b4, B0b5, B0b6, B0b7]]
+      (CortexM.Prove.regs a0 x0 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 (b + 8192#32) (E.stop + 1) r15))
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+seconds 0.9 peak 1547 error
