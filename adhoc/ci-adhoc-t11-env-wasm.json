@@ -1,0 +1,8 @@
+{
+ "tool": "wasm2lean",
+ "commit": "20741fb6a13eb8e74ec895fc8aa5f91554a7a728",
+ "script": "scratch/ci-adhoc/env.sh",
+ "args": [],
+ "build": true,
+ "minutes": 20
+}
