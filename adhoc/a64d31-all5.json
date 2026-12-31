@@ -1,0 +1,14 @@
+{
+ "tool": "arm2lean",
+ "commit": "f9acb30fa95ea5c4f51034bc15d2b980f29827f8",
+ "script": "scratch/all.sh",
+ "args": [
+  "layer_weight",
+  "tier_small",
+  "tier_staged",
+  "stop_fare",
+  "seat_zone"
+ ],
+ "build": false,
+ "minutes": 45
+}
