@@ -1,0 +1,13 @@
+{
+ "tool": "wasm2lean",
+ "commit": "cfa7f1d825073b1e03d3c2f462e955e5cd916f8d",
+ "script": "scratch/own.sh",
+ "args": [
+  "bench/contracts/example-runs",
+  "runs",
+  "seat_zone",
+  "west_class"
+ ],
+ "build": true,
+ "minutes": 20
+}
