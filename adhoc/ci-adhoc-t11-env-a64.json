@@ -1,0 +1,8 @@
+{
+ "tool": "arm2lean",
+ "commit": "901715f43e90348f4e3800e71b2722b42846fd8a",
+ "script": "scratch/ci-adhoc/env.sh",
+ "args": [],
+ "build": true,
+ "minutes": 20
+}
