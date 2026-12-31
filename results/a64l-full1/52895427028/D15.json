@@ -1,0 +1,35 @@
+{
+ "bytes_checked": 3936,
+ "cause": "contract goal not solved",
+ "contract_sha256": "b12ea3cd335e43a6a3aa24c9f41c045b74211d2229242673b5991480b020381f",
+ "elf_sha256": "27fe3541a93dfe4562cfa548cd90fc86c8a1c6e71266e9a45c31053a60b55583",
+ "label": "inconclusive",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 2253,
+ "prover_commit": "479b14c02474752afa5bcb7bfa8510364afd17a1",
+ "prover_sha256": "7f4ddfe3943348e618500f70fafd0c57977b8e230dde89f6a36a16550de82705",
+ "runner_commit": "de2d93da7e9443ad076a342b12ebe3afe103d4e3",
+ "runner_sha256": "dcbc8b85146d232d291368c70eb79429cf56a610f79b8d3265543a43501f0be2",
+ "seconds": 211.2,
+ "signature_sha256": "cf9b4b9c4e8d7eae03684669579c232ba48bb0344a12b61e07d5cfb1f00b057f",
+ "writable_data": true,
+ "hosted": {
+  "id": "D15",
+  "tool": "arm2lean",
+  "profile": "a64",
+  "tool_commit": "479b14c02474752afa5bcb7bfa8510364afd17a1",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 211.2,
+  "judge_seconds": null,
+  "peak_mb": 2253,
+  "image_sha256": "27fe3541a93dfe4562cfa548cd90fc86c8a1c6e71266e9a45c31053a60b55583",
+  "wall_seconds": 212.2,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cores": "0,2",
+  "log_tail": []
+ }
+}
