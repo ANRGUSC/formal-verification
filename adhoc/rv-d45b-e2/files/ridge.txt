@@ -1,0 +1,688 @@
+⚠ [20/29] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:54:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (29 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "f80d1ca6ee35c5991a9f55cb34cc6f2bed7c9721bcd4ef183832a5f3adf53dc7"}
+rounds: ok
+== build/rounds/ridge/out/expected.log
+== build/rounds/ridge/out/judge.log
+accepted
+== build/rounds/ridge/out/ridge.contract.log
+== build/rounds/ridge/out/ridge.log
+ames 0
+note 1297541 leaf: conditionals asked, 1 goals
+note 1297548 leaf: the rules, 1 goals
+note 1297606 steps 287 paths 30 omega 158: open branch at 131152, time 1, facts 6
+note 1297607 steps 291 paths 30 omega 158: end of a path at 131166, facts 7, names 0
+note 1297719 leaf: conditionals asked, 1 goals
+note 1297726 leaf: the rules, 1 goals
+note 1297778 steps 296 paths 31 omega 159: end of a path at 131166, facts 7, names 0
+note 1297889 leaf: conditionals asked, 1 goals
+note 1297897 leaf: the rules, 1 goals
+note 1297953 steps 301 paths 32 omega 162: open branch at 131152, time 1, facts 2
+note 1297955 steps 305 paths 32 omega 164: open branch at 131152, time 1, facts 3
+note 1297957 steps 309 paths 32 omega 166: open branch at 131152, time 1, facts 4
+note 1297960 steps 313 paths 32 omega 168: open branch at 131152, time 1, facts 5
+note 1297962 steps 317 paths 32 omega 170: open branch at 131152, time 1, facts 6
+note 1297963 steps 321 paths 32 omega 170: end of a path at 131166, facts 7, names 0
+note 1298075 leaf: conditionals asked, 1 goals
+note 1298082 leaf: the rules, 1 goals
+note 1298114 steps 326 paths 33 omega 171: end of a path at 131166, facts 7, names 0
+note 1298222 leaf: conditionals asked, 1 goals
+note 1298229 leaf: the rules, 1 goals
+note 1298306 steps 331 paths 34 omega 174: open branch at 131152, time 1, facts 6
+note 1298306 steps 335 paths 34 omega 174: end of a path at 131166, facts 7, names 0
+note 1298419 leaf: conditionals asked, 1 goals
+note 1298427 leaf: the rules, 1 goals
+note 1298491 steps 340 paths 35 omega 175: end of a path at 131166, facts 7, names 0
+note 1298599 leaf: conditionals asked, 1 goals
+note 1298607 leaf: the rules, 1 goals
+note 1298672 steps 345 paths 36 omega 178: open branch at 131152, time 1, facts 5
+note 1298675 steps 349 paths 36 omega 180: open branch at 131152, time 1, facts 6
+note 1298675 steps 353 paths 36 omega 180: end of a path at 131166, facts 7, names 0
+note 1298783 leaf: conditionals asked, 1 goals
+note 1298790 leaf: the rules, 1 goals
+note 1298844 steps 358 paths 37 omega 181: end of a path at 131166, facts 7, names 0
+note 1298956 leaf: conditionals asked, 1 goals
+note 1298964 leaf: the rules, 1 goals
+note 1299023 steps 363 paths 38 omega 184: open branch at 131152, time 1, facts 6
+note 1299024 steps 367 paths 38 omega 184: end of a path at 131166, facts 7, names 0
+note 1299138 leaf: conditionals asked, 1 goals
+note 1299145 leaf: the rules, 1 goals
+note 1299200 steps 372 paths 39 omega 185: end of a path at 131166, facts 7, names 0
+note 1299310 leaf: conditionals asked, 1 goals
+note 1299317 leaf: the rules, 1 goals
+note 1299376 steps 377 paths 40 omega 188: open branch at 131152, time 1, facts 4
+note 1299379 steps 381 paths 40 omega 190: open branch at 131152, time 1, facts 5
+note 1299381 steps 385 paths 40 omega 192: open branch at 131152, time 1, facts 6
+note 1299382 steps 389 paths 40 omega 192: end of a path at 131166, facts 7, names 0
+note 1299502 leaf: conditionals asked, 1 goals
+note 1299510 leaf: the rules, 1 goals
+note 1299551 steps 394 paths 41 omega 193: end of a path at 131166, facts 7, names 0
+note 1299663 leaf: conditionals asked, 1 goals
+note 1299671 leaf: the rules, 1 goals
+note 1299724 steps 399 paths 42 omega 196: open branch at 131152, time 1, facts 6
+note 1299724 steps 403 paths 42 omega 196: end of a path at 131166, facts 7, names 0
+note 1299837 leaf: conditionals asked, 1 goals
+note 1299844 leaf: the rules, 1 goals
+note 1299895 steps 408 paths 43 omega 197: end of a path at 131166, facts 7, names 0
+note 1300006 leaf: conditionals asked, 1 goals
+note 1300014 leaf: the rules, 1 goals
+note 1300066 steps 413 paths 44 omega 200: open branch at 131152, time 1, facts 5
+note 1300069 steps 417 paths 44 omega 202: open branch at 131152, time 1, facts 6
+note 1300069 steps 421 paths 44 omega 202: end of a path at 131166, facts 7, names 0
+note 1300179 leaf: conditionals asked, 1 goals
+note 1300187 leaf: the rules, 1 goals
+note 1300234 steps 426 paths 45 omega 203: end of a path at 131166, facts 7, names 0
+note 1300341 leaf: conditionals asked, 1 goals
+note 1300349 leaf: the rules, 1 goals
+note 1300402 steps 431 paths 46 omega 206: open branch at 131152, time 1, facts 6
+note 1300402 steps 435 paths 46 omega 206: end of a path at 131166, facts 7, names 0
+note 1300515 leaf: conditionals asked, 1 goals
+note 1300523 leaf: the rules, 1 goals
+note 1300575 steps 440 paths 47 omega 207: end of a path at 131166, facts 7, names 0
+note 1300690 leaf: conditionals asked, 1 goals
+note 1300697 leaf: the rules, 1 goals
+note 1300748 steps 445 paths 48 omega 210: open branch at 131152, time 1, facts 3
+note 1300750 steps 449 paths 48 omega 212: open branch at 131152, time 1, facts 4
+note 1300752 steps 453 paths 48 omega 214: open branch at 131152, time 1, facts 5
+note 1300755 steps 457 paths 48 omega 216: open branch at 131152, time 1, facts 6
+note 1300755 steps 461 paths 48 omega 216: end of a path at 131166, facts 7, names 0
+note 1300870 leaf: conditionals asked, 1 goals
+note 1300877 leaf: the rules, 1 goals
+note 1300915 steps 466 paths 49 omega 217: end of a path at 131166, facts 7, names 0
+note 1301028 leaf: conditionals asked, 1 goals
+note 1301036 leaf: the rules, 1 goals
+note 1301096 steps 471 paths 50 omega 220: open branch at 131152, time 1, facts 6
+note 1301096 steps 475 paths 50 omega 220: end of a path at 131166, facts 7, names 0
+note 1301209 leaf: conditionals asked, 1 goals
+note 1301216 leaf: the rules, 1 goals
+note 1301266 steps 480 paths 51 omega 221: end of a path at 131166, facts 7, names 0
+note 1301377 leaf: conditionals asked, 1 goals
+note 1301385 leaf: the rules, 1 goals
+note 1301438 steps 485 paths 52 omega 224: open branch at 131152, time 1, facts 5
+note 1301441 steps 489 paths 52 omega 226: open branch at 131152, time 1, facts 6
+note 1301441 steps 493 paths 52 omega 226: end of a path at 131166, facts 7, names 0
+note 1301571 leaf: conditionals asked, 1 goals
+note 1301579 leaf: the rules, 1 goals
+note 1301626 steps 498 paths 53 omega 227: end of a path at 131166, facts 7, names 0
+note 1301740 leaf: conditionals asked, 1 goals
+note 1301748 leaf: the rules, 1 goals
+note 1301800 steps 503 paths 54 omega 230: open branch at 131152, time 1, facts 6
+note 1301800 steps 507 paths 54 omega 230: end of a path at 131166, facts 7, names 0
+note 1301911 leaf: conditionals asked, 1 goals
+note 1301918 leaf: the rules, 1 goals
+note 1301968 steps 512 paths 55 omega 231: end of a path at 131166, facts 7, names 0
+note 1302080 leaf: conditionals asked, 1 goals
+note 1302087 leaf: the rules, 1 goals
+note 1302139 steps 517 paths 56 omega 234: open branch at 131152, time 1, facts 4
+note 1302141 steps 521 paths 56 omega 236: open branch at 131152, time 1, facts 5
+note 1302144 steps 525 paths 56 omega 238: open branch at 131152, time 1, facts 6
+note 1302144 steps 529 paths 56 omega 238: end of a path at 131166, facts 7, names 0
+note 1302263 leaf: conditionals asked, 1 goals
+note 1302271 leaf: the rules, 1 goals
+note 1302310 steps 534 paths 57 omega 239: end of a path at 131166, facts 7, names 0
+note 1302428 leaf: conditionals asked, 1 goals
+note 1302436 leaf: the rules, 1 goals
+note 1302488 steps 539 paths 58 omega 242: open branch at 131152, time 1, facts 6
+note 1302489 steps 543 paths 58 omega 242: end of a path at 131166, facts 7, names 0
+note 1302609 leaf: conditionals asked, 1 goals
+note 1302617 leaf: the rules, 1 goals
+note 1302663 steps 548 paths 59 omega 243: end of a path at 131166, facts 7, names 0
+note 1302772 leaf: conditionals asked, 1 goals
+note 1302780 leaf: the rules, 1 goals
+note 1302829 steps 553 paths 60 omega 246: open branch at 131152, time 1, facts 5
+note 1302832 steps 557 paths 60 omega 248: open branch at 131152, time 1, facts 6
+note 1302832 steps 561 paths 60 omega 248: end of a path at 131166, facts 7, names 0
+note 1302945 leaf: conditionals asked, 1 goals
+note 1302953 leaf: the rules, 1 goals
+note 1302998 steps 566 paths 61 omega 249: end of a path at 131166, facts 7, names 0
+note 1303112 leaf: conditionals asked, 1 goals
+note 1303120 leaf: the rules, 1 goals
+note 1303172 steps 571 paths 62 omega 252: open branch at 131152, time 1, facts 6
+note 1303172 steps 575 paths 62 omega 252: end of a path at 131166, facts 7, names 0
+note 1303282 leaf: conditionals asked, 1 goals
+note 1303290 leaf: the rules, 1 goals
+note 1303336 steps 580 paths 63 omega 253: end of a path at 131166, facts 7, names 0
+note 1303447 leaf: conditionals asked, 1 goals
+note 1303454 leaf: the rules, 1 goals
+note 1303505 steps 585 paths 64 omega 256: open branch at 131152, time 1, facts 1
+note 1303507 steps 589 paths 64 omega 258: open branch at 131152, time 1, facts 2
+note 1303509 steps 593 paths 64 omega 260: open branch at 131152, time 1, facts 3
+note 1303511 steps 597 paths 64 omega 262: open branch at 131152, time 1, facts 4
+note 1303514 steps 601 paths 64 omega 264: open branch at 131152, time 1, facts 5
+note 1303516 steps 605 paths 64 omega 266: open branch at 131152, time 1, facts 6
+note 1303516 steps 609 paths 64 omega 266: end of a path at 131166, facts 7, names 0
+note 1303628 leaf: conditionals asked, 1 goals
+note 1303636 leaf: the rules, 1 goals
+note 1303664 steps 614 paths 65 omega 267: end of a path at 131166, facts 7, names 0
+note 1303776 leaf: conditionals asked, 1 goals
+note 1303784 leaf: the rules, 1 goals
+note 1303897 steps 619 paths 66 omega 270: open branch at 131152, time 1, facts 6
+note 1303897 steps 623 paths 66 omega 270: end of a path at 131166, facts 7, names 0
+note 1304009 leaf: conditionals asked, 1 goals
+note 1304017 leaf: the rules, 1 goals
+note 1304114 steps 628 paths 67 omega 271: end of a path at 131166, facts 7, names 0
+note 1304231 leaf: conditionals asked, 1 goals
+note 1304239 leaf: the rules, 1 goals
+note 1304334 steps 633 paths 68 omega 274: open branch at 131152, time 1, facts 5
+note 1304337 steps 637 paths 68 omega 276: open branch at 131152, time 1, facts 6
+note 1304337 steps 641 paths 68 omega 276: end of a path at 131166, facts 7, names 0
+note 1304449 leaf: conditionals asked, 1 goals
+note 1304457 leaf: the rules, 1 goals
+note 1304532 steps 646 paths 69 omega 277: end of a path at 131166, facts 7, names 0
+note 1304656 leaf: conditionals asked, 1 goals
+note 1304664 leaf: the rules, 1 goals
+note 1304745 steps 651 paths 70 omega 280: open branch at 131152, time 1, facts 6
+note 1304745 steps 655 paths 70 omega 280: end of a path at 131166, facts 7, names 0
+note 1304876 leaf: conditionals asked, 1 goals
+note 1304883 leaf: the rules, 1 goals
+note 1304963 steps 660 paths 71 omega 281: end of a path at 131166, facts 7, names 0
+note 1305076 leaf: conditionals asked, 1 goals
+note 1305084 leaf: the rules, 1 goals
+note 1305164 steps 665 paths 72 omega 284: open branch at 131152, time 1, facts 4
+note 1305167 steps 669 paths 72 omega 286: open branch at 131152, time 1, facts 5
+note 1305169 steps 673 paths 72 omega 288: open branch at 131152, time 1, facts 6
+note 1305170 steps 677 paths 72 omega 288: end of a path at 131166, facts 7, names 0
+note 1305288 leaf: conditionals asked, 1 goals
+note 1305296 leaf: the rules, 1 goals
+note 1305345 steps 682 paths 73 omega 289: end of a path at 131166, facts 7, names 0
+note 1305457 leaf: conditionals asked, 1 goals
+note 1305464 leaf: the rules, 1 goals
+note 1305526 steps 687 paths 74 omega 292: open branch at 131152, time 1, facts 6
+note 1305526 steps 691 paths 74 omega 292: end of a path at 131166, facts 7, names 0
+note 1305639 leaf: conditionals asked, 1 goals
+note 1305647 leaf: the rules, 1 goals
+note 1305702 steps 696 paths 75 omega 293: end of a path at 131166, facts 7, names 0
+note 1305816 leaf: conditionals asked, 1 goals
+note 1305824 leaf: the rules, 1 goals
+note 1305882 steps 701 paths 76 omega 296: open branch at 131152, time 1, facts 5
+note 1305885 steps 705 paths 76 omega 298: open branch at 131152, time 1, facts 6
+note 1305885 steps 709 paths 76 omega 298: end of a path at 131166, facts 7, names 0
+note 1305996 leaf: conditionals asked, 1 goals
+note 1306003 leaf: the rules, 1 goals
+note 1306057 steps 714 paths 77 omega 299: end of a path at 131166, facts 7, names 0
+note 1306170 leaf: conditionals asked, 1 goals
+note 1306178 leaf: the rules, 1 goals
+note 1306238 steps 719 paths 78 omega 302: open branch at 131152, time 1, facts 6
+note 1306238 steps 723 paths 78 omega 302: end of a path at 131166, facts 7, names 0
+note 1306352 leaf: conditionals asked, 1 goals
+note 1306359 leaf: the rules, 1 goals
+note 1306413 steps 728 paths 79 omega 303: end of a path at 131166, facts 7, names 0
+note 1306527 leaf: conditionals asked, 1 goals
+note 1306535 leaf: the rules, 1 goals
+note 1306593 steps 733 paths 80 omega 306: open branch at 131152, time 1, facts 3
+note 1306595 steps 737 paths 80 omega 308: open branch at 131152, time 1, facts 4
+note 1306597 steps 741 paths 80 omega 310: open branch at 131152, time 1, facts 5
+note 1306599 steps 745 paths 80 omega 312: open branch at 131152, time 1, facts 6
+note 1306600 steps 749 paths 80 omega 312: end of a path at 131166, facts 7, names 0
+note 1306715 leaf: conditionals asked, 1 goals
+note 1306723 leaf: the rules, 1 goals
+note 1306761 steps 754 paths 81 omega 313: end of a path at 131166, facts 7, names 0
+note 1306874 leaf: conditionals asked, 1 goals
+note 1306883 leaf: the rules, 1 goals
+note 1306948 steps 759 paths 82 omega 316: open branch at 131152, time 1, facts 6
+note 1306948 steps 763 paths 82 omega 316: end of a path at 131166, facts 7, names 0
+note 1307063 leaf: conditionals asked, 1 goals
+note 1307071 leaf: the rules, 1 goals
+note 1307122 steps 768 paths 83 omega 317: end of a path at 131166, facts 7, names 0
+note 1307236 leaf: conditionals asked, 1 goals
+note 1307243 leaf: the rules, 1 goals
+note 1307298 steps 773 paths 84 omega 320: open branch at 131152, time 1, facts 5
+note 1307301 steps 777 paths 84 omega 322: open branch at 131152, time 1, facts 6
+note 1307301 steps 781 paths 84 omega 322: end of a path at 131166, facts 7, names 0
+note 1307413 leaf: conditionals asked, 1 goals
+note 1307420 leaf: the rules, 1 goals
+note 1307467 steps 786 paths 85 omega 323: end of a path at 131166, facts 7, names 0
+note 1307581 leaf: conditionals asked, 1 goals
+note 1307589 leaf: the rules, 1 goals
+note 1307643 steps 791 paths 86 omega 326: open branch at 131152, time 1, facts 6
+note 1307643 steps 795 paths 86 omega 326: end of a path at 131166, facts 7, names 0
+note 1307758 leaf: conditionals asked, 1 goals
+note 1307766 leaf: the rules, 1 goals
+note 1307817 steps 800 paths 87 omega 327: end of a path at 131166, facts 7, names 0
+note 1307934 leaf: conditionals asked, 1 goals
+note 1307942 leaf: the rules, 1 goals
+note 1307994 steps 805 paths 88 omega 330: open branch at 131152, time 1, facts 4
+note 1307996 steps 809 paths 88 omega 332: open branch at 131152, time 1, facts 5
+note 1307999 steps 813 paths 88 omega 334: open branch at 131152, time 1, facts 6
+note 1307999 steps 817 paths 88 omega 334: end of a path at 131166, facts 7, names 0
+note 1308121 leaf: conditionals asked, 1 goals
+note 1308129 leaf: the rules, 1 goals
+note 1308172 steps 822 paths 89 omega 335: end of a path at 131166, facts 7, names 0
+note 1308288 leaf: conditionals asked, 1 goals
+note 1308295 leaf: the rules, 1 goals
+note 1308349 steps 827 paths 90 omega 338: open branch at 131152, time 1, facts 6
+note 1308350 steps 831 paths 90 omega 338: end of a path at 131166, facts 7, names 0
+note 1308463 leaf: conditionals asked, 1 goals
+note 1308470 leaf: the rules, 1 goals
+note 1308517 steps 836 paths 91 omega 339: end of a path at 131166, facts 7, names 0
+note 1308630 leaf: conditionals asked, 1 goals
+note 1308638 leaf: the rules, 1 goals
+note 1308688 steps 841 paths 92 omega 342: open branch at 131152, time 1, facts 5
+note 1308691 steps 845 paths 92 omega 344: open branch at 131152, time 1, facts 6
+note 1308691 steps 849 paths 92 omega 344: end of a path at 131166, facts 7, names 0
+note 1308806 leaf: conditionals asked, 1 goals
+note 1308814 leaf: the rules, 1 goals
+note 1308862 steps 854 paths 93 omega 345: end of a path at 131166, facts 7, names 0
+note 1308978 leaf: conditionals asked, 1 goals
+note 1308985 leaf: the rules, 1 goals
+note 1309038 steps 859 paths 94 omega 348: open branch at 131152, time 1, facts 6
+note 1309038 steps 863 paths 94 omega 348: end of a path at 131166, facts 7, names 0
+note 1309151 leaf: conditionals asked, 1 goals
+note 1309159 leaf: the rules, 1 goals
+note 1309206 steps 868 paths 95 omega 349: end of a path at 131166, facts 7, names 0
+note 1309316 leaf: conditionals asked, 1 goals
+note 1309323 leaf: the rules, 1 goals
+note 1309383 steps 877 paths 96 omega 354: open branch at 131152, time 1, facts 3
+note 1309381 steps 873 paths 96 omega 352: open branch at 131152, time 1, facts 2
+note 1309390 steps 881 paths 96 omega 356: open branch at 131152, time 1, facts 4
+note 1309394 steps 885 paths 96 omega 358: open branch at 131152, time 1, facts 5
+note 1309397 steps 889 paths 96 omega 360: open branch at 131152, time 1, facts 6
+note 1309397 steps 893 paths 96 omega 360: end of a path at 131166, facts 7, names 0
+note 1309509 leaf: conditionals asked, 1 goals
+note 1309517 leaf: the rules, 1 goals
+note 1309547 steps 898 paths 97 omega 361: end of a path at 131166, facts 7, names 0
+note 1309672 leaf: conditionals asked, 1 goals
+note 1309680 leaf: the rules, 1 goals
+note 1309757 steps 903 paths 98 omega 364: open branch at 131152, time 1, facts 6
+note 1309757 steps 907 paths 98 omega 364: end of a path at 131166, facts 7, names 0
+note 1309872 leaf: conditionals asked, 1 goals
+note 1309880 leaf: the rules, 1 goals
+note 1309950 steps 912 paths 99 omega 365: end of a path at 131166, facts 7, names 0
+note 1310067 leaf: conditionals asked, 1 goals
+note 1310075 leaf: the rules, 1 goals
+note 1310142 steps 917 paths 100 omega 368: open branch at 131152, time 1, facts 5
+note 1310145 steps 921 paths 100 omega 370: open branch at 131152, time 1, facts 6
+note 1310145 steps 925 paths 100 omega 370: end of a path at 131166, facts 7, names 0
+note 1310262 leaf: conditionals asked, 1 goals
+note 1310270 leaf: the rules, 1 goals
+note 1310324 steps 930 paths 101 omega 371: end of a path at 131166, facts 7, names 0
+note 1310436 leaf: conditionals asked, 1 goals
+note 1310444 leaf: the rules, 1 goals
+note 1310504 steps 935 paths 102 omega 374: open branch at 131152, time 1, facts 6
+note 1310505 steps 939 paths 102 omega 374: end of a path at 131166, facts 7, names 0
+note 1310624 leaf: conditionals asked, 1 goals
+note 1310632 leaf: the rules, 1 goals
+note 1310686 steps 944 paths 103 omega 375: end of a path at 131166, facts 7, names 0
+note 1310800 leaf: conditionals asked, 1 goals
+note 1310808 leaf: the rules, 1 goals
+note 1310866 steps 949 paths 104 omega 378: open branch at 131152, time 1, facts 4
+note 1310869 steps 953 paths 104 omega 380: open branch at 131152, time 1, facts 5
+note 1310872 steps 957 paths 104 omega 382: open branch at 131152, time 1, facts 6
+note 1310872 steps 961 paths 104 omega 382: end of a path at 131166, facts 7, names 0
+note 1311011 leaf: conditionals asked, 1 goals
+note 1311019 leaf: the rules, 1 goals
+note 1311060 steps 966 paths 105 omega 383: end of a path at 131166, facts 7, names 0
+note 1311188 leaf: conditionals asked, 1 goals
+note 1311196 leaf: the rules, 1 goals
+note 1311249 steps 971 paths 106 omega 386: open branch at 131152, time 1, facts 6
+note 1311250 steps 975 paths 106 omega 386: end of a path at 131166, facts 7, names 0
+note 1311367 leaf: conditionals asked, 1 goals
+note 1311375 leaf: the rules, 1 goals
+note 1311421 steps 980 paths 107 omega 387: end of a path at 131166, facts 7, names 0
+note 1311536 leaf: conditionals asked, 1 goals
+note 1311544 leaf: the rules, 1 goals
+note 1311595 steps 985 paths 108 omega 390: open branch at 131152, time 1, facts 5
+note 1311598 steps 989 paths 108 omega 392: open branch at 131152, time 1, facts 6
+note 1311598 steps 993 paths 108 omega 392: end of a path at 131166, facts 7, names 0
+note 1311711 leaf: conditionals asked, 1 goals
+note 1311719 leaf: the rules, 1 goals
+note 1311766 steps 998 paths 109 omega 393: end of a path at 131166, facts 7, names 0
+note 1311881 leaf: conditionals asked, 1 goals
+note 1311890 leaf: the rules, 1 goals
+note 1311948 steps 1003 paths 110 omega 396: open branch at 131152, time 1, facts 6
+note 1311948 steps 1007 paths 110 omega 396: end of a path at 131166, facts 7, names 0
+note 1312078 leaf: conditionals asked, 1 goals
+note 1312085 leaf: the rules, 1 goals
+note 1312134 steps 1012 paths 111 omega 397: end of a path at 131166, facts 7, names 0
+note 1312247 leaf: conditionals asked, 1 goals
+note 1312254 leaf: the rules, 1 goals
+note 1312309 steps 1017 paths 112 omega 400: open branch at 131152, time 1, facts 3
+note 1312311 steps 1021 paths 112 omega 402: open branch at 131152, time 1, facts 4
+note 1312314 steps 1025 paths 112 omega 404: open branch at 131152, time 1, facts 5
+note 1312317 steps 1029 paths 112 omega 406: open branch at 131152, time 1, facts 6
+note 1312317 steps 1033 paths 112 omega 406: end of a path at 131166, facts 7, names 0
+note 1312433 leaf: conditionals asked, 1 goals
+note 1312441 leaf: the rules, 1 goals
+note 1312477 steps 1038 paths 113 omega 407: end of a path at 131166, facts 7, names 0
+note 1312592 leaf: conditionals asked, 1 goals
+note 1312600 leaf: the rules, 1 goals
+note 1312660 steps 1043 paths 114 omega 410: open branch at 131152, time 1, facts 6
+note 1312660 steps 1047 paths 114 omega 410: end of a path at 131166, facts 7, names 0
+note 1312774 leaf: conditionals asked, 1 goals
+note 1312782 leaf: the rules, 1 goals
+note 1312831 steps 1052 paths 115 omega 411: end of a path at 131166, facts 7, names 0
+note 1312946 leaf: conditionals asked, 1 goals
+note 1312953 leaf: the rules, 1 goals
+note 1313013 steps 1057 paths 116 omega 414: open branch at 131152, time 1, facts 5
+note 1313016 steps 1061 paths 116 omega 416: open branch at 131152, time 1, facts 6
+note 1313016 steps 1065 paths 116 omega 416: end of a path at 131166, facts 7, names 0
+note 1313148 leaf: conditionals asked, 1 goals
+note 1313155 leaf: the rules, 1 goals
+note 1313202 steps 1070 paths 117 omega 417: end of a path at 131166, facts 7, names 0
+note 1313314 leaf: conditionals asked, 1 goals
+note 1313322 leaf: the rules, 1 goals
+note 1313376 steps 1075 paths 118 omega 420: open branch at 131152, time 1, facts 6
+note 1313376 steps 1079 paths 118 omega 420: end of a path at 131166, facts 7, names 0
+note 1313491 leaf: conditionals asked, 1 goals
+note 1313498 leaf: the rules, 1 goals
+note 1313547 steps 1084 paths 119 omega 421: end of a path at 131166, facts 7, names 0
+note 1313660 leaf: conditionals asked, 1 goals
+note 1313667 leaf: the rules, 1 goals
+note 1313719 steps 1089 paths 120 omega 424: open branch at 131152, time 1, facts 4
+note 1313721 steps 1093 paths 120 omega 426: open branch at 131152, time 1, facts 5
+note 1313724 steps 1097 paths 120 omega 428: open branch at 131152, time 1, facts 6
+note 1313724 steps 1101 paths 120 omega 428: end of a path at 131166, facts 7, names 0
+note 1313843 leaf: conditionals asked, 1 goals
+note 1313851 leaf: the rules, 1 goals
+note 1313891 steps 1106 paths 121 omega 429: end of a path at 131166, facts 7, names 0
+note 1314007 leaf: conditionals asked, 1 goals
+note 1314015 leaf: the rules, 1 goals
+note 1314081 steps 1111 paths 122 omega 432: open branch at 131152, time 1, facts 6
+note 1314082 steps 1115 paths 122 omega 432: end of a path at 131166, facts 7, names 0
+note 1314201 leaf: conditionals asked, 1 goals
+note 1314209 leaf: the rules, 1 goals
+note 1314255 steps 1120 paths 123 omega 433: end of a path at 131166, facts 7, names 0
+note 1314371 leaf: conditionals asked, 1 goals
+note 1314378 leaf: the rules, 1 goals
+note 1314429 steps 1125 paths 124 omega 436: open branch at 131152, time 1, facts 5
+note 1314432 steps 1129 paths 124 omega 438: open branch at 131152, time 1, facts 6
+note 1314432 steps 1133 paths 124 omega 438: end of a path at 131166, facts 7, names 0
+note 1314546 leaf: conditionals asked, 1 goals
+note 1314554 leaf: the rules, 1 goals
+note 1314600 steps 1138 paths 125 omega 439: end of a path at 131166, facts 7, names 0
+note 1314718 leaf: conditionals asked, 1 goals
+note 1314726 leaf: the rules, 1 goals
+note 1314777 steps 1143 paths 126 omega 442: open branch at 131152, time 1, facts 6
+note 1314778 steps 1147 paths 126 omega 442: end of a path at 131166, facts 7, names 0
+note 1314895 leaf: conditionals asked, 1 goals
+note 1314903 leaf: the rules, 1 goals
+note 1314950 steps 1152 paths 127 omega 443: end of a path at 131166, facts 7, names 0
+note 1315068 leaf: conditionals asked, 1 goals
+note 1315076 leaf: the rules, 1 goals
+contract-run {"cut":0,"frame":0,"joined":0,"leaf_ms":22383,"loaded":[],"loop_trials":4,"loops":0,"ms":23603,"named":0,"omega":444,"omega_ms":693,"paths":128,"steps":1152,"tables":0,"written":[]}
+'RV2Lean.Meetsridge.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RV2Lean.Meetsridge.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+== build/rounds/ridge/out/ridge.probe.log
+note 1290275 steps 9 paths 0 omega 12: plan for the loop at 131148, asked at 131152
+note 1290275 steps 9 paths 0 omega 12: open branch at 131152, time 1, facts 0
+note 1290287 steps 16 paths 0 omega 20: open branch at 131152, time 1, facts 0, trial
+note 1290294 steps 18 paths 0 omega 22: open branch at 131160, time 1, facts 1, trial
+note 1290301 steps 21 paths 0 omega 24: open branch at 131160, time 1, facts 1, trial
+note 1290315 steps 9 paths 0 omega 25: plan none
+note 1290316 steps 13 paths 0 omega 27: open branch at 131152, time 1, facts 1
+note 1290316 steps 13 paths 0 omega 27: plan for the loop at 131148, asked at 131152
+note 1290327 steps 20 paths 0 omega 35: open branch at 131152, time 1, facts 0, trial
+note 1290334 steps 22 paths 0 omega 37: open branch at 131160, time 1, facts 1, trial
+note 1290341 steps 25 paths 0 omega 39: open branch at 131160, time 1, facts 1, trial
+note 1290351 steps 13 paths 0 omega 40: plan none
+note 1290352 steps 17 paths 0 omega 42: open branch at 131152, time 1, facts 2
+note 1290353 steps 17 paths 0 omega 42: plan for the loop at 131148, asked at 131152
+note 1290363 steps 24 paths 0 omega 50: open branch at 131152, time 1, facts 0, trial
+note 1290370 steps 26 paths 0 omega 52: open branch at 131160, time 1, facts 1, trial
+note 1290377 steps 29 paths 0 omega 54: open branch at 131160, time 1, facts 1, trial
+note 1290387 steps 17 paths 0 omega 55: plan none
+note 1290389 steps 21 paths 0 omega 57: open branch at 131152, time 1, facts 3
+note 1290389 steps 21 paths 0 omega 57: plan for the loop at 131148, asked at 131152
+note 1290400 steps 28 paths 0 omega 65: open branch at 131152, time 1, facts 0, trial
+note 1290407 steps 30 paths 0 omega 67: open branch at 131160, time 1, facts 1, trial
+note 1290414 steps 33 paths 0 omega 69: open branch at 131160, time 1, facts 1, trial
+note 1290424 steps 21 paths 0 omega 70: plan none
+note 1290426 steps 25 paths 0 omega 72: open branch at 131152, time 1, facts 4
+note 1290428 steps 29 paths 0 omega 74: open branch at 131152, time 1, facts 5
+note 1290430 steps 33 paths 0 omega 76: open branch at 131152, time 1, facts 6
+note 1290431 steps 37 paths 0 omega 76: end of a path at 131166, facts 7, names 0
+note 1290431 steps 42 paths 1 omega 76: end of a path at 131166, facts 7, names 0
+note 1290433 steps 47 paths 2 omega 78: open branch at 131152, time 1, facts 6
+note 1290434 steps 51 paths 2 omega 78: end of a path at 131166, facts 7, names 0
+note 1290434 steps 56 paths 3 omega 78: end of a path at 131166, facts 7, names 0
+note 1290436 steps 61 paths 4 omega 80: open branch at 131152, time 1, facts 5
+note 1290438 steps 65 paths 4 omega 82: open branch at 131152, time 1, facts 6
+note 1290439 steps 69 paths 4 omega 82: end of a path at 131166, facts 7, names 0
+note 1290439 steps 74 paths 5 omega 82: end of a path at 131166, facts 7, names 0
+note 1290441 steps 79 paths 6 omega 84: open branch at 131152, time 1, facts 6
+note 1290441 steps 83 paths 6 omega 84: end of a path at 131166, facts 7, names 0
+note 1290442 steps 88 paths 7 omega 84: end of a path at 131166, facts 7, names 0
+note 1290444 steps 93 paths 8 omega 86: open branch at 131152, time 1, facts 4
+note 1290446 steps 97 paths 8 omega 88: open branch at 131152, time 1, facts 5
+note 1290448 steps 101 paths 8 omega 90: open branch at 131152, time 1, facts 6
+note 1290448 steps 105 paths 8 omega 90: end of a path at 131166, facts 7, names 0
+note 1290448 steps 110 paths 9 omega 90: end of a path at 131166, facts 7, names 0
+note 1290451 steps 115 paths 10 omega 92: open branch at 131152, time 1, facts 6
+note 1290451 steps 119 paths 10 omega 92: end of a path at 131166, facts 7, names 0
+note 1290451 steps 124 paths 11 omega 92: end of a path at 131166, facts 7, names 0
+note 1290453 steps 129 paths 12 omega 94: open branch at 131152, time 1, facts 5
+note 1290456 steps 133 paths 12 omega 96: open branch at 131152, time 1, facts 6
+note 1290456 steps 137 paths 12 omega 96: end of a path at 131166, facts 7, names 0
+note 1290456 steps 142 paths 13 omega 96: end of a path at 131166, facts 7, names 0
+note 1290459 steps 147 paths 14 omega 98: open branch at 131152, time 1, facts 6
+note 1290459 steps 151 paths 14 omega 98: end of a path at 131166, facts 7, names 0
+note 1290459 steps 156 paths 15 omega 98: end of a path at 131166, facts 7, names 0
+note 1290461 steps 161 paths 16 omega 100: open branch at 131152, time 1, facts 3
+note 1290463 steps 165 paths 16 omega 102: open branch at 131152, time 1, facts 4
+note 1290465 steps 169 paths 16 omega 104: open branch at 131152, time 1, facts 5
+note 1290467 steps 173 paths 16 omega 106: open branch at 131152, time 1, facts 6
+note 1290467 steps 177 paths 16 omega 106: end of a path at 131166, facts 7, names 0
+note 1290467 steps 182 paths 17 omega 106: end of a path at 131166, facts 7, names 0
+note 1290470 steps 187 paths 18 omega 108: open branch at 131152, time 1, facts 6
+note 1290470 steps 191 paths 18 omega 108: end of a path at 131166, facts 7, names 0
+note 1290470 steps 196 paths 19 omega 108: end of a path at 131166, facts 7, names 0
+note 1290472 steps 201 paths 20 omega 110: open branch at 131152, time 1, facts 5
+note 1290475 steps 205 paths 20 omega 112: open branch at 131152, time 1, facts 6
+note 1290475 steps 209 paths 20 omega 112: end of a path at 131166, facts 7, names 0
+note 1290475 steps 214 paths 21 omega 112: end of a path at 131166, facts 7, names 0
+note 1290478 steps 219 paths 22 omega 114: open branch at 131152, time 1, facts 6
+note 1290478 steps 223 paths 22 omega 114: end of a path at 131166, facts 7, names 0
+note 1290478 steps 228 paths 23 omega 114: end of a path at 131166, facts 7, names 0
+note 1290480 steps 233 paths 24 omega 116: open branch at 131152, time 1, facts 4
+note 1290482 steps 237 paths 24 omega 118: open branch at 131152, time 1, facts 5
+note 1290484 steps 241 paths 24 omega 120: open branch at 131152, time 1, facts 6
+note 1290485 steps 245 paths 24 omega 120: end of a path at 131166, facts 7, names 0
+note 1290485 steps 250 paths 25 omega 120: end of a path at 131166, facts 7, names 0
+note 1290487 steps 255 paths 26 omega 122: open branch at 131152, time 1, facts 6
+note 1290487 steps 259 paths 26 omega 122: end of a path at 131166, facts 7, names 0
+note 1290488 steps 264 paths 27 omega 122: end of a path at 131166, facts 7, names 0
+note 1290490 steps 269 paths 28 omega 124: open branch at 131152, time 1, facts 5
+note 1290492 steps 273 paths 28 omega 126: open branch at 131152, time 1, facts 6
+note 1290492 steps 277 paths 28 omega 126: end of a path at 131166, facts 7, names 0
+note 1290493 steps 282 paths 29 omega 126: end of a path at 131166, facts 7, names 0
+note 1290495 steps 287 paths 30 omega 128: open branch at 131152, time 1, facts 6
+note 1290495 steps 291 paths 30 omega 128: end of a path at 131166, facts 7, names 0
+note 1290495 steps 296 paths 31 omega 128: end of a path at 131166, facts 7, names 0
+note 1290497 steps 301 paths 32 omega 130: open branch at 131152, time 1, facts 2
+note 1290499 steps 305 paths 32 omega 132: open branch at 131152, time 1, facts 3
+note 1290501 steps 309 paths 32 omega 134: open branch at 131152, time 1, facts 4
+note 1290503 steps 313 paths 32 omega 136: open branch at 131152, time 1, facts 5
+note 1290505 steps 317 paths 32 omega 138: open branch at 131152, time 1, facts 6
+note 1290505 steps 321 paths 32 omega 138: end of a path at 131166, facts 7, names 0
+note 1290505 steps 326 paths 33 omega 138: end of a path at 131166, facts 7, names 0
+note 1290508 steps 331 paths 34 omega 140: open branch at 131152, time 1, facts 6
+note 1290508 steps 335 paths 34 omega 140: end of a path at 131166, facts 7, names 0
+note 1290508 steps 340 paths 35 omega 140: end of a path at 131166, facts 7, names 0
+note 1290510 steps 345 paths 36 omega 142: open branch at 131152, time 1, facts 5
+note 1290513 steps 349 paths 36 omega 144: open branch at 131152, time 1, facts 6
+note 1290513 steps 353 paths 36 omega 144: end of a path at 131166, facts 7, names 0
+note 1290513 steps 358 paths 37 omega 144: end of a path at 131166, facts 7, names 0
+note 1290516 steps 363 paths 38 omega 146: open branch at 131152, time 1, facts 6
+note 1290516 steps 367 paths 38 omega 146: end of a path at 131166, facts 7, names 0
+note 1290516 steps 372 paths 39 omega 146: end of a path at 131166, facts 7, names 0
+note 1290518 steps 377 paths 40 omega 148: open branch at 131152, time 1, facts 4
+note 1290520 steps 381 paths 40 omega 150: open branch at 131152, time 1, facts 5
+note 1290522 steps 385 paths 40 omega 152: open branch at 131152, time 1, facts 6
+note 1290523 steps 389 paths 40 omega 152: end of a path at 131166, facts 7, names 0
+note 1290523 steps 394 paths 41 omega 152: end of a path at 131166, facts 7, names 0
+note 1290525 steps 399 paths 42 omega 154: open branch at 131152, time 1, facts 6
+note 1290525 steps 403 paths 42 omega 154: end of a path at 131166, facts 7, names 0
+note 1290526 steps 408 paths 43 omega 154: end of a path at 131166, facts 7, names 0
+note 1290528 steps 413 paths 44 omega 156: open branch at 131152, time 1, facts 5
+note 1290530 steps 417 paths 44 omega 158: open branch at 131152, time 1, facts 6
+note 1290530 steps 421 paths 44 omega 158: end of a path at 131166, facts 7, names 0
+note 1290531 steps 426 paths 45 omega 158: end of a path at 131166, facts 7, names 0
+note 1290533 steps 431 paths 46 omega 160: open branch at 131152, time 1, facts 6
+note 1290533 steps 435 paths 46 omega 160: end of a path at 131166, facts 7, names 0
+note 1290534 steps 440 paths 47 omega 160: end of a path at 131166, facts 7, names 0
+note 1290535 steps 445 paths 48 omega 162: open branch at 131152, time 1, facts 3
+note 1290537 steps 449 paths 48 omega 164: open branch at 131152, time 1, facts 4
+note 1290539 steps 453 paths 48 omega 166: open branch at 131152, time 1, facts 5
+note 1290542 steps 457 paths 48 omega 168: open branch at 131152, time 1, facts 6
+note 1290542 steps 461 paths 48 omega 168: end of a path at 131166, facts 7, names 0
+note 1290542 steps 466 paths 49 omega 168: end of a path at 131166, facts 7, names 0
+note 1290545 steps 471 paths 50 omega 170: open branch at 131152, time 1, facts 6
+note 1290545 steps 475 paths 50 omega 170: end of a path at 131166, facts 7, names 0
+note 1290545 steps 480 paths 51 omega 170: end of a path at 131166, facts 7, names 0
+note 1290547 steps 485 paths 52 omega 172: open branch at 131152, time 1, facts 5
+note 1290550 steps 489 paths 52 omega 174: open branch at 131152, time 1, facts 6
+note 1290550 steps 493 paths 52 omega 174: end of a path at 131166, facts 7, names 0
+note 1290550 steps 498 paths 53 omega 174: end of a path at 131166, facts 7, names 0
+note 1290553 steps 503 paths 54 omega 176: open branch at 131152, time 1, facts 6
+note 1290553 steps 507 paths 54 omega 176: end of a path at 131166, facts 7, names 0
+note 1290553 steps 512 paths 55 omega 176: end of a path at 131166, facts 7, names 0
+note 1290555 steps 517 paths 56 omega 178: open branch at 131152, time 1, facts 4
+note 1290557 steps 521 paths 56 omega 180: open branch at 131152, time 1, facts 5
+note 1290559 steps 525 paths 56 omega 182: open branch at 131152, time 1, facts 6
+note 1290560 steps 529 paths 56 omega 182: end of a path at 131166, facts 7, names 0
+note 1290560 steps 534 paths 57 omega 182: end of a path at 131166, facts 7, names 0
+note 1290562 steps 539 paths 58 omega 184: open branch at 131152, time 1, facts 6
+note 1290562 steps 543 paths 58 omega 184: end of a path at 131166, facts 7, names 0
+note 1290563 steps 548 paths 59 omega 184: end of a path at 131166, facts 7, names 0
+note 1290565 steps 553 paths 60 omega 186: open branch at 131152, time 1, facts 5
+note 1290567 steps 557 paths 60 omega 188: open branch at 131152, time 1, facts 6
+note 1290567 steps 561 paths 60 omega 188: end of a path at 131166, facts 7, names 0
+note 1290568 steps 566 paths 61 omega 188: end of a path at 131166, facts 7, names 0
+note 1290570 steps 571 paths 62 omega 190: open branch at 131152, time 1, facts 6
+note 1290570 steps 575 paths 62 omega 190: end of a path at 131166, facts 7, names 0
+note 1290571 steps 580 paths 63 omega 190: end of a path at 131166, facts 7, names 0
+note 1290572 steps 585 paths 64 omega 192: open branch at 131152, time 1, facts 1
+note 1290574 steps 589 paths 64 omega 194: open branch at 131152, time 1, facts 2
+note 1290575 steps 593 paths 64 omega 196: open branch at 131152, time 1, facts 3
+note 1290577 steps 597 paths 64 omega 198: open branch at 131152, time 1, facts 4
+note 1290579 steps 601 paths 64 omega 200: open branch at 131152, time 1, facts 5
+note 1290581 steps 605 paths 64 omega 202: open branch at 131152, time 1, facts 6
+note 1290582 steps 609 paths 64 omega 202: end of a path at 131166, facts 7, names 0
+note 1290582 steps 614 paths 65 omega 202: end of a path at 131166, facts 7, names 0
+note 1290584 steps 619 paths 66 omega 204: open branch at 131152, time 1, facts 6
+note 1290584 steps 623 paths 66 omega 204: end of a path at 131166, facts 7, names 0
+note 1290585 steps 628 paths 67 omega 204: end of a path at 131166, facts 7, names 0
+note 1290587 steps 633 paths 68 omega 206: open branch at 131152, time 1, facts 5
+note 1290589 steps 637 paths 68 omega 208: open branch at 131152, time 1, facts 6
+note 1290589 steps 641 paths 68 omega 208: end of a path at 131166, facts 7, names 0
+note 1290590 steps 646 paths 69 omega 208: end of a path at 131166, facts 7, names 0
+note 1290592 steps 651 paths 70 omega 210: open branch at 131152, time 1, facts 6
+note 1290592 steps 655 paths 70 omega 210: end of a path at 131166, facts 7, names 0
+note 1290593 steps 660 paths 71 omega 210: end of a path at 131166, facts 7, names 0
+note 1290595 steps 665 paths 72 omega 212: open branch at 131152, time 1, facts 4
+note 1290597 steps 669 paths 72 omega 214: open branch at 131152, time 1, facts 5
+note 1290599 steps 673 paths 72 omega 216: open branch at 131152, time 1, facts 6
+note 1290599 steps 677 paths 72 omega 216: end of a path at 131166, facts 7, names 0
+note 1290599 steps 682 paths 73 omega 216: end of a path at 131166, facts 7, names 0
+note 1290602 steps 687 paths 74 omega 218: open branch at 131152, time 1, facts 6
+note 1290602 steps 691 paths 74 omega 218: end of a path at 131166, facts 7, names 0
+note 1290602 steps 696 paths 75 omega 218: end of a path at 131166, facts 7, names 0
+note 1290604 steps 701 paths 76 omega 220: open branch at 131152, time 1, facts 5
+note 1290607 steps 705 paths 76 omega 222: open branch at 131152, time 1, facts 6
+note 1290607 steps 709 paths 76 omega 222: end of a path at 131166, facts 7, names 0
+note 1290607 steps 714 paths 77 omega 222: end of a path at 131166, facts 7, names 0
+note 1290610 steps 719 paths 78 omega 224: open branch at 131152, time 1, facts 6
+note 1290610 steps 723 paths 78 omega 224: end of a path at 131166, facts 7, names 0
+note 1290610 steps 728 paths 79 omega 224: end of a path at 131166, facts 7, names 0
+note 1290612 steps 733 paths 80 omega 226: open branch at 131152, time 1, facts 3
+note 1290614 steps 737 paths 80 omega 228: open branch at 131152, time 1, facts 4
+note 1290616 steps 741 paths 80 omega 230: open branch at 131152, time 1, facts 5
+note 1290618 steps 745 paths 80 omega 232: open branch at 131152, time 1, facts 6
+note 1290619 steps 749 paths 80 omega 232: end of a path at 131166, facts 7, names 0
+note 1290619 steps 754 paths 81 omega 232: end of a path at 131166, facts 7, names 0
+note 1290621 steps 759 paths 82 omega 234: open branch at 131152, time 1, facts 6
+note 1290622 steps 763 paths 82 omega 234: end of a path at 131166, facts 7, names 0
+note 1290622 steps 768 paths 83 omega 234: end of a path at 131166, facts 7, names 0
+note 1290624 steps 773 paths 84 omega 236: open branch at 131152, time 1, facts 5
+note 1290626 steps 777 paths 84 omega 238: open branch at 131152, time 1, facts 6
+note 1290627 steps 781 paths 84 omega 238: end of a path at 131166, facts 7, names 0
+note 1290627 steps 786 paths 85 omega 238: end of a path at 131166, facts 7, names 0
+note 1290630 steps 791 paths 86 omega 240: open branch at 131152, time 1, facts 6
+note 1290630 steps 795 paths 86 omega 240: end of a path at 131166, facts 7, names 0
+note 1290631 steps 800 paths 87 omega 240: end of a path at 131166, facts 7, names 0
+note 1290633 steps 805 paths 88 omega 242: open branch at 131152, time 1, facts 4
+note 1290635 steps 809 paths 88 omega 244: open branch at 131152, time 1, facts 5
+note 1290638 steps 813 paths 88 omega 246: open branch at 131152, time 1, facts 6
+note 1290638 steps 817 paths 88 omega 246: end of a path at 131166, facts 7, names 0
+note 1290638 steps 822 paths 89 omega 246: end of a path at 131166, facts 7, names 0
+note 1290640 steps 827 paths 90 omega 248: open branch at 131152, time 1, facts 6
+note 1290641 steps 831 paths 90 omega 248: end of a path at 131166, facts 7, names 0
+note 1290641 steps 836 paths 91 omega 248: end of a path at 131166, facts 7, names 0
+note 1290643 steps 841 paths 92 omega 250: open branch at 131152, time 1, facts 5
+note 1290646 steps 845 paths 92 omega 252: open branch at 131152, time 1, facts 6
+note 1290646 steps 849 paths 92 omega 252: end of a path at 131166, facts 7, names 0
+note 1290646 steps 854 paths 93 omega 252: end of a path at 131166, facts 7, names 0
+note 1290648 steps 859 paths 94 omega 254: open branch at 131152, time 1, facts 6
+note 1290649 steps 863 paths 94 omega 254: end of a path at 131166, facts 7, names 0
+note 1290649 steps 868 paths 95 omega 254: end of a path at 131166, facts 7, names 0
+note 1290650 steps 873 paths 96 omega 256: open branch at 131152, time 1, facts 2
+note 1290652 steps 877 paths 96 omega 258: open branch at 131152, time 1, facts 3
+note 1290654 steps 881 paths 96 omega 260: open branch at 131152, time 1, facts 4
+note 1290656 steps 885 paths 96 omega 262: open branch at 131152, time 1, facts 5
+note 1290658 steps 889 paths 96 omega 264: open branch at 131152, time 1, facts 6
+note 1290658 steps 893 paths 96 omega 264: end of a path at 131166, facts 7, names 0
+note 1290659 steps 898 paths 97 omega 264: end of a path at 131166, facts 7, names 0
+note 1290661 steps 903 paths 98 omega 266: open branch at 131152, time 1, facts 6
+note 1290661 steps 907 paths 98 omega 266: end of a path at 131166, facts 7, names 0
+note 1290662 steps 912 paths 99 omega 266: end of a path at 131166, facts 7, names 0
+note 1290664 steps 917 paths 100 omega 268: open branch at 131152, time 1, facts 5
+note 1290666 steps 921 paths 100 omega 270: open branch at 131152, time 1, facts 6
+note 1290666 steps 925 paths 100 omega 270: end of a path at 131166, facts 7, names 0
+note 1290667 steps 930 paths 101 omega 270: end of a path at 131166, facts 7, names 0
+note 1290669 steps 935 paths 102 omega 272: open branch at 131152, time 1, facts 6
+note 1290669 steps 939 paths 102 omega 272: end of a path at 131166, facts 7, names 0
+note 1290669 steps 944 paths 103 omega 272: end of a path at 131166, facts 7, names 0
+note 1290671 steps 949 paths 104 omega 274: open branch at 131152, time 1, facts 4
+note 1290673 steps 953 paths 104 omega 276: open branch at 131152, time 1, facts 5
+note 1290676 steps 957 paths 104 omega 278: open branch at 131152, time 1, facts 6
+note 1290676 steps 961 paths 104 omega 278: end of a path at 131166, facts 7, names 0
+note 1290676 steps 966 paths 105 omega 278: end of a path at 131166, facts 7, names 0
+note 1290679 steps 971 paths 106 omega 280: open branch at 131152, time 1, facts 6
+note 1290679 steps 975 paths 106 omega 280: end of a path at 131166, facts 7, names 0
+note 1290679 steps 980 paths 107 omega 280: end of a path at 131166, facts 7, names 0
+note 1290681 steps 985 paths 108 omega 282: open branch at 131152, time 1, facts 5
+note 1290684 steps 989 paths 108 omega 284: open branch at 131152, time 1, facts 6
+note 1290684 steps 993 paths 108 omega 284: end of a path at 131166, facts 7, names 0
+note 1290684 steps 998 paths 109 omega 284: end of a path at 131166, facts 7, names 0
+note 1290687 steps 1003 paths 110 omega 286: open branch at 131152, time 1, facts 6
+note 1290687 steps 1007 paths 110 omega 286: end of a path at 131166, facts 7, names 0
+note 1290687 steps 1012 paths 111 omega 286: end of a path at 131166, facts 7, names 0
+note 1290689 steps 1017 paths 112 omega 288: open branch at 131152, time 1, facts 3
+note 1290691 steps 1021 paths 112 omega 290: open branch at 131152, time 1, facts 4
+note 1290693 steps 1025 paths 112 omega 292: open branch at 131152, time 1, facts 5
+note 1290695 steps 1029 paths 112 omega 294: open branch at 131152, time 1, facts 6
+note 1290695 steps 1033 paths 112 omega 294: end of a path at 131166, facts 7, names 0
+note 1290696 steps 1038 paths 113 omega 294: end of a path at 131166, facts 7, names 0
+note 1290699 steps 1043 paths 114 omega 296: open branch at 131152, time 1, facts 6
+note 1290699 steps 1047 paths 114 omega 296: end of a path at 131166, facts 7, names 0
+note 1290699 steps 1052 paths 115 omega 296: end of a path at 131166, facts 7, names 0
+note 1290702 steps 1057 paths 116 omega 298: open branch at 131152, time 1, facts 5
+note 1290704 steps 1061 paths 116 omega 300: open branch at 131152, time 1, facts 6
+note 1290704 steps 1065 paths 116 omega 300: end of a path at 131166, facts 7, names 0
+note 1290705 steps 1070 paths 117 omega 300: end of a path at 131166, facts 7, names 0
+note 1290707 steps 1075 paths 118 omega 302: open branch at 131152, time 1, facts 6
+note 1290707 steps 1079 paths 118 omega 302: end of a path at 131166, facts 7, names 0
+note 1290708 steps 1084 paths 119 omega 302: end of a path at 131166, facts 7, names 0
+note 1290709 steps 1089 paths 120 omega 304: open branch at 131152, time 1, facts 4
+note 1290712 steps 1093 paths 120 omega 306: open branch at 131152, time 1, facts 5
+note 1290714 steps 1097 paths 120 omega 308: open branch at 131152, time 1, facts 6
+note 1290714 steps 1101 paths 120 omega 308: end of a path at 131166, facts 7, names 0
+note 1290715 steps 1106 paths 121 omega 308: end of a path at 131166, facts 7, names 0
+note 1290717 steps 1111 paths 122 omega 310: open branch at 131152, time 1, facts 6
+note 1290717 steps 1115 paths 122 omega 310: end of a path at 131166, facts 7, names 0
+note 1290717 steps 1120 paths 123 omega 310: end of a path at 131166, facts 7, names 0
+note 1290720 steps 1125 paths 124 omega 312: open branch at 131152, time 1, facts 5
+note 1290722 steps 1129 paths 124 omega 314: open branch at 131152, time 1, facts 6
+note 1290722 steps 1133 paths 124 omega 314: end of a path at 131166, facts 7, names 0
+note 1290722 steps 1138 paths 125 omega 314: end of a path at 131166, facts 7, names 0
+note 1290725 steps 1143 paths 126 omega 316: open branch at 131152, time 1, facts 6
+note 1290725 steps 1147 paths 126 omega 316: end of a path at 131166, facts 7, names 0
+note 1290725 steps 1152 paths 127 omega 316: end of a path at 131166, facts 7, names 0
+contract-run {"cut":0,"frame":0,"joined":0,"leaf_ms":0,"loaded":[],"loop_trials":4,"loops":0,"ms":469,"named":0,"omega":316,"omega_ms":354,"paths":128,"steps":1152,"tables":0,"written":[]}
+/home/runner/work/formal-verification/formal-verification/tool/build/rounds/ridge/out/Proberidge.lean:23:8: warning: declaration uses `sorry`

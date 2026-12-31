@@ -1,0 +1,124 @@
+⚠ [20/29] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:54:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (29 jobs).
+{
+ "id": "decay",
+ "elf_sha256": "28de77f3654c20eabdf0db64903cf5bd7d1687535dabc0a1f1c62bd57e0c4dd9",
+ "label": "inconclusive",
+ "cause": "proof by rounds: time limit",
+ "probe": {
+  "cut": 0,
+  "frame": 0,
+  "joined": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 4,
+  "loops": 0,
+  "ms": 455,
+  "named": 64,
+  "omega": 50,
+  "omega_ms": 412,
+  "paths": 17,
+  "steps": 149,
+  "tables": 0,
+  "written": []
+ },
+ "run": null,
+ "seconds": 280.1
+}
+== build/rounds/limit/out/decay.contract.log
+== build/rounds/limit/out/decay.log
+note 738096 steps 2 paths 0 omega 2: open branch at 131076, time 1, facts 0
+note 738096 steps 3 paths 0 omega 2: end of a path at 131114, facts 1, names 0
+note 738100 leaf: start, 1 goals
+note 738107 leaf: unfolded once, 1 goals
+note 738134 leaf: unfolded, 1 goals
+note 738135 rounds: 0 names, 1 inputs
+note 738137 rounds: 1 words with values
+note 738138 rounds: 0 replaced, 0 words named
+note 738138 leaf: rounds done, 1 goals
+note 738141 rounds: 0 names, 1 inputs
+note 738142 rounds: 1 words with values
+note 738143 rounds: 0 replaced, 0 words named
+note 738185 leaf: conditionals asked, 1 goals
+note 738192 leaf: the rules, 1 goals
+note 738233 shared: 1 goals left
+/home/runner/work/formal-verification/formal-verification/tool/build/rounds/limit/out/Meetsdecay.lean:28:12: error: leaf at end of path 1 open:
+contract_arith: open
+case isFalse.isTrue
+v0✝ : BitVec 64
+s✝ : Machine.RiscV.State
+x0✝ x1✝ : Nat
+f✝⁶ : look s✝ 2 % 16 = 0
+f✝⁵ : look s✝ 2 ≤ s✝.memory.length
+f✝⁴ : s✝.memory.length ≤ 4294967296
+f✝³ : ByRounds
+hx✝¹ : x0✝ = v0✝.toNat % 4294967296
+f✝² : True
+hpre✝ :
+  decide (v0✝.toNat * 3006477107 / 4294967296 * 3006477107 / 4294967296 * 3006477107 / 4294967296 < 1099511627776) =
+    true
+f✝¹ : v0✝.toNat * 3006477107 / 4294967296 * 3006477107 / 4294967296 * 3006477107 / 4294967296 < 1099511627776
+f✝ : V.shr (v0✝.toNat / 4294967296) 8 = 0
+hx✝ : x1✝ = v0✝.toNat / 4294967296
+h✝¹ : ¬v0✝.toNat < 549755813888
+h✝ : v0✝.toNat * 3006477107 / 4294967296 < 549755813888
+⊢ x0✝ + 4294967296 * x1✝ = v0✝.toNat * 3006477107 / 4294967296
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ e ≤ 549755813887
+  d ≥ 0
+  -4294967295 ≤ 4294967296*d - 3006477107*e ≤ 0
+  c ≤ 1099511627775
+  -4294967295 ≤ 4294967296*c - 3006477107*d ≤ 0
+  0 ≤ b ≤ 4294967295
+  0 ≤ b ≤ 255
+  549755813888 ≤ a ≤ 18446744073709551615
+  0 ≤ a - 4294967296*b ≤ 4294967295
+  a - e ≥ 1
+  0 ≤ 3006477107*a - 4294967296*e ≤ 4294967295
+where
+ a := ↑x4
+ b := ↑x4 / 4294967296
+ c := ↑(x4 * 3006477107 / 4294967296 * 3006477107 / 4294967296 * 3006477107) / 4294967296
+ d := ↑(x4 * 3006477107 / 4294967296 * 3006477107) / 4294967296
+ e := ↑(x4 * 3006477107) / 4294967296
+== build/rounds/limit/out/decay.probe.log
+note 739154 steps 3 paths 0 omega 2: end of a path at 131114, facts 1, names 0
+note 739153 steps 2 paths 0 omega 2: open branch at 131076, time 1, facts 0
+note 739192 steps 13 paths 1 omega 4: open branch at 131112, time 1, facts 1
+note 739192 steps 13 paths 1 omega 4: plan for the loop at 131086, asked at 131112
+note 739220 steps 21 paths 1 omega 6: open branch at 131112, time 1, facts 1, trial
+note 739236 steps 29 paths 1 omega 8: open branch at 131112, time 1, facts 1, trial
+note 739237 steps 13 paths 1 omega 8: plan none
+note 739293 steps 21 paths 1 omega 10: plan for the loop at 131086, asked at 131112
+note 739293 steps 21 paths 1 omega 10: open branch at 131112, time 1, facts 2
+note 739323 steps 29 paths 1 omega 12: open branch at 131112, time 1, facts 1, trial
+note 739337 steps 37 paths 1 omega 14: open branch at 131112, time 1, facts 1, trial
+note 739338 steps 21 paths 1 omega 14: plan none
+note 739423 steps 29 paths 1 omega 16: open branch at 131112, time 1, facts 3
+note 739423 steps 29 paths 1 omega 16: plan for the loop at 131086, asked at 131112
+note 739453 steps 37 paths 1 omega 18: open branch at 131112, time 1, facts 1, trial
+note 739468 steps 45 paths 1 omega 20: open branch at 131112, time 1, facts 1, trial
+note 739468 steps 29 paths 1 omega 20: plan none
+note 739598 steps 37 paths 1 omega 22: open branch at 131112, time 1, facts 4
+note 739598 steps 37 paths 1 omega 22: plan for the loop at 131086, asked at 131112
+note 739629 steps 45 paths 1 omega 24: open branch at 131112, time 1, facts 1, trial
+note 739643 steps 53 paths 1 omega 26: open branch at 131112, time 1, facts 1, trial
+note 739643 steps 37 paths 1 omega 26: plan none
+note 739832 steps 45 paths 1 omega 28: open branch at 131112, time 1, facts 5
+note 740103 steps 53 paths 1 omega 30: open branch at 131112, time 1, facts 6
+note 740495 steps 61 paths 1 omega 32: open branch at 131112, time 1, facts 7
+note 741062 steps 69 paths 1 omega 34: open branch at 131112, time 1, facts 8
+note 741925 steps 77 paths 1 omega 36: open branch at 131112, time 1, facts 9
+note 743391 steps 85 paths 1 omega 38: open branch at 131112, time 1, facts 10
+note 746267 steps 93 paths 1 omega 40: open branch at 131112, time 1, facts 11
+note 753049 steps 101 paths 1 omega 42: open branch at 131112, time 1, facts 12
+note 770730 steps 109 paths 1 omega 44: open branch at 131112, time 1, facts 13
+note 820487 steps 117 paths 1 omega 46: open branch at 131112, time 1, facts 14
+note 963165 steps 125 paths 1 omega 48: open branch at 131112, time 1, facts 15

@@ -1,0 +1,487 @@
+⚠ [20/29] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:54:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (29 jobs).
+{
+ "id": "decay",
+ "elf_sha256": "28de77f3654c20eabdf0db64903cf5bd7d1687535dabc0a1f1c62bd57e0c4dd9",
+ "label": "inconclusive",
+ "cause": "proof by rounds: time limit",
+ "probe": {
+  "cut": 0,
+  "frame": 0,
+  "joined": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 4,
+  "loops": 0,
+  "ms": 448,
+  "named": 64,
+  "omega": 50,
+  "omega_ms": 408,
+  "paths": 17,
+  "steps": 149,
+  "tables": 0,
+  "written": []
+ },
+ "run": null,
+ "seconds": 280.2
+}
+== build/rounds/decay/out/decay.contract.log
+== build/rounds/decay/out/decay.log
+with values
+note 229641 rounds: a match, depth 9
+note 231985 steps 197 paths 1 omega 66: not excluded, 0 conditionals left
+note 232004 steps 205 paths 1 omega 68: open branch at 131112, time 25, facts 25
+note 232005 steps 205 paths 1 omega 68: head of a loop at 131086: names for 4 registers
+note 232005 steps 205 paths 1 omega 68: ask the premises at the head 131086
+note 232005 steps 205 paths 1 omega 68: end of a path at 131086, facts 26, names 100, for a contradiction
+note 232012 leaf: start, 1 goals
+note 232039 leaf: unfolded once, 1 goals
+note 232104 leaf: unfolded, 1 goals
+note 232105 rounds: 100 names, 1 inputs
+note 232373 rounds: 80 words with values
+note 232374 rounds: a match, depth 9
+note 234791 steps 205 paths 1 omega 68: not excluded, 0 conditionals left
+note 234811 steps 213 paths 1 omega 70: open branch at 131112, time 26, facts 26
+note 234812 steps 213 paths 1 omega 70: head of a loop at 131086: names for 4 registers
+note 234812 steps 213 paths 1 omega 70: ask the premises at the head 131086
+note 234812 steps 213 paths 1 omega 70: end of a path at 131086, facts 27, names 104, for a contradiction
+note 234819 leaf: start, 1 goals
+note 234846 leaf: unfolded once, 1 goals
+note 234914 leaf: unfolded, 1 goals
+note 234914 rounds: 104 names, 1 inputs
+note 235196 rounds: 82 words with values
+note 235197 rounds: a match, depth 9
+note 237577 steps 213 paths 1 omega 70: not excluded, 0 conditionals left
+note 237596 steps 221 paths 1 omega 72: open branch at 131112, time 27, facts 27
+note 237597 steps 221 paths 1 omega 72: head of a loop at 131086: names for 4 registers
+note 237597 steps 221 paths 1 omega 72: ask the premises at the head 131086
+note 237597 steps 221 paths 1 omega 72: end of a path at 131086, facts 28, names 108, for a contradiction
+note 237604 leaf: start, 1 goals
+note 237633 leaf: unfolded once, 1 goals
+note 237703 leaf: unfolded, 1 goals
+note 237704 rounds: 108 names, 1 inputs
+note 237998 rounds: 84 words with values
+note 237999 rounds: a match, depth 9
+note 240370 steps 221 paths 1 omega 72: not excluded, 0 conditionals left
+note 240388 steps 229 paths 1 omega 74: open branch at 131112, time 28, facts 28
+note 240389 steps 229 paths 1 omega 74: head of a loop at 131086: names for 4 registers
+note 240389 steps 229 paths 1 omega 74: ask the premises at the head 131086
+note 240389 steps 229 paths 1 omega 74: end of a path at 131086, facts 29, names 112, for a contradiction
+note 240397 leaf: start, 1 goals
+note 240426 leaf: unfolded once, 1 goals
+note 240500 leaf: unfolded, 1 goals
+note 240501 rounds: 112 names, 1 inputs
+note 240811 rounds: 86 words with values
+note 240812 rounds: a match, depth 9
+note 243181 steps 229 paths 1 omega 74: not excluded, 0 conditionals left
+note 243201 steps 237 paths 1 omega 76: open branch at 131112, time 29, facts 29
+note 243202 steps 237 paths 1 omega 76: head of a loop at 131086: names for 4 registers
+note 243202 steps 237 paths 1 omega 76: ask the premises at the head 131086
+note 243202 steps 237 paths 1 omega 76: end of a path at 131086, facts 30, names 116, for a contradiction
+note 243212 leaf: start, 1 goals
+note 243243 leaf: unfolded once, 1 goals
+note 243321 leaf: unfolded, 1 goals
+note 243322 rounds: 116 names, 1 inputs
+note 243648 rounds: 88 words with values
+note 243649 rounds: a match, depth 9
+note 246032 steps 237 paths 1 omega 76: not excluded, 0 conditionals left
+note 246051 steps 245 paths 1 omega 78: open branch at 131112, time 30, facts 30
+note 246052 steps 245 paths 1 omega 78: head of a loop at 131086: names for 4 registers
+note 246052 steps 245 paths 1 omega 78: ask the premises at the head 131086
+note 246052 steps 245 paths 1 omega 78: end of a path at 131086, facts 31, names 120, for a contradiction
+note 246061 leaf: start, 1 goals
+note 246092 leaf: unfolded once, 1 goals
+note 246171 leaf: unfolded, 1 goals
+note 246172 rounds: 120 names, 1 inputs
+note 246524 rounds: 90 words with values
+note 246525 rounds: a match, depth 9
+note 248922 steps 245 paths 1 omega 78: not excluded, 0 conditionals left
+note 248941 steps 253 paths 1 omega 80: open branch at 131112, time 31, facts 31
+note 248942 steps 253 paths 1 omega 80: head of a loop at 131086: names for 4 registers
+note 248942 steps 253 paths 1 omega 80: ask the premises at the head 131086
+note 248942 steps 253 paths 1 omega 80: end of a path at 131086, facts 32, names 124, for a contradiction
+note 248949 leaf: start, 1 goals
+note 248981 leaf: unfolded once, 1 goals
+note 249061 leaf: unfolded, 1 goals
+note 249062 rounds: 124 names, 1 inputs
+note 249411 rounds: 92 words with values
+note 249412 rounds: a match, depth 9
+note 251866 steps 253 paths 1 omega 80: not excluded, 0 conditionals left
+note 251885 steps 261 paths 1 omega 82: open branch at 131112, time 32, facts 32
+note 251886 steps 261 paths 1 omega 82: head of a loop at 131086: names for 4 registers
+note 251886 steps 261 paths 1 omega 82: ask the premises at the head 131086
+note 251886 steps 261 paths 1 omega 82: end of a path at 131086, facts 33, names 128, for a contradiction
+note 251893 leaf: start, 1 goals
+note 251927 leaf: unfolded once, 1 goals
+note 252009 leaf: unfolded, 1 goals
+note 252010 rounds: 128 names, 1 inputs
+note 252373 rounds: 94 words with values
+note 252375 rounds: a match, depth 9
+note 254772 steps 261 paths 1 omega 82: not excluded, 0 conditionals left
+note 254792 steps 269 paths 1 omega 84: open branch at 131112, time 33, facts 33
+note 254793 steps 269 paths 1 omega 84: head of a loop at 131086: names for 4 registers
+note 254793 steps 269 paths 1 omega 84: ask the premises at the head 131086
+note 254793 steps 269 paths 1 omega 84: end of a path at 131086, facts 34, names 132, for a contradiction
+note 254802 leaf: start, 1 goals
+note 254837 leaf: unfolded once, 1 goals
+note 254925 leaf: unfolded, 1 goals
+note 254927 rounds: 132 names, 1 inputs
+note 255321 rounds: 96 words with values
+note 255322 rounds: a match, depth 9
+note 257747 steps 269 paths 1 omega 84: not excluded, 0 conditionals left
+note 257766 steps 277 paths 1 omega 86: open branch at 131112, time 34, facts 34
+note 257767 steps 277 paths 1 omega 86: head of a loop at 131086: names for 4 registers
+note 257767 steps 277 paths 1 omega 86: ask the premises at the head 131086
+note 257767 steps 277 paths 1 omega 86: end of a path at 131086, facts 35, names 136, for a contradiction
+note 257775 leaf: start, 1 goals
+note 257811 leaf: unfolded once, 1 goals
+note 257898 leaf: unfolded, 1 goals
+note 257899 rounds: 136 names, 1 inputs
+note 258311 rounds: 98 words with values
+note 258313 rounds: a match, depth 9
+note 260761 steps 277 paths 1 omega 86: not excluded, 0 conditionals left
+note 260781 steps 285 paths 1 omega 88: open branch at 131112, time 35, facts 35
+note 260782 steps 285 paths 1 omega 88: head of a loop at 131086: names for 4 registers
+note 260782 steps 285 paths 1 omega 88: ask the premises at the head 131086
+note 260782 steps 285 paths 1 omega 88: end of a path at 131086, facts 36, names 140, for a contradiction
+note 260792 leaf: start, 1 goals
+note 260828 leaf: unfolded once, 1 goals
+note 260918 leaf: unfolded, 1 goals
+note 260920 rounds: 140 names, 1 inputs
+note 261351 rounds: 100 words with values
+note 261353 rounds: a match, depth 9
+note 263808 steps 285 paths 1 omega 88: not excluded, 0 conditionals left
+note 263826 steps 293 paths 1 omega 90: open branch at 131112, time 36, facts 36
+note 263827 steps 293 paths 1 omega 90: head of a loop at 131086: names for 4 registers
+note 263828 steps 293 paths 1 omega 90: ask the premises at the head 131086
+note 263828 steps 293 paths 1 omega 90: end of a path at 131086, facts 37, names 144, for a contradiction
+note 263837 leaf: start, 1 goals
+note 263875 leaf: unfolded once, 1 goals
+note 263966 leaf: unfolded, 1 goals
+note 263967 rounds: 144 names, 1 inputs
+note 264413 rounds: 102 words with values
+note 264414 rounds: a match, depth 9
+note 266904 steps 293 paths 1 omega 90: not excluded, 0 conditionals left
+note 266922 steps 301 paths 1 omega 92: open branch at 131112, time 37, facts 37
+note 266923 steps 301 paths 1 omega 92: head of a loop at 131086: names for 4 registers
+note 266923 steps 301 paths 1 omega 92: ask the premises at the head 131086
+note 266923 steps 301 paths 1 omega 92: end of a path at 131086, facts 38, names 148, for a contradiction
+note 266933 leaf: start, 1 goals
+note 266971 leaf: unfolded once, 1 goals
+note 267069 leaf: unfolded, 1 goals
+note 267070 rounds: 148 names, 1 inputs
+note 267555 rounds: 104 words with values
+note 267556 rounds: a match, depth 9
+note 270089 steps 301 paths 1 omega 92: not excluded, 0 conditionals left
+note 270109 steps 309 paths 1 omega 94: open branch at 131112, time 38, facts 38
+note 270110 steps 309 paths 1 omega 94: head of a loop at 131086: names for 4 registers
+note 270110 steps 309 paths 1 omega 94: ask the premises at the head 131086
+note 270110 steps 309 paths 1 omega 94: end of a path at 131086, facts 39, names 152, for a contradiction
+note 270119 leaf: start, 1 goals
+note 270157 leaf: unfolded once, 1 goals
+note 270257 leaf: unfolded, 1 goals
+note 270259 rounds: 152 names, 1 inputs
+note 270758 rounds: 106 words with values
+note 270759 rounds: a match, depth 9
+note 273276 steps 309 paths 1 omega 94: not excluded, 0 conditionals left
+note 273296 steps 317 paths 1 omega 96: open branch at 131112, time 39, facts 39
+note 273297 steps 317 paths 1 omega 96: head of a loop at 131086: names for 4 registers
+note 273297 steps 317 paths 1 omega 96: ask the premises at the head 131086
+note 273297 steps 317 paths 1 omega 96: end of a path at 131086, facts 40, names 156, for a contradiction
+note 273308 leaf: start, 1 goals
+note 273346 leaf: unfolded once, 1 goals
+note 273448 leaf: unfolded, 1 goals
+note 273449 rounds: 156 names, 1 inputs
+note 273953 rounds: 108 words with values
+note 273954 rounds: a match, depth 9
+note 276434 steps 317 paths 1 omega 96: not excluded, 0 conditionals left
+note 276453 steps 325 paths 1 omega 98: open branch at 131112, time 40, facts 40
+note 276454 steps 325 paths 1 omega 98: head of a loop at 131086: names for 4 registers
+note 276454 steps 325 paths 1 omega 98: ask the premises at the head 131086
+note 276454 steps 325 paths 1 omega 98: end of a path at 131086, facts 41, names 160, for a contradiction
+note 276464 leaf: start, 1 goals
+note 276506 leaf: unfolded once, 1 goals
+note 276606 leaf: unfolded, 1 goals
+note 276607 rounds: 160 names, 1 inputs
+note 277121 rounds: 110 words with values
+note 277123 rounds: a match, depth 9
+note 279593 steps 325 paths 1 omega 98: not excluded, 0 conditionals left
+note 279611 steps 333 paths 1 omega 100: open branch at 131112, time 41, facts 41
+note 279612 steps 333 paths 1 omega 100: head of a loop at 131086: names for 4 registers
+note 279612 steps 333 paths 1 omega 100: ask the premises at the head 131086
+note 279612 steps 333 paths 1 omega 100: end of a path at 131086, facts 42, names 164, for a contradiction
+note 279622 leaf: start, 1 goals
+note 279664 leaf: unfolded once, 1 goals
+note 279767 leaf: unfolded, 1 goals
+note 279769 rounds: 164 names, 1 inputs
+note 280352 rounds: 112 words with values
+note 280354 rounds: a match, depth 9
+note 282887 steps 333 paths 1 omega 100: not excluded, 0 conditionals left
+note 282906 steps 341 paths 1 omega 102: open branch at 131112, time 42, facts 42
+note 282907 steps 341 paths 1 omega 102: head of a loop at 131086: names for 4 registers
+note 282908 steps 341 paths 1 omega 102: ask the premises at the head 131086
+note 282908 steps 341 paths 1 omega 102: end of a path at 131086, facts 43, names 168, for a contradiction
+note 282918 leaf: start, 1 goals
+note 282960 leaf: unfolded once, 1 goals
+note 283065 leaf: unfolded, 1 goals
+note 283066 rounds: 168 names, 1 inputs
+note 283674 rounds: 114 words with values
+note 283676 rounds: a match, depth 9
+note 286204 steps 341 paths 1 omega 102: not excluded, 0 conditionals left
+note 286224 steps 349 paths 1 omega 104: open branch at 131112, time 43, facts 43
+note 286226 steps 349 paths 1 omega 104: head of a loop at 131086: names for 4 registers
+note 286227 steps 349 paths 1 omega 104: ask the premises at the head 131086
+note 286227 steps 349 paths 1 omega 104: end of a path at 131086, facts 44, names 172, for a contradiction
+note 286237 leaf: start, 1 goals
+note 286280 leaf: unfolded once, 1 goals
+note 286391 leaf: unfolded, 1 goals
+note 286392 rounds: 172 names, 1 inputs
+note 287015 rounds: 116 words with values
+note 287016 rounds: a match, depth 9
+note 289525 steps 349 paths 1 omega 104: not excluded, 0 conditionals left
+note 289544 steps 357 paths 1 omega 106: open branch at 131112, time 44, facts 44
+note 289545 steps 357 paths 1 omega 106: head of a loop at 131086: names for 4 registers
+note 289545 steps 357 paths 1 omega 106: ask the premises at the head 131086
+note 289545 steps 357 paths 1 omega 106: end of a path at 131086, facts 45, names 176, for a contradiction
+note 289556 leaf: start, 1 goals
+note 289601 leaf: unfolded once, 1 goals
+note 289713 leaf: unfolded, 1 goals
+note 289715 rounds: 176 names, 1 inputs
+note 290355 rounds: 118 words with values
+note 290356 rounds: a match, depth 9
+note 292891 steps 357 paths 1 omega 106: not excluded, 0 conditionals left
+note 292911 steps 365 paths 1 omega 108: open branch at 131112, time 45, facts 45
+note 292912 steps 365 paths 1 omega 108: head of a loop at 131086: names for 4 registers
+note 292912 steps 365 paths 1 omega 108: ask the premises at the head 131086
+note 292912 steps 365 paths 1 omega 108: end of a path at 131086, facts 46, names 180, for a contradiction
+note 292924 leaf: start, 1 goals
+note 292970 leaf: unfolded once, 1 goals
+note 293086 leaf: unfolded, 1 goals
+note 293088 rounds: 180 names, 1 inputs
+note 293761 rounds: 120 words with values
+note 293762 rounds: a match, depth 9
+note 296257 steps 365 paths 1 omega 108: not excluded, 0 conditionals left
+note 296276 steps 373 paths 1 omega 110: open branch at 131112, time 46, facts 46
+note 296277 steps 373 paths 1 omega 110: head of a loop at 131086: names for 4 registers
+note 296278 steps 373 paths 1 omega 110: ask the premises at the head 131086
+note 296278 steps 373 paths 1 omega 110: end of a path at 131086, facts 47, names 184, for a contradiction
+note 296289 leaf: start, 1 goals
+note 296335 leaf: unfolded once, 1 goals
+note 296450 leaf: unfolded, 1 goals
+note 296451 rounds: 184 names, 1 inputs
+note 297130 rounds: 122 words with values
+note 297132 rounds: a match, depth 9
+note 299694 steps 373 paths 1 omega 110: not excluded, 0 conditionals left
+note 299713 steps 381 paths 1 omega 112: open branch at 131112, time 47, facts 47
+note 299714 steps 381 paths 1 omega 112: head of a loop at 131086: names for 4 registers
+note 299714 steps 381 paths 1 omega 112: ask the premises at the head 131086
+note 299714 steps 381 paths 1 omega 112: end of a path at 131086, facts 48, names 188, for a contradiction
+note 299726 leaf: start, 1 goals
+note 299774 leaf: unfolded once, 1 goals
+note 299890 leaf: unfolded, 1 goals
+note 299892 rounds: 188 names, 1 inputs
+note 300594 rounds: 124 words with values
+note 300595 rounds: a match, depth 9
+note 303161 steps 381 paths 1 omega 112: not excluded, 0 conditionals left
+note 303180 steps 389 paths 1 omega 114: open branch at 131112, time 48, facts 48
+note 303181 steps 389 paths 1 omega 114: head of a loop at 131086: names for 4 registers
+note 303182 steps 389 paths 1 omega 114: ask the premises at the head 131086
+note 303182 steps 389 paths 1 omega 114: end of a path at 131086, facts 49, names 192, for a contradiction
+note 303194 leaf: start, 1 goals
+note 303242 leaf: unfolded once, 1 goals
+note 303361 leaf: unfolded, 1 goals
+note 303362 rounds: 192 names, 1 inputs
+note 304087 rounds: 126 words with values
+note 304088 rounds: a match, depth 9
+note 306568 steps 389 paths 1 omega 114: not excluded, 0 conditionals left
+note 306587 steps 397 paths 1 omega 116: open branch at 131112, time 49, facts 49
+note 306588 steps 397 paths 1 omega 116: head of a loop at 131086: names for 4 registers
+note 306588 steps 397 paths 1 omega 116: ask the premises at the head 131086
+note 306588 steps 397 paths 1 omega 116: end of a path at 131086, facts 50, names 196, for a contradiction
+note 306600 leaf: start, 1 goals
+note 306648 leaf: unfolded once, 1 goals
+note 306772 leaf: unfolded, 1 goals
+note 306774 rounds: 196 names, 1 inputs
+note 307519 rounds: 128 words with values
+note 307520 rounds: a match, depth 9
+note 310051 steps 397 paths 1 omega 116: not excluded, 0 conditionals left
+note 310071 steps 405 paths 1 omega 118: open branch at 131112, time 50, facts 50
+note 310073 steps 405 paths 1 omega 118: head of a loop at 131086: names for 4 registers
+note 310073 steps 405 paths 1 omega 118: ask the premises at the head 131086
+note 310073 steps 405 paths 1 omega 118: end of a path at 131086, facts 51, names 200, for a contradiction
+note 310084 leaf: start, 1 goals
+note 310133 leaf: unfolded once, 1 goals
+note 310257 leaf: unfolded, 1 goals
+note 310259 rounds: 200 names, 1 inputs
+note 311038 rounds: 130 words with values
+note 311039 rounds: a match, depth 9
+note 313573 steps 405 paths 1 omega 118: not excluded, 0 conditionals left
+note 313592 steps 413 paths 1 omega 120: open branch at 131112, time 51, facts 51
+note 313593 steps 413 paths 1 omega 120: head of a loop at 131086: names for 4 registers
+note 313593 steps 413 paths 1 omega 120: ask the premises at the head 131086
+note 313593 steps 413 paths 1 omega 120: end of a path at 131086, facts 52, names 204, for a contradiction
+note 313605 leaf: start, 1 goals
+note 313656 leaf: unfolded once, 1 goals
+note 313785 leaf: unfolded, 1 goals
+note 313787 rounds: 204 names, 1 inputs
+note 314615 rounds: 132 words with values
+note 314617 rounds: a match, depth 9
+note 317181 steps 413 paths 1 omega 120: not excluded, 0 conditionals left
+note 317199 steps 421 paths 1 omega 122: open branch at 131112, time 52, facts 52
+note 317200 steps 421 paths 1 omega 122: head of a loop at 131086: names for 4 registers
+note 317201 steps 421 paths 1 omega 122: ask the premises at the head 131086
+note 317201 steps 421 paths 1 omega 122: end of a path at 131086, facts 53, names 208, for a contradiction
+note 317214 leaf: start, 1 goals
+note 317267 leaf: unfolded once, 1 goals
+note 317402 leaf: unfolded, 1 goals
+note 317404 rounds: 208 names, 1 inputs
+note 318263 rounds: 134 words with values
+note 318264 rounds: a match, depth 9
+note 320921 steps 421 paths 1 omega 122: not excluded, 0 conditionals left
+note 320941 steps 429 paths 1 omega 124: open branch at 131112, time 53, facts 53
+note 320942 steps 429 paths 1 omega 124: head of a loop at 131086: names for 4 registers
+note 320943 steps 429 paths 1 omega 124: ask the premises at the head 131086
+note 320943 steps 429 paths 1 omega 124: end of a path at 131086, facts 54, names 212, for a contradiction
+note 320957 leaf: start, 1 goals
+note 321010 leaf: unfolded once, 1 goals
+note 321144 leaf: unfolded, 1 goals
+note 321146 rounds: 212 names, 1 inputs
+note 322019 rounds: 136 words with values
+note 322021 rounds: a match, depth 9
+note 324578 steps 429 paths 1 omega 124: not excluded, 0 conditionals left
+note 324598 steps 437 paths 1 omega 126: open branch at 131112, time 54, facts 54
+note 324600 steps 437 paths 1 omega 126: head of a loop at 131086: names for 4 registers
+note 324600 steps 437 paths 1 omega 126: ask the premises at the head 131086
+note 324600 steps 437 paths 1 omega 126: end of a path at 131086, facts 55, names 216, for a contradiction
+note 324614 leaf: start, 1 goals
+note 324668 leaf: unfolded once, 1 goals
+note 324805 leaf: unfolded, 1 goals
+note 324807 rounds: 216 names, 1 inputs
+note 325708 rounds: 138 words with values
+note 325709 rounds: a match, depth 9
+note 328306 steps 437 paths 1 omega 126: not excluded, 0 conditionals left
+note 328326 steps 445 paths 1 omega 128: open branch at 131112, time 55, facts 55
+note 328327 steps 445 paths 1 omega 128: head of a loop at 131086: names for 4 registers
+note 328327 steps 445 paths 1 omega 128: ask the premises at the head 131086
+note 328327 steps 445 paths 1 omega 128: end of a path at 131086, facts 56, names 220, for a contradiction
+note 328342 leaf: start, 1 goals
+note 328397 leaf: unfolded once, 1 goals
+note 328539 leaf: unfolded, 1 goals
+note 328540 rounds: 220 names, 1 inputs
+note 329465 rounds: 140 words with values
+note 329466 rounds: a match, depth 9
+note 332070 steps 445 paths 1 omega 128: not excluded, 0 conditionals left
+note 332089 steps 453 paths 1 omega 130: open branch at 131112, time 56, facts 56
+note 332090 steps 453 paths 1 omega 130: head of a loop at 131086: names for 4 registers
+note 332090 steps 453 paths 1 omega 130: ask the premises at the head 131086
+note 332090 steps 453 paths 1 omega 130: end of a path at 131086, facts 57, names 224, for a contradiction
+note 332105 leaf: start, 1 goals
+note 332161 leaf: unfolded once, 1 goals
+note 332304 leaf: unfolded, 1 goals
+note 332306 rounds: 224 names, 1 inputs
+note 333260 rounds: 142 words with values
+note 333261 rounds: a match, depth 9
+note 335795 steps 453 paths 1 omega 130: not excluded, 0 conditionals left
+note 335816 steps 461 paths 1 omega 132: open branch at 131112, time 57, facts 57
+note 335817 steps 461 paths 1 omega 132: head of a loop at 131086: names for 4 registers
+note 335818 steps 461 paths 1 omega 132: ask the premises at the head 131086
+note 335818 steps 461 paths 1 omega 132: end of a path at 131086, facts 58, names 228, for a contradiction
+note 335833 leaf: start, 1 goals
+note 335891 leaf: unfolded once, 1 goals
+note 336031 leaf: unfolded, 1 goals
+note 336033 rounds: 228 names, 1 inputs
+note 336981 rounds: 144 words with values
+note 336982 rounds: a match, depth 9
+note 339529 steps 461 paths 1 omega 132: not excluded, 0 conditionals left
+note 339548 steps 469 paths 1 omega 134: open branch at 131112, time 58, facts 58
+note 339550 steps 469 paths 1 omega 134: head of a loop at 131086: names for 4 registers
+note 339550 steps 469 paths 1 omega 134: ask the premises at the head 131086
+note 339550 steps 469 paths 1 omega 134: end of a path at 131086, facts 59, names 232, for a contradiction
+note 339566 leaf: start, 1 goals
+note 339624 leaf: unfolded once, 1 goals
+note 339769 leaf: unfolded, 1 goals
+note 339770 rounds: 232 names, 1 inputs
+note 340747 rounds: 146 words with values
+note 340748 rounds: a match, depth 9
+note 343344 steps 469 paths 1 omega 134: not excluded, 0 conditionals left
+note 343365 steps 477 paths 1 omega 136: open branch at 131112, time 59, facts 59
+note 343366 steps 477 paths 1 omega 136: head of a loop at 131086: names for 4 registers
+note 343366 steps 477 paths 1 omega 136: ask the premises at the head 131086
+note 343366 steps 477 paths 1 omega 136: end of a path at 131086, facts 60, names 236, for a contradiction
+note 343381 leaf: start, 1 goals
+note 343439 leaf: unfolded once, 1 goals
+note 343587 leaf: unfolded, 1 goals
+note 343589 rounds: 236 names, 1 inputs
+note 344584 rounds: 148 words with values
+note 344585 rounds: a match, depth 9
+note 347147 steps 477 paths 1 omega 136: not excluded, 0 conditionals left
+note 347167 steps 485 paths 1 omega 138: open branch at 131112, time 60, facts 60
+note 347168 steps 485 paths 1 omega 138: head of a loop at 131086: names for 4 registers
+note 347168 steps 485 paths 1 omega 138: ask the premises at the head 131086
+note 347168 steps 485 paths 1 omega 138: end of a path at 131086, facts 61, names 240, for a contradiction
+note 347185 leaf: start, 1 goals
+note 347247 leaf: unfolded once, 1 goals
+note 347395 leaf: unfolded, 1 goals
+note 347397 rounds: 240 names, 1 inputs
+note 348451 rounds: 150 words with values
+note 348452 rounds: a match, depth 9
+note 351040 steps 485 paths 1 omega 138: not excluded, 0 conditionals left
+note 351060 steps 493 paths 1 omega 140: open branch at 131112, time 61, facts 61
+note 351062 steps 493 paths 1 omega 140: head of a loop at 131086: names for 4 registers
+note 351062 steps 493 paths 1 omega 140: ask the premises at the head 131086
+note 351062 steps 493 paths 1 omega 140: end of a path at 131086, facts 62, names 244, for a contradiction
+note 351080 leaf: start, 1 goals
+note 351142 leaf: unfolded once, 1 goals
+note 351297 leaf: unfolded, 1 goals
+note 351299 rounds: 244 names, 1 inputs
+note 352384 rounds: 152 words with values
+note 352385 rounds: a match, depth 9
+note 354962 steps 493 paths 1 omega 140: not excluded, 0 conditionals left
+note 354984 steps 501 paths 1 omega 142: open branch at 131112, time 62, facts 62
+note 354985 steps 501 paths 1 omega 142: head of a loop at 131086: names for 4 registers
+note 354985 steps 501 paths 1 omega 142: ask the premises at the head 131086
+note 354987 steps 501 paths 1 omega 142: end of a path at 131086, facts 63, names 248, for a contradiction
+note 355005 leaf: start, 1 goals
+note 355068 leaf: unfolded once, 1 goals
+note 355225 leaf: unfolded, 1 goals
+note 355227 rounds: 248 names, 1 inputs
+note 356348 rounds: 153 words with values
+note 356350 rounds: a match, depth 9
+== build/rounds/decay/out/decay.probe.log
+note 357230 steps 2 paths 0 omega 2: open branch at 131076, time 1, facts 0
+note 357231 steps 3 paths 0 omega 2: end of a path at 131114, facts 1, names 0
+note 357269 steps 13 paths 1 omega 4: open branch at 131112, time 1, facts 1
+note 357269 steps 13 paths 1 omega 4: plan for the loop at 131086, asked at 131112
+note 357298 steps 21 paths 1 omega 6: open branch at 131112, time 1, facts 1, trial
+note 357314 steps 29 paths 1 omega 8: open branch at 131112, time 1, facts 1, trial
+note 357315 steps 13 paths 1 omega 8: plan none
+note 357372 steps 21 paths 1 omega 10: plan for the loop at 131086, asked at 131112
+note 357372 steps 21 paths 1 omega 10: open branch at 131112, time 1, facts 2
+note 357400 steps 29 paths 1 omega 12: open branch at 131112, time 1, facts 1, trial
+note 357414 steps 37 paths 1 omega 14: open branch at 131112, time 1, facts 1, trial
+note 357415 steps 21 paths 1 omega 14: plan none
+note 357501 steps 29 paths 1 omega 16: open branch at 131112, time 1, facts 3
+note 357501 steps 29 paths 1 omega 16: plan for the loop at 131086, asked at 131112
+note 357530 steps 37 paths 1 omega 18: open branch at 131112, time 1, facts 1, trial
+note 357544 steps 45 paths 1 omega 20: open branch at 131112, time 1, facts 1, trial
+note 357544 steps 29 paths 1 omega 20: plan none
+note 357675 steps 37 paths 1 omega 22: plan for the loop at 131086, asked at 131112
+note 357675 steps 37 paths 1 omega 22: open branch at 131112, time 1, facts 4
+note 357706 steps 45 paths 1 omega 24: open branch at 131112, time 1, facts 1, trial
+note 357720 steps 53 paths 1 omega 26: open branch at 131112, time 1, facts 1, trial
+note 357721 steps 37 paths 1 omega 26: plan none
+note 357909 steps 45 paths 1 omega 28: open branch at 131112, time 1, facts 5
+note 358184 steps 53 paths 1 omega 30: open branch at 131112, time 1, facts 6
+note 358578 steps 61 paths 1 omega 32: open branch at 131112, time 1, facts 7
+note 359150 steps 69 paths 1 omega 34: open branch at 131112, time 1, facts 8
+note 360015 steps 77 paths 1 omega 36: open branch at 131112, time 1, facts 9
+note 361475 steps 85 paths 1 omega 38: open branch at 131112, time 1, facts 10
+note 364376 steps 93 paths 1 omega 40: open branch at 131112, time 1, facts 11
+note 371155 steps 101 paths 1 omega 42: open branch at 131112, time 1, facts 12
+note 388927 steps 109 paths 1 omega 44: open branch at 131112, time 1, facts 13

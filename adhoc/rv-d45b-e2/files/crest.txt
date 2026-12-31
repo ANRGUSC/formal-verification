@@ -1,0 +1,107 @@
+⚠ [20/29] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:54:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (29 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "7118d9dc46d959a2a0c03eaecb3322d656640d8ebd9190682983f0e7d09d3e1e"}
+rounds: ok
+== build/rounds/crest/out/crest.contract.log
+== build/rounds/crest/out/crest.log
+note 1283265 steps 9 paths 0 omega 10: open branch at 131126, time 1, facts 0
+note 1283266 steps 9 paths 0 omega 10: plan for the loop at 131122, asked at 131126
+note 1283278 steps 16 paths 0 omega 18: open branch at 131126, time 1, facts 0, trial
+note 1283285 steps 18 paths 0 omega 20: open branch at 131134, time 1, facts 1, trial
+note 1283292 steps 21 paths 0 omega 22: open branch at 131134, time 1, facts 1, trial
+note 1283306 steps 9 paths 0 omega 23: plan none
+note 1283308 steps 13 paths 0 omega 25: open branch at 131126, time 1, facts 1
+note 1283308 steps 13 paths 0 omega 25: plan for the loop at 131122, asked at 131126
+note 1283318 steps 20 paths 0 omega 33: open branch at 131126, time 1, facts 0, trial
+note 1283325 steps 22 paths 0 omega 35: open branch at 131134, time 1, facts 1, trial
+note 1283332 steps 25 paths 0 omega 37: open branch at 131134, time 1, facts 1, trial
+note 1283342 steps 13 paths 0 omega 38: plan none
+note 1283344 steps 17 paths 0 omega 40: open branch at 131126, time 1, facts 2
+note 1283344 steps 17 paths 0 omega 40: plan for the loop at 131122, asked at 131126
+note 1283354 steps 24 paths 0 omega 48: open branch at 131126, time 1, facts 0, trial
+note 1283361 steps 26 paths 0 omega 50: open branch at 131134, time 1, facts 1, trial
+note 1283369 steps 29 paths 0 omega 52: open branch at 131134, time 1, facts 1, trial
+note 1283379 steps 17 paths 0 omega 53: plan none
+note 1283379 steps 21 paths 0 omega 53: end of a path at 131140, facts 3, names 0
+note 1283433 leaf: conditionals asked, 1 goals
+note 1283440 leaf: the rules, 1 goals
+note 1283455 steps 26 paths 1 omega 54: end of a path at 131140, facts 3, names 0
+note 1283492 leaf: conditionals asked, 1 goals
+note 1283498 leaf: the rules, 1 goals
+note 1283516 steps 31 paths 2 omega 57: open branch at 131126, time 1, facts 2
+note 1283516 steps 31 paths 2 omega 57: plan for the loop at 131122, asked at 131126
+note 1283528 steps 38 paths 2 omega 65: open branch at 131126, time 1, facts 0, trial
+note 1283536 steps 40 paths 2 omega 67: open branch at 131134, time 1, facts 1, trial
+note 1283543 steps 43 paths 2 omega 69: open branch at 131134, time 1, facts 1, trial
+note 1283558 steps 31 paths 2 omega 70: plan none
+note 1283558 steps 35 paths 2 omega 70: end of a path at 131140, facts 3, names 0
+note 1283589 leaf: conditionals asked, 1 goals
+note 1283596 leaf: the rules, 1 goals
+note 1283610 steps 40 paths 3 omega 71: end of a path at 131140, facts 3, names 0
+note 1283646 leaf: conditionals asked, 1 goals
+note 1283652 leaf: the rules, 1 goals
+note 1283668 steps 45 paths 4 omega 74: open branch at 131126, time 1, facts 1
+note 1283670 steps 49 paths 4 omega 76: open branch at 131126, time 1, facts 2
+note 1283670 steps 53 paths 4 omega 76: end of a path at 131140, facts 3, names 0
+note 1283702 leaf: conditionals asked, 1 goals
+note 1283708 leaf: the rules, 1 goals
+note 1283720 steps 58 paths 5 omega 77: end of a path at 131140, facts 3, names 0
+note 1283753 leaf: conditionals asked, 1 goals
+note 1283758 leaf: the rules, 1 goals
+note 1283775 steps 63 paths 6 omega 80: open branch at 131126, time 1, facts 2
+note 1283775 steps 67 paths 6 omega 80: end of a path at 131140, facts 3, names 0
+note 1283808 leaf: conditionals asked, 1 goals
+note 1283814 leaf: the rules, 1 goals
+note 1283828 steps 72 paths 7 omega 81: end of a path at 131140, facts 3, names 0
+note 1283872 leaf: conditionals asked, 1 goals
+note 1283878 leaf: the rules, 1 goals
+contract-run {"cut":0,"frame":0,"joined":0,"leaf_ms":435,"loaded":[],"loop_trials":4,"loops":0,"ms":646,"named":0,"omega":82,"omega_ms":175,"paths":8,"steps":72,"tables":0,"written":[]}
+'RV2Lean.Meetscrest.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RV2Lean.Meetscrest.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+== build/rounds/crest/out/crest.probe.log
+note 1282185 steps 9 paths 0 omega 10: open branch at 131126, time 1, facts 0
+note 1282185 steps 9 paths 0 omega 10: plan for the loop at 131122, asked at 131126
+note 1282197 steps 16 paths 0 omega 18: open branch at 131126, time 1, facts 0, trial
+note 1282204 steps 18 paths 0 omega 20: open branch at 131134, time 1, facts 1, trial
+note 1282212 steps 21 paths 0 omega 22: open branch at 131134, time 1, facts 1, trial
+note 1282225 steps 9 paths 0 omega 23: plan none
+note 1282226 steps 13 paths 0 omega 25: open branch at 131126, time 1, facts 1
+note 1282227 steps 13 paths 0 omega 25: plan for the loop at 131122, asked at 131126
+note 1282237 steps 20 paths 0 omega 33: open branch at 131126, time 1, facts 0, trial
+note 1282244 steps 22 paths 0 omega 35: open branch at 131134, time 1, facts 1, trial
+note 1282251 steps 25 paths 0 omega 37: open branch at 131134, time 1, facts 1, trial
+note 1282261 steps 13 paths 0 omega 38: plan none
+note 1282262 steps 17 paths 0 omega 40: open branch at 131126, time 1, facts 2
+note 1282263 steps 17 paths 0 omega 40: plan for the loop at 131122, asked at 131126
+note 1282273 steps 24 paths 0 omega 48: open branch at 131126, time 1, facts 0, trial
+note 1282280 steps 26 paths 0 omega 50: open branch at 131134, time 1, facts 1, trial
+note 1282287 steps 29 paths 0 omega 52: open branch at 131134, time 1, facts 1, trial
+note 1282297 steps 17 paths 0 omega 53: plan none
+note 1282298 steps 21 paths 0 omega 53: end of a path at 131140, facts 3, names 0
+note 1282298 steps 26 paths 1 omega 53: end of a path at 131140, facts 3, names 0
+note 1282300 steps 31 paths 2 omega 55: open branch at 131126, time 1, facts 2
+note 1282300 steps 31 paths 2 omega 55: plan for the loop at 131122, asked at 131126
+note 1282310 steps 38 paths 2 omega 63: open branch at 131126, time 1, facts 0, trial
+note 1282317 steps 40 paths 2 omega 65: open branch at 131134, time 1, facts 1, trial
+note 1282325 steps 43 paths 2 omega 67: open branch at 131134, time 1, facts 1, trial
+note 1282334 steps 31 paths 2 omega 68: plan none
+note 1282335 steps 35 paths 2 omega 68: end of a path at 131140, facts 3, names 0
+note 1282335 steps 40 paths 3 omega 68: end of a path at 131140, facts 3, names 0
+note 1282336 steps 45 paths 4 omega 70: open branch at 131126, time 1, facts 1
+note 1282338 steps 49 paths 4 omega 72: open branch at 131126, time 1, facts 2
+note 1282338 steps 53 paths 4 omega 72: end of a path at 131140, facts 3, names 0
+note 1282338 steps 58 paths 5 omega 72: end of a path at 131140, facts 3, names 0
+note 1282340 steps 63 paths 6 omega 74: open branch at 131126, time 1, facts 2
+note 1282340 steps 67 paths 6 omega 74: end of a path at 131140, facts 3, names 0
+note 1282340 steps 72 paths 7 omega 74: end of a path at 131140, facts 3, names 0
+contract-run {"cut":0,"frame":0,"joined":0,"leaf_ms":0,"loaded":[],"loop_trials":4,"loops":0,"ms":170,"named":0,"omega":74,"omega_ms":144,"paths":8,"steps":72,"tables":0,"written":[]}
+/home/runner/work/formal-verification/formal-verification/tool/build/rounds/crest/out/Probecrest.lean:23:8: warning: declaration uses `sorry`
+== build/rounds/crest/out/expected.log
+== build/rounds/crest/out/judge.log
+accepted
