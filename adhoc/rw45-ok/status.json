@@ -1,0 +1,43 @@
+{
+ "name": "rw45-ok",
+ "tool": "wasm2lean",
+ "tool_commit": "dc6ec7d184fac6e06f0c977fa5a4b968d611f27f",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "ok_one",
+  "ok_two",
+  "ok_export",
+  "bad_entry",
+  "bad_contract_one_value",
+  "bad_range"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 0.5,
+ "lines_total": 6,
+ "output_bytes_total": 235,
+ "memory_limit_mb": 6144,
+ "peak_mb": 0,
+ "cgroup_peak_mb": 49,
+ "oom_kills": 0,
+ "lines_left_out": 6,
+ "lines_published": 1,
+ "files": [
+  "bad_contract_one_value.txt",
+  "bad_entry.txt",
+  "bad_range.txt",
+  "ok_export.txt",
+  "ok_one.txt",
+  "ok_two.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53000722202,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53000722202",
+ "runner_result": "success"
+}

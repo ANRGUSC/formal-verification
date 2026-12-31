@@ -1,0 +1,1 @@
+{"id": "K", "sha256": "8cf592199222638e017ae8f43b9cb6f8be3d17ddde006f9daaedfca2163d2b0b", "label": "inconclusive", "cause": "the contract does not compile: no such file or directory (error code: 2)\n  file: bench/contracts/example/CC2Lean.lean\n"}
