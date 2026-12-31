@@ -1,0 +1,15 @@
+model name	: AMD EPYC 7763 64-Core Processor
+cut2+clock+omega build exit 1 seconds 35
+cut2+clock+omega     raise CalledProcessError(retcode, process.args,
+cut2+clock+omega subprocess.CalledProcessError: Command '['lake', 'build', 'Arm64.Prove', 'CC2Lean', 'checkproof']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "/tmp/tmp.7pt0smERJw/t/scratch/prof2.py", line 6, in <module>
+    for l in pathlib.Path(sys.argv[2]).read_text().split('\n'):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1029, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmp.7pt0smERJw/t/cpu'
