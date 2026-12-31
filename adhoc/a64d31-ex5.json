@@ -1,0 +1,11 @@
+{
+ "tool": "arm2lean",
+ "commit": "5436ad73769862de5abed8fa0d2095ed6a1f0599",
+ "script": "scratch/ex.sh",
+ "args": [
+  "layer_weight",
+  "tier_small"
+ ],
+ "build": false,
+ "minutes": 40
+}
