@@ -1,0 +1,12 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "016a153b58eb3659d4da69ead4073f865b88c0e5",
+ "script": "scratch/rcm23/run.sh",
+ "args": [
+  "stamp_ok",
+  "overrun_ok",
+  "band_ok"
+ ],
+ "build": true,
+ "minutes": 30
+}
