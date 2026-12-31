@@ -1,0 +1,5 @@
+exit status 1
+[14 lines with terms left out]
+utf8proc f72a4023617e2d879f2ca93086fd02bc7e3149fe
+[4 lines with terms left out]
+error: build failed
