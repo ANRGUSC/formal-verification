@@ -1,0 +1,7 @@
+case ok-dye exit 0 judge accepted {"frame": 0, "conditional": false, "elf_sha256": "c55735a8f01cd0f5cee9a958ff9aca2e6a54650afbcd610b688bfb7658b42b0c"} unconditional 3.0 loops 1 paths 2 cause 
+case bad-last exit 1 judge none inconclusive 3.2 loops 1 paths 1 cause proof: contract_arith: open case refine_2.isFalse v0✝ : BitVec 64 r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat f✝⁸ : r0✝.length = v0✝.toNat
+case bad-shy exit 1 judge none inconclusive 3.4 loops 1 paths 2 cause proof: contract_arith: open case refine_2 v0✝ : BitVec 64 r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.RiscV.State f✝⁹ : r0✝.length = v0✝.toNat f✝⁸ : 1 ≤ v0✝.to
+case bad-wrap exit 1 judge none inconclusive 1.3 loops None paths None cause symbolic run: region 0 may be shorter than 1 bytes at pc 131126
+case ok-wrap exit 0 judge accepted {"frame": 0, "conditional": false, "elf_sha256": "d158f2e6857e31adb9a34c68fe6ded67e018fd299d5c72d187bd9a14c44f293a"} unconditional 4.4 loops 1 paths 2 cause 
+case bad-incl exit 1 judge none inconclusive 1.1 loops None paths None cause symbolic run: region 0 may be shorter than 1 bytes at pc 131150
+case ok-incl exit 0 judge accepted {"frame": 0, "conditional": false, "elf_sha256": "958f6d90e0606bd4b429f6f288a12e178007253b34428588994be00d4143ea06"} unconditional 4.6 loops 1 paths 1 cause 

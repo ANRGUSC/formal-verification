@@ -1,0 +1,39 @@
+{
+ "id": "dye",
+ "elf_sha256": "c55735a8f01cd0f5cee9a958ff9aca2e6a54650afbcd610b688bfb7658b42b0c",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 277,
+  "omega": 39,
+  "omega_ms": 261,
+  "paths": 2,
+  "steps": 11,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 139,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 384,
+  "omega": 41,
+  "omega_ms": 224,
+  "paths": 2,
+  "steps": 11,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "e93d2677d977315b647e63f31b53c4919334d9870146b92770b1411cc68c9e35",
+ "seconds": 3.0
+}
