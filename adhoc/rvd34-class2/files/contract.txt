@@ -1,0 +1,64 @@
+example build/prove-contract/input.json --limit 200
++ grep -q '"refuted": false' build/prove-contract/reuse.json
++ python3 benchmarks/contracts/judge.py build/prove-contract/good build/prove-contract/split.elf build/prove-contract/reuse refuted
++ python3 - build/prove-contract
++ python3 benchmarks/contracts/judge.py build/prove-contract/wrong build/prove-contract/split.elf build/prove-contract/claimed/out
++ grep -q refused build/prove-contract/claimed.judge
++ for case in forged small
++ cd build/prove-contract/forged/refute
++ LEAN_PATH=/home/runner/work/formal-verification/formal-verification/tool/.lake/build/lib/lean:.
++ lean -o Refutessplit.olean Refutessplit.lean
++ for case in forged small
++ cd build/prove-contract/small/refute
++ LEAN_PATH=/home/runner/work/formal-verification/formal-verification/tool/.lake/build/lib/lean:.
++ lean -o Refutessplit.olean Refutessplit.lean
++ for case in swap forged small
++ refuted good swap
++ python3 benchmarks/contracts/judge.py build/prove-contract/good build/prove-contract/split.elf build/prove-contract/swap/refute refuted
++ for case in swap forged small
++ refuted good forged
++ python3 benchmarks/contracts/judge.py build/prove-contract/good build/prove-contract/split.elf build/prove-contract/forged/refute refuted
++ for case in swap forged small
++ refuted good small
++ python3 benchmarks/contracts/judge.py build/prove-contract/good build/prove-contract/split.elf build/prove-contract/small/refute refuted
++ grep -q refused build/prove-contract/swap.judge
++ grep -q 'uses the axiom' build/prove-contract/forged.judge
++ grep -q 'must use the frame' build/prove-contract/small.judge
++ tests/loops.sh
+Build completed successfully (28 jobs).
+tests/loops.c:74:100: warning: while loop has empty body [-Wempty-body]
+   74 | static uint32_t __attribute__((noinline)) length(const uint8_t *s) { uint32_t n = 0; while (s[n++]); return n - 1; }
+      |                                                                                                    ^
+tests/loops.c:74:100: note: put the semicolon on a separate line to silence this warning
+1 warning generated.
+accepted {"frame": 0, "elf_sha256": "f6ff2dd3ac811e69fb5e847f490134c6db4ee0ab25eab4d5295f2e34700be3b0", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "82e48562dcf70a6a2240cf336dd08eff34f00f77882b2673b79eb895b8caba02", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "0c32ed44b0aeb62262f3ec2acb133859889e8af5909fb2cd04c69235f4aa0a2d", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "4635c0d6b34cec9810684917562384a2d734167c99de164f9c2482d1343749b1", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "a2b83c9eb9508c788a3b257fec9ee439129ea71b22fbc94f453a229a7e62cd1d", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "f5de6280d18da3611d2d6350df55d6af2b96aff4661f64c2d81f9c71dac204a1", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "b6602fae45c90334f539f32a26780ee1e29d9bcf5a1e688a3166d25012ca75de", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "c54568c007641e25343a33d63c7f2b58ae4e30709bdb73807cbf4662411b9b10", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "389dcc00dd5e3eceda5fce26a72070e090104f47eb2dfdde3eea5f6e72b00ff2", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "039cd7320be1498166027b125ad6c08a53bdbc121aaae6c59ed51f2126888e39", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "ab6a78d7a39fe8044dfa9a85854146604155333437a5cbdc2910e855f0ce2980", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "015328c58a6a63014e978718fa06f22db3e2841ecf9de3c37ae813eed53adcc4", "class": "unconditional"}
+accepted {"frame": 16, "elf_sha256": "82c58d91d8bcdf6449e494bcb20481b4c1b5f7e939414f34e6c7e4ba11a9b478", "class": "unconditional"}
+accepted {"frame": 16, "elf_sha256": "fd2f704edd7e9fd26375add4a50cddc8a73a49d2bb36e8e5edea32e5928dbbd0", "class": "unconditional"}
+accepted {"frame": 16, "elf_sha256": "5969244f723304771ff1c64dbcf9a2fcaabc5ecc6e56f041cef84a3321b0b93a", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "706e9c5de18b6c34858244135cdb3e1f758618e091f603f22216a84037466dc6", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "747d87649a7d1749a0e4f717a05891d1b30c8eadec7983af8a9c7f12b1e69afe", "class": "unconditional"}
+value refused: proof: contract_arith: open case refine_2.isTrue.isFalse v0✝ v1✝ v2✝ : BitVec 64 r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat f✝⁹ : r0✝.length = v0✝.toNat f✝⁸ : v1✝.toNat ≤ v0✝.to
+early refused: proof: contract_arith: open case refine_2.isFalse v0✝ v1✝ v2✝ : BitVec 64 r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.RiscV.State f✝⁹ : r0✝.length = v0✝.toNat f✝⁸ : v1✝.toNat ≤ v0✝.toNat f✝⁷ : look s
+over refused: symbolic run: region 0 may be shorter than 1 bytes at pc 131096
+comb refused: symbolic run: more than 3000 symbolic steps (1 paths done, 3795 calls to omega in 13973 ms)
+leap refused: symbolic run: region 0 may be shorter than 2 bytes at pc 131736
+root refused: symbolic run: more than 3000 symbolic steps (1 paths done, 1864 calls to omega in 1763 ms)
+each refused: symbolic run: more than 3000 symbolic steps (1 paths done, 1996 calls to omega in 17785 ms)
+cross refused: proof: contract_arith: open case refine_2.isFalse.isTrue.isTrue v0✝ v1✝ : BitVec 64 r0✝ r1✝ r2✝ : List (BitVec 8) p0✝ p1✝ p2✝ : Nat s✝ : Machine.RiscV.State i✝¹ i✝ : Nat f✝²² : v0✝.toNat ≤ 60 f✝²¹ : v
+endless refused: symbolic run: region 0 may be shorter than 1 bytes at pc 131892
+shift refused: proof: contract_arith: open case refine_2.isTrue.isTrue r0✝ r1✝ : List (BitVec 8) p0✝ p1✝ : Nat s✝ : Machine.RiscV.State i✝² i✝¹ i✝ : Nat f✝¹⁹ : List.idxOf (0#8) r0✝ + 1 = r0✝.length f✝¹⁸ : r0✝.length
++ tests/tables.sh
+Build completed successfully (28 jobs).
+chime 5.6 s
+refused: RV2Lean.Expectedchime.klass rests on an axiom
