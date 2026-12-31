@@ -1,0 +1,35 @@
+{
+ "name": "a64d31-sz-head",
+ "tool": "arm2lean",
+ "tool_commit": "bc0f77a762dac246c7ef06427e5a470893ae5ec7",
+ "script": "scratch/ex.sh",
+ "stage": "script",
+ "args": [
+  "seat_zone"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 103.9,
+ "lines_total": 3,
+ "output_bytes_total": 115,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2493,
+ "cgroup_peak_mb": 2973,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 3,
+ "files": [
+  "errors.txt",
+  "seat_zone.out",
+  "seat_zone.short"
+ ],
+ "files_skipped": [],
+ "run_id": 53043914759,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53043914759",
+ "runner_result": "success"
+}
