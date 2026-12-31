@@ -1,0 +1,37 @@
+{
+ "name": "rvd34-sum4",
+ "tool": "rv2lean",
+ "tool_commit": "dfd1580b19b1efb718923e21023b051de5c21543",
+ "script": "scratch/rv-d34/diag.sh",
+ "stage": "script",
+ "args": [
+  "D34",
+  "240",
+  "RVSUMM=1",
+  "RVADMIT=1",
+  "RVDATA=1"
+ ],
+ "build": true,
+ "minutes": 15,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 200.5,
+ "lines_total": 1,
+ "output_bytes_total": 5,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4634,
+ "cgroup_peak_mb": 5234,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "D34.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53048532880,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53048532880",
+ "runner_result": "success"
+}

@@ -1,0 +1,225 @@
+D34 ['RVSUMM=1', 'RVADMIT=1', 'RVDATA=1'] inconclusive 200.3
+stages [('D34.contract.log', 0.5, 0), ('D34.probe.log', 199.8, 'memory limit of 6 GB')]
+probe None
+run None
+writable segments 1 data segments 2
+D34.probe.log bytes 0 open leaves 0 leaves 0 leaf ms 0 longest []
+D34.log bytes 0 open leaves 0 leaves 0 leaf ms 0 longest []
+events 195 paths 162 loops 10 picks 5
+0 pick L0
+0 plan L1 27 ms: several stores
+0 plan L2 15 ms: nothing
+0 PATH steps None index None facts None
+1 plan L3 395 ms: plan short true small false
+1 START L3
+1 pick L4
+3 plan L5 1603 ms: plan short true small false
+3 START L5
+4 pick L6
+5 plan L1 26 ms: several stores
+6 plan L2 1610 ms: a read at an unknown place
+58 PATH steps None index None facts None
+58 PATH steps None index None facts None
+58 PATH steps None index None facts None
+58 PATH steps None index None facts None
+58 PATH steps None index None facts None
+58 PATH steps None index None facts None
+58 PATH steps None index None facts None
+59 PATH steps None index None facts None
+59 PATH steps None index None facts None
+59 PATH steps None index None facts None
+59 PATH steps None index None facts None
+59 PATH steps None index None facts None
+59 PATH steps None index None facts None
+59 PATH steps None index None facts None
+59 PATH steps None index None facts None
+59 PATH steps None index None facts None
+60 PATH steps None index None facts None
+60 PATH steps None index None facts None
+60 PATH steps None index None facts None
+60 PATH steps None index None facts None
+60 PATH steps None index None facts None
+60 PATH steps None index None facts None
+60 PATH steps None index None facts None
+60 PATH steps None index None facts None
+61 PATH steps None index None facts None
+61 PATH steps None index None facts None
+61 PATH steps None index None facts None
+61 PATH steps None index None facts None
+61 PATH steps None index None facts None
+61 PATH steps None index None facts None
+61 PATH steps None index None facts None
+61 plan L1 28 ms: several stores
+61 plan L2 15 ms: nothing
+61 PATH steps None index None facts None
+62 plan L3 457 ms: plan short true small false
+62 START L3
+63 plan L5 470 ms: plan short true small false
+63 START L5
+63 plan L1 27 ms: several stores
+64 plan L2 474 ms: a read at an unknown place
+77 PATH steps None index None facts None
+77 PATH steps None index None facts None
+77 PATH steps None index None facts None
+77 PATH steps None index None facts None
+77 PATH steps None index None facts None
+77 PATH steps None index None facts None
+77 PATH steps None index None facts None
+77 PATH steps None index None facts None
+77 PATH steps None index None facts None
+77 PATH steps None index None facts None
+77 PATH steps None index None facts None
+77 PATH steps None index None facts None
+77 PATH steps None index None facts None
+77 PATH steps None index None facts None
+77 PATH steps None index None facts None
+78 PATH steps None index None facts None
+78 PATH steps None index None facts None
+78 PATH steps None index None facts None
+78 PATH steps None index None facts None
+78 PATH steps None index None facts None
+78 PATH steps None index None facts None
+78 PATH steps None index None facts None
+78 PATH steps None index None facts None
+78 PATH steps None index None facts None
+78 PATH steps None index None facts None
+78 PATH steps None index None facts None
+78 PATH steps None index None facts None
+78 PATH steps None index None facts None
+78 PATH steps None index None facts None
+78 PATH steps None index None facts None
+78 PATH steps None index None facts None
+78 PATH steps None index None facts None
+78 PATH steps None index None facts None
+79 plan L5 449 ms: plan short true small false
+79 START L5
+79 pick L6
+122 PATH steps None index None facts None
+122 PATH steps None index None facts None
+122 PATH steps None index None facts None
+122 PATH steps None index None facts None
+122 PATH steps None index None facts None
+122 PATH steps None index None facts None
+122 PATH steps None index None facts None
+122 PATH steps None index None facts None
+122 PATH steps None index None facts None
+122 PATH steps None index None facts None
+122 PATH steps None index None facts None
+123 PATH steps None index None facts None
+123 PATH steps None index None facts None
+123 PATH steps None index None facts None
+123 PATH steps None index None facts None
+123 PATH steps None index None facts None
+123 PATH steps None index None facts None
+123 PATH steps None index None facts None
+123 PATH steps None index None facts None
+123 PATH steps None index None facts None
+123 PATH steps None index None facts None
+123 PATH steps None index None facts None
+124 PATH steps None index None facts None
+124 PATH steps None index None facts None
+124 PATH steps None index None facts None
+124 PATH steps None index None facts None
+124 PATH steps None index None facts None
+124 PATH steps None index None facts None
+124 PATH steps None index None facts None
+124 PATH steps None index None facts None
+124 PATH steps None index None facts None
+125 plan L3 484 ms: plan short true small false
+125 START L3
+126 plan L5 496 ms: plan short true small false
+126 START L5
+140 PATH steps None index None facts None
+140 PATH steps None index None facts None
+140 PATH steps None index None facts None
+140 PATH steps None index None facts None
+140 PATH steps None index None facts None
+140 PATH steps None index None facts None
+140 PATH steps None index None facts None
+140 PATH steps None index None facts None
+140 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+141 PATH steps None index None facts None
+142 plan L5 477 ms: plan short true small false
+142 START L5
+142 pick L6
+186 PATH steps None index None facts None
+186 PATH steps None index None facts None
+186 PATH steps None index None facts None
+186 PATH steps None index None facts None
+186 PATH steps None index None facts None
+186 PATH steps None index None facts None
+187 PATH steps None index None facts None
+187 PATH steps None index None facts None
+187 PATH steps None index None facts None
+187 PATH steps None index None facts None
+187 PATH steps None index None facts None
+...
+141 PATH steps None index None facts None
+142 plan L5 477 ms: plan short true small false
+142 START L5
+142 pick L6
+186 PATH steps None index None facts None
+186 PATH steps None index None facts None
+186 PATH steps None index None facts None
+186 PATH steps None index None facts None
+186 PATH steps None index None facts None
+186 PATH steps None index None facts None
+187 PATH steps None index None facts None
+187 PATH steps None index None facts None
+187 PATH steps None index None facts None
+187 PATH steps None index None facts None
+187 PATH steps None index None facts None
+187 PATH steps None index None facts None
+187 PATH steps None index None facts None
+187 PATH steps None index None facts None
+187 PATH steps None index None facts None
+187 PATH steps None index None facts None
+188 PATH steps None index None facts None
+188 PATH steps None index None facts None
+188 PATH steps None index None facts None
+188 PATH steps None index None facts None
+188 PATH steps None index None facts None
+188 PATH steps None index None facts None
+188 PATH steps None index None facts None
+188 PATH steps None index None facts None
+188 PATH steps None index None facts None
+188 PATH steps None index None facts None
+188 PATH steps None index None facts None
+189 PATH steps None index None facts None
+189 PATH steps None index None facts None
+189 PATH steps None index None facts None
+189 PATH steps None index None facts None
+189 PATH steps None index None facts None
+189 plan L3 496 ms: plan short true small false
+189 START L3
+191 plan L5 513 ms: plan short true small false
+191 START L5
+slow questions 52061 ms
+41501 ms 91 L7 false Ne add add sltu add
+8893 ms 32 L2 false Or LT LE
+839 ms 3 L7 true Not Ne add add sltu add
+605 ms 3 L2 true LE add sltu add
+223 ms 1 L2 true Eq add
