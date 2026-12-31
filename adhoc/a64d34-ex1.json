@@ -1,0 +1,16 @@
+{
+ "tool": "arm2lean",
+ "commit": "a0f94b00c791fa4e87d68121c941000c68fee562",
+ "script": "scratch/a64-d34/ex.sh",
+ "args": [
+  "relay",
+  "veil",
+  "veil_reset",
+  "veil_wrong",
+  "relay_wrong",
+  "wipe_front",
+  "take_inverted"
+ ],
+ "build": true,
+ "minutes": 20
+}
