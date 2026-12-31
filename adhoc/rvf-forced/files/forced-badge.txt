@@ -1,0 +1,39 @@
+Build completed successfully (22 jobs).
+tests/loops.c:74:100: warning: while loop has empty body [-Wempty-body]
+   74 | static uint32_t __attribute__((noinline)) length(const uint8_t *s) { uint32_t n = 0; while (s[n++]); return n - 1; }
+      |                                                                                                    ^
+tests/loops.c:74:100: note: put the semicolon on a separate line to silence this warning
+1 warning generated.
+{
+ "id": "badge",
+ "elf_sha256": "cfd6cf5a517549d9b33db3a36cda5d0114bc5548d4ed10352e15b739586dcb5b",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case right.refine_2.isTrue.isTrue.isTrue r0\u271d r1\u271d : List (BitVec 8) p0\u271d p1\u271d : Nat s\u271d : Machine.RiscV.State i\u271d\u00b9 i\u271d : Nat f\u271d\u00b9\u2077 : List.idxOf (0#8) r0\u271d + 1 = r0\u271d.length f\u271d\u00b9\u2076 : r0\u271d.length \u2264 200 f\u271d\u00b9\u2075 : r1\u271d.length = 210 f\u271d\u00b9\u2074 : look s\u271d 2 % 16 = 0 f\u271d\u00b9\u00b3 : 16 \u2264 look s\u271d 2 f\u271d\u00b9\u00b2 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u00b9\u00b9 : s\u271d.memory.length \u2264 4294967296 f\u271d\u00b9\u2070 : p0\u271d + r0\u271d.length < 4294967296 f\u271d\u2079 : p1\u271d",
+ "probe": {
+  "frame": 12,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 2,
+  "ms": 737,
+  "omega": 237,
+  "omega_ms": 635,
+  "paths": 2,
+  "steps": 73,
+  "written": []
+ },
+ "run": {
+  "frame": 12,
+  "leaf_ms": 833,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 2,
+  "ms": 1864,
+  "omega": 249,
+  "omega_ms": 705,
+  "paths": 2,
+  "steps": 73,
+  "written": []
+ },
+ "seconds": 4.6
+}

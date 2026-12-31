@@ -1,0 +1,39 @@
+{
+ "id": "knit",
+ "elf_sha256": "a814c7161475983f130436bd711564e4a3547665a28b5a6c0fb12fe0465d8c4b",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 10,
+  "loops": 10,
+  "ms": 8011,
+  "omega": 918,
+  "omega_ms": 7528,
+  "paths": 8,
+  "steps": 99,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 5008,
+  "loaded": [],
+  "loop_trials": 10,
+  "loops": 10,
+  "ms": 18803,
+  "omega": 939,
+  "omega_ms": 8031,
+  "paths": 8,
+  "steps": 99,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "b51b95043d8b49ff750c8aabb8a45291461e424e57ca901456226da681f7d6d4",
+ "seconds": 52.8
+}

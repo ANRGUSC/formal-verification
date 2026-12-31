@@ -1,0 +1,6 @@
+[5 lines with terms left out]
+forced blind exit 0 unconditional 21.9 loops 2
+[1 lines with terms left out]
+forced join exit 0 unconditional 16.4 loops 3
+forced even exit 1 inconclusive 4.0 loops 2
+[2 lines with terms left out]
