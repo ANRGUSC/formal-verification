@@ -1,0 +1,42 @@
+{
+ "bytes_checked": 335382,
+ "cause": "load from a table at an unknown index",
+ "contract_sha256": "c9b5305dda42f9414a536ce7177eb25be3b5c14d0089e56b66a4241fd371a74c",
+ "elf_sha256": "5eb489732857cc43b4b38afdefb9ee946fa5b5fb36ab132f8aa086fe97ae53df",
+ "label": "inconclusive",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 1529,
+ "prover_commit": "07ff735318eccf3e996f56e9d983cfa3112b48c8",
+ "prover_sha256": "d6d39cfcbee1a10bcf657d15b6fcba9e89738b09b00ca79e7d098d161c5f7793",
+ "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b",
+ "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0",
+ "seconds": 1.6,
+ "signature_sha256": "35afe60c242e2573ab25acc67a6d4d3b7fb79f75d0c31fd8c58c2c1079ac6599",
+ "writable_data": false,
+ "hosted": {
+  "id": "D25",
+  "tool": "cortexm2lean",
+  "profile": "armv7m",
+  "tool_commit": "07ff735318eccf3e996f56e9d983cfa3112b48c8",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 1.6,
+  "judge_seconds": null,
+  "peak_mb": 1529,
+  "image_sha256": "5eb489732857cc43b4b38afdefb9ee946fa5b5fb36ab132f8aa086fe97ae53df",
+  "wall_seconds": 3.3,
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- messages.txt",
+   "D25_meets.lean:10: error: [text left out]",
+   "[29 lines with terms left out]",
+   "'Cohort.Armv7m.D25.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "D25_fails.lean:10: error: no counterexample at the edges of the types",
+   "'Cohort.Armv7m.D25.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ]
+ }
+}
