@@ -1,0 +1,31 @@
+{
+ "name": "rv-d45-b7",
+ "tool": "rv2lean",
+ "tool_commit": "93f53df144a1fb867e5bc5e5ba7c073b6dcff99a",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 45.7,
+ "lines_total": 2,
+ "output_bytes_total": 17,
+ "memory_limit_mb": 6144,
+ "peak_mb": 512,
+ "cgroup_peak_mb": 986,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52965007262,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52965007262",
+ "runner_result": "success"
+}
