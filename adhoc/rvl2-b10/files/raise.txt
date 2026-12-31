@@ -1,0 +1,58 @@
+Build completed successfully (22 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "3947560c5cdbe5e4eb219c19973f4710618c171e9fe9eb92a388851b107fd1e3"}
+{
+ "id": "raise",
+ "elf_sha256": "3947560c5cdbe5e4eb219c19973f4710618c171e9fe9eb92a388851b107fd1e3",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 542,
+  "omega": 54,
+  "omega_ms": 523,
+  "paths": 2,
+  "steps": 14,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 235,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 724,
+  "omega": 56,
+  "omega_ms": 453,
+  "paths": 2,
+  "steps": 14,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "2aa89898b994d06f42ec0487c6d0c31f02e139d0f7cc96f78a4dc7311d12fade",
+ "seconds": 4.1
+}
+-- build/loops/raise/out/expected.log
+-- build/loops/raise/out/judge.log
+accepted
+-- build/loops/raise/out/raise.contract.log
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/raise/out/Contractraise.lean:8:5: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+-- build/loops/raise/out/raise.log
+contract-run {"frame":0,"leaf_ms":235,"loaded":[],"loop_trials":1,"loops":1,"ms":724,"omega":56,"omega_ms":453,"paths":2,"steps":14,"written":[]}
+'RV2Lean.Meetsraise.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RV2Lean.Meetsraise.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- build/loops/raise/out/raise.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":1,"loops":1,"ms":542,"omega":54,"omega_ms":523,"paths":2,"steps":14,"written":[]}
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/raise/out/Proberaise.lean:23:8: warning: declaration uses `sorry`

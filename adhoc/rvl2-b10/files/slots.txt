@@ -1,0 +1,68 @@
+Build completed successfully (22 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "72f3cb17db73c341f4affe1bafd634db694387f3867492cec7e0b20fe3c2baff"}
+{
+ "id": "slots",
+ "elf_sha256": "72f3cb17db73c341f4affe1bafd634db694387f3867492cec7e0b20fe3c2baff",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 7,
+  "loops": 7,
+  "ms": 7463,
+  "omega": 975,
+  "omega_ms": 4984,
+  "paths": 4,
+  "steps": 113,
+  "written": [
+   1
+  ]
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 1319,
+  "loaded": [],
+  "loop_trials": 7,
+  "loops": 7,
+  "ms": 16440,
+  "omega": 999,
+  "omega_ms": 5546,
+  "paths": 4,
+  "steps": 113,
+  "written": [
+   0
+  ]
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "f555cf71b68f38f7f66e2d51b0a0a1a09099ce8e2b140f73db4aef7b233cae87",
+ "seconds": 29.9
+}
+-- build/loops/slots/out/expected.log
+-- build/loops/slots/out/judge.log
+accepted
+-- build/loops/slots/out/slots.contract.log
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/slots/out/Contractslots.lean:8:5: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/slots/out/Contractslots.lean:8:8: warning: Variable name `m` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _m
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+-- build/loops/slots/out/slots.log
+contract-run {"frame":0,"leaf_ms":1319,"loaded":[],"loop_trials":7,"loops":7,"ms":16440,"omega":999,"omega_ms":5546,"paths":4,"steps":113,"written":[0]}
+'RV2Lean.Meetsslots.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RV2Lean.Meetsslots.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- build/loops/slots/out/slots.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":7,"loops":7,"ms":7463,"omega":975,"omega_ms":4984,"paths":4,"steps":113,"written":[1]}
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/slots/out/Probeslots.lean:23:8: warning: declaration uses `sorry`

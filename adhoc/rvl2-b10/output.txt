@@ -1,0 +1,21 @@
+build 0
+tail exit 0
+raise exit 0
+[1 lines with terms left out]
+parts exit 0
+join exit 0
+[1 lines with terms left out]
+trail exit 0
+either exit 0
+relay exit 0
+slots exit 0
+ask exit 0
+gate exit 0
+value exit 0
+early exit 0
+over exit 0
+comb exit 0
+[1 lines with terms left out]
+root exit 0
+each exit 0
+cross exit 0

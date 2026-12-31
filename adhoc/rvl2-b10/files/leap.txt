@@ -1,0 +1,18 @@
+Build completed successfully (22 jobs).
+leap refused: symbolic run: region 0 may be shorter than 2 bytes at pc 131714
+{
+ "id": "leap",
+ "elf_sha256": "4bd084a23ba9508c46ae4ba333efd0040be1a0ec991e766703011a4cb1aca4aa",
+ "label": "inconclusive",
+ "cause": "symbolic run: region 0 may be shorter than 2 bytes at pc 131714",
+ "seconds": 1.5
+}
+-- build/loops/leap/out/leap.contract.log
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/leap/out/Contractleap.lean:8:5: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+-- build/loops/leap/out/leap.probe.log
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/leap/out/Probeleap.lean:28:12: error: region 0 may be shorter than 2 bytes at pc 131714

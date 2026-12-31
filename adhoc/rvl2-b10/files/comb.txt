@@ -1,0 +1,18 @@
+Build completed successfully (22 jobs).
+comb refused: symbolic run: more than 3000 symbolic steps (1 paths done, 3795 calls to omega in 12915 ms)
+{
+ "id": "comb",
+ "elf_sha256": "ebb53ba7a088311547d7ee502b01d81b2df814abfa7698217d59121246e6a328",
+ "label": "inconclusive",
+ "cause": "symbolic run: more than 3000 symbolic steps (1 paths done, 3795 calls to omega in 12915 ms)",
+ "seconds": 35.9
+}
+-- build/loops/comb/out/comb.contract.log
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/comb/out/Contractcomb.lean:8:10: warning: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+-- build/loops/comb/out/comb.probe.log
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/comb/out/Probecomb.lean:28:12: error: more than 3000 symbolic steps (1 paths done, 3795 calls to omega in 12915 ms)

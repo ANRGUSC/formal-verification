@@ -1,0 +1,112 @@
+Build completed successfully (22 jobs).
+early refused: proof: contract_arith: open case refine_2.isFalse v0✝ v1✝ v2✝ : BitVec 64 r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.RiscV.State f✝⁹ : r0✝.length = v0✝.toNat f✝⁸ : v1✝.toNat ≤ v0✝.toNat f✝⁷ : look s
+{
+ "id": "tail",
+ "elf_sha256": "c6028ac864be096566da79b709dcc93015109a8d62eaf63cbed788c3dfb2522b",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case refine_2.isFalse v0\u271d v1\u271d v2\u271d : BitVec 64 r0\u271d : List (BitVec 8) p0\u271d : Nat s\u271d : Machine.RiscV.State f\u271d\u2079 : r0\u271d.length = v0\u271d.toNat f\u271d\u2078 : v1\u271d.toNat \u2264 v0\u271d.toNat f\u271d\u2077 : look s\u271d 2 % 16 = 0 f\u271d\u2076 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u2075 : s\u271d.memory.length \u2264 4294967296 f\u271d\u2074 : p0\u271d + r0\u271d.length < 4294967296 f\u271d\u00b3 : 0 < p0\u271d f\u271d\u00b2 : \u00acV.ltu v1\u271d.toNat v0\u271d.toNat f\u271d\u00b9 : True f\u271d : r0\u271d = [] \u2228 p0\u271d + r0\u271d.len",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 952,
+  "omega": 41,
+  "omega_ms": 921,
+  "paths": 2,
+  "steps": 9,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 593,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 3444,
+  "omega": 105,
+  "omega_ms": 1277,
+  "paths": 2,
+  "steps": 11,
+  "written": []
+ },
+ "seconds": 7.6
+}
+-- build/loops/early/out/tail.contract.log
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/early/out/Contracttail.lean:5:11: warning: Variable name `v` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _v
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+-- build/loops/early/out/tail.log
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/early/out/Meetstail.lean:28:33: error: contract_arith: open
+case refine_2.isFalse
+v0✝ v1✝ v2✝ : BitVec 64
+r0✝ : List (BitVec 8)
+p0✝ : Nat
+s✝ : Machine.RiscV.State
+f✝⁹ : r0✝.length = v0✝.toNat
+f✝⁸ : v1✝.toNat ≤ v0✝.toNat
+f✝⁷ : look s✝ 2 % 16 = 0
+f✝⁶ : look s✝ 2 ≤ s✝.memory.length
+f✝⁵ : s✝.memory.length ≤ 4294967296
+f✝⁴ : p0✝ + r0✝.length < 4294967296
+f✝³ : 0 < p0✝
+f✝² : ¬V.ltu v1✝.toNat v0✝.toNat
+f✝¹ : True
+f✝ : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+hpre✝ : r0✝.length = v0✝.toNat ∧ v1✝.toNat ≤ v0✝.toNat
+j✝ : Nat
+hj✝ : j✝ < r0✝.length
+h✝ : ¬j✝ < min (v1✝.toNat - 1) r0✝.length
+⊢ (r0✝[j✝]?.getD 0#8).toNat = v2✝.toNat % 2 ^ 8
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ b ≤ 18446744073709551615
+  0 ≤ b - 256*c ≤ 255
+  0 ≤ a ≤ 255
+  a - b + 256*c ≤ -1
+where
+ a := ↑x0
+ b := ↑x2
+ c := ↑x2 / 256
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/early/out/Meetstail.lean:28:33: error: contract_arith: open
+case refine_2.isFalse.isFalse
+v0✝ v1✝ v2✝ : BitVec 64
+r0✝ : List (BitVec 8)
+p0✝ : Nat
+s✝ : Machine.RiscV.State
+i✝ : Nat
+f✝⁹ : r0✝.length = v0✝.toNat
+f✝⁸ : v1✝.toNat ≤ v0✝.toNat
+f✝⁷ : look s✝ 2 % 16 = 0
+f✝⁶ : look s✝ 2 ≤ s✝.memory.length
+f✝⁵ : s✝.memory.length ≤ 4294967296
+f✝⁴ : p0✝ + r0✝.length < 4294967296
+f✝³ : 0 < p0✝
+f✝² : V.ltu v1✝.toNat v0✝.toNat
+f✝¹ : i✝ + 1 = V.sub (V.add p0✝ v0✝.toNat) (V.add p0✝ v1✝.toNat)
+f✝ : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+j : Nat
+hj : j < r0✝.length
+h✝¹ : ¬(v1✝.toNat ≤ j ∧ j < v1✝.toNat + (i✝ + 1))
+h✝ : ¬j < min (v1✝.toNat - 1) r0✝.length
+⊢ (r0✝[j]?.getD 0#8).toNat = v2✝.toNat % 2 ^ 8
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ b ≤ 18446744073709551615
+  0 ≤ b - 256*c ≤ 255
+  0 ≤ a ≤ 255
+  a - b + 256*c ≤ -1
+where
+ a := ↑x0
+ b := ↑x2
+ c := ↑x2 / 256
+contract-run {"frame":0,"leaf_ms":593,"loaded":[],"loop_trials":1,"loops":1,"ms":3444,"omega":105,"omega_ms":1277,"paths":2,"steps":11,"written":[]}
+'RV2Lean.Meetstail.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RV2Lean.Meetstail.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- build/loops/early/out/tail.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":1,"loops":1,"ms":952,"omega":41,"omega_ms":921,"paths":2,"steps":9,"written":[]}
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/early/out/Probetail.lean:23:8: warning: declaration uses `sorry`

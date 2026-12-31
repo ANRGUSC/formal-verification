@@ -1,0 +1,58 @@
+Build completed successfully (22 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "c6028ac864be096566da79b709dcc93015109a8d62eaf63cbed788c3dfb2522b"}
+{
+ "id": "tail",
+ "elf_sha256": "c6028ac864be096566da79b709dcc93015109a8d62eaf63cbed788c3dfb2522b",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 958,
+  "omega": 41,
+  "omega_ms": 938,
+  "paths": 2,
+  "steps": 9,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 632,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 1602,
+  "omega": 43,
+  "omega_ms": 925,
+  "paths": 2,
+  "steps": 9,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "beaee4aaf9c491ae34ec4f0db0a64d5f3483e1738dae1f90ae4aef671cefd340",
+ "seconds": 6.3
+}
+-- build/loops/tail/out/expected.log
+-- build/loops/tail/out/judge.log
+accepted
+-- build/loops/tail/out/tail.contract.log
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/tail/out/Contracttail.lean:5:11: warning: Variable name `v` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _v
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+-- build/loops/tail/out/tail.log
+contract-run {"frame":0,"leaf_ms":632,"loaded":[],"loop_trials":1,"loops":1,"ms":1602,"omega":43,"omega_ms":925,"paths":2,"steps":9,"written":[]}
+'RV2Lean.Meetstail.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RV2Lean.Meetstail.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- build/loops/tail/out/tail.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":1,"loops":1,"ms":958,"omega":41,"omega_ms":938,"paths":2,"steps":9,"written":[]}
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/tail/out/Probetail.lean:23:8: warning: declaration uses `sorry`

@@ -1,0 +1,52 @@
+Build completed successfully (22 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "ac1aa9b0ae78d44753d52f1a573704eace76c430561380abaeec3c7a6f17670c"}
+{
+ "id": "parts",
+ "elf_sha256": "ac1aa9b0ae78d44753d52f1a573704eace76c430561380abaeec3c7a6f17670c",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 3892,
+  "omega": 130,
+  "omega_ms": 3810,
+  "paths": 4,
+  "steps": 32,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 9915,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 13660,
+  "omega": 135,
+  "omega_ms": 3630,
+  "paths": 4,
+  "steps": 32,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "214d1964c2ad6547e9bd18aff84aba62bdf18b299e79036bf5a33d55ee9ba999",
+ "seconds": 77.0
+}
+-- build/loops/parts/out/expected.log
+-- build/loops/parts/out/judge.log
+accepted
+-- build/loops/parts/out/parts.contract.log
+-- build/loops/parts/out/parts.log
+contract-run {"frame":0,"leaf_ms":9915,"loaded":[],"loop_trials":3,"loops":3,"ms":13660,"omega":135,"omega_ms":3630,"paths":4,"steps":32,"written":[]}
+'RV2Lean.Meetsparts.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RV2Lean.Meetsparts.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- build/loops/parts/out/parts.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":3,"loops":3,"ms":3892,"omega":130,"omega_ms":3810,"paths":4,"steps":32,"written":[]}
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/parts/out/Probeparts.lean:23:8: warning: declaration uses `sorry`

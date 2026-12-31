@@ -1,0 +1,24 @@
+Build completed successfully (22 jobs).
+root refused: symbolic run: more than 3000 symbolic steps (1 paths done, 1864 calls to omega in 1692 ms)
+{
+ "id": "root",
+ "elf_sha256": "b95cb99379681e41d5ca3e284cc21ea389335d8ba5fb3a2b62e42a2790502f89",
+ "label": "inconclusive",
+ "cause": "symbolic run: more than 3000 symbolic steps (1 paths done, 1864 calls to omega in 1692 ms)",
+ "seconds": 6.9
+}
+-- build/loops/root/out/root.contract.log
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/root/out/Contractroot.lean:5:5: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/root/out/Contractroot.lean:8:5: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+-- build/loops/root/out/root.probe.log
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/root/out/Proberoot.lean:28:12: error: more than 3000 symbolic steps (1 paths done, 1864 calls to omega in 1692 ms)

@@ -1,0 +1,70 @@
+Build completed successfully (22 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "74b3709d92ab86e19fe38e357d9f7d5c4b6693aca72cd8a995b9a463da2fa5f2"}
+{
+ "id": "either",
+ "elf_sha256": "74b3709d92ab86e19fe38e357d9f7d5c4b6693aca72cd8a995b9a463da2fa5f2",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 2,
+  "loops": 2,
+  "ms": 2073,
+  "omega": 140,
+  "omega_ms": 1976,
+  "paths": 4,
+  "steps": 37,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 1306,
+  "loaded": [],
+  "loop_trials": 2,
+  "loops": 2,
+  "ms": 3796,
+  "omega": 154,
+  "omega_ms": 2123,
+  "paths": 4,
+  "steps": 37,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "c86db58af0b171bb4977453f4fa5c847389065b4983db414145c2009f482b9e8",
+ "seconds": 10.8
+}
+-- build/loops/either/out/either.contract.log
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/either/out/Contracteither.lean:5:5: warning: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/either/out/Contracteither.lean:8:8: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/either/out/Contracteither.lean:8:11: warning: Variable name `m` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _m
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+-- build/loops/either/out/either.log
+contract-run {"frame":0,"leaf_ms":1306,"loaded":[],"loop_trials":2,"loops":2,"ms":3796,"omega":154,"omega_ms":2123,"paths":4,"steps":37,"written":[]}
+'RV2Lean.Meetseither.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RV2Lean.Meetseither.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- build/loops/either/out/either.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":2,"loops":2,"ms":2073,"omega":140,"omega_ms":1976,"paths":4,"steps":37,"written":[]}
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/either/out/Probeeither.lean:23:8: warning: declaration uses `sorry`
+-- build/loops/either/out/expected.log
+-- build/loops/either/out/judge.log
+accepted

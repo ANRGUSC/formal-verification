@@ -1,0 +1,18 @@
+Build completed successfully (22 jobs).
+over refused: symbolic run: region 0 may be shorter than 1 bytes at pc 131096
+{
+ "id": "raise",
+ "elf_sha256": "3947560c5cdbe5e4eb219c19973f4710618c171e9fe9eb92a388851b107fd1e3",
+ "label": "inconclusive",
+ "cause": "symbolic run: region 0 may be shorter than 1 bytes at pc 131096",
+ "seconds": 1.5
+}
+-- build/loops/over/out/raise.contract.log
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/over/out/Contractraise.lean:8:5: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+-- build/loops/over/out/raise.probe.log
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/over/out/Proberaise.lean:28:12: error: region 0 may be shorter than 1 bytes at pc 131096

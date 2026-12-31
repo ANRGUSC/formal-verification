@@ -1,0 +1,239 @@
+Build completed successfully (22 jobs).
+cross refused: proof: contract_arith: open case refine_2.isFalse.isTrue.isTrue v0✝ v1✝ : BitVec 64 r0✝ r1✝ r2✝ : List (BitVec 8) p0✝ p1✝ p2✝ : Nat s✝ : Machine.RiscV.State i✝¹ i✝ : Nat f✝²² : v0✝.toNat ≤ 60 f✝²¹ : v
+{
+ "id": "join",
+ "elf_sha256": "5ce19bf5976452ee9a1be5fd80ec48b108ba12712a6caca3996e45bb5ec98b40",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case refine_2.isFalse.isTrue.isTrue v0\u271d v1\u271d : BitVec 64 r0\u271d r1\u271d r2\u271d : List (BitVec 8) p0\u271d p1\u271d p2\u271d : Nat s\u271d : Machine.RiscV.State i\u271d\u00b9 i\u271d : Nat f\u271d\u00b2\u00b2 : v0\u271d.toNat \u2264 60 f\u271d\u00b2\u00b9 : v1\u271d.toNat \u2264 60 f\u271d\u00b2\u2070 : r0\u271d.length = v0\u271d.toNat f\u271d\u00b9\u2079 : r1\u271d.length = v1\u271d.toNat f\u271d\u00b9\u2078 : r2\u271d.length = 128 f\u271d\u00b9\u2077 : look s\u271d 2 % 16 = 0 f\u271d\u00b9\u2076 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u00b9\u2075 : s\u271d.memory.length \u2264 4294967296 f\u271d\u00b9\u2074 : p0\u271d",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 3796,
+  "omega": 373,
+  "omega_ms": 2414,
+  "paths": 4,
+  "steps": 48,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 1400,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 14786,
+  "omega": 388,
+  "omega_ms": 2696,
+  "paths": 4,
+  "steps": 48,
+  "written": []
+ },
+ "seconds": 22.1
+}
+-- build/loops/cross/out/join.contract.log
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/cross/out/Contractjoin.lean:8:5: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/cross/out/Contractjoin.lean:8:8: warning: Variable name `m` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _m
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+-- build/loops/cross/out/join.log
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/cross/out/Meetsjoin.lean:28:33: error: contract_arith: open
+case refine_2.isFalse.isTrue.isTrue
+v0✝ v1✝ : BitVec 64
+r0✝ r1✝ r2✝ : List (BitVec 8)
+p0✝ p1✝ p2✝ : Nat
+s✝ : Machine.RiscV.State
+i✝¹ i✝ : Nat
+f✝²² : v0✝.toNat ≤ 60
+f✝²¹ : v1✝.toNat ≤ 60
+f✝²⁰ : r0✝.length = v0✝.toNat
+f✝¹⁹ : r1✝.length = v1✝.toNat
+f✝¹⁸ : r2✝.length = 128
+f✝¹⁷ : look s✝ 2 % 16 = 0
+f✝¹⁶ : look s✝ 2 ≤ s✝.memory.length
+f✝¹⁵ : s✝.memory.length ≤ 4294967296
+f✝¹⁴ : p0✝ + r0✝.length < 4294967296
+f✝¹³ : p1✝ + r1✝.length < 4294967296
+f✝¹² : p2✝ + r2✝.length < 4294967296
+f✝¹¹ : 0 < p0✝
+f✝¹⁰ : 0 < p1✝
+f✝⁹ : 0 < p2✝
+f✝⁸ : i✝¹ ≤ 64
+f✝⁷ : i✝ ≤ 64
+f✝⁶ : ¬v0✝.toNat = 0
+f✝⁵ : i✝¹ + 1 = v0✝.toNat
+f✝⁴ : ¬v1✝.toNat = 0
+f✝³ : i✝ + 1 = v1✝.toNat
+f✝² : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝¹ : r1✝ = [] ∨ p1✝ + r1✝.length ≤ s✝.memory.length
+f✝ : r2✝ = [] ∨ p2✝ + r2✝.length ≤ s✝.memory.length
+j : Nat
+hj : j < r2✝.length
+m : Nat
+rfl✝ : j = m + 1
+h✝¹ : i✝¹ + 2 ≤ j ∧ j < i✝¹ + 2 + (i✝ + 1)
+h✝ : j - 1 < r1✝.length
+⊢ (r1✝[j - (i✝¹ + 2)]?.getD 0#8).toNat = (r1✝[j - 1]?.getD 0#8).toNat
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ b ≤ 255
+  0 ≤ a ≤ 255
+  a - b ≤ -1
+where
+ a := ↑x0
+ b := ↑x2
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/cross/out/Meetsjoin.lean:28:33: error: contract_arith: open
+case refine_2.isFalse.isTrue.isFalse.isTrue
+v0✝ v1✝ : BitVec 64
+r0✝ r1✝ r2✝ : List (BitVec 8)
+p0✝ p1✝ p2✝ : Nat
+s✝ : Machine.RiscV.State
+i✝¹ i✝ : Nat
+f✝²² : v0✝.toNat ≤ 60
+f✝²¹ : v1✝.toNat ≤ 60
+f✝²⁰ : r0✝.length = v0✝.toNat
+f✝¹⁹ : r1✝.length = v1✝.toNat
+f✝¹⁸ : r2✝.length = 128
+f✝¹⁷ : look s✝ 2 % 16 = 0
+f✝¹⁶ : look s✝ 2 ≤ s✝.memory.length
+f✝¹⁵ : s✝.memory.length ≤ 4294967296
+f✝¹⁴ : p0✝ + r0✝.length < 4294967296
+f✝¹³ : p1✝ + r1✝.length < 4294967296
+f✝¹² : p2✝ + r2✝.length < 4294967296
+f✝¹¹ : 0 < p0✝
+f✝¹⁰ : 0 < p1✝
+f✝⁹ : 0 < p2✝
+f✝⁸ : i✝¹ ≤ 64
+f✝⁷ : i✝ ≤ 64
+f✝⁶ : ¬v0✝.toNat = 0
+f✝⁵ : i✝¹ + 1 = v0✝.toNat
+f✝⁴ : ¬v1✝.toNat = 0
+f✝³ : i✝ + 1 = v1✝.toNat
+f✝² : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝¹ : r1✝ = [] ∨ p1✝ + r1✝.length ≤ s✝.memory.length
+f✝ : r2✝ = [] ∨ p2✝ + r2✝.length ≤ s✝.memory.length
+j : Nat
+hj : j < r2✝.length
+m : Nat
+rfl✝ : j = m + 1
+h✝² : i✝¹ + 2 ≤ j ∧ j < i✝¹ + 2 + (i✝ + 1)
+h✝¹ : ¬j - 1 < r1✝.length
+h✝ : j - 1 - r1✝.length < r0✝.length
+⊢ (r1✝[j - (i✝¹ + 2)]?.getD 0#8).toNat = (r0✝[j - 1 - r1✝.length]?.getD 0#8).toNat
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ b ≤ 255
+  0 ≤ a ≤ 255
+  a - b ≤ -1
+where
+ a := ↑x0
+ b := ↑x2
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/cross/out/Meetsjoin.lean:28:33: error: contract_arith: open
+case refine_2.isFalse.isFalse.isTrue.isTrue
+v0✝ v1✝ : BitVec 64
+r0✝ r1✝ r2✝ : List (BitVec 8)
+p0✝ p1✝ p2✝ : Nat
+s✝ : Machine.RiscV.State
+i✝¹ i✝ : Nat
+f✝²² : v0✝.toNat ≤ 60
+f✝²¹ : v1✝.toNat ≤ 60
+f✝²⁰ : r0✝.length = v0✝.toNat
+f✝¹⁹ : r1✝.length = v1✝.toNat
+f✝¹⁸ : r2✝.length = 128
+f✝¹⁷ : look s✝ 2 % 16 = 0
+f✝¹⁶ : look s✝ 2 ≤ s✝.memory.length
+f✝¹⁵ : s✝.memory.length ≤ 4294967296
+f✝¹⁴ : p0✝ + r0✝.length < 4294967296
+f✝¹³ : p1✝ + r1✝.length < 4294967296
+f✝¹² : p2✝ + r2✝.length < 4294967296
+f✝¹¹ : 0 < p0✝
+f✝¹⁰ : 0 < p1✝
+f✝⁹ : 0 < p2✝
+f✝⁸ : i✝¹ ≤ 64
+f✝⁷ : i✝ ≤ 64
+f✝⁶ : ¬v0✝.toNat = 0
+f✝⁵ : i✝¹ + 1 = v0✝.toNat
+f✝⁴ : ¬v1✝.toNat = 0
+f✝³ : i✝ + 1 = v1✝.toNat
+f✝² : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝¹ : r1✝ = [] ∨ p1✝ + r1✝.length ≤ s✝.memory.length
+f✝ : r2✝ = [] ∨ p2✝ + r2✝.length ≤ s✝.memory.length
+j : Nat
+hj : j < r2✝.length
+m : Nat
+rfl✝ : j = m + 1
+h✝² : ¬(i✝¹ + 2 ≤ j ∧ j < i✝¹ + 2 + (i✝ + 1))
+h✝¹ : 1 ≤ j ∧ j < 1 + (i✝¹ + 1)
+h✝ : j - 1 < r1✝.length
+⊢ (r0✝[j - 1]?.getD 0#8).toNat = (r1✝[j - 1]?.getD 0#8).toNat
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ b ≤ 255
+  0 ≤ a ≤ 255
+  a - b ≤ -1
+where
+ a := ↑x0
+ b := ↑x2
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/cross/out/Meetsjoin.lean:28:33: error: contract_arith: open
+case refine_2.isFalse.isFalse.isTrue.isFalse.isTrue
+v0✝ v1✝ : BitVec 64
+r0✝ r1✝ r2✝ : List (BitVec 8)
+p0✝ p1✝ p2✝ : Nat
+s✝ : Machine.RiscV.State
+i✝¹ i✝ : Nat
+f✝²² : v0✝.toNat ≤ 60
+f✝²¹ : v1✝.toNat ≤ 60
+f✝²⁰ : r0✝.length = v0✝.toNat
+f✝¹⁹ : r1✝.length = v1✝.toNat
+f✝¹⁸ : r2✝.length = 128
+f✝¹⁷ : look s✝ 2 % 16 = 0
+f✝¹⁶ : look s✝ 2 ≤ s✝.memory.length
+f✝¹⁵ : s✝.memory.length ≤ 4294967296
+f✝¹⁴ : p0✝ + r0✝.length < 4294967296
+f✝¹³ : p1✝ + r1✝.length < 4294967296
+f✝¹² : p2✝ + r2✝.length < 4294967296
+f✝¹¹ : 0 < p0✝
+f✝¹⁰ : 0 < p1✝
+f✝⁹ : 0 < p2✝
+f✝⁸ : i✝¹ ≤ 64
+f✝⁷ : i✝ ≤ 64
+f✝⁶ : ¬v0✝.toNat = 0
+f✝⁵ : i✝¹ + 1 = v0✝.toNat
+f✝⁴ : ¬v1✝.toNat = 0
+f✝³ : i✝ + 1 = v1✝.toNat
+f✝² : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝¹ : r1✝ = [] ∨ p1✝ + r1✝.length ≤ s✝.memory.length
+f✝ : r2✝ = [] ∨ p2✝ + r2✝.length ≤ s✝.memory.length
+j : Nat
+hj : j < r2✝.length
+m : Nat
+rfl✝ : j = m + 1
+h✝³ : ¬(i✝¹ + 2 ≤ j ∧ j < i✝¹ + 2 + (i✝ + 1))
+h✝² : 1 ≤ j ∧ j < 1 + (i✝¹ + 1)
+h✝¹ : ¬j - 1 < r1✝.length
+h✝ : j - 1 - r1✝.length < r0✝.length
+⊢ (r0✝[j - 1]?.getD 0#8).toNat = (r0✝[j - 1 - r1✝.length]?.getD 0#8).toNat
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ b ≤ 255
+  0 ≤ a ≤ 255
+  a - b ≤ -1
+where
+ a := ↑x0
+ b := ↑x2
+contract-run {"frame":0,"leaf_ms":1400,"loaded":[],"loop_trials":3,"loops":3,"ms":14786,"omega":388,"omega_ms":2696,"paths":4,"steps":48,"written":[]}
+'RV2Lean.Meetsjoin.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RV2Lean.Meetsjoin.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- build/loops/cross/out/join.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":3,"loops":3,"ms":3796,"omega":373,"omega_ms":2414,"paths":4,"steps":48,"written":[]}
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/cross/out/Probejoin.lean:23:8: warning: declaration uses `sorry`

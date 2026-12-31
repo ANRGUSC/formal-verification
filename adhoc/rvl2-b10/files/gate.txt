@@ -1,0 +1,64 @@
+Build completed successfully (22 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "4950d4e7909eeae67e28291d8eeb03840afbcbaa403999b61c1647f8e27e0e6f"}
+{
+ "id": "gate",
+ "elf_sha256": "4950d4e7909eeae67e28291d8eeb03840afbcbaa403999b61c1647f8e27e0e6f",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 57274,
+  "omega": 141,
+  "omega_ms": 1004,
+  "paths": 3,
+  "steps": 23,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 3566,
+  "loaded": [],
+  "loop_trials": 1,
+  "loops": 1,
+  "ms": 61677,
+  "omega": 152,
+  "omega_ms": 1028,
+  "paths": 3,
+  "steps": 23,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "ca8074615cb558bf9fc2dd554c7555884834f1867b380e2881b25f08ae3e14d0",
+ "seconds": 125.0
+}
+-- build/loops/gate/out/expected.log
+-- build/loops/gate/out/gate.contract.log
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/gate/out/Contractgate.lean:5:5: warning: Variable name `on` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _on
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/gate/out/Contractgate.lean:8:9: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+-- build/loops/gate/out/gate.log
+contract-run {"frame":0,"leaf_ms":3566,"loaded":[],"loop_trials":1,"loops":1,"ms":61677,"omega":152,"omega_ms":1028,"paths":3,"steps":23,"written":[]}
+'RV2Lean.Meetsgate.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RV2Lean.Meetsgate.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- build/loops/gate/out/gate.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":1,"loops":1,"ms":57274,"omega":141,"omega_ms":1004,"paths":3,"steps":23,"written":[]}
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/gate/out/Probegate.lean:23:8: warning: declaration uses `sorry`
+-- build/loops/gate/out/judge.log
+accepted

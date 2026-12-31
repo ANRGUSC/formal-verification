@@ -1,0 +1,64 @@
+Build completed successfully (22 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "5ce19bf5976452ee9a1be5fd80ec48b108ba12712a6caca3996e45bb5ec98b40"}
+{
+ "id": "join",
+ "elf_sha256": "5ce19bf5976452ee9a1be5fd80ec48b108ba12712a6caca3996e45bb5ec98b40",
+ "label": "unconditional",
+ "cause": "",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 3812,
+  "omega": 373,
+  "omega_ms": 2472,
+  "paths": 4,
+  "steps": 48,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 1420,
+  "loaded": [],
+  "loop_trials": 3,
+  "loops": 3,
+  "ms": 15081,
+  "omega": 388,
+  "omega_ms": 2822,
+  "paths": 4,
+  "steps": 48,
+  "written": []
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "module_sha256": "481fed48ab9381884002f104b1b27c8a679098746636ffbe8c51ea5c0d0f2ead",
+ "seconds": 24.5
+}
+-- build/loops/join/out/expected.log
+-- build/loops/join/out/join.contract.log
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/join/out/Contractjoin.lean:8:5: warning: Variable name `n` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _n
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/join/out/Contractjoin.lean:8:8: warning: Variable name `m` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _m
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+-- build/loops/join/out/join.log
+contract-run {"frame":0,"leaf_ms":1420,"loaded":[],"loop_trials":3,"loops":3,"ms":15081,"omega":388,"omega_ms":2822,"paths":4,"steps":48,"written":[]}
+'RV2Lean.Meetsjoin.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RV2Lean.Meetsjoin.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+-- build/loops/join/out/join.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":3,"loops":3,"ms":3812,"omega":373,"omega_ms":2472,"paths":4,"steps":48,"written":[]}
+/home/runner/work/formal-verification/formal-verification/tool/build/loops/join/out/Probejoin.lean:23:8: warning: declaration uses `sorry`
+-- build/loops/join/out/judge.log
+accepted
