@@ -1,0 +1,36 @@
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝¹ : (536870912#64).toNat + 1 < 2 ^ 64
+right✝² : x0.toNat < 255
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+right✝¹ : 170 ≤ x0.toNat
+hE : E.Ok image [(536870912#64, 1), (b, 8192), (a0, 1)]
+right✝ : BitVec.toNat a0 + 1 < 2 ^ 64
+h✝⁸ : ¬254#32 = BitVec.setWidth 32 x0
+h✝⁷ : ¬253#32 = BitVec.setWidth 32 x0
+h✝⁶ : ¬252#32 = BitVec.setWidth 32 x0
+h✝⁵ : ¬251#32 = BitVec.setWidth 32 x0
+h✝⁴ : ¬250#32 = BitVec.setWidth 32 x0
+h✝³ : ¬249#32 = BitVec.setWidth 32 x0
+h✝² : ¬248#32 = BitVec.setWidth 32 x0
+h✝¹ : ¬247#32 = BitVec.setWidth 32 x0
+h✝ : ¬246#32 = BitVec.setWidth 32 x0
+h : 245#32 = BitVec.setWidth 32 x0
+⊢ 8 = ((255 - x0.toNat) * (255 - x0.toNat) + 7) % 11
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/tmp.bi7SkkW93D/turn_start/Proof/Image_fails.lean:10:74: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 10.2, "peak_mb": 1682, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "414d249e5e53029d1564e2e686b259ccf9f936df1ab3850650487b973a7d4e4c", "bytes_checked": 81, "prover_sha256": "f78ee03d67b08e2a81b7221d71b7903583b827034427be9e280c2722cfab0574", "prover_commit": "9ba3dce9ce873e3ad39f1677c66a4dc6b96bc6a5", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/tmp.bi7SkkW93D/turn_start/Proof/Image_meets_any.lean
+---- trace
+loop 268435472: no summary: a loop reads what it stores
+loop 268435472: a way through: #[¬253#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base (fD 0), Arm64.Prove.Mm.base fS,
+loop 268435472: a way through: #[¬252#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base (fD 0), Arm64.Prove.Mm.base fS,
+loop 268435472: counter in memory, steps #[some { width := 64, by_ := 0, free := false }, some { width := 64, by_ := 0, free := false },
+with loop summaries, since: a loop with a summary
+loop 268435472: a way through: #[¬254#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base (fD 0), Arm64.Prove.Mm.base fS,
+loop 268435472: a way through: #[¬253#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base { base := 536870912#64, size := 1, blocks := [55] }.byte, Arm64.Prove.Mm.base fS,
+loop 268435472: a way through: #[¬252#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base { base := 536870912#64, size := 1, blocks := [55] }.byte, Arm64.Prove.Mm.base fS,
+loop 268435472: a way through: #[¬254#32 = BitVec.setWidth 32 x0], contents [Arm64.Prove.Mm.base { base := 536870912#64, size := 1, blocks := [55] }.byte, Arm64.Prove.Mm.base fS,
+without loop summaries and without the rule for later loops, since: not solved: case refine_2
