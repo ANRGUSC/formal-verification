@@ -1,0 +1,10 @@
+{
+ "tool": "wasm2lean",
+ "commit": "44fd383391b34c7522d7a0dbc06a8a683e3119c8",
+ "profile": "wasm",
+ "ids": [
+  "D01",
+  "D30"
+ ],
+ "shards": 2
+}
