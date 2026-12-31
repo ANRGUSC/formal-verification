@@ -1,0 +1,56 @@
+0 |  | 0
+1558 | 2051510 pc 134222108 steps 13 | 41
+1561 | 2052160 pc 134222108 steps 14 | 54
+1691 | 2054578 pc 134222120 steps 17 | 70
+1692 | 2055298 pc 134222120 steps 18 | 83
+1906 | kernel 62 ms largest entry | 92
+1851 | kernel 50 ms largest entry | 106
+1710 | 2061740 pc 134222140 steps 24 | 147
+1706 | 2062321 pc 134222140 steps 25 | 154
+1708 | stride 2 from 0 | 155
+1812 | stride 24 from 0 | 157
+2157 | kernel 83 ms largest entry | 162
+2146 | 2070258 pc 134222140 steps 31 | 178
+2149 | 2071243 cut: 6 values of tables | 197
+2164 | 2072259 cut: values | 198
+2172 | kernel 1 ms packed | 204
+2181 | kernel 0 ms packed | 206
+2213 | kernel 320 ms packed | 207
+2199 | 2086442 tt: block: values of 47360 entries | 208
+2196 | 2087589 tt: block: tables | 209
+2245 | kernel 262 ms planes | 213
+2241 | kernel 255 ms planes | 217
+2240 | kernel 254 ms planes | 221
+2240 | kernel 264 ms planes | 225
+2240 | kernel 257 ms planes | 229
+2239 | kernel 245 ms planes | 233
+2239 | kernel 230 ms planes | 237
+2239 | kernel 212 ms planes | 241
+2239 | kernel 211 ms planes | 246
+2239 | kernel 231 ms planes | 251
+2223 | kernel 224 ms planes | 255
+2199 | kernel 223 ms planes | 260
+2210 | kernel 227 ms planes | 264
+2223 | kernel 219 ms planes | 268
+2210 | kernel 214 ms planes | 273
+2224 | kernel 226 ms planes | 277
+2218 | kernel 220 ms planes | 282
+2199 | kernel 215 ms planes | 287
+2223 | kernel 222 ms planes | 292
+2164 | kernel 221 ms planes | 296
+2178 | kernel 225 ms planes | 301
+2152 | kernel 65 ms blocks | 316
+2156 | kernel 51 ms blocks | 334
+2137 | kernel 14 ms node | 347
+2154 | kernel 34 ms runs | 367
+2137 | 2114227 tt: nodes done | 390
+2391 | 2114250 path 2 ends | 396
+6142 | 2114250 path 2 ends | 396
+kernel 387 ms packed
+kernel 387 ms packed
+kernel 329 ms packed
+kernel 323 ms largest entry
+kernel 320 ms packed
+kernel 268 ms planes
+kernel 267 ms planes
+kernel 266 ms planes
