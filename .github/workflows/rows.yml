@@ -61,12 +61,18 @@ jobs:
         if: steps.cache.outputs.cache-hit != 'true'
         env:
           TOOL: ${{ matrix.job.tool }}
-        run: ci/step.sh ci/setup.sh "$TOOL" tool
+        run: ci/step.sh toolchains ci/setup.sh "$TOOL" tool
       - name: Build the prover and the images, check the image hashes
         if: steps.cache.outputs.cache-hit != 'true'
         env:
           TOOL: ${{ matrix.job.tool }}
-        run: ci/step.sh ci/build.sh "$TOOL" tool
+        run: ci/step.sh build ci/build.sh "$TOOL" tool
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: failure()
+        with:
+          name: setup-${{ matrix.job.tool }}-${{ matrix.job.commit }}
+          path: results
+          if-no-files-found: ignore
   rows:
     needs: [plan, build]
     strategy:
@@ -97,11 +103,11 @@ jobs:
       - name: Toolchains
         env:
           TOOL: ${{ matrix.job.tool }}
-        run: ci/step.sh ci/setup.sh "$TOOL" tool
+        run: ci/step.sh toolchains ci/setup.sh "$TOOL" tool
       - name: Prover and images (from the cache, or built here), image hashes checked again
         env:
           TOOL: ${{ matrix.job.tool }}
-        run: ci/step.sh ci/build.sh "$TOOL" tool
+        run: ci/step.sh build ci/build.sh "$TOOL" tool
       - name: Rows
         env:
           TOOL: ${{ matrix.job.tool }}
@@ -116,3 +122,22 @@ jobs:
           path: results
           if-no-files-found: error
           retention-days: 30
+  results:
+    # The only job that may write, and only to the branch cc2lean-dev-results
+    needs: [plan, build, rows]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd # v5.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@634f93cb2916e3fdff6788551b99b062d0335ce0 # v5.0.0
+        with:
+          path: artifacts
+      - run: mkdir -p artifacts && ci/publish.sh artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHARDS: ${{ needs.plan.outputs.shards }}

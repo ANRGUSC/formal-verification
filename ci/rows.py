@@ -4,7 +4,8 @@
 OUT/rows/ID.json is the tool's own row with `hosted` added. OUT/logs/ID holds the prover's messages, and only for a function that is not
 one of the five contract conflicts and has no breaking input: such an input may show a fault of another project and is never uploaded.
 The exit status is 0 whenever every function has a row, whatever its label."""
-import json, os, pathlib, re, shutil, subprocess as sp, sys, time, traceback
+import json, os, pathlib, re, subprocess as sp, sys, time, traceback
+import safe
 tool, root, profile, images, out, *ids = sys.argv[1:]
 root, images, out = (pathlib.Path(x).resolve() for x in (root, images, out))
 coh = pathlib.Path(os.environ['CC2LEAN_COHORT'])
@@ -74,8 +75,10 @@ LOGS = {'rv2lean': ('rv/{i}', r'(Meets.*|D\d\d|D\d\d\.(probe|contract)|S.*|impor
 
 
 def logs(i, row):
+    """Copies the messages for the artifact and returns the lines that may be committed."""
     if i in CONFLICTS or row['label'] == 'contradicted' or {'input', 'lean_refuted', 'refute_cause'} & set(row) or (work / 'rv' / i / 'evidence.json').exists():
-        return
+        return []
+    lines = []
     where, what = LOGS[tool]
     d = work / where.format(i=i, p=profile) if not where.startswith('IMAGES') else images / where.format(i=i, p=profile)[7:]
     for f in sorted(d.iterdir()) if d.is_dir() else []:
@@ -83,6 +86,9 @@ def logs(i, row):
             (out / 'logs' / i).mkdir(exist_ok=True)
             data = f.read_bytes()
             (out / 'logs' / i / f.name).write_bytes(data if len(data) < 4_000_000 else data[:2_000_000] + b'\n... cut ...\n' + data[-2_000_000:])
+            part = safe.tail(data[-2_000_000:].decode(errors='replace'), str(root))
+            lines += [f'-- {f.name}', *part] if part else []
+    return lines[-60:]
 
 
 table = ['| id | label | judge | seconds | judge s | peak MB | cause |', '|---|---|---|---|---|---|---|']
@@ -98,21 +104,17 @@ for i in ids:
         print(f'::error::{i}: the driver left no row')
         c = work / f'{i}.console'
         if i not in CONFLICTS and c.exists():
-            print(c.read_text()[-3000:])
+            (out / 'setup').mkdir(exist_ok=True)
+            (out / 'setup' / f'driver-{i}.txt').write_text('\n'.join(safe.tail(c.read_text(errors='replace'), str(root))) + '\n')
         continue
     accepted = row['label'] in PROVED or row['label'] == 'contradicted' and (row.get('lean_refuted') or row.get('claim') == 'fails')
     judge = 'refused' if refused else 'accepted' if accepted else '-'
     row['hosted'] = {'id': i, 'tool': tool, 'profile': profile, 'tool_commit': os.environ.get('TOOL_COMMIT'), 'label': row['label'], 'judge': judge, 'seconds': secs,
                      'judge_seconds': check, 'peak_mb': mb, 'image_sha256': elf, 'wall_seconds': round(time.time() - t, 1), 'cpu': cpu, 'cores': CPUS}
+    row['hosted']['log_tail'] = logs(i, row)
     (out / 'rows' / f'{i}.json').write_text(json.dumps(row, indent=1) + '\n')
-    logs(i, row)
     table.append(f"| {i} | {row['label']} | {judge} | {secs} | {'' if check is None else check} | {mb} | {row.get('cause', '')} |")
     print(table[-1], flush=True)
-# the rows as annotations too: the GitHub API serves these directly, and artifacts only from a storage host that some networks block
-done = [json.dumps(json.loads(p.read_text()), separators=(',', ':')) for p in sorted((out / 'rows').glob('*.json'))]
-size = max(1, -(-len(done) // 9))      # a step may leave 10 notices
-for k in range(0, len(done), size):
-    print('::notice title=rows::' + ('[' + ','.join(done[k:k + size]) + ']').replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A'), flush=True)
 text = '\n'.join([f'### {tool} {profile}', f'{os.environ.get("TOOL_COMMIT", "")}, one function at a time on cores {CPUS} of {cpu}', '', *table, ''])
 if os.environ.get('GITHUB_STEP_SUMMARY'):
     with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
