@@ -1,0 +1,15 @@
+{
+ "tool": "arm2lean",
+ "commit": "624e45cb7fe4bf851e3348f6f0214bbf07d39ff8",
+ "script": "scratch/ex.sh",
+ "args": [
+  "ctl_small",
+  "ctl_mask",
+  "stop_fare",
+  "tier_staged",
+  "tier_small",
+  "tier_bytes"
+ ],
+ "build": false,
+ "minutes": 40
+}
