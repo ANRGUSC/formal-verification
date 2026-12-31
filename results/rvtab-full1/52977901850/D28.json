@@ -1,0 +1,41 @@
+{
+ "import": true,
+ "agree": 200,
+ "admitted": 0,
+ "label": "inconclusive",
+ "cause": "symbolic run: the length of a region is not derived",
+ "seconds": {
+  "build": 0.0,
+  "import": 9.4,
+  "contract": 1.1,
+  "load": 8.9,
+  "compare": 17.5,
+  "prove": 6.9,
+  "together": 97.1,
+  "search": 90.2
+ },
+ "elf_sha256": "0fb4fc4db69552e628113b3431544b428cc6d4f183a2302f20decc32ce6adf95",
+ "searched": 1083,
+ "hosted": {
+  "id": "D28",
+  "tool": "rv2lean",
+  "profile": "rv32imc",
+  "tool_commit": "a8d0ea28745dddef3d630bf0b3b667b5cf766d60",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 97.1,
+  "judge_seconds": null,
+  "peak_mb": 1872,
+  "image_sha256": "0fb4fc4db69552e628113b3431544b428cc6d4f183a2302f20decc32ce6adf95",
+  "wall_seconds": 134.1,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- D28.probe.log",
+   "ProbeD28.lean:28: error: region 2 may be shorter than 25 bytes at pc 268445352",
+   "-- import.log",
+   "Build completed successfully (14 jobs).",
+   "[1 lines with terms left out]"
+  ]
+ }
+}
