@@ -1,0 +1,29 @@
+{
+ "id": "oneoff",
+ "elf_sha256": "b4355261e47e24845872d1491d2a228a43b74f77a52a0695bf1834cfe0559176",
+ "label": "inconclusive",
+ "cause": "proof: contract_arith: open case isTrue.isTrue r0\u271d : List (BitVec 8) p0\u271d : Nat s\u271d : Machine.RiscV.State b0\u271d b1\u271d b2\u271d : BitVec 8 f\u271d\u2078 : r0\u271d.length = 3 f\u271d\u2077 : look s\u271d 2 % 16 = 0 f\u271d\u2076 : look s\u271d 2 \u2264 s\u271d.memory.length f\u271d\u2075 : s\u271d.memory.length \u2264 4294967296 f\u271d\u2074 : p0\u271d + r0\u271d.length < 4294967296 f\u271d\u00b3 : 0 < p0\u271d f\u271d\u00b2 : r0\u271d.length = 3 x0\u271d : Nat hx\u271d : x0\u271d = V.add (V.shl (V.xor (V.sltu b2\u271d.toNat 77) 1) 6) (V.or (V.shr b0\u271d.toNat",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "ms": 7,
+  "omega": 4,
+  "omega_ms": 5,
+  "paths": 1,
+  "steps": 12,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 495,
+  "loaded": [],
+  "ms": 507,
+  "omega": 5,
+  "omega_ms": 8,
+  "paths": 1,
+  "steps": 12,
+  "written": []
+ },
+ "seconds": 2.3
+}

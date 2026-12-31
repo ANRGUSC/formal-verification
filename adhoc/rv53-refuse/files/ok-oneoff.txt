@@ -1,0 +1,29 @@
+{
+ "id": "oneoff",
+ "elf_sha256": "b4355261e47e24845872d1491d2a228a43b74f77a52a0695bf1834cfe0559176",
+ "label": "inconclusive",
+ "cause": "proof: Tactic `decide` proved that the proposition oneoff.contract.pre { scalars := [], regions := [[0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8, 0#8]] } = true is false 'RV2Lean.Meetsoneoff.meets' depends on axioms: [propext, Classical.choice, Quot.sound] 'RV2Lean.Meetsoneoff.inhabited' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+ "probe": {
+  "frame": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "ms": 7,
+  "omega": 4,
+  "omega_ms": 5,
+  "paths": 1,
+  "steps": 12,
+  "written": []
+ },
+ "run": {
+  "frame": 0,
+  "leaf_ms": 324,
+  "loaded": [],
+  "ms": 335,
+  "omega": 5,
+  "omega_ms": 6,
+  "paths": 1,
+  "steps": 12,
+  "written": []
+ },
+ "seconds": 2.3
+}
