@@ -1,0 +1,23 @@
+tier_small armv6m NOT PROVED {'seconds': 124.7, 'peak_mb': 1796, 'label': 'inconclusive', 'cause': 'a proof step failed', 
+tier_small armv7m NOT PROVED {'seconds': 120.3, 'peak_mb': 1775, 'label': 'inconclusive', 'cause': 'a proof step failed', 
+tier_staged armv6m NOT PROVED {'seconds': 285.6, 'peak_mb': 2184, 'label': 'inconclusive', 'cause': 'time limit', 
+tier_staged armv7m NOT PROVED {'seconds': 18.6, 'peak_mb': 1591, 'label': 'inconclusive', 'cause': 'load from a table at an unknown index', 
+ctl_small armv6m proved {'seconds': 3.2, 'peak_mb': 1578, 'label': 'unconditional'
+ctl_small armv7m proved {'seconds': 2.8, 'peak_mb': 1583, 'label': 'unconditional'
+ctl_mask armv6m NOT PROVED {'seconds': 2.1, 'peak_mb': 1542, 'label': 'inconclusive', 'cause': 'a proof step failed', 
+ctl_mask armv7m NOT PROVED {'seconds': 2.2, 'peak_mb': 1542, 'label': 'inconclusive', 'cause': 'a proof step failed', 
+seat_zone armv6m proved {'seconds': 71.9, 'peak_mb': 1783, 'label': 'unconditional'
+seat_zone armv7m proved {'seconds': 55.2, 'peak_mb': 1830, 'label': 'unconditional'
+train_calls armv6m NOT PROVED {'seconds': 7.0, 'peak_mb': 1578, 'label': 'inconclusive', 'cause': 'contract goal not solved', 
+train_calls armv7m NOT PROVED {'seconds': 4.6, 'peak_mb': 1562, 'label': 'inconclusive', 'cause': 'contract goal not solved', 
+crane_reach armv6m NOT PROVED {'seconds': 3.8, 'peak_mb': 1560, 'label': 'inconclusive', 'cause': 'load from a table at an unknown index', 
+crane_reach armv7m NOT PROVED {'seconds': 3.9, 'peak_mb': 1560, 'label': 'inconclusive', 'cause': 'load from a table at an unknown index', 
+seat_price armv6m proved {'seconds': 9.6, 'peak_mb': 1662, 'label': 'unconditional'
+seat_price armv7m proved {'seconds': 9.6, 'peak_mb': 1652, 'label': 'unconditional'
+gauge_volume armv6m proved {'seconds': 12.7, 'peak_mb': 1670, 'label': 'unconditional'
+gauge_volume armv7m proved {'seconds': 13.3, 'peak_mb': 1688, 'label': 'unconditional'
+organ_wind armv6m proved {'seconds': 7.7, 'peak_mb': 1624, 'label': 'unconditional'
+organ_wind armv7m proved {'seconds': 8.1, 'peak_mb': 1628, 'label': 'unconditional'
+organ_puffs armv6m proved {'seconds': 8.1, 'peak_mb': 1649, 'label': 'unconditional'
+organ_puffs armv7m proved {'seconds': 8.0, 'peak_mb': 1640, 'label': 'unconditional'
+12 of 22 proved
