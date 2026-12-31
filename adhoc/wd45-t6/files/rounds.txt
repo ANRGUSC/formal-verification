@@ -1,0 +1,14 @@
+note time hyps 134
+note time hyps 103
+note time hyps 86
+note time hyps 102
+note terms that grow with every round: now by rounds
+note time hyps 87
+note no proof by rounds: needs a start value: the data segments
+note time hyps 85
+note time hyps 102
+note terms that grow with every round: now by rounds
+note time hyps 88
+note a table of 52
+note a return
+note no proof by rounds: postcondition: x =

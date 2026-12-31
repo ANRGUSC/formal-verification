@@ -1,0 +1,17 @@
+[1 lines with terms left out]
+0.0 time hyps 134 
+0.1 time hyps 103 
+0.4 time hyps 86 
+0.5 time hyps 102 
+8.0 terms that grow with every round: now by rounds
+8.0 time hyps 87 
+8.5 no proof by rounds: needs a start value: the data segments
+8.7 time hyps 85 
+8.8 time hyps 102 
+16.3 terms that grow with every round: now by rounds
+16.3 time hyps 88 
+16.7 a table of 52 
+16.7 a return
+17.1 regions done
+18.0 rounds: the postcondition is evaluated
+18.0 no proof by rounds: postcondition: x 
