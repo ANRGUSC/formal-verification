@@ -1,0 +1,15 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "fb9e37823d4544f3342327a424a1143f748d8767",
+ "script": "scratch/r29.sh",
+ "args": [
+  "1b2fcbcb04a2ea961d8c947bf5dba56c80fda2a3",
+  "keys_ok",
+  "keys_exit",
+  "keys_end",
+  "coat_ok",
+  "coat_bad"
+ ],
+ "build": true,
+ "minutes": 40
+}
