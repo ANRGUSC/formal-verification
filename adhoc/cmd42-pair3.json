@@ -1,0 +1,15 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "dea440a7f36167c93fb9d0420c05aef66b0ed813",
+ "script": "scratch/pair.sh",
+ "args": [
+  "fb724dcb7b87688c71bb679ea5160cb42caf03b9",
+  "450f6df15da73693b7317704ad38277df2ca44cd",
+  "2",
+  "armv6m/D22",
+  "armv6m/D19",
+  "armv6m/D04"
+ ],
+ "build": true,
+ "minutes": 45
+}
