@@ -1,0 +1,5 @@
+
+/home/runner/work/formal-verification/formal-verification/tool/out/tile_square/Proof/Image_fails.lean:10:75: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 285.6, "peak_mb": 1560, "label": "inconclusive", "cause": "time limit", "elf_sha256": "b9b214681781ee7ffa01c0dd814a57e48935a9fe4c2688dfe20a5895c7cea667", "bytes_checked": 36, "prover_sha256": "4e2e25d5d99878240d9f32b86812364fdb75f064b8c316bb679add2943ec0554", "prover_commit": "3d64bce8091e54830f8c9ddd83700975ffaa40d0", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/formal-verification/formal-verification/tool/out/tile_square/Proof/Image_meets.lean

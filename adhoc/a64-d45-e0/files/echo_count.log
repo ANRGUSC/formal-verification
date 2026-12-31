@@ -1,0 +1,2342 @@
+1139433 pc 268435456 steps 0
+1139441 pc 268435460 steps 1
+fnf of: ¬x2.toNat ≤ x0.toNat
+fnf goal: ¬↑x2.toNat ≤ ↑x0.toNat
+omega 725 ms ¬x2 ≤ x0
+fnf of: x2.toNat ≤ x0.toNat
+fnf goal: ↑x2.toNat ≤ ↑x0.toNat
+omega 700 ms x2 ≤ x0
+1140967 pc 268435464 steps 2
+1140967 pc 268435472 steps 2
+1140970 pc 268435468 steps 3
+1140970 pc 268435476 steps 3
+1140971 pc 268435496 steps 4
+1140972 pc 268435480 steps 4
+1140973 pc 268435500 steps 5
+1140973 pc 0 steps 6
+1140974 pc 268435484 steps 5
+tt: too many input bits: x2.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+1140981 pc 268435488 steps 6
+fnf of: False
+1140984 pc 268435492 steps 7
+fnf of: ¬x2.toNat ≤ (x0.toNat * x1.toNat % 4294967296) >>> 8
+fnf goal: ¬↑x2.toNat ≤ -16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256
+omega 707 ms ¬x2 ≤ (x0 * x1) >>> 8
+fnf of: x2.toNat ≤ (x0.toNat * x1.toNat % 4294967296) >>> 8
+fnf goal: False
+omega 742 ms False
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 u2 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat < x2.toNat ∨
+    x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+      x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+        x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+          x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat ∨
+            x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                          x1.toNat %
+                        4294967296 /
+                      256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat
+h : ¬x2 ≤ x0
+⊢ echo_count.contract.post
+      { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1, BitVec.setWidth 64 x2], regions := [] }
+      { ret := 0#64, regions := [] } =
+    true
+1141765 value 0 0 =   (if x0.toNat < x2.toNat then (x0.toNat, 0)     else       if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 25
+fnf of: ¬x0.toNat < x2.toNat
+fnf goal: ↑x2.toNat ≤ -16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256
+omega 738 ms x2 ≤ (x0 * x1) >>> 8
+fnf goal: ¬↑x0.toNat < ↑x2.toNat
+omega 675 ms ¬x0.toNat < x2.toNat
+fnf of: x0.toNat < x2.toNat
+1142528 pc 268435496 steps 8
+1142531 pc 268435500 steps 9
+1142532 pc 0 steps 10
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+fnf of: False
+fnf goal: ↑x0.toNat < ↑x2.toNat
+omega 704 ms x0.toNat < x2.toNat
+fnf goal: False
+omega 756 ms False
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 u2 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat < x2.toNat ∨
+    x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+      x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+        x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+          x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat ∨
+            x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                          x1.toNat %
+                        4294967296 /
+                      256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat
+h✝ : x2 ≤ x0
+h : ¬x2 ≤ (x0 * x1) >>> 8
+⊢ echo_count.contract.post
+      { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1, BitVec.setWidth 64 x2], regions := [] }
+      { ret := 1#64, regions := [] } =
+    true
+1143325 value 0 1 =   (if x0.toNat < x2.toNat then (x0.toNat, 0)     else       if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 25
+fnf of: ¬x2.toNat ≤ (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf of: ¬x0.toNat < x2.toNat
+fnf goal: ¬↑x0.toNat < ↑x2.toNat
+omega 702 ms ¬x0.toNat < x2.toNat
+1144044 value 0 1 =   (if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 256, 1)     else       if x0.toNat * x1.toNat % 4294967296 
+fnf of: ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+      16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 847 ms ¬x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: ¬-16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256 < ↑x2.toNat
+omega 743 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf of: x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ↑x2.toNat ≤
+  -16777216 *
+        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) + ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+          4294967296) +
+      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+    16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 857 ms x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+fnf of: ¬x2.toNat ≤ (x1.toNat * (t0.toNat % 4294967296) % 4294967296) >>> 8
+fnf goal: -16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256 < ↑x2.toNat
+omega 799 ms x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 * (↑x1.toNat * ↑(t0.toNat % 4294967296) / 4294967296) + ↑x1.toNat * ↑(t0.toNat % 4294967296) / 256
+omega 929 ms ¬x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (t0.toNat % 4294967296) % 4294967296) >>> 8
+fnf goal: ↑x2.toNat ≤ -16777216 * (↑x1.toNat * ↑(t0.toNat % 4294967296) / 4294967296) + ↑x1.toNat * ↑(t0.toNat % 4294967296) / 256
+omega 845 ms x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+loop 268435476: no summary: a condition on data: x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+1146968 pc 268435476 steps 8
+1146974 pc 268435480 steps 9
+1146975 pc 268435484 steps 10
+1146979 pc 268435488 steps 11
+1146982 pc 268435492 steps 12
+fnf of: ¬x2.toNat ≤ (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+      16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 902 ms ¬x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: ↑x2.toNat ≤
+  -16777216 *
+        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) + ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+          4294967296) +
+      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+    16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 950 ms x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+1149075 pc 268435496 steps 13
+1149079 pc 268435500 steps 14
+1149080 pc 0 steps 15
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x0.toNat
+fnf of: False
+fnf of: ¬x2.toNat ≤ (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: False
+omega 986 ms False
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 u2 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat < x2.toNat ∨
+    x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+      x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+        x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+          x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat ∨
+            x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                          x1.toNat %
+                        4294967296 /
+                      256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat
+h✝¹ : x2 ≤ x0
+h✝ : x2 ≤ (x0 * x1) >>> 8
+h : ¬x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+⊢ echo_count.contract.post
+      { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1, BitVec.setWidth 64 x2], regions := [] }
+      { ret := 2#64, regions := [] } =
+    true
+1150103 value 0 2 =   (if x0.toNat < x2.toNat then (x0.toNat, 0)     else       if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 25
+fnf of: ¬x0.toNat < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296) +
+          ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+        16711680 *
+          (↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1100 ms ¬x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: ¬↑x0.toNat < ↑x2.toNat
+omega 875 ms ¬x0.toNat < x2.toNat
+1150997 value 0 2 =   (if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 256, 1)     else       if x0.toNat * x1.toNat % 4294967296 
+fnf of: ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ↑x2.toNat ≤
+  -16777216 *
+          ((4278190080 *
+                  (↑x1.toNat *
+                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                      4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+      16711680 *
+        (↑x1.toNat *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296)) +
+    65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1148 ms x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+fnf of: ¬x2.toNat ≤ (x1.toNat * (t0.toNat % 4294967296) % 4294967296) >>> 8
+fnf goal: ¬-16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256 < ↑x2.toNat
+omega 915 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+1151923 value 0 2 =   (if x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat then       (x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 429496
+fnf of: ¬x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 * (↑x1.toNat * ↑(t0.toNat % 4294967296) / 4294967296) + ↑x1.toNat * ↑(t0.toNat % 4294967296) / 256
+omega 1089 ms ¬x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (t0.toNat % 4294967296) % 4294967296) >>> 8
+fnf goal: ¬-16777216 *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+      16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 913 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf of: x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+fnf goal: ↑x2.toNat ≤ -16777216 * (↑x1.toNat * ↑(t0.toNat % 4294967296) / 4294967296) + ↑x1.toNat * ↑(t0.toNat % 4294967296) / 256
+omega 1061 ms x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+loop 268435476: no summary: a condition on data: x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+1153677 pc 268435476 steps 13
+1153681 pc 268435480 steps 14
+1153683 pc 268435484 steps 15
+1153686 pc 268435488 steps 16
+1153689 pc 268435492 steps 17
+fnf of: ¬x2.toNat ≤ (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: -16777216 *
+        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) + ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+          4294967296) +
+      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+    16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+  ↑x2.toNat
+omega 893 ms x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296) +
+          ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+        16711680 *
+          (↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1195 ms ¬x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: ↑x2.toNat ≤
+  -16777216 *
+          ((4278190080 *
+                  (↑x1.toNat *
+                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                      4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+      16711680 *
+        (↑x1.toNat *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296)) +
+    65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1160 ms x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+1156380 pc 268435496 steps 18
+1156383 pc 268435500 steps 19
+1156384 pc 0 steps 20
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+fnf of: False
+fnf of: ¬x2.toNat ≤
+    (x1.toNat *
+          (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8 %
+        4294967296) >>>
+      8
+fnf goal: False
+omega 1128 ms False
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 u2 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat < x2.toNat ∨
+    x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+      x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+        x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+          x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat ∨
+            x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                          x1.toNat %
+                        4294967296 /
+                      256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat
+h✝² : x2 ≤ x0
+h✝¹ : x2 ≤ (x0 * x1) >>> 8
+h✝ : x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+h : ¬x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+⊢ echo_count.contract.post
+      { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1, BitVec.setWidth 64 x2], regions := [] }
+      { ret := 3#64, regions := [] } =
+    true
+1157551 value 0 3 =   (if x0.toNat < x2.toNat then (x0.toNat, 0)     else       if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 25
+fnf of: ¬x0.toNat < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+              ((4278190080 *
+                        (↑x1.toNat *
+                          ((4278190080 *
+                                  (↑x1.toNat *
+                                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                      4294967296)) +
+                                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                            4294967296)) +
+                      ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                    16711680 *
+                      (↑x1.toNat * ↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                  65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296) +
+            ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256 +
+          16711680 *
+            (↑x1.toNat *
+              ((4278190080 *
+                      (↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                  16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296)) +
+        65280 *
+          (↑x1.toNat * ↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1295 ms ¬x2 ≤ ((((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+fnf of: x2.toNat ≤
+  (x1.toNat * (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8 %
+      4294967296) >>>
+    8
+fnf goal: ¬↑x0.toNat < ↑x2.toNat
+omega 967 ms ¬x0.toNat < x2.toNat
+1158539 value 0 3 =   (if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 256, 1)     else       if x0.toNat * x1.toNat % 4294967296 
+fnf of: ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ↑x2.toNat ≤
+  -16777216 *
+            ((4278190080 *
+                      (↑x1.toNat *
+                        ((4278190080 *
+                                (↑x1.toNat *
+                                  ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                    4294967296)) +
+                              ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                            16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                          4294967296)) +
+                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                  16711680 *
+                    (↑x1.toNat * ↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296) +
+          ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256 +
+        16711680 *
+          (↑x1.toNat *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296)) +
+      65280 *
+        (↑x1.toNat * ↑x1.toNat *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296)) +
+    255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1313 ms x2 ≤ ((((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+fnf of: ¬x2.toNat ≤ (x1.toNat * (t0.toNat % 4294967296) % 4294967296) >>> 8
+fnf goal: ¬-16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256 < ↑x2.toNat
+omega 1025 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+1159574 value 0 3 =   (if x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat then       (x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 429496
+fnf of: ¬x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 * (↑x1.toNat * ↑(t0.toNat % 4294967296) / 4294967296) + ↑x1.toNat * ↑(t0.toNat % 4294967296) / 256
+omega 1279 ms ¬x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (t0.toNat % 4294967296) % 4294967296) >>> 8
+fnf goal: ¬-16777216 *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+      16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 1032 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+1160616 value 0 3 =   (if x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat then       (x0.toNat * x1.toNat % 429496
+fnf of: ¬x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+fnf goal: ↑x2.toNat ≤ -16777216 * (↑x1.toNat * ↑(t0.toNat % 4294967296) / 4294967296) + ↑x1.toNat * ↑(t0.toNat % 4294967296) / 256
+omega 1275 ms x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+fnf goal: ¬-16777216 *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296) +
+          ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+        16711680 *
+          (↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 1121 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf of: x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+loop 268435476: no summary: a condition on data: x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+1161783 pc 268435476 steps 18
+1161788 pc 268435480 steps 19
+1161789 pc 268435484 steps 20
+1161794 pc 268435488 steps 21
+1161797 pc 268435492 steps 22
+fnf of: ¬x2.toNat ≤
+    (x1.toNat *
+          (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8 %
+        4294967296) >>>
+      8
+fnf goal: -16777216 *
+          ((4278190080 *
+                  (↑x1.toNat *
+                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                      4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+      16711680 *
+        (↑x1.toNat *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296)) +
+    65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+  ↑x2.toNat
+omega 1081 ms x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+              ((4278190080 *
+                        (↑x1.toNat *
+                          ((4278190080 *
+                                  (↑x1.toNat *
+                                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                      4294967296)) +
+                                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                            4294967296)) +
+                      ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                    16711680 *
+                      (↑x1.toNat * ↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                  65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296) +
+            ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256 +
+          16711680 *
+            (↑x1.toNat *
+              ((4278190080 *
+                      (↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                  16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296)) +
+        65280 *
+          (↑x1.toNat * ↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1357 ms ¬x2 ≤ ((((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+fnf of: x2.toNat ≤
+  (x1.toNat * (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8 %
+      4294967296) >>>
+    8
+fnf goal: ↑x2.toNat ≤
+  -16777216 *
+            ((4278190080 *
+                      (↑x1.toNat *
+                        ((4278190080 *
+                                (↑x1.toNat *
+                                  ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                    4294967296)) +
+                              ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                            16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                          4294967296)) +
+                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                  16711680 *
+                    (↑x1.toNat * ↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296) +
+          ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256 +
+        16711680 *
+          (↑x1.toNat *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296)) +
+      65280 *
+        (↑x1.toNat * ↑x1.toNat *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296)) +
+    255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1405 ms x2 ≤ ((((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+1164907 pc 268435496 steps 23
+1164910 pc 268435500 steps 24
+1164911 pc 0 steps 25
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+fnf of: False
+fnf of: ¬x2.toNat ≤
+    (x1.toNat *
+          (x1.toNat *
+                (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>>
+                  8 %
+              4294967296) >>>
+            8 %
+        4294967296) >>>
+      8
+fnf goal: False
+omega 1326 ms False
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 u2 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat < x2.toNat ∨
+    x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+      x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+        x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+          x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat ∨
+            x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                          x1.toNat %
+                        4294967296 /
+                      256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat
+h✝³ : x2 ≤ x0
+h✝² : x2 ≤ (x0 * x1) >>> 8
+h✝¹ : x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+h✝ : x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+h : ¬x2 ≤ ((((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+⊢ echo_count.contract.post
+      { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1, BitVec.setWidth 64 x2], regions := [] }
+      { ret := 4#64, regions := [] } =
+    true
+1166275 value 0 4 =   (if x0.toNat < x2.toNat then (x0.toNat, 0)     else       if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 25
+1166299 value 0 4 =   (if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 256, 1)     else       if x0.toNat * x1.toNat % 4294967296 
+fnf of: ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+              ((4278190080 *
+                          (↑x1.toNat *
+                            ((4278190080 *
+                                      (↑x1.toNat *
+                                        ((4278190080 *
+                                                (↑x1.toNat *
+                                                  ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                                      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                                    4294967296)) +
+                                              ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                                            16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                                          4294967296)) +
+                                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                                  16711680 *
+                                    (↑x1.toNat * ↑x1.toNat *
+                                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                        4294967296)) +
+                                65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                              4294967296)) +
+                        ↑x1.toNat *
+                          (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256) +
+                      16711680 *
+                        (↑x1.toNat * ↑x1.toNat *
+                          ((4278190080 *
+                                  (↑x1.toNat *
+                                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                      4294967296)) +
+                                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                            4294967296)) +
+                    65280 *
+                      (↑x1.toNat * ↑x1.toNat * ↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                  255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296) +
+            (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256) +
+                255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              256 +
+          16711680 *
+            (↑x1.toNat *
+              ((4278190080 *
+                        (↑x1.toNat *
+                          ((4278190080 *
+                                  (↑x1.toNat *
+                                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                      4294967296)) +
+                                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                            4294967296)) +
+                      ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                    16711680 *
+                      (↑x1.toNat * ↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                  65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296)) +
+        65280 *
+          (↑x1.toNat * ↑x1.toNat *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296)) +
+      255 *
+        (↑x1.toNat * ↑x1.toNat * ↑x1.toNat *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296))
+omega 1565 ms ¬x2 ≤ (((((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+1166497 pc 268435476 steps 23
+1166501 pc 268435480 steps 24
+1166502 pc 268435484 steps 25
+1166506 pc 268435488 steps 26
+1166509 pc 268435492 steps 27
+fnf of: ¬x2.toNat ≤
+    (x1.toNat *
+          (x1.toNat *
+                (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>>
+                  8 %
+              4294967296) >>>
+            8 %
+        4294967296) >>>
+      8
+fnf goal: ¬-16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256 < ↑x2.toNat
+omega 1206 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+1167514 value 0 4 =   (if x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat then       (x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 429496
+fnf of: ¬x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+              ((4278190080 *
+                          (↑x1.toNat *
+                            ((4278190080 *
+                                      (↑x1.toNat *
+                                        ((4278190080 *
+                                                (↑x1.toNat *
+                                                  ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                                      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                                    4294967296)) +
+                                              ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                                            16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                                          4294967296)) +
+                                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                                  16711680 *
+                                    (↑x1.toNat * ↑x1.toNat *
+                                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                        4294967296)) +
+                                65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                              4294967296)) +
+                        ↑x1.toNat *
+                          (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256) +
+                      16711680 *
+                        (↑x1.toNat * ↑x1.toNat *
+                          ((4278190080 *
+                                  (↑x1.toNat *
+                                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                      4294967296)) +
+                                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                            4294967296)) +
+                    65280 *
+                      (↑x1.toNat * ↑x1.toNat * ↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                  255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296) +
+            (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256) +
+                255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              256 +
+          16711680 *
+            (↑x1.toNat *
+              ((4278190080 *
+                        (↑x1.toNat *
+                          ((4278190080 *
+                                  (↑x1.toNat *
+                                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                      4294967296)) +
+                                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                            4294967296)) +
+                      ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                    16711680 *
+                      (↑x1.toNat * ↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                  65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296)) +
+        65280 *
+          (↑x1.toNat * ↑x1.toNat *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296)) +
+      255 *
+        (↑x1.toNat * ↑x1.toNat * ↑x1.toNat *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296))
+omega 1637 ms ¬x2 ≤ (((((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+1168368 pc 268435496 steps 28
+1168372 pc 268435500 steps 29
+1168373 pc 0 steps 30
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+fnf of: False
+fnf goal: ¬-16777216 *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+      16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 1278 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+1168802 value 0 4 =   (if x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat then       (x0.toNat * x1.toNat % 429496
+fnf of: ¬x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+fnf goal: False
+omega 1324 ms False
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 u2 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat < x2.toNat ∨
+    x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+      x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+        x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+          x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat ∨
+            x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                          x1.toNat %
+                        4294967296 /
+                      256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat
+h✝³ : x2 ≤ x0
+h✝² : x2 ≤ (x0 * x1) >>> 8
+h✝¹ : x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+h✝ : x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+h : x2 ≤ ((((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+⊢ echo_count.contract.post
+      { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1, BitVec.setWidth 64 x2], regions := [] }
+      { ret := 5#64, regions := [] } =
+    true
+1169733 value 0 5 =   (if x0.toNat < x2.toNat then (x0.toNat, 0)     else       if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 25
+1169757 value 0 5 =   (if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 256, 1)     else       if x0.toNat * x1.toNat % 4294967296 
+fnf of: ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ¬-16777216 *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296) +
+          ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+        16711680 *
+          (↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 1221 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+1170036 value 0 4 =   (if         x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat %               4294967296 /    
+fnf of: ¬x1.toNat * (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256) % 4294967296 / 256) %
+        4294967296 /
+      256 <
+    x2.toNat
+fnf goal: ¬-16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256 < ↑x2.toNat
+omega 1262 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+1171028 value 0 5 =   (if x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat then       (x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 429496
+fnf of: ¬x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+fnf goal: ¬-16777216 *
+              ((4278190080 *
+                        (↑x1.toNat *
+                          ((4278190080 *
+                                  (↑x1.toNat *
+                                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                      4294967296)) +
+                                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                            4294967296)) +
+                      ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                    16711680 *
+                      (↑x1.toNat * ↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                  65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296) +
+            ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256 +
+          16711680 *
+            (↑x1.toNat *
+              ((4278190080 *
+                      (↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                  16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296)) +
+        65280 *
+          (↑x1.toNat * ↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 1338 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat %
+        4294967296 /
+      256 <
+    x2.toNat
+fnf of: x1.toNat * (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256) % 4294967296 / 256) %
+      4294967296 /
+    256 <
+  x2.toNat
+fnf goal: ¬-16777216 *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+      16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 1266 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+1172305 value 0 5 =   (if x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat then       (x0.toNat * x1.toNat % 429496
+fnf of: ¬x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+fnf goal: -16777216 *
+            ((4278190080 *
+                      (↑x1.toNat *
+                        ((4278190080 *
+                                (↑x1.toNat *
+                                  ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                    4294967296)) +
+                              ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                            16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                          4294967296)) +
+                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                  16711680 *
+                    (↑x1.toNat * ↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296) +
+          ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256 +
+        16711680 *
+          (↑x1.toNat *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296)) +
+      65280 *
+        (↑x1.toNat * ↑x1.toNat *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296)) +
+    255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+  ↑x2.toNat
+omega 1308 ms x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat %
+      4294967296 /
+    256 <
+  x2.toNat
+fnf goal: ¬-16777216 *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296) +
+          ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+        16711680 *
+          (↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 1334 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+1173649 value 0 5 =   (if         x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat %               4294967296 /    
+fnf of: ¬x1.toNat * (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256) % 4294967296 / 256) %
+        4294967296 /
+      256 <
+    x2.toNat
+fnf goal: ¬-16777216 *
+              ((4278190080 *
+                        (↑x1.toNat *
+                          ((4278190080 *
+                                  (↑x1.toNat *
+                                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                      4294967296)) +
+                                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                            4294967296)) +
+                      ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                    16711680 *
+                      (↑x1.toNat * ↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                  65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296) +
+            ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256 +
+          16711680 *
+            (↑x1.toNat *
+              ((4278190080 *
+                      (↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                  16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296)) +
+        65280 *
+          (↑x1.toNat * ↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 1264 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat %
+        4294967296 /
+      256 <
+    x2.toNat
+
+======
+1139433 pc 268435456 steps 0
+1139441 pc 268435460 steps 1
+fnf of: ¬x2.toNat ≤ x0.toNat
+fnf goal: ¬↑x2.toNat ≤ ↑x0.toNat
+omega 725 ms ¬x2 ≤ x0
+fnf of: x2.toNat ≤ x0.toNat
+fnf goal: ↑x2.toNat ≤ ↑x0.toNat
+omega 700 ms x2 ≤ x0
+1140967 pc 268435464 steps 2
+1140967 pc 268435472 steps 2
+1140970 pc 268435468 steps 3
+1140970 pc 268435476 steps 3
+1140971 pc 268435496 steps 4
+1140972 pc 268435480 steps 4
+1140973 pc 268435500 steps 5
+1140973 pc 0 steps 6
+1140974 pc 268435484 steps 5
+tt: too many input bits: x2.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+tt: too many input bits: BitVec.toNat b
+1140981 pc 268435488 steps 6
+fnf of: False
+1140984 pc 268435492 steps 7
+fnf of: ¬x2.toNat ≤ (x0.toNat * x1.toNat % 4294967296) >>> 8
+fnf goal: ¬↑x2.toNat ≤ -16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256
+omega 707 ms ¬x2 ≤ (x0 * x1) >>> 8
+fnf of: x2.toNat ≤ (x0.toNat * x1.toNat % 4294967296) >>> 8
+fnf goal: False
+omega 742 ms False
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 u2 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat < x2.toNat ∨
+    x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+      x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+        x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+          x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat ∨
+            x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                          x1.toNat %
+                        4294967296 /
+                      256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat
+h : ¬x2 ≤ x0
+⊢ echo_count.contract.post
+      { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1, BitVec.setWidth 64 x2], regions := [] }
+      { ret := 0#64, regions := [] } =
+    true
+1141765 value 0 0 =   (if x0.toNat < x2.toNat then (x0.toNat, 0)     else       if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 25
+fnf of: ¬x0.toNat < x2.toNat
+fnf goal: ↑x2.toNat ≤ -16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256
+omega 738 ms x2 ≤ (x0 * x1) >>> 8
+fnf goal: ¬↑x0.toNat < ↑x2.toNat
+omega 675 ms ¬x0.toNat < x2.toNat
+fnf of: x0.toNat < x2.toNat
+1142528 pc 268435496 steps 8
+1142531 pc 268435500 steps 9
+1142532 pc 0 steps 10
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x0.toNat
+tt: too many input bits: BitVec.toNat b
+fnf of: False
+fnf goal: ↑x0.toNat < ↑x2.toNat
+omega 704 ms x0.toNat < x2.toNat
+fnf goal: False
+omega 756 ms False
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 u2 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat < x2.toNat ∨
+    x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+      x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+        x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+          x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat ∨
+            x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                          x1.toNat %
+                        4294967296 /
+                      256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat
+h✝ : x2 ≤ x0
+h : ¬x2 ≤ (x0 * x1) >>> 8
+⊢ echo_count.contract.post
+      { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1, BitVec.setWidth 64 x2], regions := [] }
+      { ret := 1#64, regions := [] } =
+    true
+1143325 value 0 1 =   (if x0.toNat < x2.toNat then (x0.toNat, 0)     else       if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 25
+fnf of: ¬x2.toNat ≤ (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf of: ¬x0.toNat < x2.toNat
+fnf goal: ¬↑x0.toNat < ↑x2.toNat
+omega 702 ms ¬x0.toNat < x2.toNat
+1144044 value 0 1 =   (if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 256, 1)     else       if x0.toNat * x1.toNat % 4294967296 
+fnf of: ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+      16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 847 ms ¬x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: ¬-16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256 < ↑x2.toNat
+omega 743 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf of: x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ↑x2.toNat ≤
+  -16777216 *
+        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) + ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+          4294967296) +
+      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+    16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 857 ms x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+fnf of: ¬x2.toNat ≤ (x1.toNat * (t0.toNat % 4294967296) % 4294967296) >>> 8
+fnf goal: -16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256 < ↑x2.toNat
+omega 799 ms x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 * (↑x1.toNat * ↑(t0.toNat % 4294967296) / 4294967296) + ↑x1.toNat * ↑(t0.toNat % 4294967296) / 256
+omega 929 ms ¬x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (t0.toNat % 4294967296) % 4294967296) >>> 8
+fnf goal: ↑x2.toNat ≤ -16777216 * (↑x1.toNat * ↑(t0.toNat % 4294967296) / 4294967296) + ↑x1.toNat * ↑(t0.toNat % 4294967296) / 256
+omega 845 ms x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+loop 268435476: no summary: a condition on data: x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+1146968 pc 268435476 steps 8
+1146974 pc 268435480 steps 9
+1146975 pc 268435484 steps 10
+1146979 pc 268435488 steps 11
+1146982 pc 268435492 steps 12
+fnf of: ¬x2.toNat ≤ (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+      16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 902 ms ¬x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: ↑x2.toNat ≤
+  -16777216 *
+        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) + ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+          4294967296) +
+      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+    16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 950 ms x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+1149075 pc 268435496 steps 13
+1149079 pc 268435500 steps 14
+1149080 pc 0 steps 15
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x0.toNat
+fnf of: False
+fnf of: ¬x2.toNat ≤ (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: False
+omega 986 ms False
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 u2 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat < x2.toNat ∨
+    x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+      x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+        x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+          x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat ∨
+            x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                          x1.toNat %
+                        4294967296 /
+                      256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat
+h✝¹ : x2 ≤ x0
+h✝ : x2 ≤ (x0 * x1) >>> 8
+h : ¬x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+⊢ echo_count.contract.post
+      { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1, BitVec.setWidth 64 x2], regions := [] }
+      { ret := 2#64, regions := [] } =
+    true
+1150103 value 0 2 =   (if x0.toNat < x2.toNat then (x0.toNat, 0)     else       if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 25
+fnf of: ¬x0.toNat < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296) +
+          ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+        16711680 *
+          (↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1100 ms ¬x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: ¬↑x0.toNat < ↑x2.toNat
+omega 875 ms ¬x0.toNat < x2.toNat
+1150997 value 0 2 =   (if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 256, 1)     else       if x0.toNat * x1.toNat % 4294967296 
+fnf of: ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ↑x2.toNat ≤
+  -16777216 *
+          ((4278190080 *
+                  (↑x1.toNat *
+                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                      4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+      16711680 *
+        (↑x1.toNat *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296)) +
+    65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1148 ms x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+fnf of: ¬x2.toNat ≤ (x1.toNat * (t0.toNat % 4294967296) % 4294967296) >>> 8
+fnf goal: ¬-16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256 < ↑x2.toNat
+omega 915 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+1151923 value 0 2 =   (if x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat then       (x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 429496
+fnf of: ¬x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 * (↑x1.toNat * ↑(t0.toNat % 4294967296) / 4294967296) + ↑x1.toNat * ↑(t0.toNat % 4294967296) / 256
+omega 1089 ms ¬x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (t0.toNat % 4294967296) % 4294967296) >>> 8
+fnf goal: ¬-16777216 *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+      16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 913 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf of: x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+fnf goal: ↑x2.toNat ≤ -16777216 * (↑x1.toNat * ↑(t0.toNat % 4294967296) / 4294967296) + ↑x1.toNat * ↑(t0.toNat % 4294967296) / 256
+omega 1061 ms x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+loop 268435476: no summary: a condition on data: x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+1153677 pc 268435476 steps 13
+1153681 pc 268435480 steps 14
+1153683 pc 268435484 steps 15
+1153686 pc 268435488 steps 16
+1153689 pc 268435492 steps 17
+fnf of: ¬x2.toNat ≤ (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: -16777216 *
+        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) + ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+          4294967296) +
+      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+    16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+  ↑x2.toNat
+omega 893 ms x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296) +
+          ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+        16711680 *
+          (↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1195 ms ¬x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8
+fnf goal: ↑x2.toNat ≤
+  -16777216 *
+          ((4278190080 *
+                  (↑x1.toNat *
+                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                      4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+      16711680 *
+        (↑x1.toNat *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296)) +
+    65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1160 ms x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+1156380 pc 268435496 steps 18
+1156383 pc 268435500 steps 19
+1156384 pc 0 steps 20
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+fnf of: False
+fnf of: ¬x2.toNat ≤
+    (x1.toNat *
+          (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8 %
+        4294967296) >>>
+      8
+fnf goal: False
+omega 1128 ms False
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 u2 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat < x2.toNat ∨
+    x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+      x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+        x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+          x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat ∨
+            x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                          x1.toNat %
+                        4294967296 /
+                      256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat
+h✝² : x2 ≤ x0
+h✝¹ : x2 ≤ (x0 * x1) >>> 8
+h✝ : x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+h : ¬x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+⊢ echo_count.contract.post
+      { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1, BitVec.setWidth 64 x2], regions := [] }
+      { ret := 3#64, regions := [] } =
+    true
+1157551 value 0 3 =   (if x0.toNat < x2.toNat then (x0.toNat, 0)     else       if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 25
+fnf of: ¬x0.toNat < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+              ((4278190080 *
+                        (↑x1.toNat *
+                          ((4278190080 *
+                                  (↑x1.toNat *
+                                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                      4294967296)) +
+                                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                            4294967296)) +
+                      ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                    16711680 *
+                      (↑x1.toNat * ↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                  65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296) +
+            ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256 +
+          16711680 *
+            (↑x1.toNat *
+              ((4278190080 *
+                      (↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                  16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296)) +
+        65280 *
+          (↑x1.toNat * ↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1295 ms ¬x2 ≤ ((((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+fnf of: x2.toNat ≤
+  (x1.toNat * (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8 %
+      4294967296) >>>
+    8
+fnf goal: ¬↑x0.toNat < ↑x2.toNat
+omega 967 ms ¬x0.toNat < x2.toNat
+1158539 value 0 3 =   (if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 256, 1)     else       if x0.toNat * x1.toNat % 4294967296 
+fnf of: ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ↑x2.toNat ≤
+  -16777216 *
+            ((4278190080 *
+                      (↑x1.toNat *
+                        ((4278190080 *
+                                (↑x1.toNat *
+                                  ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                    4294967296)) +
+                              ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                            16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                          4294967296)) +
+                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                  16711680 *
+                    (↑x1.toNat * ↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296) +
+          ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256 +
+        16711680 *
+          (↑x1.toNat *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296)) +
+      65280 *
+        (↑x1.toNat * ↑x1.toNat *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296)) +
+    255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1313 ms x2 ≤ ((((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+fnf of: ¬x2.toNat ≤ (x1.toNat * (t0.toNat % 4294967296) % 4294967296) >>> 8
+fnf goal: ¬-16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256 < ↑x2.toNat
+omega 1025 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+1159574 value 0 3 =   (if x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat then       (x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 429496
+fnf of: ¬x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 * (↑x1.toNat * ↑(t0.toNat % 4294967296) / 4294967296) + ↑x1.toNat * ↑(t0.toNat % 4294967296) / 256
+omega 1279 ms ¬x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+fnf of: x2.toNat ≤ (x1.toNat * (t0.toNat % 4294967296) % 4294967296) >>> 8
+fnf goal: ¬-16777216 *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+      16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 1032 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+1160616 value 0 3 =   (if x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat then       (x0.toNat * x1.toNat % 429496
+fnf of: ¬x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+fnf goal: ↑x2.toNat ≤ -16777216 * (↑x1.toNat * ↑(t0.toNat % 4294967296) / 4294967296) + ↑x1.toNat * ↑(t0.toNat % 4294967296) / 256
+omega 1275 ms x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+fnf goal: ¬-16777216 *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296) +
+          ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+        16711680 *
+          (↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 1121 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf of: x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+loop 268435476: no summary: a condition on data: x2 ≤ (BitVec.setWidth 32 t0 * x1) >>> 8
+1161783 pc 268435476 steps 18
+1161788 pc 268435480 steps 19
+1161789 pc 268435484 steps 20
+1161794 pc 268435488 steps 21
+1161797 pc 268435492 steps 22
+fnf of: ¬x2.toNat ≤
+    (x1.toNat *
+          (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8 %
+        4294967296) >>>
+      8
+fnf goal: -16777216 *
+          ((4278190080 *
+                  (↑x1.toNat *
+                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                      4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+      16711680 *
+        (↑x1.toNat *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296)) +
+    65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+  ↑x2.toNat
+omega 1081 ms x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+              ((4278190080 *
+                        (↑x1.toNat *
+                          ((4278190080 *
+                                  (↑x1.toNat *
+                                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                      4294967296)) +
+                                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                            4294967296)) +
+                      ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                    16711680 *
+                      (↑x1.toNat * ↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                  65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296) +
+            ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256 +
+          16711680 *
+            (↑x1.toNat *
+              ((4278190080 *
+                      (↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                  16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296)) +
+        65280 *
+          (↑x1.toNat * ↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1357 ms ¬x2 ≤ ((((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+fnf of: x2.toNat ≤
+  (x1.toNat * (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>> 8 %
+      4294967296) >>>
+    8
+fnf goal: ↑x2.toNat ≤
+  -16777216 *
+            ((4278190080 *
+                      (↑x1.toNat *
+                        ((4278190080 *
+                                (↑x1.toNat *
+                                  ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                    4294967296)) +
+                              ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                            16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                          4294967296)) +
+                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                  16711680 *
+                    (↑x1.toNat * ↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296) +
+          ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256 +
+        16711680 *
+          (↑x1.toNat *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296)) +
+      65280 *
+        (↑x1.toNat * ↑x1.toNat *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296)) +
+    255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))
+omega 1405 ms x2 ≤ ((((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+1164907 pc 268435496 steps 23
+1164910 pc 268435500 steps 24
+1164911 pc 0 steps 25
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+fnf of: False
+fnf of: ¬x2.toNat ≤
+    (x1.toNat *
+          (x1.toNat *
+                (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>>
+                  8 %
+              4294967296) >>>
+            8 %
+        4294967296) >>>
+      8
+fnf goal: False
+omega 1326 ms False
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 u2 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat < x2.toNat ∨
+    x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+      x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+        x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+          x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat ∨
+            x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                          x1.toNat %
+                        4294967296 /
+                      256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat
+h✝³ : x2 ≤ x0
+h✝² : x2 ≤ (x0 * x1) >>> 8
+h✝¹ : x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+h✝ : x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+h : ¬x2 ≤ ((((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+⊢ echo_count.contract.post
+      { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1, BitVec.setWidth 64 x2], regions := [] }
+      { ret := 4#64, regions := [] } =
+    true
+1166275 value 0 4 =   (if x0.toNat < x2.toNat then (x0.toNat, 0)     else       if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 25
+1166299 value 0 4 =   (if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 256, 1)     else       if x0.toNat * x1.toNat % 4294967296 
+fnf of: ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+              ((4278190080 *
+                          (↑x1.toNat *
+                            ((4278190080 *
+                                      (↑x1.toNat *
+                                        ((4278190080 *
+                                                (↑x1.toNat *
+                                                  ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                                      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                                    4294967296)) +
+                                              ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                                            16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                                          4294967296)) +
+                                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                                  16711680 *
+                                    (↑x1.toNat * ↑x1.toNat *
+                                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                        4294967296)) +
+                                65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                              4294967296)) +
+                        ↑x1.toNat *
+                          (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256) +
+                      16711680 *
+                        (↑x1.toNat * ↑x1.toNat *
+                          ((4278190080 *
+                                  (↑x1.toNat *
+                                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                      4294967296)) +
+                                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                            4294967296)) +
+                    65280 *
+                      (↑x1.toNat * ↑x1.toNat * ↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                  255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296) +
+            (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256) +
+                255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              256 +
+          16711680 *
+            (↑x1.toNat *
+              ((4278190080 *
+                        (↑x1.toNat *
+                          ((4278190080 *
+                                  (↑x1.toNat *
+                                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                      4294967296)) +
+                                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                            4294967296)) +
+                      ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                    16711680 *
+                      (↑x1.toNat * ↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                  65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296)) +
+        65280 *
+          (↑x1.toNat * ↑x1.toNat *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296)) +
+      255 *
+        (↑x1.toNat * ↑x1.toNat * ↑x1.toNat *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296))
+omega 1565 ms ¬x2 ≤ (((((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+1166497 pc 268435476 steps 23
+1166501 pc 268435480 steps 24
+1166502 pc 268435484 steps 25
+1166506 pc 268435488 steps 26
+1166509 pc 268435492 steps 27
+fnf of: ¬x2.toNat ≤
+    (x1.toNat *
+          (x1.toNat *
+                (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296) >>> 8 % 4294967296) >>> 8 % 4294967296) >>>
+                  8 %
+              4294967296) >>>
+            8 %
+        4294967296) >>>
+      8
+fnf goal: ¬-16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256 < ↑x2.toNat
+omega 1206 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+1167514 value 0 4 =   (if x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat then       (x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 429496
+fnf of: ¬x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+fnf goal: ¬↑x2.toNat ≤
+    -16777216 *
+              ((4278190080 *
+                          (↑x1.toNat *
+                            ((4278190080 *
+                                      (↑x1.toNat *
+                                        ((4278190080 *
+                                                (↑x1.toNat *
+                                                  ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                                      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                                    4294967296)) +
+                                              ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                                            16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                                          4294967296)) +
+                                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                                  16711680 *
+                                    (↑x1.toNat * ↑x1.toNat *
+                                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                        4294967296)) +
+                                65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                              4294967296)) +
+                        ↑x1.toNat *
+                          (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256) +
+                      16711680 *
+                        (↑x1.toNat * ↑x1.toNat *
+                          ((4278190080 *
+                                  (↑x1.toNat *
+                                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                      4294967296)) +
+                                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                            4294967296)) +
+                    65280 *
+                      (↑x1.toNat * ↑x1.toNat * ↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                  255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296) +
+            (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256) +
+                255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              256 +
+          16711680 *
+            (↑x1.toNat *
+              ((4278190080 *
+                        (↑x1.toNat *
+                          ((4278190080 *
+                                  (↑x1.toNat *
+                                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                      4294967296)) +
+                                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                            4294967296)) +
+                      ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                    16711680 *
+                      (↑x1.toNat * ↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                  65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296)) +
+        65280 *
+          (↑x1.toNat * ↑x1.toNat *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296)) +
+      255 *
+        (↑x1.toNat * ↑x1.toNat * ↑x1.toNat *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296))
+omega 1637 ms ¬x2 ≤ (((((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+1168368 pc 268435496 steps 28
+1168372 pc 268435500 steps 29
+1168373 pc 0 steps 30
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+tt: too many input bits: x2.toNat
+fnf of: False
+fnf goal: ¬-16777216 *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+      16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 1278 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+1168802 value 0 4 =   (if x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat then       (x0.toNat * x1.toNat % 429496
+fnf of: ¬x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+fnf goal: False
+omega 1324 ms False
+post goal case refine_2
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 x1 x2 : BitVec 32
+hE : E.Ok image [(b, 8192)]
+u0 u1 u2 : BitVec 32
+hbd : BitVec.toNat b + 8192 < 2 ^ 64
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+hpre :
+  x0.toNat < x2.toNat ∨
+    x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+      x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+        x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat ∨
+          x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat ∨
+            x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 *
+                          x1.toNat %
+                        4294967296 /
+                      256 *
+                    x1.toNat %
+                  4294967296 /
+                256 <
+              x2.toNat
+h✝³ : x2 ≤ x0
+h✝² : x2 ≤ (x0 * x1) >>> 8
+h✝¹ : x2 ≤ ((x0 * x1) >>> 8 * x1) >>> 8
+h✝ : x2 ≤ (((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+h : x2 ≤ ((((x0 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8 * x1) >>> 8
+⊢ echo_count.contract.post
+      { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1, BitVec.setWidth 64 x2], regions := [] }
+      { ret := 5#64, regions := [] } =
+    true
+1169733 value 0 5 =   (if x0.toNat < x2.toNat then (x0.toNat, 0)     else       if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 25
+1169757 value 0 5 =   (if x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat then (x0.toNat * x1.toNat % 4294967296 / 256, 1)     else       if x0.toNat * x1.toNat % 4294967296 
+fnf of: ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+fnf goal: ¬-16777216 *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296) +
+          ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+        16711680 *
+          (↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 1221 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+1170036 value 0 4 =   (if         x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat %               4294967296 /    
+fnf of: ¬x1.toNat * (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256) % 4294967296 / 256) %
+        4294967296 /
+      256 <
+    x2.toNat
+fnf goal: ¬-16777216 * (↑x0.toNat * ↑x1.toNat / 4294967296) + ↑x0.toNat * ↑x1.toNat / 256 < ↑x2.toNat
+omega 1262 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 < x2.toNat
+1171028 value 0 5 =   (if x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat then       (x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 429496
+fnf of: ¬x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+fnf goal: ¬-16777216 *
+              ((4278190080 *
+                        (↑x1.toNat *
+                          ((4278190080 *
+                                  (↑x1.toNat *
+                                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                      4294967296)) +
+                                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                            4294967296)) +
+                      ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                    16711680 *
+                      (↑x1.toNat * ↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                  65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296) +
+            ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256 +
+          16711680 *
+            (↑x1.toNat *
+              ((4278190080 *
+                      (↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                  16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296)) +
+        65280 *
+          (↑x1.toNat * ↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 1338 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat %
+        4294967296 /
+      256 <
+    x2.toNat
+fnf of: x1.toNat * (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256) % 4294967296 / 256) %
+      4294967296 /
+    256 <
+  x2.toNat
+fnf goal: ¬-16777216 *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296) +
+        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256 +
+      16711680 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 1266 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+1172305 value 0 5 =   (if x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat then       (x0.toNat * x1.toNat % 429496
+fnf of: ¬x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256) % 4294967296 / 256 < x2.toNat
+fnf goal: -16777216 *
+            ((4278190080 *
+                      (↑x1.toNat *
+                        ((4278190080 *
+                                (↑x1.toNat *
+                                  ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                      ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                    4294967296)) +
+                              ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                            16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                          4294967296)) +
+                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                  16711680 *
+                    (↑x1.toNat * ↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296) +
+          ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256 +
+        16711680 *
+          (↑x1.toNat *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296)) +
+      65280 *
+        (↑x1.toNat * ↑x1.toNat *
+          ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+              ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+            4294967296)) +
+    255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+  ↑x2.toNat
+omega 1308 ms x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat %
+      4294967296 /
+    256 <
+  x2.toNat
+fnf goal: ¬-16777216 *
+            ((4278190080 *
+                    (↑x1.toNat *
+                      ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                          ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                        4294967296)) +
+                  ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+              4294967296) +
+          ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256 +
+        16711680 *
+          (↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      65280 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 1334 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 < x2.toNat
+1173649 value 0 5 =   (if         x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat %               4294967296 /    
+fnf of: ¬x1.toNat * (x1.toNat * (x1.toNat * (x0.toNat * x1.toNat % 4294967296 / 256) % 4294967296 / 256) % 4294967296 / 256) %
+        4294967296 /
+      256 <
+    x2.toNat
+fnf goal: ¬-16777216 *
+              ((4278190080 *
+                        (↑x1.toNat *
+                          ((4278190080 *
+                                  (↑x1.toNat *
+                                    ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                                        ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                                      4294967296)) +
+                                ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                              16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                            4294967296)) +
+                      ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) +
+                    16711680 *
+                      (↑x1.toNat * ↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                  65280 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296) +
+            ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) / 256) / 256 +
+          16711680 *
+            (↑x1.toNat *
+              ((4278190080 *
+                      (↑x1.toNat *
+                        ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                            ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+                          4294967296)) +
+                    ↑x1.toNat * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256) / 256) +
+                  16711680 * (↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296))) /
+                4294967296)) +
+        65280 *
+          (↑x1.toNat * ↑x1.toNat *
+            ((4278190080 * (↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) +
+                ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 256)) /
+              4294967296)) +
+      255 * (↑x1.toNat * ↑x1.toNat * ↑x1.toNat * (↑x1.toNat * ↑x0.toNat / 4294967296)) <
+    ↑x2.toNat
+omega 1264 ms ¬x0.toNat * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat % 4294967296 / 256 * x1.toNat %
+        4294967296 /
+      256 <
+    x2.toNat

@@ -1,0 +1,12 @@
+169742 pc 268435456 steps 0
+169751 pc 268435460 steps 1
+169753 pc 268435464 steps 2
+fnf of: ¬x0.toNat >>> 30 < 3
+fnf goal: ¬↑x0.toNat / 1073741824 < 3
+
+======
+169742 pc 268435456 steps 0
+169751 pc 268435460 steps 1
+169753 pc 268435464 steps 2
+fnf of: ¬x0.toNat >>> 30 < 3
+fnf goal: ¬↑x0.toNat / 1073741824 < 3
