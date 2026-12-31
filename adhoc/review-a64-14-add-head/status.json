@@ -1,0 +1,34 @@
+{
+ "name": "review-a64-14-add-head",
+ "tool": "arm2lean",
+ "tool_commit": "d68fc6d1d1d055c3cc695babcb9f6fc8d3fed699",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "v_add"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 13.0,
+ "lines_total": 1,
+ "output_bytes_total": 72,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2330,
+ "cgroup_peak_mb": 2395,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "rows.txt",
+  "v_add.out"
+ ],
+ "files_skipped": [],
+ "run_id": 53038138564,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53038138564",
+ "runner_result": "success"
+}
