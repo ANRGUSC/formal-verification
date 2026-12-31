@@ -1,0 +1,33 @@
+{
+ "name": "rv-d45b-e5",
+ "tool": "rv2lean",
+ "tool_commit": "f86b4ce05dfdda33ddec1c4ef0f57b41c471dca5",
+ "script": "scratch/rounds.sh",
+ "stage": "script",
+ "args": [
+  "decay"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 280.6,
+ "lines_total": 1,
+ "output_bytes_total": 105,
+ "memory_limit_mb": 6144,
+ "peak_mb": 350,
+ "cgroup_peak_mb": 466,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 1,
+ "files": [
+  "decay.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53052071961,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53052071961",
+ "runner_result": "success"
+}
