@@ -17,6 +17,7 @@ rustup default 1.100.1
 rustup target add --toolchain 1.100.1 ${target[$tool]}
 python3 -m venv /home/claude/run/venv
 /home/claude/run/venv/bin/pip install -q "${py[@]}"
-{ echo /usr/lib/llvm-18/bin; echo "$bin"; echo /home/claude/run/venv/bin; } >> "$GITHUB_PATH"
+# the last line is searched first. Lean brings a clang of its own without headers, so LLVM 18 comes before it
+{ echo "$bin"; echo /home/claude/run/venv/bin; echo /usr/lib/llvm-18/bin; } >> "$GITHUB_PATH"
 { echo "CLANG=/usr/bin/clang-18"; echo "LLD=/usr/bin/ld.lld-18"; echo "CC2LEAN_COHORT=/home/claude/cohort/dev-v1"; echo "CC2LEAN_SRC=/home/claude/cohort/src"; echo PYTHONDONTWRITEBYTECODE=1; } >> "$GITHUB_ENV"
 clang-18 --version | head -1; ld.lld-18 --version; rustc -V; "$bin/lean" --version; node --version; lscpu | grep -E "Model name|^CPU\(s\)|Thread|Core"; free -m | sed -n 2p
