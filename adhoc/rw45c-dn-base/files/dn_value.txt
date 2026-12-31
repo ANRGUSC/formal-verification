@@ -1,0 +1,17 @@
+{"id": "K", "sha256": "cbc9749bb76c7b7f7be23f472f800c0cd66d1b34f66fea6109708968443cb1a8", "label": "start-data", "cause": "", "seconds": 2.8, "cpu": 2.9, "rss_mb": 1951.0078125, "all_lengths": false, "axioms": ["Classical.choice", "Quot.sound", "propext"], "premises": ["the data segments are in memory as in the file, which an earlier call or the host can change"], "written": []}
+proved P_K: 20 cases, 913 ms before the kernel is done
+assumes the start values of globals [], data segments: true
+steps [(bounds, (9, 0)), (simpTarget, (7, 16)), (facts, (9, 1)), (leaf, (7, 32)), (hyps, (16, 58)), (kernel case, (7, 0)), (absurdQ, (8, 2)), (finish, (7, 43)), (kernel run, (7, 0)), (simpHyps, (7, 0)), (normalize, (7, 15)), (search, (10, 1))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: true
+note any contents of the data segments: leaves 1, only steer: false
+steps [(bounds, (19, 1)), (absurdQ, (18, 8)), (kernel case, (18, 4)), (splitGoal, (1, 21)), (allExcluded, (1, 0)), (condNorm, (1, 5)), (facts, (19, 1)), (simpTarget, (18, 90)), (hyps, (37, 160)), (leaf, (18, 159)), (exfalso, (1, 2)), (kernel run, (18, 2)), (finish, (18, 203)), (normalize, (18, 37)), (simpHyps, (18, 0)), (lastAbsurd, (1, 14)), (search, (20, 1))]
+note split [Wasm2Lean.Contract.Want.scalar 0] (bad 1, leaves 2)
+note time leaf 43 ms
+note time finish 59 ms

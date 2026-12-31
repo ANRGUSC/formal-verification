@@ -1,0 +1,43 @@
+{
+ "name": "rw45c-dn-base",
+ "tool": "wasm2lean",
+ "tool_commit": "2d588ff9c9c46b435922a96f64f0c9cbb58938fb",
+ "script": "scratch/run.sh",
+ "stage": "script",
+ "args": [
+  "dn_small",
+  "dn_steer",
+  "dn_ranges",
+  "dn_large",
+  "dn_rel",
+  "dn_value"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 27.1,
+ "lines_total": 6,
+ "output_bytes_total": 271,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1021,
+ "cgroup_peak_mb": 1085,
+ "oom_kills": 0,
+ "lines_left_out": 6,
+ "lines_published": 1,
+ "files": [
+  "dn_large.txt",
+  "dn_ranges.txt",
+  "dn_rel.txt",
+  "dn_small.txt",
+  "dn_steer.txt",
+  "dn_value.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53002861622,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53002861622",
+ "runner_result": "success"
+}
