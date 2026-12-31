@@ -1,0 +1,31 @@
+{
+ "name": "ci-adhoc-t4-memory-a",
+ "tool": "cortexm2lean",
+ "tool_commit": "f6e9d99799da11acaf90fb718b1bb1419153aa38",
+ "script": "scratch/ci-adhoc/limits.sh",
+ "stage": "script",
+ "args": [
+  "memory"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 2.7,
+ "lines_total": 69,
+ "output_bytes_total": 1720,
+ "memory_limit_mb": 6144,
+ "peak_mb": 5334,
+ "cgroup_peak_mb": 6144,
+ "oom_kills": 1,
+ "lines_left_out": 65,
+ "lines_published": 7,
+ "files": [],
+ "files_skipped": [],
+ "run_id": 52935831153,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52935831153",
+ "runner_result": "success"
+}
