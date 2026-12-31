@@ -1,0 +1,42 @@
+a_ok armv7m unconditional |  | 7.4 1655 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 3 values 3 loopsum 0
+a_entry_bad armv7m inconclusive | contract goal not solved | 8.2 1575  
+    blocks 3 values 7 loopsum 0
+     path end, table route true: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :   ∀ (k :
+     path end, table route false: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :   ∀ (k 
+     end: /tmp/tmp.89CdmGhF0a/a_entry_bad/Proof/Image_meets.lean:10:73: error: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 → b + BitVec.ofNat 32 k
+a_short_bad armv7m inconclusive | contract goal not solved | 18.5 1575  
+    blocks 3 values 9 loopsum 0
+     path end, table route true: not solved: case refine_3.isFalse b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : 
+     path end, table route false: not solved: case refine_3.isFalse b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :
+     end: /tmp/tmp.89CdmGhF0a/a_short_bad/Proof/Image_meets.lean:10:73: error: not solved: case refine_3.isFalse b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 → b + BitVec.of
+a_long_bad armv7m inconclusive | contract goal not solved | 2.1 1580  
+    blocks 2 values 4 loopsum 0
+     path end, table route false: not solved: case refine_3.isTrue b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : 
+     path end, table route true: no goal about a long table
+     end: /tmp/tmp.89CdmGhF0a/a_long_bad/Proof/Image_meets.lean:10:72: error: not solved: case refine_3.isTrue b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 → b + BitVec.ofNa
+a_top_bad armv7m contradicted |  | 1.9 1552 fails ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 0 values 6 loopsum 0
+     path end, table route false: not solved: case refine_3.isTrue b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : 
+     path end, table route true: no goal about a long table
+     end: /tmp/tmp.89CdmGhF0a/a_top_bad/Proof/Image_meets.lean:10:71: error: not solved: case refine_3.isTrue b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 → b + BitVec.ofNat
+a_next_bad armv7m inconclusive | contract goal not solved | 8.2 1648  
+    blocks 3 values 5 loopsum 0
+     path end, table route true: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :   ∀ (k :
+     path end, table route false: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :   ∀ (k 
+     end: /tmp/tmp.89CdmGhF0a/a_next_bad/Proof/Image_meets.lean:10:72: error: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 → b + BitVec.ofNat 32 k 
+a_next_ok armv7m unconditional |  | 8.3 1654 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 3 values 1 loopsum 0
+a_end_bad armv7m inconclusive | load from a table at an unknown index | 2.2 1555  
+    blocks 0 values 4 loopsum 0
+     end: /tmp/tmp.89CdmGhF0a/a_end_bad/Proof/Image_meets.lean:10:71: error: at 134217746#32: table load from x0 <<< 1 + 134217752#32 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 
+a_wild2_bad armv7m inconclusive | access that could not be placed | 1.8 1558  
+    blocks 2 values 1 loopsum 0
+     end: /tmp/tmp.89CdmGhF0a/a_wild2_bad/Proof/Image_meets.lean:10:73: error: at 134217754#32: load from 3892314144#32, outside the segments b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 →
+s_ok armv7m unconditional |  | 14.4 1802 meets ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 4 values 3 loopsum 0
+s_bad armv7m contradicted |  | 3.8 1575 fails ['Classical.choice', 'Quot.sound', 'propext']
+    blocks 4 values 7 loopsum 0
+     path end, table route true: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :   ∀ (k :
+     path end, table route false: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign :   ∀ (k 
+     end: /tmp/tmp.89CdmGhF0a/s_bad/Proof/Image_meets.lean:10:67: error: not solved: case refine_3 b : Word E : CortexM.Prove.Env r : Reg → Word f : Flags fS : Nat → Byte hb : (BitVec.toNat b + 8192) % 8 = 0 x0 : BitVec 32 hE : E.Ok image [(b, 8192)] hbd : BitVec.toNat b + 8192 < 2 ^ 32 halign : ∀ (k : Nat), (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧ (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧ (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3
