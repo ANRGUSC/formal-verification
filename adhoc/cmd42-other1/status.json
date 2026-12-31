@@ -1,0 +1,35 @@
+{
+ "name": "cmd42-other1",
+ "tool": "cortexm2lean",
+ "tool_commit": "3fc3330c4dfe9097bf7be70dcf588124c2b35a09",
+ "script": "scratch/other.sh",
+ "stage": "script",
+ "args": [
+  "armv6m",
+  "D42",
+  "D48"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 385.6,
+ "lines_total": 2,
+ "output_bytes_total": 112,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2560,
+ "cgroup_peak_mb": 2813,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "s.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53025327042,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53025327042",
+ "runner_result": "success"
+}
