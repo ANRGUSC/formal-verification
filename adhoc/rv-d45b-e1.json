@@ -1,0 +1,17 @@
+{
+ "tool": "rv2lean",
+ "commit": "16960735e804ae11be6985d1725eb209f13d656f",
+ "script": "scratch/rounds.sh",
+ "args": [
+  "basin",
+  "kiln",
+  "crest",
+  "ridge",
+  "clamp",
+  "later",
+  "leak",
+  "valve"
+ ],
+ "build": true,
+ "minutes": 20
+}
