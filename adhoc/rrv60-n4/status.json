@@ -1,0 +1,37 @@
+{
+ "name": "rrv60-n4",
+ "tool": "rv2lean",
+ "tool_commit": "a86fd1534e2815020f07d2be376e813fd934d927",
+ "script": "scratch/loops.sh",
+ "stage": "script",
+ "args": [
+  "pennant",
+  "blind",
+  "badge",
+  "shift",
+  "endless"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 211.3,
+ "lines_total": 40,
+ "output_bytes_total": 1535,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3832,
+ "cgroup_peak_mb": 4448,
+ "oom_kills": 0,
+ "lines_left_out": 37,
+ "lines_published": 5,
+ "files": [
+  "loops.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53011370542,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53011370542",
+ "runner_result": "success"
+}
