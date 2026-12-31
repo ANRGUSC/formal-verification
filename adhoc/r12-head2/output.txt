@@ -1,0 +1,9 @@
+head2 long_all_600 unconditional 17.7
+head2 long_cond_600 unconditional 17.1
+head2 long_coat_600 unconditional 37.2
+head2 long_all_1200 unconditional 54.9
+head2 long_cond_1200 unconditional 54.8
+head2 long_coat_1200 unconditional 101.3
+head2 long_all_1900 unconditional 133.1
+head2 long_cond_1900 unconditional 133.4
+[1 lines with terms left out]

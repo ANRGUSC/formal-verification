@@ -1,0 +1,43 @@
+{
+ "name": "r12-head2",
+ "tool": "arm2lean",
+ "tool_commit": "278b1055b56ca1426755f89aa999230c9d72be35",
+ "script": "scratch/r12/run.sh",
+ "stage": "script",
+ "args": [
+  "head2",
+  "-",
+  "long_all_600",
+  "long_cond_600",
+  "long_coat_600",
+  "long_all_1200",
+  "long_cond_1200",
+  "long_coat_1200",
+  "long_all_1900",
+  "long_cond_1900",
+  "long_all_3500"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 688.7,
+ "lines_total": 9,
+ "output_bytes_total": 356,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3532,
+ "cgroup_peak_mb": 3633,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 9,
+ "files": [
+  "head2.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53054103620,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53054103620",
+ "runner_result": "success"
+}
