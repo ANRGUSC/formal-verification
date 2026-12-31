@@ -1,0 +1,38 @@
+{
+ "name": "rvf-base",
+ "tool": "rv2lean",
+ "tool_commit": "89aaedbe4750fc49557feeca24e908115bb898b6",
+ "script": "scratch/ctl.sh",
+ "stage": "script",
+ "args": [
+  "plain",
+  "pennant",
+  "blind"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 165.7,
+ "lines_total": 2,
+ "output_bytes_total": 95,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4646,
+ "cgroup_peak_mb": 5103,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 2,
+ "files": [
+  "plain-blind.json",
+  "plain-blind.txt",
+  "plain-pennant.json",
+  "plain-pennant.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53008935207,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53008935207",
+ "runner_result": "success"
+}
