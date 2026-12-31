@@ -1,0 +1,40 @@
+loop3_ok armv6m exit 0 seconds 9
+[2 lines with terms left out]
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+loop3_ok armv7m exit 0 seconds 9
+[2 lines with terms left out]
+meets; no data; Classical.choice, Quot.sound, propext
+callable; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+loop3_bad armv6m exit 1 seconds 7
+[4 lines with terms left out]
+fails; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+loop3_bad armv7m exit 1 seconds 8
+[4 lines with terms left out]
+fails; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+loopn_ok armv6m exit 1 seconds 286
+Image_fails.lean:10: error: no counterexample at the edges of the types
+[2 lines with terms left out]
+----
+loopn_ok armv7m exit 1 seconds 287
+Image_fails.lean:10: error: no counterexample at the edges of the types
+[2 lines with terms left out]
+----
+loopn_bad armv6m exit 1 seconds 289
+[1 lines with terms left out]
+fails; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
+loopn_bad armv7m exit 1 seconds 289
+[1 lines with terms left out]
+fails; no data; Classical.choice, Quot.sound, propext
+[1 lines with terms left out]
+----
