@@ -1,0 +1,102 @@
+{
+ "id": "D01",
+ "params": [
+  {
+   "name": "seed",
+   "kind": "u32"
+  },
+  {
+   "name": "cur",
+   "kind": "u32"
+  },
+  {
+   "name": "init",
+   "kind": "u8"
+  },
+  {
+   "name": "wait",
+   "kind": "u8"
+  },
+  {
+   "name": "other",
+   "kind": "u32"
+  },
+  {
+   "name": "fd",
+   "kind": "i32"
+  },
+  {
+   "name": "nread",
+   "kind": "i32"
+  },
+  {
+   "name": "sec",
+   "kind": "u64"
+  },
+  {
+   "name": "usec",
+   "kind": "u32"
+  },
+  {
+   "name": "pid",
+   "kind": "u32"
+  },
+  {
+   "name": "data",
+   "kind": "region",
+   "mode": "in"
+  },
+  {
+   "name": "out",
+   "kind": "region",
+   "mode": "inout"
+  }
+ ],
+ "returns": "u32",
+ "include": [
+  "src",
+  "android",
+  "@/include"
+ ],
+ "defines": [
+  "HAVE_STDINT_H",
+  "USE_URANDOM",
+  "HAVE_OPEN",
+  "HAVE_READ",
+  "HAVE_CLOSE",
+  "HAVE_GETTIMEOFDAY",
+  "HAVE_GETPID",
+  "HAVE_SCHED_YIELD",
+  "HAVE_ATOMIC_BUILTINS"
+ ],
+ "intended": "Any seed, with the global hash seed either already set (cur nonzero), not set, or being set by another thread (cur zero and init one). Every outcome of the operating system's random source is allowed.",
+ "excluded": [
+  {
+   "input": "cur zero and init one with wait zero or other zero",
+   "reason": "the other thread would never publish a seed, so by design the call waits forever"
+  },
+  {
+   "input": "init above 1",
+   "reason": "the flag is only ever clear or set"
+  },
+  {
+   "input": "fd below -1, or nread below -1 or above 4",
+   "reason": "open and read cannot return these for a 4-byte read"
+  },
+  {
+   "input": "usec of 1000000 or more, sec of 2^63 or more, pid zero or 2^31 or more",
+   "reason": "not values the system returns"
+  },
+  {
+   "input": "on 64-bit targets, a seed argument of 2^32 or more",
+   "reason": "the shim passes 32 bits so that the interface is the same everywhere. The function uses only the low half of size_t, so there a nonzero seed whose low half is 0 is treated as 0 and a random seed is generated"
+  }
+ ],
+ "result": "Returns the global hash seed after the call. A seed that was already set stays. While another thread is seeding, its seed is kept. Otherwise the seed is the argument, or if that is 0 the 4 random bytes read big-endian from /dev/urandom, or if opening or reading fails sec xor usec xor pid (low 32 bits), and a generated 0 becomes 1. out[0] is the seeding flag, out[1..6] count calls to open, read, close, gettimeofday, getpid and sched_yield, and out[7] counts calls with wrong arguments (always 0).",
+ "model": [
+  "open returns fd, read returns nread and stores that many bytes of data, gettimeofday gives sec and usec, getpid gives pid. Each records its call and checks its arguments.",
+  "sched_yield stands for the other thread: during call number wait it stores other as the global seed.",
+  "The body runs in one thread. Targets without atomic instructions get one-line load, store and exchange functions under the compiler's library names."
+ ],
+ "notes": "The configuration is the usual Unix one, which selects the atomic version of the function at the manifest's lines. The number of yields is fixed because the documented wait is a poll with one yield per check. The seed argument is 32 bits wide: on a 64-bit target the function ignores the upper half of size_t. The support directory has no stdio.h or time.h, so minimal stand-ins are in contracts/dev/D01/include, reached with @/include."
+}

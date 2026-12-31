@@ -1,0 +1,35 @@
+{
+ "id": "D09",
+ "params": [
+  {
+   "name": "dict",
+   "kind": "u32"
+  },
+  {
+   "name": "dict_len",
+   "kind": "u32"
+  },
+  {
+   "name": "state",
+   "kind": "region",
+   "mode": "inout"
+  }
+ ],
+ "returns": "void",
+ "include": [
+  "src"
+ ],
+ "defines": [],
+ "intended": "Any decompressor structure, fresh or used, with any dictionary address (0 for none) and length.",
+ "excluded": [
+  {
+   "input": "eof bytes above 1 in the old state",
+   "reason": "the field is a bool and has no other values"
+  }
+ ],
+ "result": "Resets the block state (bitcount, bfinal, curlen and eof to 0, btype to -1) and sets the dictionary (address, size, position 0). All other fields stay. state is 62 bytes, little-endian: u32 bitcount, btype, bfinal, curlen, dict_ring, dict_size, dict_idx, tag, checksum, lzOff, source, source_limit, dest_start, dest, dest_limit, then bytes eof and checksum_type.",
+ "model": [
+  "Pointers are opaque 32-bit numbers and are never followed."
+ ],
+ "notes": "source_read_cb and the two Huffman tables are not observed. The caller must set the source fields itself after this call, and the function leaves them alone."
+}

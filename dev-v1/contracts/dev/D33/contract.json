@@ -1,0 +1,59 @@
+{
+ "id": "D33",
+ "params": [
+  {
+   "name": "node_id",
+   "kind": "u8"
+  },
+  {
+   "name": "dst",
+   "kind": "u8"
+  },
+  {
+   "name": "kind",
+   "kind": "u8"
+  },
+  {
+   "name": "port_id",
+   "kind": "u16"
+  },
+  {
+   "name": "n",
+   "kind": "u32"
+  },
+  {
+   "name": "roots",
+   "kind": "region",
+   "mode": "in"
+  },
+  {
+   "name": "nodes",
+   "kind": "region",
+   "mode": "in"
+  }
+ ],
+ "returns": "u32",
+ "include": [
+  "libcanard",
+  "lib/cavl2"
+ ],
+ "defines": [],
+ "intended": "A node with up to 16 subscriptions, held in one search tree per transfer kind, and a frame with any destination and any port-ID.",
+ "excluded": [
+  {
+   "input": "kind above 6",
+   "reason": "the enumeration has seven kinds and the function asserts it"
+  },
+  {
+   "input": "node numbers that do not exist, trees that share a node, have a cycle, or are not ordered by port-ID",
+   "reason": "the library keeps its subscription trees ordered and disjoint, so these are broken structures"
+  },
+  {
+   "input": "more than 16 subscriptions",
+   "reason": "size bound; it allows trees of every shape and several kinds at once"
+  }
+ ],
+ "result": "Returns the number of the subscription in the tree of the frame's kind with the frame's port-ID, if the frame is for everyone (destination 255) or for this node. Otherwise, or if there is none, returns 0xFFFFFFFF. roots holds one byte per kind, the number of the root subscription. nodes holds four bytes per subscription: port-ID (little-endian), number of the left child, number of the right child. 255 means no node.",
+ "model": [],
+ "notes": "Every tree shape that is ordered is allowed, also unbalanced ones the library would not build, since the lookup needs only the order. Subscriptions outside every tree are allowed and must not be found. The parent links and balance factors are zero because only a disabled assertion reads them. The shim turns the returned pointer into its position in the array."
+}

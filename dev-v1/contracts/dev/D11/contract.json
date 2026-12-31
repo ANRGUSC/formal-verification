@@ -1,0 +1,7 @@
+{"id":"D11","params":[{"name":"msg_length","kind":"i32"},{"name":"msg","kind":"region","mode":"inout"},{"name":"c","kind":"region","mode":"inout"}],
+"returns":"i32","include":["src","@/include"],"defines":["HAVE_NETINET_IN_H","HAVE_NETINET_IP_H"],
+"intended":"msg_length is the number of bytes received into msg, a buffer of up to 260 bytes (the largest TCP frame), and c holds the context's five integer fields. The value of msg_length is not restricted.",
+"excluded":[{"input":"msg longer than 260 bytes","reason":"MODBUS_TCP_MAX_ADU_LENGTH is the largest frame"}],
+"result":"A TCP frame has no checksum, so the check always succeeds: it returns msg_length and changes neither the message nor the context. Layout of c: slave, s, debug, error_recovery, quirks (32-bit little-endian each).",
+"model":[],
+"notes":"The include directory holds small stand-ins for the POSIX headers and the two configure outputs that modbus-tcp.c needs and kit/support lacks; every system call there fails, and this function calls none. msg_length is not tied to the length of msg, because the function only passes it on, so negative and oversized values are covered too. errno and the timeouts are not observed."}

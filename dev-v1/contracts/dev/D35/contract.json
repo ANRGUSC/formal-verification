@@ -1,0 +1,33 @@
+{
+ "id": "D35",
+ "params": [
+  {
+   "name": "has_ctx",
+   "kind": "u8"
+  },
+  {
+   "name": "error_recovery",
+   "kind": "u32"
+  },
+  {
+   "name": "state",
+   "kind": "region",
+   "mode": "inout"
+  }
+ ],
+ "returns": "i32",
+ "include": [
+  "@/inc",
+  "src",
+  "."
+ ],
+ "defines": [],
+ "intended": "A context or a null pointer (has_ctx 0), and any 32-bit recovery mode, normally a combination of LINK (2) and PROTOCOL (4). A mode of 2^31 or more stands for the negative int with the same bits.",
+ "excluded": [],
+ "result": "With a context and a mode that is not negative, returns 0 and sets the context's error_recovery field to the low 8 bits of the mode. Without a context, or with a negative mode, returns -1 and sets errno to EINVAL (22). state is six little-endian 32-bit words: errno, then the context's slave, s, debug, error_recovery and quirks. Everything else in state is unchanged.",
+ "model": [
+  "errno is a plain variable of the shim.",
+  "EINVAL is 22, as in the kit's errno.h."
+ ],
+ "notes": "The documented modes are 0, 2, 4 and 6 and are stored exactly. For other values below 2^31 the manual is silent and the source's cast to 8 bits fixes what is stored. THE SOURCE DIFFERS FROM ITS DOCUMENTATION for a negative mode with a context. The manual's error section promises EINVAL if error_recovery is not positive, but the code never checks it, returns 0 and stores the low 8 bits. The contract follows the manual, so the original code does not meet it for modes of 2^31 or more with a context, and samples.py leaves those out. The project's change log says that the test was removed as useless, and a source comment says that the enumeration type is unsigned, so this may be deliberate and the manual out of date. For 0 the manual contradicts itself: its description allows zero or more of the constants and names NONE (0) as the default mode, so 0 is a valid mode here. Left open: that the context's timeouts and backend pointers stay unchanged, since the shim does not write them back. With a null pointer the context words are those of a context that is not passed. inc holds minimal versions of system headers and generated project headers that the kit lacks. modbus_set_bits_from_bytes is an empty stand-in for another function of the file and is never called."
+}

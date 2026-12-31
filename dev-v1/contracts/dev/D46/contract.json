@@ -1,0 +1,40 @@
+{
+ "id": "D46",
+ "params": [
+  {
+   "name": "src",
+   "kind": "region",
+   "mode": "in"
+  },
+  {
+   "name": "dst_len",
+   "kind": "u32"
+  },
+  {
+   "name": "dst",
+   "kind": "region",
+   "mode": "inout"
+  }
+ ],
+ "returns": "void",
+ "include": [],
+ "defines": [],
+ "intended": "A block of exactly 3 source bytes and a destination slice of dst_len bytes, from 4 to 64.",
+ "excluded": [
+  {
+   "input": "a source of another length",
+   "reason": "broken caller duty: the function asserts length 3 in debug builds"
+  },
+  {
+   "input": "dst_len below 4",
+   "reason": "broken caller duty: no room for 4 characters, asserted in debug builds"
+  },
+  {
+   "input": "dst_len above 64",
+   "reason": "size bound: the function writes 4 bytes, so 64 shows the general case of a longer slice"
+  }
+ ],
+ "result": "Reads the 3 source bytes as one little-endian 24-bit number, and writes its four 6-bit digits, least significant first, to dst[0..4] as characters of the crypt alphabet ./0-9A-Za-z. Later bytes of dst are unchanged.",
+ "model": [],
+ "notes": "The trait in the shim keeps only the members that encoding uses (BASE, ENCODER, encode_3bytes, encode_6bits), each word for word; the decoder members PADDED, DECODER and Unpadded are left out. The dst_len scalar follows src in the parameter list."
+}

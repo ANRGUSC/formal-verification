@@ -1,0 +1,76 @@
+{
+ "id": "D07",
+ "params": [
+  {
+   "name": "self",
+   "kind": "u8"
+  },
+  {
+   "name": "rc",
+   "kind": "u32"
+  },
+  {
+   "name": "cap",
+   "kind": "u32"
+  },
+  {
+   "name": "n",
+   "kind": "u32"
+  },
+  {
+   "name": "elems",
+   "kind": "region",
+   "mode": "in"
+  },
+  {
+   "name": "out",
+   "kind": "region",
+   "mode": "inout"
+  }
+ ],
+ "returns": "i32",
+ "include": [
+  "src",
+  "android",
+  "@/include"
+ ],
+ "defines": [
+  "HAVE_STDINT_H"
+ ],
+ "intended": "json is NULL (self 8) or a JSON value of type self (1 is an array). The array holds n live values, n at most 16, of any JSON type, each with its own reference count. The same value may be in several slots.",
+ "excluded": [
+  {
+   "input": "n above 16",
+   "reason": "size bound: covers a full table with every mix of element types"
+  },
+  {
+   "input": "cap below n or above 16",
+   "reason": "the table is at least as large as its contents, and the bound is 16"
+  },
+  {
+   "input": "a reference count below the number of slots that hold the value",
+   "reason": "each slot owns a reference, so such a value is already gone or its count is corrupt"
+  },
+  {
+   "input": "heap values with a count above 254",
+   "reason": "one byte per count, and 255 marks true, false and null, which are never counted"
+  },
+  {
+   "input": "values shared below the elements",
+   "reason": "size bound on the shapes: nested values belong to one parent. Releasing them is the work of json_delete, not of this function"
+  },
+  {
+   "input": "self above 8",
+   "reason": "not a JSON type"
+  },
+  {
+   "input": "element kinds that name a later element, themselves or another reference, or that carry a count other than 0",
+   "reason": "not a form of the byte layout"
+  }
+ ],
+ "result": "If json is an array, returns 0, sets its length to 0 and drops one reference for every slot, and elements that lose their last reference are released with all they own. Otherwise returns -1 and changes nothing. elems has two bytes per element: JSON type (0 object, 1 array, 2 string, 3 integer, 4 real, 5 true, 6 false, 7 null, or 8 + j for the same value as the earlier element j) and reference count (0 for kind 8 + j). out is little-endian: length u32, capacity u32, reference count of json u32, number of memory blocks released u32, then for each slot the reference count of its value (0 if it was released, 255 for true, false and null).",
+ "model": [
+  "Memory comes from the arena, and free only counts. An object element is an empty object (2 blocks), an array element holds one integer (3 blocks), a string is one byte long (2 blocks), and an integer or real is 1 block."
+ ],
+ "notes": "The build uses the project's own android configuration header, with plain reference counts. Released values are not read again. Which blocks were freed is left open and only their number is fixed, together with the counts of all survivors. The table's stale pointers and its address are also left open, because the documentation says nothing about them. hashtable.c, memory.c and utf.c are the original files. The support directory has no stdio.h or math.h, so minimal stand-ins are in contracts/dev/D07/include, reached with @/include. memory.c undefines malloc, realloc and free, which defeats check.py's renaming in the native run, so the shim binds those names to the renamed functions there."
+}

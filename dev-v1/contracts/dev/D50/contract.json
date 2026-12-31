@@ -1,0 +1,17 @@
+{
+ "id": "D50",
+ "params": [
+  {
+   "name": "year",
+   "kind": "i32"
+  }
+ ],
+ "returns": "u8",
+ "include": [],
+ "defines": [],
+ "intended": "Every i32 year, counted astronomically, so year 0 and negative years are included.",
+ "excluded": [],
+ "result": "Returns 1 when year is a leap year of the proleptic Gregorian calendar (divisible by 400, or by 4 and not by 100), and 0 otherwise.",
+ "model": [],
+ "notes": "pre has only the interface rule that year is a 32-bit argument, zero-extended to 64 bits."
+}

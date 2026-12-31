@@ -1,0 +1,6 @@
+{"id":"E00","params":[{"name":"n","kind":"u32"},{"name":"buf","kind":"region","mode":"in"},{"name":"out","kind":"region","mode":"inout"}],
+"returns":"u32","include":[],"defines":[],
+"intended":"buf holds n bytes with n at most 16, and out holds one byte.",
+"excluded":[{"input":"n above 16","reason":"example bound"}],
+"result":"Returns the number of zero bytes in buf and writes the first byte, or 0 if there is none, to out.",
+"model":[],"notes":""}

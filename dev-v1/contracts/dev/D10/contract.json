@@ -1,0 +1,39 @@
+{
+ "id": "D10",
+ "params": [
+  {
+   "name": "major",
+   "kind": "u8"
+  },
+  {
+   "name": "state",
+   "kind": "region",
+   "mode": "inout"
+  },
+  {
+   "name": "types",
+   "kind": "region",
+   "mode": "inout"
+  }
+ ],
+ "returns": "u8",
+ "include": [
+  "inc",
+  "src"
+ ],
+ "defines": [],
+ "intended": "An encoder with any recorded error, 0 to 35 open levels of any recorded major type, and any major type to close.",
+ "excluded": [
+  {
+   "input": "depth above 35",
+   "reason": "QCBOR_MAX_ARRAY_NESTING, the deepest level an encoder can have"
+  },
+  {
+   "input": "a top level whose type is not array (4)",
+   "reason": "initialisation always sets this implied array"
+  }
+ ],
+ "result": "Returns 1 if the close must not go on, else 0. A recorded error stays and gives 1. With nothing open, records 7 (too many closes) and gives 1. If the innermost open level has another type, records 5 (close mismatch) and gives 1. Nothing else changes, the depth included. state is the recorded error and the depth, one byte each, and types has the major type recorded for each of the 36 levels.",
+ "model": [],
+ "notes": "The start positions and item counts of the levels and the output buffer are not observed. The usage guards are on, as in the default configuration."
+}

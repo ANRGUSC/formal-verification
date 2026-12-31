@@ -1,0 +1,1 @@
+/* value.c falls back to its own isnan and isinf. */

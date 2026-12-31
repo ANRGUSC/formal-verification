@@ -1,0 +1,24 @@
+{
+ "id": "D31",
+ "params": [
+  {
+   "name": "c",
+   "kind": "i32"
+  },
+  {
+   "name": "out",
+   "kind": "region",
+   "mode": "inout"
+  }
+ ],
+ "returns": "void",
+ "include": [
+  "."
+ ],
+ "defines": [],
+ "intended": "Any 32-bit integer c, whether or not it is a code point. out holds three bytes.",
+ "excluded": [],
+ "result": "Writes the two-letter Unicode 18.0.0 general category of c and a zero byte to out. Integers that are not code points and unassigned code points give Cn.",
+ "model": [],
+ "notes": "The function returns a pointer to static text; the shim copies the three bytes it points to. The run table in Contract.lean is the General_Category data for Unicode 18.0.0. unicode.org could not be reached, so the table was tabulated from the library's own data file, not from UnicodeData.txt. It was compared with two independent copies of the data. Python's Unicode 15.1 table: all 289394 code points assigned there agree, except U+0295 (Ll to Lo) and U+1171E (Mn to Mc). Unicode 17.0 in Node's ICU 78.3: all 299382 code points assigned there agree, those two included, so they are changes made by Unicode. Unchecked: the 13007 code points that the table assigns and Unicode 17.0 does not. For them the table rests on the library's data alone, so a mistake there would be in contract and code alike. The largest block of them is U+3D000 to U+3FC3F (Lo)."
+}

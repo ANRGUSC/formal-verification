@@ -1,0 +1,6 @@
+{"id":"D30","params":[{"name":"crc","kind":"u16"},{"name":"byte","kind":"u8"}],
+"returns":"u16","include":["libcanard","lib/cavl2"],"defines":[],
+"intended":"Any 16-bit CRC state and any byte.",
+"excluded":[],
+"result":"Returns the CRC-16/CCITT state (polynomial 0x1021, most significant bit first, no reflection, no final xor) after one more byte: the byte is xored into the high half of the state and eight polynomial-division steps follow.",
+"model":[],"notes":"The CRC is stated by its polynomial, not by the 256-entry table the code uses. Asserts are off (NDEBUG), as in the shared build."}

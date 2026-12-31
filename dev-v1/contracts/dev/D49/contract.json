@@ -1,0 +1,39 @@
+{
+ "id": "D49",
+ "params": [
+  {
+   "name": "len",
+   "kind": "u32"
+  },
+  {
+   "name": "buf",
+   "kind": "region",
+   "mode": "in"
+  },
+  {
+   "name": "nbytes",
+   "kind": "u32"
+  }
+ ],
+ "returns": "u64",
+ "include": [],
+ "defines": [],
+ "intended": "A slice buf of len bytes, up to 64, and a width nbytes from 1 to 8 that is at most len.",
+ "excluded": [
+  {
+   "input": "nbytes 0 or above 8",
+   "reason": "documented panic"
+  },
+  {
+   "input": "nbytes above len",
+   "reason": "documented panic"
+  },
+  {
+   "input": "len above 64",
+   "reason": "size bound: the function touches at most 8 bytes, so 64 shows the general case of a longer slice"
+  }
+ ],
+ "result": "Returns the unsigned value whose little-endian bytes are the first nbytes bytes of buf. Later bytes have no effect.",
+ "model": [],
+ "notes": "The method stands in a plain impl of LittleEndian; the original is in impl ByteOrder for LittleEndian, whose trait and other methods are left out."
+}

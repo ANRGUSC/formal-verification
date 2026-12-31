@@ -1,0 +1,31 @@
+{
+ "id": "D41",
+ "params": [
+  {
+   "name": "count",
+   "kind": "u32"
+  },
+  {
+   "name": "numbers",
+   "kind": "region",
+   "mode": "inout"
+  }
+ ],
+ "returns": "void",
+ "include": [],
+ "defines": [],
+ "intended": "Any slice of up to 32 u16 values, the empty slice included. The region starts with the count values and may be longer, up to 64 bytes.",
+ "excluded": [
+  {
+   "input": "count above 32, or a region above 64 bytes",
+   "reason": "size bound: 64 bytes is 32 loop rounds, enough to show the general case including any unrolled and leftover rounds"
+  },
+  {
+   "input": "a region shorter than 2*count bytes",
+   "reason": "not a valid slice of count values"
+  }
+ ],
+ "result": "Returns nothing. Region numbers, on entry: value i as two little-endian bytes at offset 2*i. On return: the two bytes that hold element i in memory, in host byte order. The function converts each number to little-endian memory order, so those bytes are the little-endian bytes of the original value i, that is, the region is unchanged, as are the bytes after 2*count.",
+ "model": [],
+ "notes": "The shim loads the values with from_le_bytes and stores them with to_ne_bytes, so the same post-condition is right on hosts of either byte order. All five targets are little-endian, where the documentation says the function is a no-op, so an unchanged region is the whole specification. The values pass through a local aligned array because a byte region has no alignment promise. samples.py never uses a zero-length region, because check.py stops when a void function has no output byte; pre allows it. The method stands in a plain impl of LittleEndian; the original is in impl ByteOrder for LittleEndian, whose trait and other methods are left out."
+}

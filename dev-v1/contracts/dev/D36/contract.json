@@ -1,0 +1,30 @@
+{
+ "id": "D36",
+ "params": [
+  {
+   "name": "val",
+   "kind": "i32"
+  },
+  {
+   "name": "div",
+   "kind": "i32"
+  }
+ ],
+ "returns": "u64",
+ "include": [],
+ "defines": [],
+ "intended": "Any 32-bit dividend and any positive divisor.",
+ "excluded": [
+  {
+   "input": "div of 0",
+   "reason": "division by zero panics"
+  },
+  {
+   "input": "div below 0",
+   "reason": "the name promises floor division, but the body computes Euclidean division, and the two differ there; every caller in the crate passes 400 or 146097"
+  }
+ ],
+ "result": "Returns the quotient rounded down in the low 32 bits and the remainder, from 0 to div - 1, in the high 32 bits, both as 32-bit two's complement.",
+ "model": [],
+ "notes": "The shim packs the pair of results into one 64-bit value. Lean's Int division and modulus round down for a positive divisor. rust_eh_personality is an empty stand-in that exists only in the native check build, whose link of core asks for it."
+}

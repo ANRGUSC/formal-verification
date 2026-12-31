@@ -1,0 +1,7 @@
+{"id":"D25","params":[{"name":"codepoint","kind":"i32"}],
+"returns":"u32","include":["."],"defines":["UTF8PROC_STATIC"],
+"intended":"Any 32-bit value, a Unicode code point or not.",
+"excluded":[],
+"result":"Returns the display width of the code point under Unicode 18.0.0: 0 for code points in the zero-width ranges (controls, formats, combining marks, surrogates, line and paragraph separators), 2 for the wide ranges, 1 for the rest, among them most unassigned code points and every value outside 0 to 0x10FFFF.",
+"model":[],
+"notes":"The ranges are the library's data (generated from UnicodeData.txt and EastAsianWidth.txt by data/data_generator.jl, which is the only place the widths are defined), written as sorted ranges and not as the two-stage table the code reads. They were read off the shipped table and compared with Python's Unicode 15.1 data: the differences are only the soft hyphen (1, as the generator says), unassigned code points (1 or 2, as it says), four wide Mc marks (2, since the East Asian width comes last) and characters added or widened after 15.1. utf8proc_get_property gives values outside Unicode the record of unassigned code points, whose width is 1 by the generator's rule. The header's sentence that non-printable code points have width 0 would suggest 0 for them. The generator's comment states the default of 1 for unassigned ones, so the contract takes 1."}

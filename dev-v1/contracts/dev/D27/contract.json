@@ -1,0 +1,7 @@
+{"id":"D27","params":[{"name":"has_backend","kind":"u8"},{"name":"has_node","kind":"u8"},{"name":"has_service","kind":"u8"},{"name":"frees","kind":"region","mode":"inout"}],
+"returns":"void","include":["src","@/inc"],"defines":[],
+"intended":"A context with or without backend data, which in turn has or lacks a node and a service string (each flag is false only when 0).",
+"excluded":[{"input":"a null context","reason":"the public modbus_free returns before the call when there is none"},{"input":"frees not 5 bytes long","reason":"fixed result layout of the shim"}],
+"result":"frees counts how often each object was freed: the node string, the service string, the backend data, the context, and anything else. Each object that exists is freed exactly once and nothing else is.",
+"model":["free records which object it was given and ignores NULL. It then redirects the pointers stored in a freed object to a stray object, so using freed memory is counted in the last byte."],
+"notes":"The order of the frees is left open, except that a string must be freed before the object that points to it. The kit's free only counts calls, so the shim renames free to its own recorder before it includes the source file. The objects are static, and the function only passes their addresses to free. inc holds stand-ins for POSIX and generated headers. Every other library call traps if reached. With has_backend 0 the other two flags have no effect."}

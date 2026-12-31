@@ -1,0 +1,50 @@
+{
+ "id": "D05",
+ "params": [
+  {
+   "name": "cxt",
+   "kind": "u32"
+  },
+  {
+   "name": "mem",
+   "kind": "u32"
+  },
+  {
+   "name": "size",
+   "kind": "u32"
+  },
+  {
+   "name": "rptr",
+   "kind": "u32"
+  },
+  {
+   "name": "rlen",
+   "kind": "u32"
+  },
+  {
+   "name": "out",
+   "kind": "region",
+   "mode": "inout"
+  }
+ ],
+ "returns": "void",
+ "include": [
+  "inc",
+  "src"
+ ],
+ "defines": [
+  "QCBOR_DISABLE_FLOAT_HW_USE"
+ ],
+ "intended": "A configured string allocator with any context, any old block (0 for none), any size, and any answer.",
+ "excluded": [
+  {
+   "input": "an allocator without a callback",
+   "reason": "the caller checks that one is configured before it allocates"
+  }
+ ],
+ "result": "Calls the allocator's callback exactly once with its context, the old block and the new size, and returns its answer unchanged. out is six little-endian u32: number of calls, context, old block and size as received by the callback, and the pointer and length returned.",
+ "model": [
+  "The callback records its arguments and returns rptr and rlen. Pointers are opaque 32-bit numbers and are never followed."
+ ],
+ "notes": "QCBOR_DISABLE_FLOAT_HW_USE is a supported configuration that keeps out math.h, which the support directory lacks. It does not touch this function."
+}

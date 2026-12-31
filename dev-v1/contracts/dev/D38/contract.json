@@ -1,0 +1,21 @@
+{
+ "id": "D38",
+ "params": [
+  {
+   "name": "n",
+   "kind": "u32"
+  },
+  {
+   "name": "padded",
+   "kind": "u8"
+  }
+ ],
+ "returns": "u64",
+ "include": [],
+ "defines": [],
+ "intended": "Any input length n below 2^32, with or without padding (padded not 0 or 0).",
+ "excluded": [],
+ "result": "Returns the number of Base64 characters for n bytes: 4 for each started group of 3 with padding, and without padding only the characters that carry data, the ceiling of 4n/3. Returns 2^64 - 1 (None) if that number does not fit in 32 bits. For n of 3221225470 or 3221225471 without padding, either the number or None is accepted.",
+ "model": [],
+ "notes": "usize is 64 bits wide on some targets. The shim reports a length above 2^32 - 1 as None, so that all targets give the 32-bit answer. Two answers are left open on purpose. For n of 3221225470 or 3221225471 without padding the padded length is exactly 2^32 while the unpadded one still fits in 32 bits. The source goes through the padded length, so it returns None on 32-bit targets and the length on 64-bit ones. The crate documents that its public length function gives up for lengths above usize::MAX/4, so None is no fault there."
+}

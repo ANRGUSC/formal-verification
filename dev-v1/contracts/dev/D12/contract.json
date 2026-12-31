@@ -1,0 +1,74 @@
+{
+ "id": "D12",
+ "params": [
+  {
+   "name": "n",
+   "kind": "u32"
+  },
+  {
+   "name": "skip",
+   "kind": "u8"
+  },
+  {
+   "name": "req",
+   "kind": "u8"
+  },
+  {
+   "name": "buf",
+   "kind": "region",
+   "mode": "in"
+  },
+  {
+   "name": "label",
+   "kind": "region",
+   "mode": "in"
+  },
+  {
+   "name": "out",
+   "kind": "region",
+   "mode": "inout"
+  }
+ ],
+ "returns": "u32",
+ "include": [
+  "inc",
+  "inc/qcbor",
+  "src"
+ ],
+ "defines": [
+  "QCBOR_DISABLE_FLOAT_HW_USE"
+ ],
+ "intended": "buf is any byte string of n bytes, at most 64, well-formed CBOR or not. A normal-mode decoder is started on it and enters the map that should come first and reads the next skip items, nested ones included; then the decimal fraction with the given text label is fetched. label is a C string of up to 16 bytes, and req one of the documented tag requirements 0 (tag), 1 (no tag) and 2 (either), plus 128 to allow further tags.",
+ "excluded": [
+  {
+   "input": "input longer than 64 bytes",
+   "reason": "bound; it covers every kind of item, long and short heads, and nesting beyond the decoder's 35 levels"
+  },
+  {
+   "input": "a context with a string allocator",
+   "reason": "it is optional and off by default, and is a caller-supplied function; without it an indefinite-length string is the error NO_STRING_ALLOCATOR, which is covered"
+  },
+  {
+   "input": "decode modes MAP_STRINGS_ONLY and MAP_AS_ARRAY",
+   "reason": "special modes; labels and maps are read differently there"
+  },
+  {
+   "input": "a map entered inside another entered map or array",
+   "reason": "bound on the caller's preceding calls; an entered map is searched from its own start in the same way at every level"
+  },
+  {
+   "input": "other values of req",
+   "reason": "not documented requirements"
+  },
+  {
+   "input": "label without a NUL, or longer than 16 bytes",
+   "reason": "broken caller duty, and a bound"
+  }
+ ],
+ "result": "Returns the decoder's error code, 0 for success. out has 20 bytes: mantissa and exponent (int64 little-endian) and the offset of the traversal cursor (u32), unchanged by the call, or 0xffffffff if entering or skipping failed; then that first error stays. The item must be an array of exactly two members, an int64 exponent and an int64 or bignum mantissa, with tag 4 or without as req says, else BAD_EXP_AND_MANTISSA or UNEXPECTED_TYPE. A bignum mantissa outside int64 is CONVERSION_UNDER_OVER_FLOW; then the exponent is stored and the mantissa is not. On every other error both stay as they were. Search errors are as for the other GetXxxInMap functions. Codes are the numbers of QCBORError.",
+ "model": [
+  "memcpy, memset, memcmp, memmove and strlen are the loops of kit/support/support.c",
+  "QCBOR_DISABLE_FLOAT_HW_USE is defined, a documented setting for targets without a floating-point unit, which also avoids math.h; floats are still decoded, but not converted"
+ ],
+ "notes": "A reader of CBOR is defined by its grammar, limits and error order, so the contract holds a pure model of pre-order reading over lists, written from the source and RFC 8949. Where 32-bit and 64-bit targets differ (string lengths beyond SIZE_MAX - 4 are STRING_TOO_LONG and not HIT_END) either code is accepted. The original looks wrong on four kinds of intended input, which samples.py leaves out. The main one: an array without tag 4, asked for with requirement 1 or 2, is never decoded. The search puts the traversal cursor back, and the exponent is then read from the cursor (with skip 0 the first entry of the map) instead of from the array: {\"a\": [-2, 300]} with requirement 1 gives BAD_EXP_AND_MANTISSA and moves the cursor. The header documents this use. The contract asks for exponent -2 and mantissa 300. The others: (1) In an indefinite-length map, or beside an indefinite-length array, an item followed by an integer below -2^63 ends the search quietly, because the look-ahead for a break fails and the item's next level stays 0: {_ 1:5, -2^64:0, 2:7} gives LABEL_NOT_FOUND for label 2, and a duplicate label after that point goes unseen. The header says that the entire map is always searched; the contract asks for the overflow error 64. (2) An entry that is a tag 4 or 5 array whose last member has a recoverable error is passed over, unless it is the last entry of the map: {1:7, 2:4([1, -2^64])} gives NO_MORE_ITEMS for label 1, while the same entries in the other order give 7. The contract passes it over in both places. (3) A tag 4 or 5 array with fewer than two members reads on into the next entry of the map, and if that has a recoverable error it is swallowed: {1:4([]), 2:-2^64, 3:7} gives LABEL_NOT_FOUND for label 2. The contract asks for BAD_EXP_AND_MANTISSA. Left open: the tag numbers kept for QCBORDecode_GetNthTagOfLast."
+}

@@ -1,0 +1,31 @@
+{
+ "id": "D45",
+ "params": [
+  {
+   "name": "state",
+   "kind": "region",
+   "mode": "inout"
+  },
+  {
+   "name": "usize_bytes",
+   "kind": "region",
+   "mode": "inout"
+  }
+ ],
+ "returns": "u32",
+ "include": [],
+ "defines": [],
+ "intended": "Any state (x, y, c) of the thread-local MWC192X generator from which at least one of the next 8 draws is accepted, for either size of usize.",
+ "excluded": [
+  {
+   "input": "a state from which 8 draws in a row are rejected",
+   "reason": "bound on the rejection loop. The all-zero state is one: it is a fixed point where the loop never ends, and seeding never makes it. One draw is rejected with a chance of 48/2^32 with 32-bit usize and 16/2^64 with 64-bit, so by a counting estimate, not a proof, no other such state is expected"
+  }
+ ],
+ "result": "state holds the fields x, y and c of the generator as three little-endian 64-bit words, 24 bytes. The generator is stepped until a draw is accepted, and the accepted number r, as wide as usize (w = 32 or 64 bits, the low bits of the 64-bit output), picks letter floor(52*r / 2^w) of A-Z a-z. Returns that character as its code point and leaves in state the generator after the accepted draw. A draw is rejected when 52*r mod 2^w is below 2^w mod 52. usize_bytes (1 byte) receives the size of usize in bytes, 4 or 8.",
+ "model": [
+  "The thread-local generator is one static cell, and there is one thread. LocalKey::with passes the cell to the closure, as std does once the generator exists.",
+  "The shim sets the generator to the given state before the call and reads it back afterwards. First use, where std seeds it from the clock, the thread id or a constant, is outside the contract. So is use while the thread is being destroyed, where std panics."
+ ],
+ "notes": "The original draws its index as a usize, from the low 32 bits of the output where usize has 32 bits and from all 64 bits where it has 64, so the same state gives different letters on the two kinds of target. This is in the source, not made by the shim. The shim reports the size of usize in usize_bytes, and post fixes the letter and the new state for that size, so nothing is left open on a given target. post accepts only sizes 4 and 8, as 16-bit targets are not in the cohort. States with a carry of a2 or more, which seeding never makes, are allowed since the source is defined on them. samples.py includes states with one and with two rejected draws. post follows the steps of the generator because they define it."
+}

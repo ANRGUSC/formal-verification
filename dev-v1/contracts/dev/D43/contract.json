@@ -1,0 +1,31 @@
+{
+ "id": "D43",
+ "params": [
+  {
+   "name": "len",
+   "kind": "u32"
+  },
+  {
+   "name": "buf",
+   "kind": "region",
+   "mode": "in"
+  }
+ ],
+ "returns": "u64",
+ "include": [],
+ "defines": [],
+ "intended": "A slice buf of len bytes, with len from 8 to 64.",
+ "excluded": [
+  {
+   "input": "len below 8",
+   "reason": "documented panic"
+  },
+  {
+   "input": "len above 64",
+   "reason": "size bound: the function touches at most 8 bytes, so 64 shows the general case of a longer slice"
+  }
+ ],
+ "result": "Returns the unsigned 64-bit value whose big-endian bytes are the first 8 bytes of buf. Later bytes have no effect.",
+ "model": [],
+ "notes": "TryInto needs no import: it is in the 2021 prelude, while the original file imports it from core::convert. The method stands in a plain impl of BigEndian; the original is in impl ByteOrder for BigEndian, whose trait and other methods are left out."
+}

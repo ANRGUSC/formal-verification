@@ -1,0 +1,51 @@
+{
+ "id": "D48",
+ "params": [
+  {
+   "name": "len",
+   "kind": "u32"
+  },
+  {
+   "name": "buf",
+   "kind": "region",
+   "mode": "inout"
+  },
+  {
+   "name": "n",
+   "kind": "u64"
+  },
+  {
+   "name": "nbytes",
+   "kind": "u32"
+  }
+ ],
+ "returns": "void",
+ "include": [],
+ "defines": [],
+ "intended": "A slice buf of len bytes, up to 64, a width nbytes from 1 to 8 that is at most len, and a value n that fits in nbytes bytes.",
+ "excluded": [
+  {
+   "input": "n of 256^nbytes or more",
+   "reason": "documented panic"
+  },
+  {
+   "input": "nbytes above 8",
+   "reason": "documented panic"
+  },
+  {
+   "input": "nbytes 0",
+   "reason": "the source panics for every n, since pack_size is at least 1"
+  },
+  {
+   "input": "nbytes above len",
+   "reason": "no room in the slice; the source panics"
+  },
+  {
+   "input": "len above 64",
+   "reason": "size bound: the function touches at most 8 bytes, so 64 shows the general case of a longer slice"
+  }
+ ],
+ "result": "Returns nothing. The first nbytes bytes of buf become the little-endian bytes of n, and the rest of buf is unchanged.",
+ "model": [],
+ "notes": "The documentation names only two panics. The source also panics when buf is too short, and for nbytes 0 even when n is 0. The method stands in a plain impl of LittleEndian; the original is in impl ByteOrder for LittleEndian, whose trait and other methods are left out."
+}

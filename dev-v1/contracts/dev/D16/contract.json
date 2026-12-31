@@ -1,0 +1,10 @@
+{"id":"D16","params":[{"name":"argc","kind":"u32"},{"name":"seplen","kind":"u32"},{"name":"lens","kind":"region","mode":"in"},{"name":"data","kind":"region","mode":"inout"},{"name":"sep","kind":"region","mode":"in"},{"name":"out","kind":"region","mode":"inout"}],
+"returns":"u32","include":[".","@/include"],"defines":[],
+"intended":"Joins argc sds strings (0 to 8, any bytes, 128 bytes in total) with a separator of seplen bytes (0 to 16, any bytes). lens holds their lengths and data their bytes one after another.",
+"excluded":[
+{"input":"more than 8 strings, more than 128 bytes in all, or a separator above 16 bytes","reason":"bound; it still covers growth through several reallocations and the change from the 8-bit to the 16-bit sds header"},
+{"input":"negative argc","reason":"not a count"},
+{"input":"allocation failure","reason":"the original does not handle it: sdsempty or sdscatsds then returns NULL and the next append reads its header"}],
+"result":"Returns the length of the new sds string and copies its bytes and the terminating NUL to out, a 256-byte region whose remaining bytes stay as they were. The input strings, read back into data, are unchanged.",
+"model":["malloc, realloc and free are the arena of kit/support/support.c, which has room for every intended input"],
+"notes":"Left open: the spare capacity of the result (the growth policy) and how many intermediate blocks were freed. The strings and the separator may contain NUL bytes. Looks wrong in the original, outside the intended inputs: a failed allocation leads to a read through NULL instead of a NULL result."}

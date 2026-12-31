@@ -1,0 +1,36 @@
+{
+ "id": "D40",
+ "params": [
+  {
+   "name": "src",
+   "kind": "region",
+   "mode": "in"
+  },
+  {
+   "name": "dst_len",
+   "kind": "u32"
+  },
+  {
+   "name": "dst",
+   "kind": "region",
+   "mode": "inout"
+  }
+ ],
+ "returns": "i16",
+ "include": [],
+ "defines": [],
+ "intended": "Any four bytes, valid or not, and an output buffer of 3 to 32 bytes.",
+ "excluded": [
+  {
+   "input": "src not 4 bytes or dst shorter than 3",
+   "reason": "asserted caller duty"
+  },
+  {
+   "input": "dst longer than 32 bytes",
+   "reason": "size bound; only the first three bytes are written"
+  }
+ ],
+ "result": "Returns 0 if all four bytes are in the crypt alphabet ./0-9A-Za-z and 1 otherwise. The first three bytes of dst become the 24-bit number whose base-64 digits, lowest first, are the four characters, lowest byte first. The rest of dst is unchanged. If a character is invalid it counts as 63, and output byte k is 255 if character k (k = 0, 1, 2) is invalid.",
+ "model": [],
+ "notes": "The documentation says nothing about the bytes written for invalid input; the contract fixes what the source writes. The shim keeps only the parts of the Alphabet trait that the function uses, copied word for word, and has the function as a plain method. rust_eh_personality is an empty stand-in that exists only in the native check build, whose link of core asks for it."
+}

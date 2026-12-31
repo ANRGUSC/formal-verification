@@ -1,0 +1,42 @@
+{
+ "id": "D04",
+ "params": [
+  {
+   "name": "n",
+   "kind": "u32"
+  },
+  {
+   "name": "fields",
+   "kind": "region",
+   "mode": "inout"
+  },
+  {
+   "name": "buf",
+   "kind": "region",
+   "mode": "inout"
+  }
+ ],
+ "returns": "void",
+ "include": [
+  "."
+ ],
+ "defines": [],
+ "intended": "A decoder with a window of 2^w bytes (w from 4 to 6) and an input buffer of 1 to 32 bytes, in any state. buf is the memory from the decoder's buffers on, n bytes, at least as long as both buffers.",
+ "excluded": [
+  {
+   "input": "w above 6, input buffer above 32 bytes, n above 112",
+   "reason": "size bound: up to 96 bytes are cleared, with bytes after them to show that they stay"
+  },
+  {
+   "input": "w below 4, input buffer of 0 bytes, lookahead below 3 or not below w",
+   "reason": "heatshrink_decoder_alloc refuses these, so no such decoder exists"
+  },
+  {
+   "input": "n smaller than both buffers together",
+   "reason": "the caller owns too little memory"
+  }
+ ],
+ "result": "Clears both buffers (the first input size + 2^w bytes of buf) and every progress field, so the state is HSDS_TAG_BIT (0). The configuration and the rest of buf stay. fields is little-endian: input_size u16, input_index u16, output_count u16, output_index u16, head_index u16, state u8, current_byte u8, bit_index u8, window_sz2 u8, lookahead_sz2 u8, input_buffer_size u16.",
+ "model": [],
+ "notes": "The default configuration with dynamic allocation is used, so the sizes come from the decoder itself."
+}

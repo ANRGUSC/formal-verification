@@ -1,0 +1,69 @@
+{
+ "id": "D02",
+ "params": [
+  {
+   "name": "null",
+   "kind": "u8"
+  },
+  {
+   "name": "dlc",
+   "kind": "u8"
+  },
+  {
+   "name": "refcount",
+   "kind": "u32"
+  },
+  {
+   "name": "queue",
+   "kind": "u32"
+  },
+  {
+   "name": "capacity",
+   "kind": "u32"
+  },
+  {
+   "name": "payload",
+   "kind": "region",
+   "mode": "inout"
+  },
+  {
+   "name": "out",
+   "kind": "region",
+   "mode": "inout"
+  }
+ ],
+ "returns": "void",
+ "include": [
+  "libcanard",
+  "lib/cavl2"
+ ],
+ "defines": [],
+ "intended": "obj is an empty view (null one) or the view of a live queued frame with DLC dlc, a reference count of at least 1, and a queue counter that includes the frame.",
+ "excluded": [
+  {
+   "input": "dlc above 15, or a view size other than the length that dlc stands for",
+   "reason": "the function asserts that the view is the one the library handed out"
+  },
+  {
+   "input": "refcount 0",
+   "reason": "asserted: the frame must be live"
+  },
+  {
+   "input": "refcount of 2^28 or more",
+   "reason": "the field has 28 bits on 32-bit targets"
+  },
+  {
+   "input": "queue 0 for a real frame",
+   "reason": "asserted: the counter includes every live frame"
+  },
+  {
+   "input": "null above 1",
+   "reason": "only a flag of the shim"
+  }
+ ],
+ "result": "An empty view changes nothing. Otherwise the reference count drops by one, and if it reaches 0 the frame is freed exactly once, with its full size, through the tx_frame memory resource, and the queue counter drops by one. out is little-endian: queue counter u32, queue capacity u32, number of free calls u32, payload part of the freed size u32, reference count u32 (0 once freed), and one byte that is 1 if the freed pointer and resource were right, or the frame's link and DLC are unchanged when it is not freed.",
+ "model": [
+  "The frame's memory resource has a free function that only records its arguments."
+ ],
+ "notes": "The freed size is given without the frame header, whose size depends on the target. The header's reference count and the payload of a freed frame are not read back, so the payload region stays as given in that case. Fields of the canard_t instance other than the queue counter and capacity are not observed."
+}

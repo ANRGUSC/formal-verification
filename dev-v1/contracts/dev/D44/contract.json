@@ -1,0 +1,30 @@
+{
+ "id": "D44",
+ "params": [
+  {
+   "name": "val",
+   "kind": "i64"
+  },
+  {
+   "name": "nbytes",
+   "kind": "u32"
+  }
+ ],
+ "returns": "u64",
+ "include": [],
+ "defines": [],
+ "intended": "Any i64 value and an integer width nbytes from 1 to 8 bytes.",
+ "excluded": [
+  {
+   "input": "nbytes 0",
+   "reason": "the shift by 64 overflows (a panic in a debug build), and no integer has zero bytes"
+  },
+  {
+   "input": "nbytes above 8",
+   "reason": "8 - nbytes underflows; an i64 has 8 bytes"
+  }
+ ],
+ "result": "Returns the two's complement representation of val in nbytes bytes as an unsigned value: val modulo 256^nbytes, with the higher bytes zero.",
+ "model": [],
+ "notes": "Every val is allowed, also one that does not fit in nbytes; the source then keeps the low nbytes bytes."
+}

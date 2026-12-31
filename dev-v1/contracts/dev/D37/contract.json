@@ -1,0 +1,21 @@
+{
+ "id": "D37",
+ "params": [
+  {
+   "name": "a",
+   "kind": "u32"
+  },
+  {
+   "name": "b",
+   "kind": "u32"
+  }
+ ],
+ "returns": "u32",
+ "include": [],
+ "defines": [],
+ "intended": "Any two 32-bit numbers.",
+ "excluded": [],
+ "result": "Returns the upper 32 bits of the 64-bit product a * b.",
+ "model": [],
+ "notes": ""
+}

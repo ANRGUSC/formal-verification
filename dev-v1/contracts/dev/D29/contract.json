@@ -1,0 +1,7 @@
+{"id":"D29","params":[{"name":"rc_shutdown","kind":"i32"},{"name":"rc_close","kind":"i32"},{"name":"ctx","kind":"region","mode":"inout"},{"name":"log","kind":"region","mode":"inout"}],
+"returns":"u32","include":["src","@/inc"],"defines":[],
+"intended":"A TCP context with any socket value, open (0 or more) or closed (negative), and any other settings, whatever shutdown and close return.",
+"excluded":[{"input":"ctx not 20 or log not 12 bytes long","reason":"fixed layout of the shim"}],
+"result":"ctx holds slave, s, debug, error_recovery and quirks as 32-bit little-endian values. An open socket is shut down in both directions, then closed, and s becomes -1. A closed one is left alone. Returns the number of system calls, or 255 if any other field of the context changed, which never happens. log gets one record of 6 bytes per call: 1 for shutdown or 2 for close, the descriptor (4 bytes, little-endian), and SHUT_RDWR = 2 for shutdown or 0. Everything else stays.",
+"model":["shutdown and close write a record to log and return rc_shutdown and rc_close, which may be failures."],
+"notes":"inc holds stand-ins for the POSIX headers and the generated config.h and modbus-version.h, because the kit has none. Every other library call in modbus-tcp.c, and the three functions it takes from modbus.c, trap if reached. The timeouts, backend and backend data of the context are zero before the call, and the shim checks that they still are."}

@@ -1,0 +1,66 @@
+{
+ "id": "D08",
+ "params": [
+  {
+   "name": "len",
+   "kind": "u32"
+  },
+  {
+   "name": "cursor",
+   "kind": "u32"
+  },
+  {
+   "name": "error",
+   "kind": "u8"
+  },
+  {
+   "name": "depth",
+   "kind": "u8"
+  },
+  {
+   "name": "has_alloc",
+   "kind": "u8"
+  },
+  {
+   "name": "cxt",
+   "kind": "u32"
+  },
+  {
+   "name": "out",
+   "kind": "region",
+   "mode": "inout"
+  }
+ ],
+ "returns": "u32",
+ "include": [
+  "inc",
+  "src"
+ ],
+ "defines": [
+  "QCBOR_DISABLE_FLOAT_HW_USE"
+ ],
+ "intended": "A decoder set up for len input bytes, with cursor bytes consumed, any recorded error, 0 to 35 open levels, and a string allocator or none.",
+ "excluded": [
+  {
+   "input": "cursor above len",
+   "reason": "the decoder never moves past its input, so the context would be corrupt"
+  },
+  {
+   "input": "depth above 35",
+   "reason": "QCBOR_MAX_ARRAY_NESTING, the deepest level a decoder can have"
+  },
+  {
+   "input": "len above 2^32 - 3",
+   "reason": "QCBOR_MAX_DECODE_INPUT_SIZE, the documented maximum size of input to the decoder"
+  },
+  {
+   "input": "has_alloc above 1",
+   "reason": "only a flag of the shim"
+  }
+ ],
+ "result": "Always calls the string allocator's destructor once if there is an allocator (old block NULL and size 0). Returns the recorded error if there is one, else 23 (array or map not consumed) if a level is open, else 21 (extra bytes) if input is left, else 0. The context does not change. out is little-endian: number of allocator calls u32, context given to it u32, one byte that is 1 if its other arguments were wrong, then input length u32, cursor u32, recorded error u8 and depth u8 after the call.",
+ "model": [
+  "The allocator records its arguments and returns an empty buffer. The input bytes are never read."
+ ],
+ "notes": "The header's text for this function names QCBOR_ERR_ARRAY_OR_MAP_STILL_OPEN for open levels, which is an encoder error. The error list says that QCBORDecode_Finish returns QCBOR_ERR_ARRAY_OR_MAP_UNCONSUMED, and the contract follows that. Of the context, the input position, error, and depth are observed and the rest is not. QCBOR_DISABLE_FLOAT_HW_USE keeps out math.h, which the support directory lacks, and does not touch this function."
+}

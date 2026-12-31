@@ -1,0 +1,35 @@
+{
+ "id": "D39",
+ "params": [
+  {
+   "name": "len",
+   "kind": "u32"
+  },
+  {
+   "name": "buf",
+   "kind": "region",
+   "mode": "inout"
+  },
+  {
+   "name": "n",
+   "kind": "u16"
+  }
+ ],
+ "returns": "void",
+ "include": [],
+ "defines": [],
+ "intended": "A buffer of 2 to 64 bytes and any 16-bit number.",
+ "excluded": [
+  {
+   "input": "buffers shorter than 2 bytes",
+   "reason": "documented panic"
+  },
+  {
+   "input": "buffers longer than 64 bytes",
+   "reason": "size bound; only the first two bytes matter"
+  }
+ ],
+ "result": "Writes n to the first two bytes of buf, high byte first. The other bytes keep their values.",
+ "model": [],
+ "notes": "The original is a method of the ByteOrder trait. The shim has it as a plain method of BigEndian so that the trait's many other methods are not needed. rust_eh_personality is an empty stand-in that exists only in the native check build, whose link of core asks for it."
+}

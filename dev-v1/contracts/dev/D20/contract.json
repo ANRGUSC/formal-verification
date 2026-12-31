@@ -1,0 +1,6 @@
+{"id":"D20","params":[{"name":"h","kind":"region","mode":"inout"}],"returns":"u32","include":["."],"defines":[],
+"intended":"h holds the 17 bytes of the encoder's plain header fields, with a window size that heatshrink_encoder_alloc accepts (4 to 15 bits). All other fields are arbitrary.",
+"excluded":[{"input":"window_sz2 below 4 or above 15","reason":"heatshrink_encoder_alloc refuses to make such an encoder, so no valid encoder has one"}],
+"result":"Returns the input buffer size in bytes, 2 to the power window_sz2. The encoder is unchanged. Layout of h: input_size, match_scan_index, match_length, match_pos, outgoing_bits (u16 little-endian each), then outgoing_bits_count, flags, state, current_byte, bit_index, window_sz2, lookahead_sz2 (one byte each).",
+"model":[],
+"notes":"Built with the project's default configuration (dynamic allocation, index on). lookahead_sz2 is not restricted, although alloc also requires 3 <= lookahead_sz2 < window_sz2, because the function does not depend on it. The search_index pointer and the data buffer are not part of the interface; the function has no reason to touch them."}

@@ -1,0 +1,62 @@
+{
+ "id": "D34",
+ "params": [
+  {
+   "name": "type",
+   "kind": "u8"
+  },
+  {
+   "name": "len",
+   "kind": "u32"
+  },
+  {
+   "name": "alloc",
+   "kind": "u32"
+  },
+  {
+   "name": "oom",
+   "kind": "u8"
+  },
+  {
+   "name": "data",
+   "kind": "region",
+   "mode": "in"
+  },
+  {
+   "name": "out",
+   "kind": "region",
+   "mode": "inout"
+  }
+ ],
+ "returns": "u32",
+ "include": [
+  "@/inc",
+  "."
+ ],
+ "defines": [],
+ "intended": "An sds string of 0 to 64 characters, any bytes including zeros, with any header type that can hold it and up to 64 bytes of capacity, with or without free memory.",
+ "excluded": [
+  {
+   "input": "header types above 4",
+   "reason": "the library defines five"
+  },
+  {
+   "input": "more than 31 characters with header type 0",
+   "reason": "that header has five bits for the length"
+  },
+  {
+   "input": "capacity below the length or above 64",
+   "reason": "broken structure, or size bound"
+  },
+  {
+   "input": "more than 64 characters",
+   "reason": "size bound; it covers both header types that short copies get"
+  }
+ ],
+ "result": "Returns 0 and leaves out alone if no memory is available (oom not 0). Otherwise returns 1 and writes the new string to out: header flags byte, length (4 bytes, little-endian), capacity (4 bytes, little-endian), the characters and a zero byte. The rest of out keeps its bytes. The copy has the same characters and no spare capacity. Its header is type 0 with the length in the upper five bits for 1 to 31 characters, and type 1 for 0 or 32 to 64.",
+ "model": [
+  "malloc is the kit's arena, empty before each call.",
+  "If oom is not 0 the shim first takes the whole 4096-byte arena, so the next allocation fails."
+ ],
+ "notes": "The length and capacity are read from the new string with the library's own sdslen and sdsalloc. For header type 0 the capacity is by definition the length and the alloc argument is ignored. Type 4 headers are made only on 64-bit systems, but the function reads them everywhere. inc holds minimal stdio.h and sys/types.h, which the kit lacks."
+}

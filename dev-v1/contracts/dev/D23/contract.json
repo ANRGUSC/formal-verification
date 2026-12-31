@@ -1,0 +1,6 @@
+{"id":"D23","params":[{"name":"errcode","kind":"i32"},{"name":"out","kind":"region","mode":"inout"}],
+"returns":"u32","include":["."],"defines":["UTF8PROC_STATIC"],
+"intended":"Any error code that fits in 32 bits, documented or not, and a 64-byte buffer for the shim to copy the message to.",
+"excluded":[{"input":"out not 64 bytes long","reason":"shim buffer: the longest message has 57 characters and a terminator"},{"input":"codes outside 32 bits on 64-bit targets","reason":"utf8proc_ssize_t is 32 bits wide on RV32, Cortex-M and wasm32, and the interface is the same everywhere"}],
+"result":"The message for the code (-1 no memory, -2 overflow, -3 invalid UTF-8, -4 not assigned, -5 invalid options, anything else unknown) is copied to out with its terminating zero. The other bytes of out stay. Returns the length of the message.",
+"model":[],"notes":"The function returns a pointer to a constant string. The shim copies the string so the text itself can be compared."}

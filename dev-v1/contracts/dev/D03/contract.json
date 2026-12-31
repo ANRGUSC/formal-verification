@@ -1,0 +1,24 @@
+{
+ "id": "D03",
+ "params": [
+  {
+   "name": "err",
+   "kind": "u8"
+  }
+ ],
+ "returns": "u8",
+ "include": [
+  "inc"
+ ],
+ "defines": [],
+ "intended": "Any QCBOR error code. The documented codes, user-defined ones included, are 0 to 255.",
+ "excluded": [
+  {
+   "input": "codes above 255",
+   "reason": "QCBORError has no such value, and the library stores codes in one byte"
+  }
+ ],
+ "result": "Returns 1 if the code is in the range 20 to 39 that the library reserves for input that is not well-formed CBOR, and 0 otherwise.",
+ "model": [],
+ "notes": "The unassigned codes inside the reserved range count as not well-formed, as the start and end macros say."
+}

@@ -1,0 +1,6 @@
+{"id":"D17","params":[{"name":"lbc","kind":"i32"},{"name":"tbc","kind":"i32"}],"returns":"u32","include":["."],"defines":[],
+"intended":"lbc and tbc are the grapheme boundary classes of two adjacent code points, each one of the 21 values of utf8proc_boundclass_t (0 to 20).",
+"excluded":[{"input":"values outside 0 to 20","reason":"not a boundary class"}],
+"result":"Returns 1 if there is a grapheme cluster break between the two classes and 0 if not, by rules GB1 to GB9b, GB11, GB12/13 and GB999 of Unicode TR29 as the header comment lists them, without the context that GB11 and GB12/13 need (the caller handles that).",
+"model":[],
+"notes":"The contract lists the pairs that stay joined. All 441 pairs are intended; 200 of them are sampled, including every joined pair of rules GB3, GB6, GB7, GB8, GB11 and GB12/13. The legacy emoji classes 15 to 18 follow GB999, except beside a control, extend, ZWJ, spacing mark or prepend class."}
