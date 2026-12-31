@@ -1,0 +1,20 @@
+build exit 0
+[1 lines with terms left out]
+control ctl_mask label unconditional cause None seconds 1.4 peak 1580
+control ctl_small label unconditional cause None seconds 1.7 peak 1607
+control own_loop label unconditional cause None seconds 8.6 peak 1688
+control own_scale label unconditional cause None seconds 7.5 peak 1674
+control q_turns label unconditional cause None seconds 8.6 peak 1658
+control r_count label unconditional cause None seconds 15.6 peak 1778
+control r_scale label unconditional cause None seconds 9.0 peak 1680
+control r_shift label unconditional cause None seconds 12.0 peak 1700
+example layer_weight exit 0
+example row label unconditional cause None seconds 55.0 peak 1957 check 38.7
+example tier_small exit 0
+example row label unconditional cause None seconds 16.6 peak 1676 check 12.6
+example tier_staged exit 0
+example row label unconditional cause None seconds 22.2 peak 1787 check 16.3
+[1 lines with terms left out]
+example row label unconditional cause None seconds 3.2 peak 1609 check 3.2
+[1 lines with terms left out]
+example row label unconditional cause None seconds 44.1 peak 1816 check 19.8

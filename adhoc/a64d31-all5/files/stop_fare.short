@@ -1,0 +1,18 @@
+tt: bits 10, nodes 4, facts 0
+615707 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+stride 8 from 0
+tt: bits 10, nodes 22, facts 3
+616525 tt: nodes done
+tt: bits 10, nodes 21, facts 3
+616573 tt: nodes done
+tt: bits 10, nodes 19, facts 2
+616646 tt: nodes done
+tt: bits 10, nodes 19, facts 2
+616695 tt: nodes done
+tt: bits 10, nodes 19, facts 2
+616743 tt: nodes done
+tt: too many input bits: BitVec.toNat b
+post goal case refine_2
+tt: bits 10, nodes 74, facts 3
+616850 tt: nodes done
