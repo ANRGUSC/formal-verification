@@ -1,0 +1,31 @@
+{
+ "name": "ci-adhoc-t9-buildlog-good-a",
+ "tool": "cortexm2lean",
+ "tool_commit": "e450e0ce5a2c84b3d316db4fc2446ac612227c30",
+ "script": "scratch/ci-adhoc/build.sh",
+ "stage": "script",
+ "args": [],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) 6973P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 42.5,
+ "lines_total": 2,
+ "output_bytes_total": 39,
+ "memory_limit_mb": 6144,
+ "peak_mb": 457,
+ "cgroup_peak_mb": 824,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 2,
+ "files": [
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52936991072,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52936991072",
+ "runner_result": "success"
+}
