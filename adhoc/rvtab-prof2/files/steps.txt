@@ -1,0 +1,15 @@
+[RV2Lean.contract] 197857 inputs: 
+[RV2Lean.contract] tt: bits 21, nodes 5853, facts 4
+[RV2Lean.contract] 200280 tt: block: start, table node 17
+[RV2Lean.contract] 200517 tt: block: first entries of 4352 blocks
+[RV2Lean.contract] 205276 tt: block: values of 47360 entries
+[RV2Lean.contract] 205562 tt: block: tables
+[RV2Lean.contract] 205588 tt: block: planes checked
+[RV2Lean.contract] 205594 tt: block: blocks checked
+[RV2Lean.contract] 205599 tt: block: done
+[RV2Lean.contract] tt: block rule, node 29: blocks of 2^8, 4352 of them, 47360 entries, 2 planes
+[RV2Lean.contract] 218756 tt: nodes done
+[RV2Lean.contract] 218759 closed by a truth table
+[RV2Lean.contract] 218847 inputs: 
+[RV2Lean.contract] bounds: 10 facts, lower 
+[RV2Lean.contract] 245488 closed by bounds

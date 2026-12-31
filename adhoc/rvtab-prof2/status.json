@@ -1,0 +1,34 @@
+{
+ "name": "rvtab-prof2",
+ "tool": "rv2lean",
+ "tool_commit": "14c06543a88e6251c53de3aa483face579af211c",
+ "script": "scratch/prof.sh",
+ "stage": "script",
+ "args": [
+  "D25"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 57.9,
+ "lines_total": 5,
+ "output_bytes_total": 435,
+ "memory_limit_mb": 6144,
+ "peak_mb": 973,
+ "cgroup_peak_mb": 1378,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 4,
+ "files": [
+  "mem.txt",
+  "steps.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52976326491,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52976326491",
+ "runner_result": "success"
+}
