@@ -1,0 +1,32 @@
+{
+ "name": "ci-adhoc-t11-env-a64",
+ "tool": "arm2lean",
+ "tool_commit": "901715f43e90348f4e3800e71b2722b42846fd8a",
+ "script": "scratch/ci-adhoc/env.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 0.1,
+ "lines_total": 7,
+ "output_bytes_total": 135,
+ "memory_limit_mb": 6144,
+ "peak_mb": 0,
+ "cgroup_peak_mb": 30,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 7,
+ "files": [
+  "lean-version.txt",
+  "toolchain.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 52937137285,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/52937137285",
+ "runner_result": "success"
+}
