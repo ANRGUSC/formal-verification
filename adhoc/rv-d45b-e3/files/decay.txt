@@ -1,0 +1,10 @@
+Build completed successfully (26 jobs).
+{
+ "id": "decay",
+ "elf_sha256": "28de77f3654c20eabdf0db64903cf5bd7d1687535dabc0a1f1c62bd57e0c4dd9",
+ "label": "inconclusive",
+ "cause": "symbolic run: time limit",
+ "seconds": 280.1
+}
+== build/rounds/decay/out/decay.contract.log
+== build/rounds/decay/out/decay.probe.log

@@ -1,0 +1,37 @@
+{
+ "name": "rv-d45b-e3",
+ "tool": "rv2lean",
+ "tool_commit": "90b80893d88827b7d292107680e6d84f09c5573b",
+ "script": "scratch/rounds.sh",
+ "stage": "script",
+ "args": [
+  "crest",
+  "ridge",
+  "decay"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 366.2,
+ "lines_total": 3,
+ "output_bytes_total": 247,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2133,
+ "cgroup_peak_mb": 2198,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 1,
+ "files": [
+  "crest.txt",
+  "decay.txt",
+  "ridge.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53048004456,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53048004456",
+ "runner_result": "success"
+}

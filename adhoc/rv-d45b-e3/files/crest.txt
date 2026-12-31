@@ -1,0 +1,14 @@
+Build completed successfully (26 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "7118d9dc46d959a2a0c03eaecb3322d656640d8ebd9190682983f0e7d09d3e1e"}
+rounds: ok
+== build/rounds/crest/out/crest.contract.log
+== build/rounds/crest/out/crest.log
+contract-run {"frame":0,"leaf_ms":629,"loaded":[],"loop_trials":4,"loops":0,"ms":948,"omega":82,"omega_ms":261,"paths":8,"steps":72,"tables":0,"written":[]}
+'RV2Lean.Meetscrest.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RV2Lean.Meetscrest.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+== build/rounds/crest/out/crest.probe.log
+contract-run {"frame":0,"leaf_ms":0,"loaded":[],"loop_trials":4,"loops":0,"ms":248,"omega":74,"omega_ms":219,"paths":8,"steps":72,"tables":0,"written":[]}
+/home/runner/work/formal-verification/formal-verification/tool/build/rounds/crest/out/Probecrest.lean:23:8: warning: declaration uses `sorry`
+== build/rounds/crest/out/expected.log
+== build/rounds/crest/out/judge.log
+accepted
