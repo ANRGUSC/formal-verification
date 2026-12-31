@@ -1,0 +1,10 @@
+{
+ "tool": "rv2lean",
+ "commit": "535b6b61dba011ab9bc3153bc0c4186dd6a00a63",
+ "script": "scratch/rounds.sh",
+ "args": [
+  "piece"
+ ],
+ "build": true,
+ "minutes": 20
+}
