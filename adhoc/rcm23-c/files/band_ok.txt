@@ -1,0 +1,29 @@
+/tmp/out-band_ok/Proof/Image_meets.lean:10:69: error: not solved: b : Word
+E : CortexM.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 8 = 0
+B0 : List Byte
+a0 : Word
+x1 : BitVec 8
+hE : E.Ok image [(b, 8192), (a0, B0.length)]
+hnn : ¬a0 = 0#32
+halign :
+  ∀ (k : Nat),
+    (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 4294967292#32 = b + BitVec.ofNat 32 k) ∧
+      (k % 8 = 0 → b + BitVec.ofNat 32 k &&& 4294967288#32 = b + BitVec.ofNat 32 k) ∧
+        (k % 4 = 0 → b + BitVec.ofNat 32 k &&& 3#32 = 0#32) ∧ b + BitVec.ofNat 32 k &&& 7#32 = BitVec.ofNat 32 (k % 8)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 : Word
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 32
+right✝¹ : BitVec.toNat a0 + B0.length < 2 ^ 32
+left✝ : B0.length = 100
+right✝ : (0#32).toNat ≤ 100
+hj : 90 < B0.length
+⊢ 9#8 = ((B0.set 2 7#8).set 90 9#8).getD 90 0#8
+'Proof.Image.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+/tmp/out-band_ok/Proof/Image_fails.lean:10:71: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 2.3, "peak_mb": 1550, "label": "inconclusive", "cause": "contract goal not solved", "elf_sha256": "64b483047b25adbb8ecb942b7d246d2cbb4ffadb0f8639bd3d5f8b16742f9cd2", "bytes_checked": 26, "prover_sha256": "fe303d47a61f26d40c04aac4ec8af17611c55bd122fd00265ff8f3de585f4e85", "prover_commit": "016a153b58eb3659d4da69ead4073f865b88c0e5", "runner_sha256": "3e65f1c83cd7771086a679af34fbdb931dacfb7991c5f02c3aeb810a676799c0", "runner_commit": "b523059caf2a866cfc38046bedf571a0eb1d0a2b", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/out-band_ok/Proof/Image_meets.lean
