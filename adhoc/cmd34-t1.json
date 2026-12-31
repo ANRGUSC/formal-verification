@@ -1,0 +1,8 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "2533ac83420e9cecadc5709901bb37e79d70c1e8",
+ "script": "scratch/cm-d34/tests.sh",
+ "args": [],
+ "build": false,
+ "minutes": 30
+}
