@@ -1,0 +1,9 @@
+[2 lines with terms left out]
+base 1 armv7m D42 unconditional  seconds 185.8 judge 29.6 peak 2624 prover 69698b00
+head 1 armv7m D42 unconditional  seconds 180.7 judge 30.3 peak 2629 prover cfc4b850
+base 1 armv7m D01 unconditional  seconds 41.9 judge 4.7 peak 1686 prover 69698b00
+head 1 armv7m D01 unconditional  seconds 42.4 judge 4.8 peak 1704 prover cfc4b850
+base 2 armv7m D42 unconditional  seconds 181.3 judge 29.5 peak 2627 prover 69698b00
+head 2 armv7m D42 unconditional  seconds 178.2 judge 30.2 peak 2630 prover cfc4b850
+base 2 armv7m D01 unconditional  seconds 42.7 judge 4.7 peak 1670 prover 69698b00
+head 2 armv7m D01 unconditional  seconds 42.8 judge 4.8 peak 1691 prover cfc4b850

@@ -1,0 +1,36 @@
+{
+ "name": "rcm28n-ab-7",
+ "tool": "cortexm2lean",
+ "tool_commit": "e7ee074620ea9cdf3492bc573f5ae5e5867ae419",
+ "script": "scratch/cm28/ab.sh",
+ "stage": "script",
+ "args": [
+  "armv7m",
+  "2",
+  "D42",
+  "D01"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 1073.3,
+ "lines_total": 10,
+ "output_bytes_total": 749,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2546,
+ "cgroup_peak_mb": 3097,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 9,
+ "files": [
+  "ab.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53036055855,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53036055855",
+ "runner_result": "success"
+}
