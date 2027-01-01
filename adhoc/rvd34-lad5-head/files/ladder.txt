@@ -1,0 +1,4 @@
+d800 unconditional  69.1 dry 68101 17 3398 spared 4 run 45480 None
+d1600 unconditional  14.0 dry 136101 17 5362 spared 4 run 1659 summaries
+d2600 unconditional  20.4 dry 221118 17 7825 spared 4 run 2097 summaries
+d4000 unconditional  29.3 dry 340118 17 11243 spared 4 run 2837 summaries
