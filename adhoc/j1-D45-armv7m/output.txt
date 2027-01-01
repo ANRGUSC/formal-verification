@@ -1,0 +1,121 @@
+['armv7m D45 unconditional  12.6 s 1713 MB, check 5.6 s']
+steps 374 last step at 8.7 0x0
+[1 lines with terms left out]
+slow steps (start s, pc, ms) []
+event 0.1 named 14
+event 0.4 round: proved in 32 ms 1
+event 0.4 round: proved in 51 ms 1
+event 0.4 round: proved in 0 ms 1
+event 0.4 round: proved in 31 ms 1
+event 0.4 round: proved in 154 ms 1
+event 0.4 round: proved in 15 ms 1
+event 0.4 condition: no in 27 ms 1
+event 0.4 round: proved in 50 ms 1
+event 0.4 round: proved in 1 ms 1
+event 0.4 round: proved in 150 ms 1
+event 0.4 round: proved in 157 ms 1
+event 0.4 round: proved in 16 ms 1
+event 0.4 condition: yes in 14 ms 1
+event 0.4 round: proved in 13 ms 1
+event 0.4 condition: open in 22 ms 1
+event 0.4 round: proved in 144 ms 1
+event 0.4 round: proved in 271 ms 1
+event 0.4 condition: open in 46 ms 1
+event 0.4 premise in 812 ms 1
+event 1.2 named 7
+event 1.3 round: proved in 274 ms 1
+event 1.3 goal by rounds 1
+event 1.3 value 23
+event 1.8 named 1
+event 1.8 value 10
+event 1.8 round: proved in 21 ms 1
+event 1.9 value 4
+event 1.8 round: proved in 39 ms 1
+event 1.8 round: proved in 0 ms 1
+event 2.0 value 13
+event 2.1 path 1
+event 1.8 round: proved in 147 ms 1
+event 1.8 round: proved in 14 ms 1
+event 1.8 condition: no in 24 ms 1
+event 1.8 round: proved in 133 ms 1
+event 1.8 round: proved in 240 ms 1
+event 1.8 round: proved in 43 ms 1
+event 1.8 round: proved in 16 ms 1
+event 1.8 condition: yes in 15 ms 1
+event 1.8 round: proved in 14 ms 1
+event 1.8 condition: open in 12 ms 1
+event 1.8 goal by rounds 1
+event 2.7 value 50
+event 3.4 path 1
+event 1.8 round: proved in 15 ms 1
+event 1.8 condition: no in 14 ms 1
+event 1.8 condition: open in 46 ms 1
+event 1.8 premise in 105 ms 1
+event 3.7 named 7
+event 3.7 condition: no in 15 ms 1
+event 3.7 condition: open in 47 ms 1
+event 3.7 premise in 95 ms 1
+event 4.0 named 8
+event 4.5 condition: yes in 15 ms 1
+event 4.5 named 1
+event 4.5 condition: open in 13 ms 1
+event 4.5 goal by rounds 1
+event 4.6 value 5
+event 4.5 condition: no in 14 ms 1
+event 4.5 condition: yes in 15 ms 1
+event 4.5 condition: open in 12 ms 1
+event 4.7 value 2
+event 4.5 goal by rounds 1
+event 4.7 value 75
+event 5.3 path 1
+event 5.3 value 18
+event 5.5 path 1
+event 4.5 condition: no in 16 ms 1
+event 4.5 condition: open in 46 ms 1
+event 4.5 premise in 96 ms 1
+event 5.7 named 7
+event 5.8 condition: no in 15 ms 1
+event 5.8 condition: open in 46 ms 1
+event 5.8 premise in 102 ms 1
+event 6.0 named 8
+event 6.3 condition: yes in 16 ms 1
+event 6.3 condition: open in 13 ms 1
+event 6.5 goal by rounds 1
+event 6.5 value 2
+event 6.6 named 1
+event 6.6 value 7
+event 6.6 condition: no in 14 ms 1
+event 6.7 value 2
+event 6.6 condition: yes in 16 ms 1
+event 6.6 condition: open in 13 ms 1
+event 6.8 value 2
+event 6.6 goal by rounds 1
+event 6.8 value 62
+event 7.3 path 1
+event 7.3 value 25
+event 7.6 path 1
+event 6.6 condition: no in 15 ms 1
+event 6.6 condition: open in 46 ms 1
+event 6.6 premise in 104 ms 1
+event 7.8 named 7
+event 7.8 condition: no in 15 ms 1
+event 7.8 condition: open in 46 ms 1
+event 7.8 premise in 106 ms 1
+event 8.1 named 9
+event 8.7 condition: yes in 16 ms 1
+event 8.7 condition: open in 13 ms 1
+event 8.7 goal by rounds 1
+event 8.8 value 3
+event 8.7 condition: no in 15 ms 1
+event 8.9 value 2
+event 8.7 condition: yes in 16 ms 1
+event 8.7 condition: open in 13 ms 1
+event 9.0 value 2
+event 8.7 goal by rounds 1
+event 9.0 value 74
+event 9.6 path 1
+event 9.5 value 19
+event 9.8 path 1
+event 8.7 condition: no in 16 ms 1
+event 8.7 condition: open in 54 ms 1
+event 8.7 premise in 114 ms, excludes another round 1
