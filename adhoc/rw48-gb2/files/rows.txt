@@ -1,0 +1,4 @@
+row normal capped:2 unconditional 29.8 2820.42578125 -  []
+row normal capgate:2 unconditional 101.7 2822.2109375 -  []
+row normal gate:1:wrong inconclusive 1.6 1973.1953125 - leaf open: gate.contract.post { scalars := [x0], regions := [ofF w✝ 1 0] } { ret := BitVec.ofNat 64 (0 % 42949 []
+row normal capped:2:wrong inconclusive 299.7 2237.65625 - time limit []
