@@ -1,0 +1,34 @@
+{
+ "name": "a64d34f-i3",
+ "tool": "arm2lean",
+ "tool_commit": "f7565cf1b1bd71d1c789aadd091018048e284ca1",
+ "script": "scratch/pair7763.sh",
+ "stage": "script",
+ "args": [
+  "D34",
+  "2"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 0.0,
+ "lines_total": 2,
+ "output_bytes_total": 61,
+ "memory_limit_mb": 6144,
+ "peak_mb": 0,
+ "cgroup_peak_mb": 2,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 2,
+ "files": [
+  "summary.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53062710734,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53062710734",
+ "runner_result": "success"
+}
