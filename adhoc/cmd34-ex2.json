@@ -1,0 +1,10 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "c6429c480e477ab63330f4a52c24da7cfbf1dddd",
+ "script": "scratch/late/run.sh",
+ "args": [
+  "base:recipe_left,climb_gap,wrong_ticket_order,wrong_recipe_index,ctl_parking,ctl_greenhouse,ctl_tank"
+ ],
+ "build": true,
+ "minutes": 45
+}
