@@ -1,0 +1,68 @@
+sts/loops.c:74:100: note: put the semicolon on a separate line to silence this warning
+1 warning generated.
+accepted {"frame": 0, "elf_sha256": "f6ff2dd3ac811e69fb5e847f490134c6db4ee0ab25eab4d5295f2e34700be3b0", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "82e48562dcf70a6a2240cf336dd08eff34f00f77882b2673b79eb895b8caba02", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "0c32ed44b0aeb62262f3ec2acb133859889e8af5909fb2cd04c69235f4aa0a2d", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "4635c0d6b34cec9810684917562384a2d734167c99de164f9c2482d1343749b1", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "a2b83c9eb9508c788a3b257fec9ee439129ea71b22fbc94f453a229a7e62cd1d", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "f5de6280d18da3611d2d6350df55d6af2b96aff4661f64c2d81f9c71dac204a1", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "b6602fae45c90334f539f32a26780ee1e29d9bcf5a1e688a3166d25012ca75de", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "c54568c007641e25343a33d63c7f2b58ae4e30709bdb73807cbf4662411b9b10", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "389dcc00dd5e3eceda5fce26a72070e090104f47eb2dfdde3eea5f6e72b00ff2", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "039cd7320be1498166027b125ad6c08a53bdbc121aaae6c59ed51f2126888e39", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "ab6a78d7a39fe8044dfa9a85854146604155333437a5cbdc2910e855f0ce2980", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "015328c58a6a63014e978718fa06f22db3e2841ecf9de3c37ae813eed53adcc4", "class": "unconditional"}
+accepted {"frame": 16, "elf_sha256": "82c58d91d8bcdf6449e494bcb20481b4c1b5f7e939414f34e6c7e4ba11a9b478", "class": "unconditional"}
+accepted {"frame": 16, "elf_sha256": "fd2f704edd7e9fd26375add4a50cddc8a73a49d2bb36e8e5edea32e5928dbbd0", "class": "unconditional"}
+accepted {"frame": 16, "elf_sha256": "5969244f723304771ff1c64dbcf9a2fcaabc5ecc6e56f041cef84a3321b0b93a", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "706e9c5de18b6c34858244135cdb3e1f758618e091f603f22216a84037466dc6", "class": "unconditional"}
+accepted {"frame": 0, "elf_sha256": "747d87649a7d1749a0e4f717a05891d1b30c8eadec7983af8a9c7f12b1e69afe", "class": "unconditional"}
+value refused: proof: contract_arith: open case refine_2.isTrue.isFalse v0✝ v1✝ v2✝ : BitVec 64 r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat f✝⁹ : r0✝.length = v0✝.toNat f✝⁸ : v1✝.toNat ≤ v0✝.to
+early refused: proof: contract_arith: open case refine_2.isFalse v0✝ v1✝ v2✝ : BitVec 64 r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.RiscV.State f✝⁹ : r0✝.length = v0✝.toNat f✝⁸ : v1✝.toNat ≤ v0✝.toNat f✝⁷ : look s
+over refused: symbolic run: region 0 may be shorter than 1 bytes at pc 131096
+comb refused: symbolic run: more than 3000 symbolic steps (1 paths done, 3795 calls to omega in 9672 ms)
+leap refused: symbolic run: region 0 may be shorter than 2 bytes at pc 131736
+root refused: symbolic run: more than 3000 symbolic steps (1 paths done, 1864 calls to omega in 1258 ms)
+each refused: symbolic run: more than 3000 symbolic steps (1 paths done, 1996 calls to omega in 11464 ms)
+cross refused: proof: contract_arith: open case refine_2.isFalse.isTrue.isTrue v0✝ v1✝ : BitVec 64 r0✝ r1✝ r2✝ : List (BitVec 8) p0✝ p1✝ p2✝ : Nat s✝ : Machine.RiscV.State i✝¹ i✝ : Nat f✝²² : v0✝.toNat ≤ 60 f✝²¹ : v
+endless refused: symbolic run: region 0 may be shorter than 1 bytes at pc 131892
+shift refused: proof: contract_arith: open case refine_2.isTrue.isTrue r0✝ r1✝ : List (BitVec 8) p0✝ p1✝ : Nat s✝ : Machine.RiscV.State i✝² i✝¹ i✝ : Nat f✝¹⁹ : List.idxOf (0#8) r0✝ + 1 = r0✝.length f✝¹⁸ : r0✝.length
++ tests/tables.sh
+Build completed successfully (28 jobs).
+chime 4.0 s
+accepted {"frame": 0, "elf_sha256": "8084a19712e000bccc45c21d22f2ed3b3c3c351c99fe0989f8fd9e93c09088a2", "class": "unconditional"}
+parcel 3.8 s
+accepted {"frame": 0, "elf_sha256": "fc00901355c0455970b35b5b21242d9a0208cef7cba3cc3ecff4c19af27f110a", "class": "unconditional"}
+trim 11.2 s
+accepted {"frame": 0, "elf_sha256": "2966ce175833f5fa69a7b992933a6af5dca333f87bbe6cab2a1aa740e13f056a", "class": "unconditional"}
+encore refused
+gram refused
+beyond refused
++ tests/runs.sh
+Build completed successfully (28 jobs).
+tier_small 18.3 s
+accepted {"frame": 0, "elf_sha256": "6b04a23cac02a5acc3db68f287b72d2bb8d7669c9efa64cf96dedf1094a55bf9", "class": "unconditional"}
+tier_staged 18.8 s
+accepted {"frame": 0, "elf_sha256": "d31770cfc82948f67e8109f58c338d7b33dde97013f061511a130df842bcc58d", "class": "unconditional"}
+toll 5.7 s
+accepted {"frame": 0, "elf_sha256": "8fea5510c17543b4d13a38316706a605b5d02bbb571c2f0e76903ac8be5df9bc", "class": "unconditional"}
+sieve 8.0 s
+accepted {"frame": 0, "elf_sha256": "26c0732b65f2140164a72f2f2dce8cd62807564bef2ee6c2f9c97cd29d80fb72", "class": "unconditional"}
+label 3.0 s
+accepted {"frame": 0, "elf_sha256": "3a7be50c414df427a6c20b0c388268fc6688987881783f73c90fd9456b4cafbc", "class": "unconditional"}
+shelf 12.9 s
+accepted {"frame": 0, "elf_sha256": "b1e93fb72584c797a64610284264dc9ecee79b434284f9dc0eb249e2e0faad5f", "class": "unconditional"}
+street 18.1 s
+accepted {"frame": 0, "elf_sha256": "2a3764813cb10c3535a4627ca1149874ae5cfa84a4af518adeea3a4dfed2b1b9", "class": "unconditional"}
+ctl_small 3.0 s
+accepted {"frame": 0, "elf_sha256": "b0d0db805f942e20e13113c05abdd227cae736c87e111aa5c1f404b45f61f0bc", "class": "unconditional"}
+ctl_mask 2.8 s
+accepted {"frame": 0, "elf_sha256": "b81256fc0280a4fca916365ed1159f0ea4ab80e22959328517b518d8d4d6ae38", "class": "unconditional"}
+tier_small-value_changed refused
+tier_small-start_moved refused
+tier_small-outside_changed refused
+toll-start_moved refused
+toll-outside_changed refused
+sieve-value_changed refused
+sieve-outside_changed refused
+valve_frame open, as documented
