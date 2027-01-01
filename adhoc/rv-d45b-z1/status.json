@@ -1,0 +1,33 @@
+{
+ "name": "rv-d45b-z1",
+ "tool": "rv2lean",
+ "tool_commit": "1058239a32b635c4524f87d2aa00ba9d0e2632a2",
+ "script": "scratch/rounds.sh",
+ "stage": "script",
+ "args": [
+  "scarf_rows"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 131.7,
+ "lines_total": 1,
+ "output_bytes_total": 110,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1169,
+ "cgroup_peak_mb": 1316,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 1,
+ "files": [
+  "scarf_rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53068690459,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53068690459",
+ "runner_result": "success"
+}
