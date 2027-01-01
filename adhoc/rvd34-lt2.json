@@ -1,0 +1,14 @@
+{
+ "tool": "rv2lean",
+ "commit": "58efc9906d910f36511f2a4c6b0f15d910d3f0bd",
+ "script": "scratch/longtest.sh",
+ "args": [
+  "kettle_chime_m",
+  "turnstile_tally_m",
+  "lantern_parade",
+  "kettle_chime_m_wrong",
+  "mill_seen"
+ ],
+ "build": true,
+ "minutes": 40
+}
