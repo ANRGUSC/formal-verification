@@ -1,0 +1,573 @@
+test_ball (__main__.Rounds.test_ball) ... /home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:89: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpso29rcni/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:91: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpso29rcni/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': c.get('returns', 'u32')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/formal-verification/formal-verification/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpso29rcni/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpso29rcni/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpso29rcni/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:94: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpso29rcni/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+row ball_drop {'id': 'ball_drop', 'label': 'inconclusive', 'cause': 'no proof by rounds steps [(hyps, (2, 88))] note time hyps 63 ms note a return note regions done note round 0 note round 1 note round 2 note round 3 note round 4 note round 5 note round 6 note round 7 note round 8 note round 9 note round 10 note round 11 note round 12 note round 13 note round 14 note', 'seconds': 2.2, 'cpu': 2.4, 'rss_mb': 2004.671875, 'all_lengths': False, 'by_rounds': False}
+FAIL
+test_control_coins (__main__.Rounds.test_control_coins) ... /home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:89: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpoqz_n2je/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:91: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpoqz_n2je/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': c.get('returns', 'u32')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/formal-verification/formal-verification/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpoqz_n2je/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpoqz_n2je/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpoqz_n2je/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:94: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpoqz_n2je/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+row ctl_coins {'id': 'ctl_coins', 'label': 'inconclusive', 'cause': 'no proof by rounds steps [(hyps, (2, 57))] note time hyps 46 ms note round 0 note round 1 note round 2 note round 3 note round 4 note round 5 note round 6 note round 7 note round 8 note round 9 note round 10 note round 11 note round 12 note round 13 note round 14 note round 15 note round 16 note rou', 'seconds': 1.5, 'cpu': 1.7, 'rss_mb': 1983.96875, 'all_lengths': False, 'by_rounds': False}
+FAIL
+test_control_peel (__main__.Rounds.test_control_peel) ... /home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:89: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6zkfe6y3/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:91: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6zkfe6y3/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': c.get('returns', 'u32')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/formal-verification/formal-verification/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6zkfe6y3/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6zkfe6y3/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6zkfe6y3/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:94: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6zkfe6y3/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+row ctl_peel {'id': 'ctl_peel', 'label': 'inconclusive', 'cause': 'no proof by rounds steps [(hyps, (2, 50))] note time hyps 43 ms note round 0 note round 1 note round 2 note round 3 note round 4 note round 5 note round 6 note round 7 note round 8 note round 9 note round 10 note round 11 note round 12 note round 13 note round 14 note round 15 note round 16 note rou', 'seconds': 2.2, 'cpu': 2.3, 'rss_mb': 2005.85546875, 'all_lengths': False, 'by_rounds': False}
+FAIL
+test_echo (__main__.Rounds.test_echo) ... /home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:89: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpntnz71nt/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:91: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpntnz71nt/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': c.get('returns', 'u32')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/formal-verification/formal-verification/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpntnz71nt/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpntnz71nt/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpntnz71nt/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:94: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpntnz71nt/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+row echo_count {'id': 'echo_count', 'label': 'inconclusive', 'cause': 'no proof by rounds steps [(hyps, (2, 72))] note time hyps 56 ms note a return note regions done note round 0 note round 1 note round 2 note round 3 note round 4 note round 5 note round 6 note round 7 note round 8 note round 9 note round 10 note round 11 note round 12 note round 13 note round 14 note', 'seconds': 1.9, 'cpu': 2.0, 'rss_mb': 1999.51953125, 'all_lengths': False, 'by_rounds': False}
+FAIL
+test_pond (__main__.Rounds.test_pond) ... /home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:89: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4qvbyd0w/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:91: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4qvbyd0w/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': c.get('returns', 'u32')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/formal-verification/formal-verification/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4qvbyd0w/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4qvbyd0w/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4qvbyd0w/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:94: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4qvbyd0w/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+row pond_days {'id': 'pond_days', 'label': 'inconclusive', 'cause': 'time limit', 'seconds': 149.7, 'cpu': 149.9, 'rss_mb': 2020.3203125, 'all_lengths': False, 'by_rounds': False}
+FAIL
+test_scarf (__main__.Rounds.test_scarf) ... /home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:89: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp3z5ep0fw/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:91: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp3z5ep0fw/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': c.get('returns', 'u32')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/formal-verification/formal-verification/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp3z5ep0fw/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp3z5ep0fw/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp3z5ep0fw/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:94: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp3z5ep0fw/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+row scarf_rows {'id': 'scarf_rows', 'label': 'inconclusive', 'cause': 'no proof by rounds steps [(hyps, (2, 155))] note time hyps 96 ms note time hyps 59 ms note a return note regions done note no proof by rounds: postcondition: x✝ = if scarf_rows.done x0.toNat = true then x0.toNat else scarf_rows.final 8 (scarf_rows.step x0.toNat)', 'seconds': 1.1, 'cpu': 1.3, 'rss_mb': 1954.6953125, 'all_lengths': False, 'by_rounds': False}
+FAIL
+test_tile (__main__.Rounds.test_tile) ... /home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:89: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp45qjp5pj/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:91: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp45qjp5pj/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': c.get('returns', 'u32')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/formal-verification/formal-verification/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp45qjp5pj/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp45qjp5pj/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp45qjp5pj/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:94: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp45qjp5pj/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+row tile_square {'id': 'tile_square', 'label': 'inconclusive', 'cause': 'no proof by rounds steps [(hyps, (2, 185))] note time hyps 111 ms note time hyps 74 ms note a return note regions done note round 0 note round 1 note round 2 note round 3 note round 4 note round 5 note round 6 note round 7 note round 8 note round 9 note round 10 note round 11 note round 12 note roun', 'seconds': 5.1, 'cpu': 5.2, 'rss_mb': 2033.73828125, 'all_lengths': False, 'by_rounds': False}
+FAIL
+test_wrong_pond_late (__main__.Rounds.test_wrong_pond_late) ... /home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:89: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp9mm8dg4d/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:91: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp9mm8dg4d/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': c.get('returns', 'u32')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/formal-verification/formal-verification/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp9mm8dg4d/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp9mm8dg4d/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp9mm8dg4d/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:94: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp9mm8dg4d/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+row pond_days {'id': 'pond_days', 'label': 'inconclusive', 'cause': 'no proof by rounds steps [(hyps, (2, 106))] note time hyps 73 ms note a return note regions done note no proof by rounds: postcondition: x✝ = (x✝ - x✝ / 8 + x) % 18446744073709551616', 'seconds': 1.2, 'cpu': 1.3, 'rss_mb': 1958.06640625, 'all_lengths': False, 'by_rounds': False}
+ok
+test_wrong_tile_bound (__main__.Rounds.test_wrong_tile_bound) ... /home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:89: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpdrwqcsts/c/Contract.lean' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'Contract.lean'), 'w').write(text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:91: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpdrwqcsts/c/contract.json' mode='w' encoding='UTF-8'>
+  json.dump({'id': i, 'params': ps, 'returns': c.get('returns', 'u32')}, open(os.path.join(d, 'contract.json'), 'w'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:118: ResourceWarning: unclosed file <_io.BufferedReader name='/home/runner/work/formal-verification/formal-verification/tool/bench/contracts/example-rounds/rounds.wasm'>
+  data = open(wasm, 'rb').read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:119: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpdrwqcsts/c/contract.json' mode='r' encoding='UTF-8'>
+  c = json.load(open(os.path.join(cdir, 'contract.json')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:165: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpdrwqcsts/out/Proof.lean' mode='w' encoding='UTF-8'>
+  open(lf, 'w').write(src)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/wasm2lean/contract.py:171: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpdrwqcsts/out/lean.log' mode='w' encoding='UTF-8'>
+  open(os.path.join(out, 'lean.log'), 'w').write(r['out'])
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py:94: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpdrwqcsts/out/lean.log' mode='r' encoding='UTF-8'>
+  r['log'] = open(log).read() if os.path.exists(log) else ''
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+row tile_square {'id': 'tile_square', 'label': 'inconclusive', 'cause': 'no proof by rounds steps [(hyps, (2, 203))] note time hyps 119 ms note time hyps 84 ms note a return note regions done note round 0 note round 1 note round 2 note round 3 note round 4 note round 5 note round 6 note round 7 note round 8 note round 9 note round 10 note round 11 note round 12 note roun', 'seconds': 5.1, 'cpu': 5.2, 'rss_mb': 2033.6484375, 'all_lengths': False, 'by_rounds': False}
+ok
+
+======================================================================
+FAIL: test_ball (__main__.Rounds.test_ball)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 118, in test_ball
+    def test_ball(self): self.by_rounds('ball_drop')
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 105, in by_rounds
+    def by_rounds(self, i): self.assertTrue(self.proved(i)['by_rounds'])
+                                            ^^^^^^^^^^^^^^
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 101, in proved
+    self.assertEqual(r['label'], 'unconditional', r['cause'] + '\n' + r['log'][-3000:])
+AssertionError: 'inconclusive' != 'unconditional'
+- inconclusive
++ unconditional
+ : no proof by rounds steps [(hyps, (2, 88))] note time hyps 63 ms note a return note regions done note round 0 note round 1 note round 2 note round 3 note round 4 note round 5 note round 6 note round 7 note round 8 note round 9 note round 10 note round 11 note round 12 note round 13 note round 14 note
+/tmp/tmpso29rcni/out/Proof.lean:140:0: error: no proof by rounds
+steps [(hyps, (2, 88))]
+note time hyps 63 ms
+note a return
+note regions done
+note round 0
+note round 1
+note round 2
+note round 3
+note round 4
+note round 5
+note round 6
+note round 7
+note round 8
+note round 9
+note round 10
+note round 11
+note round 12
+note round 13
+note round 14
+note round 15
+note round 16
+note round 17
+note round 18
+note round 19
+note round 20
+note round 21
+note round 22
+note round 23
+note round 24
+note round 25
+note round 26
+note round 27
+note round 28
+note round 29
+note round 30
+note round 31
+note round 32
+note round 33
+note round 34
+note round 35
+note round 36
+note round 37
+note round 38
+note round 39
+note no proof by rounds: too many rounds of a loop without a summary
+/tmp/tmpso29rcni/out/Proof.lean:142:0: error: P_ball_drop is not proved
+
+
+======================================================================
+FAIL: test_control_coins (__main__.Rounds.test_control_coins)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 121, in test_control_coins
+    def test_control_coins(self): self.assertFalse(self.proved('ctl_coins')['by_rounds'])
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 101, in proved
+    self.assertEqual(r['label'], 'unconditional', r['cause'] + '\n' + r['log'][-3000:])
+AssertionError: 'inconclusive' != 'unconditional'
+- inconclusive
++ unconditional
+ : no proof by rounds steps [(hyps, (2, 57))] note time hyps 46 ms note round 0 note round 1 note round 2 note round 3 note round 4 note round 5 note round 6 note round 7 note round 8 note round 9 note round 10 note round 11 note round 12 note round 13 note round 14 note round 15 note round 16 note rou
+/tmp/tmpoqz_n2je/out/Proof.lean:140:0: error: no proof by rounds
+steps [(hyps, (2, 57))]
+note time hyps 46 ms
+note round 0
+note round 1
+note round 2
+note round 3
+note round 4
+note round 5
+note round 6
+note round 7
+note round 8
+note round 9
+note round 10
+note round 11
+note round 12
+note round 13
+note round 14
+note round 15
+note round 16
+note round 17
+note round 18
+note round 19
+note round 20
+note round 21
+note round 22
+note round 23
+note round 24
+note round 25
+note round 26
+note round 27
+note round 28
+note round 29
+note round 30
+note round 31
+note round 32
+note round 33
+note round 34
+note round 35
+note round 36
+note round 37
+note round 38
+note round 39
+note no proof by rounds: too many rounds of a loop without a summary
+/tmp/tmpoqz_n2je/out/Proof.lean:142:0: error: P_ctl_coins is not proved
+
+
+======================================================================
+FAIL: test_control_peel (__main__.Rounds.test_control_peel)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 120, in test_control_peel
+    def test_control_peel(self): self.assertFalse(self.proved('ctl_peel')['by_rounds'])
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 101, in proved
+    self.assertEqual(r['label'], 'unconditional', r['cause'] + '\n' + r['log'][-3000:])
+AssertionError: 'inconclusive' != 'unconditional'
+- inconclusive
++ unconditional
+ : no proof by rounds steps [(hyps, (2, 50))] note time hyps 43 ms note round 0 note round 1 note round 2 note round 3 note round 4 note round 5 note round 6 note round 7 note round 8 note round 9 note round 10 note round 11 note round 12 note round 13 note round 14 note round 15 note round 16 note rou
+/tmp/tmp6zkfe6y3/out/Proof.lean:140:0: error: no proof by rounds
+steps [(hyps, (2, 50))]
+note time hyps 43 ms
+note round 0
+note round 1
+note round 2
+note round 3
+note round 4
+note round 5
+note round 6
+note round 7
+note round 8
+note round 9
+note round 10
+note round 11
+note round 12
+note round 13
+note round 14
+note round 15
+note round 16
+note round 17
+note round 18
+note round 19
+note round 20
+note round 21
+note round 22
+note round 23
+note round 24
+note round 25
+note round 26
+note round 27
+note round 28
+note round 29
+note round 30
+note round 31
+note round 32
+note round 33
+note round 34
+note round 35
+note round 36
+note round 37
+note round 38
+note round 39
+note no proof by rounds: too many rounds of a loop without a summary
+/tmp/tmp6zkfe6y3/out/Proof.lean:142:0: error: P_ctl_peel is not proved
+
+
+======================================================================
+FAIL: test_echo (__main__.Rounds.test_echo)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 119, in test_echo
+    def test_echo(self): self.by_rounds('echo_count')
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 105, in by_rounds
+    def by_rounds(self, i): self.assertTrue(self.proved(i)['by_rounds'])
+                                            ^^^^^^^^^^^^^^
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 101, in proved
+    self.assertEqual(r['label'], 'unconditional', r['cause'] + '\n' + r['log'][-3000:])
+AssertionError: 'inconclusive' != 'unconditional'
+- inconclusive
++ unconditional
+ : no proof by rounds steps [(hyps, (2, 72))] note time hyps 56 ms note a return note regions done note round 0 note round 1 note round 2 note round 3 note round 4 note round 5 note round 6 note round 7 note round 8 note round 9 note round 10 note round 11 note round 12 note round 13 note round 14 note
+/tmp/tmpntnz71nt/out/Proof.lean:140:0: error: no proof by rounds
+steps [(hyps, (2, 72))]
+note time hyps 56 ms
+note a return
+note regions done
+note round 0
+note round 1
+note round 2
+note round 3
+note round 4
+note round 5
+note round 6
+note round 7
+note round 8
+note round 9
+note round 10
+note round 11
+note round 12
+note round 13
+note round 14
+note round 15
+note round 16
+note round 17
+note round 18
+note round 19
+note round 20
+note round 21
+note round 22
+note round 23
+note round 24
+note round 25
+note round 26
+note round 27
+note round 28
+note round 29
+note round 30
+note round 31
+note round 32
+note round 33
+note round 34
+note round 35
+note round 36
+note round 37
+note round 38
+note round 39
+note no proof by rounds: too many rounds of a loop without a summary
+/tmp/tmpntnz71nt/out/Proof.lean:142:0: error: P_echo_count is not proved
+
+
+======================================================================
+FAIL: test_pond (__main__.Rounds.test_pond)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 117, in test_pond
+    def test_pond(self): self.by_rounds('pond_days')
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 105, in by_rounds
+    def by_rounds(self, i): self.assertTrue(self.proved(i)['by_rounds'])
+                                            ^^^^^^^^^^^^^^
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 101, in proved
+    self.assertEqual(r['label'], 'unconditional', r['cause'] + '\n' + r['log'][-3000:])
+AssertionError: 'inconclusive' != 'unconditional'
+- inconclusive
++ unconditional
+ : time limit
+
+
+======================================================================
+FAIL: test_scarf (__main__.Rounds.test_scarf)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 116, in test_scarf
+    def test_scarf(self): self.by_rounds('scarf_rows')
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 105, in by_rounds
+    def by_rounds(self, i): self.assertTrue(self.proved(i)['by_rounds'])
+                                            ^^^^^^^^^^^^^^
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 101, in proved
+    self.assertEqual(r['label'], 'unconditional', r['cause'] + '\n' + r['log'][-3000:])
+AssertionError: 'inconclusive' != 'unconditional'
+- inconclusive
++ unconditional
+ : no proof by rounds steps [(hyps, (2, 155))] note time hyps 96 ms note time hyps 59 ms note a return note regions done note no proof by rounds: postcondition: x✝ = if scarf_rows.done x0.toNat = true then x0.toNat else scarf_rows.final 8 (scarf_rows.step x0.toNat)
+/tmp/tmp3z5ep0fw/out/Proof.lean:140:0: error: no proof by rounds
+steps [(hyps, (2, 155))]
+note time hyps 96 ms
+note time hyps 59 ms
+note a return
+note regions done
+note no proof by rounds: postcondition: x✝ =
+  if scarf_rows.done x0.toNat = true then x0.toNat else scarf_rows.final 8 (scarf_rows.step x0.toNat)
+/tmp/tmp3z5ep0fw/out/Proof.lean:142:0: error: P_scarf_rows is not proved
+
+
+======================================================================
+FAIL: test_tile (__main__.Rounds.test_tile)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 115, in test_tile
+    def test_tile(self): self.by_rounds('tile_square')
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 105, in by_rounds
+    def by_rounds(self, i): self.assertTrue(self.proved(i)['by_rounds'])
+                                            ^^^^^^^^^^^^^^
+  File "/home/runner/work/formal-verification/formal-verification/tool/bench/test_rounds.py", line 101, in proved
+    self.assertEqual(r['label'], 'unconditional', r['cause'] + '\n' + r['log'][-3000:])
+AssertionError: 'inconclusive' != 'unconditional'
+- inconclusive
++ unconditional
+ : no proof by rounds steps [(hyps, (2, 185))] note time hyps 111 ms note time hyps 74 ms note a return note regions done note round 0 note round 1 note round 2 note round 3 note round 4 note round 5 note round 6 note round 7 note round 8 note round 9 note round 10 note round 11 note round 12 note roun
+/tmp/tmp45qjp5pj/out/Proof.lean:140:0: error: no proof by rounds
+steps [(hyps, (2, 185))]
+note time hyps 111 ms
+note time hyps 74 ms
+note a return
+note regions done
+note round 0
+note round 1
+note round 2
+note round 3
+note round 4
+note round 5
+note round 6
+note round 7
+note round 8
+note round 9
+note round 10
+note round 11
+note round 12
+note round 13
+note round 14
+note round 15
+note round 16
+note round 17
+note round 18
+note round 19
+note round 20
+note round 21
+note round 22
+note round 23
+note round 24
+note round 25
+note round 26
+note round 27
+note round 28
+note round 29
+note round 30
+note round 31
+note round 32
+note round 33
+note round 34
+note round 35
+note round 36
+note round 37
+note round 38
+note round 39
+note no proof by rounds: too many rounds of a loop without a summary
+/tmp/tmp45qjp5pj/out/Proof.lean:142:0: error: P_tile_square is not proved
+
+
+----------------------------------------------------------------------
+Ran 9 tests in 173.328s
+
+FAILED (failures=7)

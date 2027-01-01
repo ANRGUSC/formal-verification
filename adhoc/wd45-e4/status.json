@@ -1,0 +1,35 @@
+{
+ "name": "wd45-e4",
+ "tool": "wasm2lean",
+ "tool_commit": "c7765e5c518479259da0254a378f052adb8bc816",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "rounds"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 275.9,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 921,
+ "cgroup_peak_mb": 1209,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "errors.txt",
+  "log2.txt",
+  "test.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53058128299,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53058128299",
+ "runner_result": "success"
+}

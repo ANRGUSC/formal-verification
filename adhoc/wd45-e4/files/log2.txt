@@ -1,0 +1,439 @@
+980542 note time hyps 63 ms
+980608 note a return
+980609 note regions done
+980634 note round 0
+980877 note round 1
+980932 note round 2
+980989 note round 3
+981031 note round 4
+981076 note round 5
+981121 note round 6
+981171 note round 7
+981184 note round 8
+981195 note round 9
+981206 note round 10
+981217 note round 11
+981228 note round 12
+981240 note round 13
+981252 note round 14
+981265 note round 15
+981282 note round 16
+981296 note round 17
+981311 note round 18
+981325 note round 19
+981340 note round 20
+981356 note round 21
+981372 note round 22
+981388 note round 23
+981404 note round 24
+981421 note round 25
+981438 note round 26
+981456 note round 27
+981475 note round 28
+981494 note round 29
+981515 note round 30
+981536 note round 31
+981558 note round 32
+981586 note round 33
+981608 note round 34
+981630 note round 35
+981653 note round 36
+981676 note round 37
+981700 note round 38
+981726 note round 39
+981760 note no proof by rounds: too many rounds of a loop without a summary
+983115 note time hyps 46 ms
+983165 note round 0
+983191 note round 1
+983199 note round 2
+983225 note round 3
+983256 note round 4
+983292 note round 5
+983299 note round 6
+983306 note round 7
+983313 note round 8
+983320 note round 9
+983327 note round 10
+983339 note round 11
+983347 note round 12
+983355 note round 13
+983363 note round 14
+983371 note round 15
+983379 note round 16
+983388 note round 17
+983397 note round 18
+983406 note round 19
+983416 note round 20
+983425 note round 21
+983435 note round 22
+983449 note round 23
+983460 note round 24
+983470 note round 25
+983481 note round 26
+983492 note round 27
+983504 note round 28
+983516 note round 29
+983529 note round 30
+983541 note round 31
+983554 note round 32
+983567 note round 33
+983581 note round 34
+983595 note round 35
+983609 note round 36
+983623 note round 37
+983638 note round 38
+983653 note round 39
+983674 note no proof by rounds: too many rounds of a loop without a summary
+984994 note time hyps 43 ms
+985036 note round 0
+985056 note round 1
+985069 note round 2
+985089 note round 3
+985097 note round 4
+985107 note round 5
+985117 note round 6
+985128 note round 7
+985139 note round 8
+985152 note round 9
+985165 note round 10
+985178 note round 11
+985193 note round 12
+985213 note round 13
+985229 note round 14
+985246 note round 15
+985264 note round 16
+985282 note round 17
+985301 note round 18
+985325 note round 19
+985346 note round 20
+985368 note round 21
+985392 note round 22
+985417 note round 23
+985445 note round 24
+985474 note round 25
+985503 note round 26
+985535 note round 27
+985570 note round 28
+985606 note round 29
+985642 note round 30
+985680 note round 31
+985720 note round 32
+985763 note round 33
+985808 note round 34
+985855 note round 35
+985903 note round 36
+985960 note round 37
+986012 note round 38
+986067 note round 39
+986133 note no proof by rounds: too many rounds of a loop without a summary
+987531 note time hyps 56 ms
+987595 note a return
+987596 note regions done
+987610 note round 0
+987654 note round 1
+987682 note round 2
+987704 note round 3
+987718 note round 4
+987730 note round 5
+987746 note round 6
+987755 note round 7
+987765 note round 8
+987776 note round 9
+987787 note round 10
+987798 note round 11
+987812 note round 12
+987824 note round 13
+987837 note round 14
+987850 note round 15
+987863 note round 16
+987877 note round 17
+987891 note round 18
+987905 note round 19
+987920 note round 20
+987935 note round 21
+987951 note round 22
+987968 note round 23
+987985 note round 24
+988009 note round 25
+988027 note round 26
+988046 note round 27
+988064 note round 28
+988083 note round 29
+988104 note round 30
+988124 note round 31
+988146 note round 32
+988168 note round 33
+988191 note round 34
+988214 note round 35
+988238 note round 36
+988262 note round 37
+988288 note round 38
+988313 note round 39
+988351 note no proof by rounds: too many rounds of a loop without a summary
+989748 note time hyps 75 ms
+989828 note a return
+989834 note regions done
+989976 note round 0
+990120 note round 1
+990220 note round 2
+990324 note round 3
+990484 note round 4
+991368 note round 5
+1034382 note rounds: a value of the code that was not proved: ∀ (x0 x1 : BitVec 64)
+  (x x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8 x_9 x_10 x_11 x_12 x_13 x_14 x_15 x_16 : Nat),
+  4999999999 < x_16 →
+    4999999999 < x_13 →
+      4999999999 < x_10 →
+        4999999999 < x_7 →
+          4999999999 < x_4 →
+            ¬x < 5000000000 →
+              x1.toNat < 4294967296 →
+                x0.toNat < 18446744073709551616 →
+                  Wasm2Lean.Contract.Lp.Nm x x0.toNat 18446744073709551615 →
+                    Wasm2Lean.Contract.Lp.Nm x_1 x1.toNat 4294967295 →
+                      Wasm2Lean.Contract.Lp.Nm x_2 ((x + x_1) % 18446744073709551616) 18446744073709551615 →
+                        Wasm2Lean.Contract.Lp.Nm x_3 (x / 8) 2305843009213693951 →
+                          Wasm2Lean.Contract.Lp.Nm x_4 ((x_2 + (18446744073709551616 - x_3)) % 18446744073709551616)
+                              18446744073709551615 →
+                            Wasm2Lean.Contract.Lp.Nm x_5 ((x_4 + x_1) % 18446744073709551616) 18446744073709551615 →
+                              Wasm2Lean.Contract.Lp.Nm x_6 (x_4 / 8) 2305843009213693951 →
+                                Wasm2Lean.Contract.Lp.Nm x_7
+                                    ((x_5 + (18446744073709551616 - x_6)) % 18446744073709551616) 18446744073709551615 →
+                                  Wasm2Lean.Contract.Lp.Nm x_8 ((x_7 + x_1) % 18446744073709551616)
+                                      18446744073709551615 →
+                                    Wasm2Lean.Contract.Lp.Nm x_9 (x_7 / 8) 2305843009213693951 →
+                                      Wasm2Lean.Contract.Lp.Nm x_10
+                                          ((x_8 + (18446744073709551616 - x_9)) % 18446744073709551616)
+                                          18446744073709551615 →
+                                        Wasm2Lean.Contract.Lp.Nm x_11 ((x_10 + x_1) % 18446744073709551616)
+                                            18446744073709551615 →
+                                          Wasm2Lean.Contract.Lp.Nm x_12 (x_10 / 8) 2305843009213693951 →
+                                            Wasm2Lean.Contract.Lp.Nm x_13
+                                                ((x_11 + (18446744073709551616 - x_12)) % 18446744073709551616)
+                                                18446744073709551615 →
+                                              Wasm2Lean.Contract.Lp.Nm x_14 ((x_13 + x_1) % 18446744073709551616)
+                                                  18446744073709551615 →
+                                                Wasm2Lean.Contract.Lp.Nm x_15 (x_13 / 8) 2305843009213693951 →
+                                                  Wasm2Lean.Contract.Lp.Nm x_16
+                                                      ((x_14 + (18446744073709551616 - x_15)) % 18446744073709551616)
+                                                      18446744073709551615 →
+                                                    (x_13 - x_15 + x_1) % 18446744073709551616 = x_16
+1034388 note rounds: a value of the code that was not proved: ∀ (x0 x1 : BitVec 64)
+  (x x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8 x_9 x_10 x_11 x_12 x_13 x_14 x_15 x_16 : Nat),
+  4999999999 < x_16 →
+    4999999999 < x_13 →
+      4999999999 < x_10 →
+        4999999999 < x_7 →
+          4999999999 < x_4 →
+            ¬x < 5000000000 →
+              x1.toNat < 4294967296 →
+                x0.toNat < 18446744073709551616 →
+                  Wasm2Lean.Contract.Lp.Nm x x0.toNat 18446744073709551615 →
+                    Wasm2Lean.Contract.Lp.Nm x_1 x1.toNat 4294967295 →
+                      Wasm2Lean.Contract.Lp.Nm x_2 ((x + x_1) % 18446744073709551616) 18446744073709551615 →
+                        Wasm2Lean.Contract.Lp.Nm x_3 (x / 8) 2305843009213693951 →
+                          Wasm2Lean.Contract.Lp.Nm x_4 ((x_2 + (18446744073709551616 - x_3)) % 18446744073709551616)
+                              18446744073709551615 →
+                            Wasm2Lean.Contract.Lp.Nm x_5 ((x_4 + x_1) % 18446744073709551616) 18446744073709551615 →
+                              Wasm2Lean.Contract.Lp.Nm x_6 (x_4 / 8) 2305843009213693951 →
+                                Wasm2Lean.Contract.Lp.Nm x_7
+                                    ((x_5 + (18446744073709551616 - x_6)) % 18446744073709551616) 18446744073709551615 →
+                                  Wasm2Lean.Contract.Lp.Nm x_8 ((x_7 + x_1) % 18446744073709551616)
+                                      18446744073709551615 →
+                                    Wasm2Lean.Contract.Lp.Nm x_9 (x_7 / 8) 2305843009213693951 →
+                                      Wasm2Lean.Contract.Lp.Nm x_10
+                                          ((x_8 + (18446744073709551616 - x_9)) % 18446744073709551616)
+                                          18446744073709551615 →
+                                        Wasm2Lean.Contract.Lp.Nm x_11 ((x_10 + x_1) % 18446744073709551616)
+                                            18446744073709551615 →
+                                          Wasm2Lean.Contract.Lp.Nm x_12 (x_10 / 8) 2305843009213693951 →
+                                            Wasm2Lean.Contract.Lp.Nm x_13
+                                                ((x_11 + (18446744073709551616 - x_12)) % 18446744073709551616)
+                                                18446744073709551615 →
+                                              Wasm2Lean.Contract.Lp.Nm x_14 ((x_13 + x_1) % 18446744073709551616)
+                                                  18446744073709551615 →
+                                                Wasm2Lean.Contract.Lp.Nm x_15 (x_13 / 8) 2305843009213693951 →
+                                                  Wasm2Lean.Contract.Lp.Nm x_16
+                                                      ((x_14 + (18446744073709551616 - x_15)) % 18446744073709551616)
+                                                      18446744073709551615 →
+                                                    (x_13 - x_15 + x_1) % 18446744073709551616 = x_16
+1034404 note round 6
+1034418 note rounds: a value of the code that was not proved: ∀ (x0 x1 : BitVec 64)
+  (x x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8 x_9 x_10 x_11 x_12 x_13 x_14 x_15 x_16 : Nat),
+  4999999999 < x_16 →
+    4999999999 < x_13 →
+      4999999999 < x_10 →
+        4999999999 < x_7 →
+          4999999999 < x_4 →
+            ¬x < 5000000000 →
+              x1.toNat < 4294967296 →
+                x0.toNat < 18446744073709551616 →
+                  Wasm2Lean.Contract.Lp.Nm x x0.toNat 18446744073709551615 →
+                    Wasm2Lean.Contract.Lp.Nm x_1 x1.toNat 4294967295 →
+                      Wasm2Lean.Contract.Lp.Nm x_2 ((x + x_1) % 18446744073709551616) 18446744073709551615 →
+                        Wasm2Lean.Contract.Lp.Nm x_3 (x / 8) 2305843009213693951 →
+                          Wasm2Lean.Contract.Lp.Nm x_4 ((x_2 + (18446744073709551616 - x_3)) % 18446744073709551616)
+                              18446744073709551615 →
+                            Wasm2Lean.Contract.Lp.Nm x_5 ((x_4 + x_1) % 18446744073709551616) 18446744073709551615 →
+                              Wasm2Lean.Contract.Lp.Nm x_6 (x_4 / 8) 2305843009213693951 →
+                                Wasm2Lean.Contract.Lp.Nm x_7
+                                    ((x_5 + (18446744073709551616 - x_6)) % 18446744073709551616) 18446744073709551615 →
+                                  Wasm2Lean.Contract.Lp.Nm x_8 ((x_7 + x_1) % 18446744073709551616)
+                                      18446744073709551615 →
+                                    Wasm2Lean.Contract.Lp.Nm x_9 (x_7 / 8) 2305843009213693951 →
+                                      Wasm2Lean.Contract.Lp.Nm x_10
+                                          ((x_8 + (18446744073709551616 - x_9)) % 18446744073709551616)
+                                          18446744073709551615 →
+                                        Wasm2Lean.Contract.Lp.Nm x_11 ((x_10 + x_1) % 18446744073709551616)
+                                            18446744073709551615 →
+                                          Wasm2Lean.Contract.Lp.Nm x_12 (x_10 / 8) 2305843009213693951 →
+                                            Wasm2Lean.Contract.Lp.Nm x_13
+                                                ((x_11 + (18446744073709551616 - x_12)) % 18446744073709551616)
+                                                18446744073709551615 →
+                                              Wasm2Lean.Contract.Lp.Nm x_14 ((x_13 + x_1) % 18446744073709551616)
+                                                  18446744073709551615 →
+                                                Wasm2Lean.Contract.Lp.Nm x_15 (x_13 / 8) 2305843009213693951 →
+                                                  Wasm2Lean.Contract.Lp.Nm x_16
+                                                      ((x_14 + (18446744073709551616 - x_15)) % 18446744073709551616)
+                                                      18446744073709551615 →
+                                                    (x_13 - x_15 + x_1) % 18446744073709551616 = x_16
+1125747 note rounds: a value of the code that was not proved: ∀ (x0 x1 : BitVec 64)
+  (x x_1 x_2 x_3 x_4 x_5 x_6 x_7 x_8 x_9 x_10 x_11 x_12 x_13 x_14 x_15 x_16 x_17 : Nat),
+  4999999999 < x_16 →
+    4999999999 < x_13 →
+      4999999999 < x_10 →
+        4999999999 < x_7 →
+          4999999999 < x_4 →
+            ¬x < 5000000000 →
+              x1.toNat < 4294967296 →
+                x0.toNat < 18446744073709551616 →
+                  Wasm2Lean.Contract.Lp.Nm x x0.toNat 18446744073709551615 →
+                    Wasm2Lean.Contract.Lp.Nm x_1 x1.toNat 4294967295 →
+                      Wasm2Lean.Contract.Lp.Nm x_2 ((x + x_1) % 18446744073709551616) 18446744073709551615 →
+                        Wasm2Lean.Contract.Lp.Nm x_3 (x / 8) 2305843009213693951 →
+                          Wasm2Lean.Contract.Lp.Nm x_4 ((x_2 + (18446744073709551616 - x_3)) % 18446744073709551616)
+                              18446744073709551615 →
+                            Wasm2Lean.Contract.Lp.Nm x_5 ((x_4 + x_1) % 18446744073709551616) 18446744073709551615 →
+                              Wasm2Lean.Contract.Lp.Nm x_6 (x_4 / 8) 2305843009213693951 →
+                                Wasm2Lean.Contract.Lp.Nm x_7
+                                    ((x_5 + (18446744073709551616 - x_6)) % 18446744073709551616) 18446744073709551615 →
+                                  Wasm2Lean.Contract.Lp.Nm x_8 ((x_7 + x_1) % 18446744073709551616)
+                                      18446744073709551615 →
+                                    Wasm2Lean.Contract.Lp.Nm x_9 (x_7 / 8) 2305843009213693951 →
+                                      Wasm2Lean.Contract.Lp.Nm x_10
+                                          ((x_8 + (18446744073709551616 - x_9)) % 18446744073709551616)
+                                          18446744073709551615 →
+                                        Wasm2Lean.Contract.Lp.Nm x_11 ((x_10 + x_1) % 18446744073709551616)
+                                            18446744073709551615 →
+                                          Wasm2Lean.Contract.Lp.Nm x_12 (x_10 / 8) 2305843009213693951 →
+                                            Wasm2Lean.Contract.Lp.Nm x_13
+                                                ((x_11 + (18446744073709551616 - x_12)) % 18446744073709551616)
+                                                18446744073709551615 →
+                                              Wasm2Lean.Contract.Lp.Nm x_14 ((x_13 + x_1) % 18446744073709551616)
+                                                  18446744073709551615 →
+                                                Wasm2Lean.Contract.Lp.Nm x_15 (x_13 / 8) 2305843009213693951 →
+                                                  Wasm2Lean.Contract.Lp.Nm x_16
+                                                      ((x_14 + (18446744073709551616 - x_15)) % 18446744073709551616)
+                                                      18446744073709551615 →
+                                                    Wasm2Lean.Contract.Lp.Nm x_17 (x_16 / 8) 2305843009213693951 →
+                                                      (x_13 - x_15 + x_1) % 18446744073709551616 / 8 = x_17
+1139829 note time hyps 96 ms
+1139889 note time hyps 59 ms
+1139929 note a return
+1139929 note regions done
+1139951 note no proof by rounds: postcondition: x✝ =
+  if scarf_rows.done x0.toNat = true then x0.toNat else scarf_rows.final 8 (scarf_rows.step x0.toNat)
+1141343 note time hyps 111 ms
+1141418 note time hyps 74 ms
+1141459 note a return
+1141460 note regions done
+1141485 note round 0
+1141513 note round 1
+1141531 note round 2
+1141550 note round 3
+1141574 note round 4
+1141594 note round 5
+1141616 note round 6
+1141639 note round 7
+1141667 note round 8
+1141692 note round 9
+1141718 note round 10
+1141746 note round 11
+1141775 note round 12
+1141806 note round 13
+1141839 note round 14
+1141881 note round 15
+1141919 note round 16
+1141959 note round 17
+1142002 note round 18
+1142051 note round 19
+1142104 note round 20
+1142160 note round 21
+1142222 note round 22
+1142290 note round 23
+1142364 note round 24
+1142446 note round 25
+1142534 note round 26
+1142632 note round 27
+1142740 note round 28
+1142859 note round 29
+1143002 note round 30
+1143144 note round 31
+1143302 note round 32
+1143475 note round 33
+1143672 note round 34
+1143887 note round 35
+1144125 note round 36
+1144390 note round 37
+1144676 note round 38
+1144994 note round 39
+1145354 note no proof by rounds: too many rounds of a loop without a summary
+1146758 note time hyps 73 ms
+1146838 note a return
+1146845 note regions done
+1146907 note no proof by rounds: postcondition: x✝ = (x✝ - x✝ / 8 + x) % 18446744073709551616
+1148322 note time hyps 119 ms
+1148407 note time hyps 84 ms
+1148447 note a return
+1148447 note regions done
+1148472 note round 0
+1148501 note round 1
+1148520 note round 2
+1148540 note round 3
+1148565 note round 4
+1148587 note round 5
+1148609 note round 6
+1148632 note round 7
+1148660 note round 8
+1148685 note round 9
+1148713 note round 10
+1148742 note round 11
+1148772 note round 12
+1148803 note round 13
+1148838 note round 14
+1148881 note round 15
+1148919 note round 16
+1148960 note round 17
+1149004 note round 18
+1149055 note round 19
+1149107 note round 20
+1149163 note round 21
+1149223 note round 22
+1149290 note round 23
+1149364 note round 24
+1149446 note round 25
+1149535 note round 26
+1149633 note round 27
+1149742 note round 28
+1149862 note round 29
+1150006 note round 30
+1150152 note round 31
+1150313 note round 32
+1150488 note round 33
+1150683 note round 34
+1150897 note round 35
+1151132 note round 36
+1151387 note round 37
+1151670 note round 38
+1151981 note round 39
+1152339 note no proof by rounds: too many rounds of a loop without a summary
