@@ -1,0 +1,49 @@
+{
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "bytes_checked": 698,
+ "callable": true,
+ "check_seconds": 17.1,
+ "claim": "meets",
+ "contract_sha256": "1e4719985c830c6858248c9a5135527383282e3ff8c87edcc3b82383d6981b9d",
+ "elf_sha256": "977bf9e18a5ea62e3726aab8432e5f138b6457974dd7d7ae965e3ebe301a74a0",
+ "label": "unconditional",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 2868,
+ "prover_commit": "ff325a09156068c3c27db8cf72d7acc8ca4e4dec",
+ "prover_sha256": "936f6c16d6349b85dfdb06851dff7f328d83aaf2975fa862c4ac7ab7dd6c2e3b",
+ "rounds_seconds": 61.6,
+ "runner_commit": "ff325a09156068c3c27db8cf72d7acc8ca4e4dec",
+ "runner_sha256": "4ad1fd97d37aeb31cc2047437f5ba63bac1331c684ebf35ccb98733784e13da3",
+ "seconds": 102.5,
+ "signature_sha256": "9f174c185a92d21eb5c9dc505bd6da03c62525c6549dc4e704a555760f7cfe7d",
+ "writable_data": false,
+ "hosted": {
+  "id": "D45",
+  "tool": "cortexm2lean",
+  "profile": "armv6m",
+  "tool_commit": "ff325a09156068c3c27db8cf72d7acc8ca4e4dec",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 102.5,
+  "judge_seconds": 17.1,
+  "peak_mb": 2868,
+  "image_sha256": "977bf9e18a5ea62e3726aab8432e5f138b6457974dd7d7ae965e3ebe301a74a0",
+  "wall_seconds": 120.7,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- messages.txt",
+   "the run by rounds is next: this proof has reached its limit",
+   "'Cohort.Armv6m.D45.meets' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.Armv6m.D45.callable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "[2 lines with terms left out]"
+  ]
+ }
+}
