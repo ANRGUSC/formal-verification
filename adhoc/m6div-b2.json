@@ -1,0 +1,8 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "bd1506d545a2232a7f53195f49d305c0ccc6defb",
+ "script": "scratch/build.sh",
+ "args": [],
+ "build": false,
+ "minutes": 25
+}
