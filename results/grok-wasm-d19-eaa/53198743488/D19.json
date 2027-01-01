@@ -1,0 +1,133 @@
+{
+ "label": "unconditional",
+ "sha256": "8f7ecdf4a4079cac72448954da363fd23b6c6c0b87eb081871694b08e3aea146",
+ "seconds": 81.1,
+ "cpu": 89.9,
+ "rss_mb": 2918.71875,
+ "premises": [],
+ "written": [
+  [
+   1024,
+   1036
+  ],
+  [
+   1040,
+   1049
+  ],
+  [
+   1052,
+   1053
+  ],
+  [
+   1054,
+   1055
+  ],
+  [
+   1056,
+   1064
+  ],
+  [
+   1072,
+   1076
+  ],
+  [
+   1088,
+   1232
+  ]
+ ],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "all_lengths": true,
+ "stages": {
+  "prove": 71.1,
+  "check": 10.1,
+  "prepare": 0.3
+ },
+ "together": 81.5,
+ "peak_mb": 2918.71875,
+ "check_clock": "inside the limit",
+ "id": "D19",
+ "cause": "",
+ "commit": "6e8503284026537b1ebd637716e128b816b0148c",
+ "limit": 300,
+ "hosted": {
+  "id": "D19",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "6e8503284026537b1ebd637716e128b816b0148c",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 81.1,
+  "judge_seconds": null,
+  "peak_mb": 2919,
+  "image_sha256": "8f7ecdf4a4079cac72448954da363fd23b6c6c0b87eb081871694b08e3aea146",
+  "wall_seconds": 82.0,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "note no summary: a loop of 4 iterations is unrolled",
+   "note a return",
+   "note regions done",
+   "note simp done",
+   "note simp 2 done",
+   "note return done",
+   "note no summary: a loop of 4 iterations is unrolled",
+   "note a return",
+   "note regions done",
+   "note simp done",
+   "note simp 2 done",
+   "note return done",
+   "note no summary: a loop of 4 iterations is unrolled",
+   "note a return",
+   "note regions done",
+   "note simp done",
+   "note simp 2 done",
+   "note return done",
+   "[18 lines with terms left out]",
+   "note no summary: a loop of 4 iterations is unrolled",
+   "[18 lines with terms left out]",
+   "note a return",
+   "note regions done",
+   "note simp done",
+   "note simp 2 done",
+   "note return done",
+   "[18 lines with terms left out]",
+   "note a return",
+   "note regions done",
+   "note simp done",
+   "note simp 2 done",
+   "note return done",
+   "[8 lines with terms left out]",
+   "note no summary: a loop of 4 iterations is unrolled",
+   "[18 lines with terms left out]",
+   "note a return",
+   "note regions done",
+   "note simp done",
+   "note simp 2 done",
+   "note return done",
+   "[8 lines with terms left out]",
+   "note no summary: a loop of 4 iterations is unrolled",
+   "[18 lines with terms left out]",
+   "note a return",
+   "note regions done",
+   "note simp done",
+   "note simp 2 done",
+   "note return done",
+   "note no summary: a loop of 4 iterations is unrolled",
+   "note a return",
+   "note regions done",
+   "note simp done",
+   "note simp 2 done",
+   "note return done",
+   "[15 lines with terms left out]",
+   "note loops: 14 summaries, 33 trial runs, 76 rounds unrolled, 5100 steps",
+   "note run done",
+   "note proof of 1150155 terms",
+   "note ranges put in",
+   "note time loops 50177 ms"
+  ]
+ }
+}
