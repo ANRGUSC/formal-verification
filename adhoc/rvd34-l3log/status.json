@@ -1,0 +1,36 @@
+{
+ "name": "rvd34-l3log",
+ "tool": "rv2lean",
+ "tool_commit": "9049e1ee08f87d5bf3e4ca1db16c115c66e1b147",
+ "script": "scratch/l3log.sh",
+ "stage": "script",
+ "args": [
+  "lighthouse_sweep",
+  "loom_weave"
+ ],
+ "build": true,
+ "minutes": 15,
+ "cores": "0,2",
+ "cpu": "Intel(R) Xeon(R) 6973P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 16.6,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 240,
+ "cgroup_peak_mb": 315,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "late3.txt",
+  "lighthouse_sweep.log",
+  "loom_weave.log"
+ ],
+ "files_skipped": [],
+ "run_id": 53073600980,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53073600980",
+ "runner_result": "success"
+}

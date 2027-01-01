@@ -1,0 +1,62 @@
+/home/runner/work/formal-verification/formal-verification/tool/build/l3/loom_weave/out/Meetsloom_weave.lean:28:35: error: contract_arith: open
+case right.refine_1
+v0✝ v1✝ : BitVec 64
+r0✝ r1✝ : List (BitVec 8)
+p0✝ p1✝ : Nat
+s✝ : Machine.RiscV.State
+i✝¹ i✝ : Nat
+f✝¹⁹ : v1✝.toNat < 4294967296
+f✝¹⁸ : 1 ≤ v0✝.toNat
+f✝¹⁷ : v0✝.toNat ≤ 280
+f✝¹⁶ : r0✝.length = v0✝.toNat
+f✝¹⁵ : r1✝.length = v0✝.toNat + 1
+f✝¹⁴ : look s✝ 2 % 16 = 0
+f✝¹³ : look s✝ 2 ≤ s✝.memory.length
+f✝¹² : s✝.memory.length ≤ 4294967296
+f✝¹¹ : p0✝ + r0✝.length < 4294967296
+f✝¹⁰ : p1✝ + r1✝.length < 4294967296
+f✝⁹ : 0 < p0✝
+f✝⁸ : 0 < p1✝
+f✝⁷ : i✝¹ < 4294967296
+f✝⁶ : i✝¹ ≤ V.add v0✝.toNat 4294967295
+f✝⁵ : i✝ < 4294967296
+f✝⁴ : i✝ ≤ v0✝.toNat
+f✝³ : v0✝.toNat = V.add i✝¹ 1
+f✝² : V.add (V.add p1✝ i✝) 1 = V.add (V.add p1✝ v0✝.toNat) 1
+x0✝ : Nat
+hx✝ : x0✝ = V.add v0✝.toNat 1
+f✝¹ : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+f✝ : r1✝ = [] ∨ p1✝ + r1✝.length ≤ s✝.memory.length
+⊢ r1✝.length = (List.range v0✝.toNat).length + (0 + 1)
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  j ≥ 0
+  0 ≤ i ≤ 268435455
+  h ≥ 1
+  1 ≤ g ≤ 280
+  g - j ≤ -1
+  g + h ≤ 4294967295
+  0 ≤ f ≤ 4294967296
+  f - 16*i ≥ 0
+  d ≥ 0
+  -1 ≤ d - 4294967296*e ≤ 4294967294
+  4294967296*c + d - 4294967296*e ≥ 0
+  0 ≤ b ≤ 4294967295
+  b - g ≤ 0
+  a ≥ 1
+  a + g ≤ 4294967294
+where
+ a := ↑x5
+ b := ↑x14
+ c := ↑(x21 + 1) / 4294967296
+ d := ↑x22
+ e := ↑(x22 + 1) / 4294967296
+ f := ↑x24
+ g := ↑x28
+ h := ↑x34
+ i := ↑x30 / 16
+ j := ↑x1
+contract-run {"frame":0,"leaf_ms":135,"loaded":[0],"loop_trials":2,"loops":2,"ms":1137,"omega":148,"omega_ms":931,"paths":1,"spared":0,"steps":50,"tables":0,"written":[0]}
+/home/runner/work/formal-verification/formal-verification/tool/build/l3/loom_weave/out/Meetsloom_weave.lean:28:12: error: (kernel) declaration has metavariables 'RV2Lean.Meetsloom_weave.run.part_1_81'
+'RV2Lean.Meetsloom_weave.meets' depends on axioms: [propext, Classical.choice, Quot.sound, run.part_1_81]
+'RV2Lean.Meetsloom_weave.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]

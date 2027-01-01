@@ -1,0 +1,44 @@
+/home/runner/work/formal-verification/formal-verification/tool/build/l3/lighthouse_sweep/out/Meetslighthouse_sweep.lean:28:35: error: contract_arith: open
+case refine_1
+v0✝ v1✝ v2✝ : BitVec 64
+r0✝ : List (BitVec 8)
+p0✝ : Nat
+s✝ : Machine.RiscV.State
+i✝¹ i✝ : Nat
+f✝¹⁴ : v1✝.toNat < 4294967296
+f✝¹³ : v2✝.toNat < 4294967296
+f✝¹² : v0✝.toNat ≤ 300
+f✝¹¹ : r0✝.length = v0✝.toNat + 1
+f✝¹⁰ : look s✝ 2 % 16 = 0
+f✝⁹ : look s✝ 2 ≤ s✝.memory.length
+f✝⁸ : s✝.memory.length ≤ 4294967296
+f✝⁷ : p0✝ + r0✝.length < 4294967296
+f✝⁶ : 0 < p0✝
+f✝⁵ : i✝¹ ≤ 4096
+f✝⁴ : i✝ ≤ 4096
+f✝³ : ¬v0✝.toNat = 0
+f✝² : i✝¹ + 1 = v0✝.toNat
+f✝¹ : i✝ + 1 = V.add (V.add v0✝.toNat 4294967295 + 1) 1
+f✝ : r0✝ = [] ∨ p0✝ + r0✝.length ≤ s✝.memory.length
+⊢ r0✝.length = (List.range v0✝.toNat).length + (0 + 1)
+omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  f ≥ 0
+  0 ≤ e ≤ 268435455
+  0 ≤ d ≤ 4294967296
+  d - 16*e ≥ 0
+  0 ≤ b ≤ 299
+  -1 ≤ b - 4294967296*c ≤ 4095
+  b - f ≤ -2
+  a ≥ 1
+  a + b ≤ 4294967293
+where
+ a := ↑x5
+ b := ↑x14
+ c := ↑(x14 + 1 + 1) / 4294967296
+ d := ↑x18
+ e := ↑x21 / 16
+ f := ↑x1
+contract-run {"frame":0,"leaf_ms":245,"loaded":[],"loop_trials":3,"loops":2,"ms":2441,"omega":308,"omega_ms":926,"paths":2,"spared":0,"steps":34,"tables":0,"written":[0]}
+'RV2Lean.Meetslighthouse_sweep.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'RV2Lean.Meetslighthouse_sweep.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
