@@ -1,0 +1,22 @@
+{
+ "tool": "arm2lean",
+ "commit": "4f97ac023e2feb49fb1cbd04e41bd26d390c4e75",
+ "script": "scratch/pair.sh",
+ "args": [
+  "own",
+  "2",
+  "300",
+  "awning",
+  "stencil",
+  "border",
+  "border_same",
+  "turnstile",
+  "porch",
+  "awning_bad",
+  "stencil_bad",
+  "turnstile_bad",
+  "border_bad"
+ ],
+ "build": true,
+ "minutes": 45
+}
