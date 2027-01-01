@@ -1,0 +1,4 @@
+row normal capa:2 unconditional 40.7 3178.0234375 -  ['terms that grow with every round', 'no proof by rounds']
+row normal capb:2 unconditional 53.4 3369.359375 -  ['terms that grow with every round', 'no proof by rounds']
+row normal capc:2 unconditional 63.6 3622.46875 -  ['terms that grow with every round', 'no proof by rounds']
+row normal capgate:2 unconditional 175.2 2836.953125 -  ['terms that grow with every round', 'the cases have used their budget', 'no proof by rounds']

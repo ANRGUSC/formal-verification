@@ -1,0 +1,42 @@
+{
+ "name": "rw48-gh4",
+ "tool": "wasm2lean",
+ "tool_commit": "d18e224411fa380116e30bef09b798697b013990",
+ "script": "scratch/rv.sh",
+ "stage": "script",
+ "args": [
+  "normal",
+  "capa:2",
+  "capb:2",
+  "capc:2",
+  "capgate:2"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 334.6,
+ "lines_total": 4,
+ "output_bytes_total": 484,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1758,
+ "cgroup_peak_mb": 1828,
+ "oom_kills": 0,
+ "lines_left_out": 4,
+ "lines_published": 1,
+ "files": [
+  "all.txt",
+  "capa-2.txt",
+  "capb-2.txt",
+  "capc-2.txt",
+  "capgate-2.txt",
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53079975270,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53079975270",
+ "runner_result": "success"
+}
