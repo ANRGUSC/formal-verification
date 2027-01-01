@@ -1,0 +1,42 @@
+{
+ "name": "wd45-cb1",
+ "tool": "wasm2lean",
+ "tool_commit": "3c5172d866b5e4c6dfa1f493397bcf828148e6ce",
+ "script": "scratch/ctl.sh",
+ "stage": "script",
+ "args": [
+  "ctl_peel:1",
+  "ctl_coins:1",
+  "ball_drop:1",
+  "echo_count:1",
+  "pond_days:1",
+  "scarf_rows:1",
+  "tile_square:1",
+  "ctl_peel:2",
+  "pond_days:2",
+  "tile_square:2"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 1192.1,
+ "lines_total": 6,
+ "output_bytes_total": 276,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3652,
+ "cgroup_peak_mb": 3711,
+ "oom_kills": 0,
+ "lines_left_out": 6,
+ "lines_published": 1,
+ "files": [
+  "ctl.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53067672408,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53067672408",
+ "runner_result": "success"
+}

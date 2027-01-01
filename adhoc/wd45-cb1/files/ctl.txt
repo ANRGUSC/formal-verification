@@ -1,0 +1,6 @@
+ctl ctl_peel 1 unconditional 18.9 2943 cases
+ctl ctl_coins 1 inconclusive 184.4 5194 cases
+ctl ball_drop 1 inconclusive 299.8 1973 cases
+ctl echo_count 1 inconclusive 87.1 5503 cases
+ctl pond_days 1 inconclusive 299.8 1948 cases
+ctl scarf_rows 1 inconclusive 299.8 1949 cases
