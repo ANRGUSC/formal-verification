@@ -1,0 +1,14 @@
+{
+ "tool": "wasm2lean",
+ "commit": "d18e224411fa380116e30bef09b798697b013990",
+ "script": "scratch/rv.sh",
+ "args": [
+  "normal",
+  "capa:2",
+  "capb:2",
+  "capc:2",
+  "capgate:2"
+ ],
+ "build": true,
+ "minutes": 30
+}
