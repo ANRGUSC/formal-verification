@@ -1,0 +1,60 @@
+{
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "bytes_checked": 5062,
+ "callable": true,
+ "check_seconds": 9.0,
+ "claim": "meets any data",
+ "contract_sha256": "ab1bf0993a8a8996db7ed5d419bacaa3bca0715c8a0ed4e36be8d94549e1a1a7",
+ "elf_sha256": "6e49be6d1738e956adaed4fc159982bc48484b70951fed3e4680237a9c9bc05d",
+ "label": "unconditional",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 2361,
+ "prover_commit": "a75e8f5ff84ec5860c35f458724b6613355a3f94",
+ "prover_sha256": "94d6772df3ba4553e8d02b2702febb4f7d742d546bfec6a558345d78e8ad5d69",
+ "runner_commit": "a75e8f5ff84ec5860c35f458724b6613355a3f94",
+ "runner_sha256": "183567e74737ec63056247a626e7b1f1c8b7dce35c4846435e5bbac13665e864",
+ "seconds": 91.3,
+ "signature_sha256": "06afe62a0d52b8263e02cb5cc18bf2f466b3019210f7b2644f3200caf4bbb048",
+ "upgrade_needs": 40.0,
+ "upgrade_seconds": 39.9,
+ "writable_data": true,
+ "hosted": {
+  "id": "D19",
+  "tool": "cortexm2lean",
+  "profile": "armv7m",
+  "tool_commit": "a75e8f5ff84ec5860c35f458724b6613355a3f94",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 91.3,
+  "judge_seconds": 9.0,
+  "peak_mb": 2361,
+  "image_sha256": "6e49be6d1738e956adaed4fc159982bc48484b70951fed3e4680237a9c9bc05d",
+  "wall_seconds": 101.2,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": [
+   "-- messages.txt",
+   "D19_meets_any.lean:10: error: [text left out]",
+   "[41 lines with terms left out]",
+   "start data was read as unknown bytes: the run with loop summaries is left to a later attempt",
+   "'Cohort.Armv7m.D19.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "loops: 7 summaries, 41 trial runs, at most 2 open conditions at one branch of a path",
+   "the run with loop summaries started after 5014 ms",
+   "'Cohort.Armv7m.D19.meets' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.Armv7m.D19.callable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.Armv7m.D19.start' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.Armv7m.D19.callable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "loops: 7 summaries, 39 trial runs, at most 1 open conditions at one branch of a path",
+   "the run with loop summaries started after 2 ms",
+   "'Cohort.Armv7m.D19.meets' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "[2 lines with terms left out]"
+  ]
+ }
+}
