@@ -1,0 +1,48 @@
+== base round 1 quot_start
+with loop summaries, since: a loop with a summary
+without counters in memory, since: not solved: case refine_2
+== head round 1 quot_start
+with loop summaries, since: a loop with a summary
+without counters in memory, since: not solved: case refine_2
+== base round 1 quot_wide
+with loop summaries, since: a loop with a summary
+without counters in memory, since: not solved: case refine_2.right
+== head round 1 quot_wide
+with loop summaries, since: a loop with a summary
+without counters in memory, since: not solved: case refine_2.right
+== base round 1 quot_late
+with loop summaries, since: a loop with a summary
+without counters in memory, since: not solved: case refine_2.right
+== head round 1 quot_late
+with loop summaries, since: a loop with a summary
+without counters in memory, since: not solved: case refine_2.right
+== base round 1 k_few
+with loop summaries, since: a loop with a summary
+== head round 1 k_few
+with loop summaries, since: a loop with a summary
+== base round 1 k_back
+== head round 1 k_back
+== base round 1 k_reg
+with loop summaries, since: a loop with a summary
+== head round 1 k_reg
+with loop summaries, since: a loop with a summary
+== base round 1 spread_bytes
+with loop summaries, since: a loop with a summary, after one that was unrolled
+without loop summaries and without the rule for later loops, since: not solved: case left.h.isTrue
+== head round 1 spread_bytes
+with loop summaries, since: a loop with a summary, after one that was unrolled
+without loop summaries and without the rule for later loops, since: not solved: case left.h.isTrue
+== base round 1 tier_of
+== head round 1 tier_of
+== base round 1 w_grow_bad
+with loop summaries, since: a loop with a summary
+without counters in memory, since: not solved: case refine_2
+with loop summaries, since: not solved: case refine_2
+/tmp/tmp.spyrerjKsO/o/Proof/Image_meets.lean:10:72: error: not solved: case refine_2
+/tmp/tmp.spyrerjKsO/o/Proof/Image_fails.lean:10:74: error: no counterexample at the edges of the types
+== head round 1 w_grow_bad
+with loop summaries, since: a loop with a summary
+without counters in memory, since: not solved: case refine_2
+with loop summaries, since: not solved: case refine_2
+/tmp/tmp.HZOfmd4YZy/o/Proof/Image_meets.lean:10:72: error: not solved: case refine_2
+/tmp/tmp.HZOfmd4YZy/o/Proof/Image_fails.lean:10:74: error: no counterexample at the edges of the types

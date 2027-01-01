@@ -1,0 +1,16 @@
+[1 lines with terms left out]
+base build exit 0 seconds 35
+head build exit 0 seconds 0
+round 1 base quot_start wanted proved label unconditional claim meets any data seconds 31.6 peak_mb 2464 cause  loops [('0', '8')]
+round 1 head quot_start wanted proved label unconditional claim meets any data seconds 31.7 peak_mb 2455 cause  loops [('0', '8')]
+round 1 base quot_wide wanted proved label unconditional claim meets seconds 175.5 peak_mb 3663 cause  loops [('85', '95')]
+round 1 head quot_wide wanted proved label unconditional claim meets seconds 144.2 peak_mb 3847 cause  loops [('85', '95')]
+round 1 base quot_late wanted proved label unconditional claim meets seconds 110.3 peak_mb 3722 cause  loops [('1', '13')]
+round 1 head quot_late wanted proved label unconditional claim meets seconds 91.7 peak_mb 3970 cause  loops [('1', '13')]
+round 1 base k_few wanted proved label unconditional claim meets seconds 17.9 peak_mb 1830 cause  loops [('12', '17')]
+round 1 head k_few wanted proved label unconditional claim meets seconds 15.7 peak_mb 1785 cause  loops [('12', '17')]
+round 1 base k_back wanted proved label unconditional claim meets seconds 7.8 peak_mb 1734 cause  loops [('0', '6')]
+round 1 head k_back wanted proved label unconditional claim meets seconds 7.8 peak_mb 1752 cause  loops [('0', '6')]
+round 1 base k_reg wanted proved label unconditional claim meets seconds 3.0 peak_mb 1667 cause  loops [('1', '2')]
+round 1 head k_reg wanted proved label unconditional claim meets seconds 2.9 peak_mb 1654 cause  loops [('1', '2')]
+[6 lines with terms left out]
