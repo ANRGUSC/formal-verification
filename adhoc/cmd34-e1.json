@@ -1,0 +1,10 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "3a99fbb4e9fe13c54cace18566d6cdbf01a3612c",
+ "script": "scratch/late2/run.sh",
+ "args": [
+  "late:hive_round,lift_trip,water_plan,knit_row"
+ ],
+ "build": true,
+ "minutes": 45
+}
