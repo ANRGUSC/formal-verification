@@ -1,0 +1,14 @@
+{
+ "tool": "arm2lean",
+ "commit": "478a35cefe247325bf78adc12f04efdb0bdf2e1b",
+ "script": "scratch/links/run.sh",
+ "args": [
+  "300",
+  "JUDGE=1",
+  "choir_badge",
+  "treasure_dig",
+  "bus_has_facility"
+ ],
+ "build": true,
+ "minutes": 35
+}
