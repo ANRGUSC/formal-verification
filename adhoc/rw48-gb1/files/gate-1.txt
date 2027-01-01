@@ -1,0 +1,251 @@
+proved P_gate: 3 cases, 14927 ms before the kernel is done
+assumes the start values of globals [], data segments: false
+steps [(bounds, (1, 3)), (kernel case, (1, 5)), (absurdQ, (1, 3)), (commit, (1, 2)), (splitGoal, (3, 751)), (condNorm, (3, 40)), (facts, (2, 0)), (simpTarget, (34, 326)), (leaf, (34, 13407)), (hyps, (37, 3143)), (exfalso, (34, 7836)), (finish, (1, 14475)), (kernel run, (1, 0)), (normalize, (34, 1320)), (simpHyps, (34, 3097)), (search, (1, 37))]
+note time hyps 46 ms
+note branch: case isTrue
+x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+right✝ : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0
+w✝ : Nat → BitVec 8
+left✝ : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [{ b := w✝, n := 1, rest := none }].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc :
+  Wasm2Lean.Contract.sg32 ((BitVec.signExtend 32 (BitVec.ofNat 8 ((w✝ 0).toNat % 256))).toNat % 4294967296) <
+    Wasm2Lean.Contract.sg32 0
+h✝ : x0.toNat % 2 = 0
+⊢ CC2Lean.le (Wasm2Lean.Contract.ofF w✝ 1 0) < 128 → 0 = x0.toNat
+note branch: case isFalse
+x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+right✝ : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0
+w✝ : Nat → BitVec 8
+left✝ : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [{ b := w✝, n := 1, rest := none }].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc :
+  Wasm2Lean.Contract.sg32 ((BitVec.signExtend 32 (BitVec.ofNat 8 ((w✝ 0).toNat % 256))).toNat % 4294967296) <
+    Wasm2Lean.Contract.sg32 0
+h✝ : ¬x0.toNat % 2 = 0
+⊢ CC2Lean.le (Wasm2Lean.Contract.ofF w✝ 1 0) < 128 → 0 = x0.toNat / 2
+note time splitGoal 171 ms
+note time leaf 202 ms
+note time normalize 92 ms
+note time hyps 228 ms
+note time simpHyps 228 ms
+note time exfalso 535 ms
+note time leaf 859 ms
+note time normalize 100 ms
+note time hyps 236 ms
+note time simpHyps 236 ms
+note time exfalso 2566 ms
+note time leaf 2920 ms
+note time normalize 95 ms
+note time hyps 223 ms
+note time simpHyps 223 ms
+note time exfalso 447 ms
+note time leaf 781 ms
+note time normalize 88 ms
+note time hyps 208 ms
+note time simpHyps 208 ms
+note time exfalso 412 ms
+note time leaf 724 ms
+note time normalize 83 ms
+note time hyps 197 ms
+note time simpHyps 197 ms
+note time exfalso 388 ms
+note time leaf 684 ms
+note time normalize 78 ms
+note time hyps 183 ms
+note time simpHyps 183 ms
+note time exfalso 363 ms
+note time leaf 639 ms
+note time normalize 73 ms
+note time hyps 171 ms
+note time simpHyps 171 ms
+note time exfalso 339 ms
+note time leaf 599 ms
+note time normalize 67 ms
+note time hyps 165 ms
+note time simpHyps 165 ms
+note time exfalso 325 ms
+note time leaf 571 ms
+note time normalize 64 ms
+note time hyps 150 ms
+note time simpHyps 150 ms
+note time exfalso 298 ms
+note time leaf 526 ms
+note time normalize 59 ms
+note time hyps 139 ms
+note time simpHyps 139 ms
+note time exfalso 242 ms
+note time leaf 454 ms
+note time normalize 55 ms
+note time hyps 129 ms
+note time simpHyps 129 ms
+note time exfalso 223 ms
+note time leaf 421 ms
+note time normalize 51 ms
+note time hyps 120 ms
+note time simpHyps 120 ms
+note time exfalso 204 ms
+note time leaf 387 ms
+note time normalize 47 ms
+note time hyps 109 ms
+note time simpHyps 109 ms
+note time exfalso 188 ms
+note time leaf 356 ms
+note time normalize 43 ms
+note time hyps 101 ms
+note time simpHyps 101 ms
+note time exfalso 170 ms
+note time leaf 327 ms
+note time hyps 93 ms
+note time simpHyps 93 ms
+note time exfalso 153 ms
+note time leaf 298 ms
+note time hyps 85 ms
+note time simpHyps 85 ms
+note time exfalso 141 ms
+note time leaf 273 ms
+note time hyps 77 ms
+note time simpHyps 77 ms
+note time exfalso 127 ms
+note time leaf 248 ms
+note time hyps 69 ms
+note time simpHyps 69 ms
+note time exfalso 107 ms
+note time leaf 216 ms
+note time hyps 62 ms
+note time simpHyps 62 ms
+note time exfalso 94 ms
+note time leaf 194 ms
+note time hyps 57 ms
+note time simpHyps 57 ms
+note time exfalso 85 ms
+note time leaf 176 ms
+note time hyps 49 ms
+note time simpHyps 49 ms
+note time exfalso 75 ms
+note time leaf 155 ms
+note time hyps 43 ms
+note time simpHyps 43 ms
+note time exfalso 66 ms
+note time leaf 137 ms
+note time exfalso 59 ms
+note time leaf 121 ms
+note time exfalso 47 ms
+note time leaf 102 ms
+note time exfalso 41 ms
+note time leaf 90 ms
+note time leaf 77 ms
+note time leaf 66 ms
+note time leaf 54 ms
+note time leaf 45 ms
+note branch: case isTrue
+x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+right✝ : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0
+w✝ : Nat → BitVec 8
+left✝ : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [{ b := w✝, n := 1, rest := none }].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ :
+  Wasm2Lean.Contract.sg32 0 ≤
+    Wasm2Lean.Contract.sg32 ((BitVec.signExtend 32 (BitVec.ofNat 8 ((w✝ 0).toNat % 256))).toNat % 4294967296)
+hpc✝ : x0.toNat % 2 = 1
+hpc : x0.toNat % 4294967296 / 2 % 2 = 0
+h✝ : CC2Lean.le (Wasm2Lean.Contract.ofF w✝ 1 0) < 128
+⊢ x0.toNat % 4294967296 / 2 % 4294967296 % 18446744073709551616 = x0.toNat / 2
+note branch: case isFalse
+x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+right✝ : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0
+w✝ : Nat → BitVec 8
+left✝ : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [{ b := w✝, n := 1, rest := none }].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝¹ :
+  Wasm2Lean.Contract.sg32 0 ≤
+    Wasm2Lean.Contract.sg32 ((BitVec.signExtend 32 (BitVec.ofNat 8 ((w✝ 0).toNat % 256))).toNat % 4294967296)
+hpc✝ : x0.toNat % 2 = 1
+hpc : x0.toNat % 4294967296 / 2 % 2 = 0
+h✝ : ¬CC2Lean.le (Wasm2Lean.Contract.ofF w✝ 1 0) < 128
+⊢ x0.toNat % 4294967296 / 2 % 4294967296 % 18446744073709551616 = 0
+note open:y : BitVec 64
+h✝ : y.toNat < 4294967296
+h : y.toNat % 2 = 0 ∨ y.toNat / 2 % 2 = 0
+hpc✝ : y.toNat % 2 = 1
+hpc : y.toNat / 2 % 2 = 0
+⊢ y.toNat < 2
+note general open: ∀ (y : BitVec 64),
+  y.toNat < 4294967296 →
+    y.toNat % 2 = 0 ∨ y.toNat / 2 % 2 = 0 →
+      y.toNat % 2 = 1 →
+        y.toNat % 4294967296 / 2 % 2 = 0 → y.toNat % 4294967296 / 2 % 4294967296 % 18446744073709551616 = 0
+note open:case isFalse
+x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+right✝ : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0
+w✝ : Nat → BitVec 8
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hpc✝ : x0.toNat % 2 = 1
+hpc : x0.toNat / 2 % 2 = 0
+⊢ x0.toNat < 2
+note time splitGoal 455 ms
+note time leaf 495 ms
+note branch: case isTrue
+x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+right✝ : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0
+w✝ : Nat → BitVec 8
+left✝ : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [{ b := w✝, n := 1, rest := none }].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ :
+  Wasm2Lean.Contract.sg32 0 ≤
+    Wasm2Lean.Contract.sg32 ((BitVec.signExtend 32 (BitVec.ofNat 8 ((w✝ 0).toNat % 256))).toNat % 4294967296)
+hpc : x0.toNat % 2 = 0
+h✝ : CC2Lean.le (Wasm2Lean.Contract.ofF w✝ 1 0) < 128
+⊢ x0.toNat % 4294967296 % 18446744073709551616 = x0.toNat
+note branch: case isFalse
+x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+right✝ : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0
+w✝ : Nat → BitVec 8
+left✝ : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [{ b := w✝, n := 1, rest := none }].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc✝ :
+  Wasm2Lean.Contract.sg32 0 ≤
+    Wasm2Lean.Contract.sg32 ((BitVec.signExtend 32 (BitVec.ofNat 8 ((w✝ 0).toNat % 256))).toNat % 4294967296)
+hpc : x0.toNat % 2 = 0
+h✝ : ¬CC2Lean.le (Wasm2Lean.Contract.ofF w✝ 1 0) < 128
+⊢ x0.toNat % 4294967296 % 18446744073709551616 = 0
+note open:y : BitVec 64
+h✝ : y.toNat < 4294967296
+h : y.toNat % 2 = 0 ∨ y.toNat / 2 % 2 = 0
+hpc : y.toNat % 2 = 0
+⊢ y.toNat = 0
+note general open: ∀ (y : BitVec 64),
+  y.toNat < 4294967296 →
+    y.toNat % 2 = 0 ∨ y.toNat / 2 % 2 = 0 → y.toNat % 2 = 0 → y.toNat % 4294967296 % 18446744073709551616 = 0
+note open:case isFalse
+x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+right✝ : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0
+w✝ : Nat → BitVec 8
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hpc : x0.toNat % 2 = 0
+⊢ x0.toNat = 0
+note time splitGoal 125 ms
+note time leaf 146 ms
+note time finish 14475 ms
