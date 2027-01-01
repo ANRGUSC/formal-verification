@@ -1,0 +1,39 @@
+{
+ "bytes_checked": 2120,
+ "cause": "time limit",
+ "contract_sha256": "b2d60ee28eea8c3e06de2692237de9856714ec0ea05e1374557b25fcb775adde",
+ "elf_sha256": "f09d22eb506c15860fd59495baffca7e2704688dbe3ed378c22afcd005ec0727",
+ "label": "inconclusive",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 4196,
+ "prover_commit": "7fbdccf47292df3dc569323c362f7e3269ed1ea2",
+ "prover_sha256": "a224d7661eb83df3e65a947f366a6f9f35c6f94f5e251db1c359dd8ae9139861",
+ "runner_commit": "45fb6120d0d4e10b7aec8650a1f9a035e4b550c1",
+ "runner_sha256": "a86ddd676dd0517081e946578b6a63420629a2b57363c8dd76294735f987545d",
+ "seconds": 285.8,
+ "signature_sha256": "40928ee029fcf57b91564d6a425b84f29ed5ed8bf66b78139ee896f3296b7e1a",
+ "writable_data": true,
+ "hosted": {
+  "id": "D33",
+  "tool": "arm2lean",
+  "profile": "a64",
+  "tool_commit": "7fbdccf47292df3dc569323c362f7e3269ed1ea2",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 285.8,
+  "judge_seconds": null,
+  "peak_mb": 4196,
+  "image_sha256": "f09d22eb506c15860fd59495baffca7e2704688dbe3ed378c22afcd005ec0727",
+  "wall_seconds": 286.8,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- messages.txt",
+   "D33_fails.lean:10: error: no counterexample at the edges of the types",
+   "'Cohort.A64.D33.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ]
+ }
+}
