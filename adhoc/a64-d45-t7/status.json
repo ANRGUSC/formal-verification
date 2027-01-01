@@ -1,0 +1,38 @@
+{
+ "name": "a64-d45-t7",
+ "tool": "arm2lean",
+ "tool_commit": "892c71138e226fef62a2525fca9ad0fb8c57b10d",
+ "script": "scratch/tests.sh",
+ "stage": "script",
+ "args": [
+  "test_limit_before_rounds",
+  "test_rounds_give_way",
+  "test_rounds_alone",
+  "test_rounds_refuse",
+  "test_rounds"
+ ],
+ "build": false,
+ "minutes": 40,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 216.3,
+ "lines_total": 11,
+ "output_bytes_total": 133,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2356,
+ "cgroup_peak_mb": 2835,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 11,
+ "files": [
+  "e.txt",
+  "tests.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53068078858,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53068078858",
+ "runner_result": "success"
+}

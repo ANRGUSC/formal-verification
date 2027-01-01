@@ -1,0 +1,35 @@
+test_limit_before_rounds (tests.test_prove.Prove.test_limit_before_rounds)
+The proof without rounds ends at its limit wherever it is. In `ball_drop` that is Lean's linear arithmetic, which never looks at an ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 22.836s
+
+OK
+test_rounds_give_way (tests.test_prove.Prove.test_rounds_give_way)
+Of this kind, but the time without rounds is too short, and rounds do not prove it: then the proof without rounds runs again, without that ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 13.645s
+
+OK
+test_rounds_alone (tests.test_prove.Prove.test_rounds_alone)
+The independent examples, by rounds alone: a branch in the round that became `csel`, bit operations and a test by a mask, a counter in ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 33.065s
+
+OK
+test_rounds_refuse (tests.test_prove.Prove.test_rounds_refuse)
+Wrong contracts, by rounds alone (`prove_contract_rounds`). The first two were given with the examples, as contracts that no tool may prove. ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 24.263s
+
+OK
+test_rounds (tests.test_prove.Prove.test_rounds)
+The run by rounds is for a recursive precondition and a loop, and nothing else, and it comes after the proof without rounds. ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 61.417s
+
+OK
