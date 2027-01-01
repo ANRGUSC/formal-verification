@@ -1,0 +1,10 @@
+questions in outs = [B0] ∧
+walk 268435468: 1 questions
+loop 268435468: no summary: a condition on data: ¬BitVec.setWidth 32
+split on #[x1]: case refine_2.right
+split on #[b, a0, u1, u2, u3, r4, r5, r6, r7, r9, r10, r11, r12, r13, r14, r15, r16, r17, r18, r19, r20, r21, r22, r23, r24, r25, r26, r27, r28, r29, r32, x0, r8]: case refine_2.right.isTrue
+split on #[b, a0, u1, u2, u3, r4, r5, r6, r7, r9, r10, r11, r12, r13, r14, r15, r16, r17, r18, r19, r20, r21, r22, r23, r24, r25, r26, r27, r28, r29, r32, r8]: case refine_2.right.isTrue.isTrue
+split on #[x0, k]: b : Word
+split on #[x1]: case right
+split on #[b, a0, u1, u2, u3, r4, r5, r6, r7, r9, r10, r11, r12, r13, r14, r15, r16, r17, r18, r19, r20, r21, r22, r23, r24, r25, r26, r27, r28, r29, r32, r8]: case right.isTrue
+walk 268435468: #[] #[] not solved: case right.isTrue

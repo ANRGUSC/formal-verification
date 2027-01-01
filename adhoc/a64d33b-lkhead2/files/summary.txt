@@ -1,0 +1,7 @@
+choir_badge error 90.4 s 1766 MB steps 5
+relay_first_fast time limit 150.1 s 1917 MB
+shelf_find error 46.5 s 1744 MB steps 14
+treasure_dig error 31.0 s 1761 MB steps 13
+ferry_boat_at time limit 150.1 s 2325 MB
+bus_has_facility time limit 150.1 s 1915 MB
+recipe_minutes time limit 150.1 s 1913 MB steps 2
