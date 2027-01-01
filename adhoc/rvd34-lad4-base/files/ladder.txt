@@ -1,0 +1,4 @@
+d100 inconclusive proof: contract_arith: open case left v0✝ v1✝ v2✝ : BitVec 6 9.4 dry 68541 17 1789 spared None run 4130 None
+d200 inconclusive proof: contract_arith: open case left v0✝ v1✝ v2✝ : BitVec 6 12.3 dry 136541 17 2817 spared None run 4382 None
+d300 inconclusive proof: contract_arith: open case left v0✝ v1✝ v2✝ : BitVec 6 15.6 dry 204541 17 3747 spared None run 4746 None
+d600 inconclusive proof: contract_arith: open case left v0✝ v1✝ v2✝ : BitVec 6 25.8 dry 48106 17 7634 spared None run 5842 None
