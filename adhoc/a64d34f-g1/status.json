@@ -1,0 +1,13 @@
+{
+ "name": "a64d34f-g1",
+ "tool": "arm2lean",
+ "tool_commit": "c291ef7e5b7a78923af88a75df28c1f987045082",
+ "script": "scratch/d34pair.sh",
+ "stage": "runner",
+ "note": "the job left no result: see the run",
+ "files": [],
+ "run_id": 53060507247,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53060507247",
+ "runner_result": "cancelled"
+}
