@@ -1,0 +1,16 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "fb21ecc8e8f80ae23cb24fba6a402884fcecb91d",
+ "script": "scratch/wires.sh",
+ "args": [
+  "armv6m",
+  "all",
+  "maskFlip,wireAnd",
+  "maskFlip,wireAnd,wireSet",
+  "maskFlip,wireAnd,wireSet,wireShl,wireShr",
+  "maskFlip,wireAnd,wireShl,wireShr",
+  "all"
+ ],
+ "build": true,
+ "minutes": 30
+}
