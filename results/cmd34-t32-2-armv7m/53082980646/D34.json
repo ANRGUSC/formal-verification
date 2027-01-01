@@ -1,0 +1,62 @@
+{
+ "any_data": "contract goal not solved",
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "bytes_checked": 5094,
+ "callable": true,
+ "check_seconds": 14.7,
+ "claim": "meets start data",
+ "contract_sha256": "bdfd6a3fb8e129254c024a7b0ef0ab68d84964379997d9ed9b6e9b284383e751",
+ "elf_sha256": "8451e44b44d4ad943f690de0950a7e5b8418c9353949defa10675edb41870678",
+ "label": "start-data",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 2077,
+ "prover_commit": "2ccaf6e24949248563082f0d77314ca6b38cbc3b",
+ "prover_sha256": "b7652fdc6504e0e1ab5b30fe1a938d0b12708b9e45fb68f7c04e1aa5af50aeb5",
+ "runner_commit": "a75e8f5ff84ec5860c35f458724b6613355a3f94",
+ "runner_sha256": "183567e74737ec63056247a626e7b1f1c8b7dce35c4846435e5bbac13665e864",
+ "seconds": 122.4,
+ "signature_sha256": "f3db217cf2049135742761c6a836f0eee3a53d41946bc83f62ae760c839d0fd2",
+ "upgrade_needs": 88.3,
+ "upgrade_seconds": 17.7,
+ "writable_data": true,
+ "hosted": {
+  "id": "D34",
+  "tool": "cortexm2lean",
+  "profile": "armv7m",
+  "tool_commit": "2ccaf6e24949248563082f0d77314ca6b38cbc3b",
+  "label": "start-data",
+  "judge": "accepted",
+  "seconds": 122.4,
+  "judge_seconds": 14.7,
+  "peak_mb": 2077,
+  "image_sha256": "8451e44b44d4ad943f690de0950a7e5b8418c9353949defa10675edb41870678",
+  "wall_seconds": 138.0,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": [
+   "-- messages.txt",
+   "D34_meets_any.lean:10: error: [text left out]",
+   "[36 lines with terms left out]",
+   "start data was read as unknown bytes: the run with loop summaries is left to a later attempt",
+   "'Cohort.Armv7m.D34.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "proved by the late run",
+   "loops: 28 summaries, 66 trial runs, at most 1 open conditions at one branch of a path",
+   "the run with loop summaries started after 12593 ms",
+   "'Cohort.Armv7m.D34.meets' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.Armv7m.D34.callable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.Armv7m.D34.start' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.Armv7m.D34.callable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "D34_meets_any.lean:10: error: [text left out]",
+   "[36 lines with terms left out]",
+   "'Cohort.Armv7m.D34.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "[3 lines with terms left out]"
+  ]
+ }
+}
