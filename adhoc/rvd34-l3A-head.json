@@ -1,0 +1,13 @@
+{
+ "tool": "rv2lean",
+ "commit": "218a781d54f4e38d7146ef1a67519cd3aa5d6ff6",
+ "script": "scratch/late3.sh",
+ "args": [
+  "-",
+  "lighthouse_sweep",
+  "loom_weave",
+  "lighthouse_sweep_wrong"
+ ],
+ "build": true,
+ "minutes": 30
+}
