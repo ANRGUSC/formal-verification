@@ -1,0 +1,42 @@
+✔ [2/30] Built CC2Lean (536ms)
+✔ [4/30] Built Logic.Model (842ms)
+✔ [5/30] Built Judge (955ms)
+✔ [6/30] Built Judge:c.o (1.0s)
+✔ [7/30] Built Machine.RiscV.Model.Specification (2.5s)
+✔ [8/30] Built «contract-judge»:exe (1.9s)
+✔ [9/30] Built Machine.RiscV.Decode.Decode (1.5s)
+⚠ [10/30] Built RV2Lean.RoundMatch (5.3s)
+warning: RV2Lean/RoundMatch.lean:56:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [11/30] Built RV2Lean.Core (566ms)
+✔ [12/30] Built RV2Lean.Ops (443ms)
+✔ [13/30] Built RV2Lean.Compressed (496ms)
+✔ [14/30] Built RV2Lean.ContractRun (4.8s)
+✔ [15/30] Built RV2Lean.ContractMeets (1.4s)
+✔ [16/30] Built RV2Lean.ContractWitness (2.4s)
+✔ [17/30] Built RV2Lean.ContractNorm (7.2s)
+✔ [18/30] Built RV2Lean.ContractLoop (2.7s)
+✔ [19/30] Built RV2Lean.ContractFold (498ms)
+✔ [20/30] Built RV2Lean.ContractTruth (3.4s)
+✔ [21/30] Built RV2Lean.ContractRuns (992ms)
+✔ [22/30] Built RV2Lean.ContractTable (1.2s)
+✔ [23/30] Built RV2Lean.ContractTactic (14s)
+✔ [24/30] Built RV2Lean.ContractFacts (2.0s)
+✔ [25/30] Built RV2Lean.ContractClass (4.7s)
+⚠ [26/30] Built RV2Lean.ContractRounds (4.0s)
+warning: RV2Lean/ContractRounds.lean:31:21: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [27/30] Built RV2Lean.ContractFloor (6.7s)
+✔ [28/30] Built RV2Lean.ContractTruthTac (10s)
+✔ [29/30] Built RV2Lean.ContractLeaf (7.5s)
+✔ [30/30] Built RV2Lean.ContractRefute (791ms)
+Build completed successfully (30 jobs).
