@@ -1,0 +1,10 @@
+head
+kettle_chime_m unconditional  12.8 dry 164073 39 5566 spared 4 loops 0 route summaries
+turnstile_tally_m unconditional  9.4 dry 144031 41 4387 spared 4 loops 0 route summaries
+lantern_parade unconditional  10.7 dry 121318 36 5446 spared 4 loops 0 route summaries
+kettle_chime_m_wrong inconclusive proof: contract_arith: open case refine_2 v1✝ : BitVec 64 r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.RiscV.State f✝¹⁰ : v1✝.toNat ≤ 38 f✝⁹ : r0✝.len 19.1 dry 164073 39 5602 spared 4 loops 0 route unrolled, after summaries: contract_arith: open case refine_2 v1✝ : BitVec 64 r0✝ : List (BitVec 8) p0✝ : N
+base
+kettle_chime_m unconditional  126.1 dry 164073 39 5651 spared None loops 0 route None
+turnstile_tally_m inconclusive proof: contract_arith: open case right.refine_1 v0✝ v1✝ : BitVec 64 r0✝ r1✝ : List (BitVec 8) p0✝ p1✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat b0✝ b1✝  64.3 dry 144031 41 4351 spared None loops 0 route None
+lantern_parade inconclusive proof: contract_arith: open case refine_1 v0✝ v1✝ : BitVec 64 r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat f✝¹¹ : v0✝.toNat ≤ v1✝ 178.6 dry 121318 36 5404 spared None loops 0 route None
+kettle_chime_m_wrong inconclusive proof: contract_arith: open case refine_2 v1✝ : BitVec 64 r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.RiscV.State f✝¹⁰ : v1✝.toNat ≤ 38 f✝⁹ : r0✝.len 13.4 dry 164073 39 5702 spared None loops 0 route None
