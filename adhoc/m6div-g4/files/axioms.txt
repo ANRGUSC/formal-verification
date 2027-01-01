@@ -1,0 +1,3 @@
+'CortexM.Prove.Udiv.call' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CortexM.Prove.Udiv.abs_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CortexM.Prove.Udiv.hasCode_of' depends on axioms: [propext, Classical.choice, Quot.sound]

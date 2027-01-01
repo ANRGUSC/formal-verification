@@ -1,0 +1,36 @@
+{
+ "name": "m6div-g4",
+ "tool": "cortexm2lean",
+ "tool_commit": "c0b203c9a311cba237af147c96da63249483e9ba",
+ "script": "scratch/diag.sh",
+ "stage": "script",
+ "args": [
+  "armv6m",
+  "D36"
+ ],
+ "build": true,
+ "minutes": 8,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 288.1,
+ "lines_total": 1,
+ "output_bytes_total": 45,
+ "memory_limit_mb": 6144,
+ "peak_mb": 426,
+ "cgroup_peak_mb": 645,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 1,
+ "files": [
+  "D36.txt",
+  "axioms.txt",
+  "summary.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53076177598,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53076177598",
+ "runner_result": "success"
+}

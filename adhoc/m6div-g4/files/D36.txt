@@ -1,0 +1,100 @@
+['armv6m D36 inconclusive time limit 285.7 s 1900 MB, check 0 s']
+events {'step': 514, '170234 4 splits in': 1, 'the other run starts': 1, 'division at 134217884: 2147483648': 1, 'division at 134217884: signs': 2, 'division at 134217884 not used: division: the divisor may be 0': 2, 'omega over limit': 119, 'omega ms': 537497, 'the other run fails': 1, 'fnf': 2}
+most visited [(134218220, 7), (134218222, 7), (134218224, 7), (134218246, 7), (134218248, 7), (134218250, 7), (134218252, 7), (134218020, 6), (134218232, 6), (134218234, 6), (134218236, 6), (134218262, 5)]
+0 s 0 MB {}
+3 s 1570 MB {'step': 150, 'the other run starts': 1}
+6 s 1593 MB {'step': 94}
+9 s 1608 MB {'step': 12}
+12 s 1613 MB {}
+15 s 1615 MB {}
+18 s 1621 MB {}
+21 s 1619 MB {'step': 20}
+24 s 1628 MB {'step': 5}
+27 s 1638 MB {}
+30 s 1645 MB {'step': 4}
+33 s 1653 MB {}
+36 s 1661 MB {}
+39 s 1668 MB {}
+42 s 1668 MB {}
+45 s 1672 MB {}
+48 s 1661 MB {}
+51 s 1669 MB {}
+54 s 1667 MB {'step': 2}
+57 s 1671 MB {}
+60 s 1663 MB {'step': 3}
+63 s 1671 MB {}
+66 s 1679 MB {'step': 4}
+69 s 1684 MB {}
+72 s 1690 MB {'step': 5}
+75 s 1698 MB {}
+78 s 1707 MB {'step': 4}
+81 s 1715 MB {}
+84 s 1721 MB {}
+88 s 1731 MB {'step': 15}
+91 s 1739 MB {}
+94 s 1580 MB {'the other run fails': 1, 'step': 52}
+97 s 1598 MB {'step': 40}
+100 s 1611 MB {'step': 8}
+103 s 1605 MB {}
+106 s 1625 MB {}
+109 s 1623 MB {'step': 3}
+112 s 1634 MB {'step': 17}
+115 s 1647 MB {'step': 5}
+118 s 1647 MB {'step': 4}
+121 s 1647 MB {}
+124 s 1661 MB {}
+127 s 1663 MB {}
+130 s 1664 MB {}
+133 s 1666 MB {}
+136 s 1658 MB {}
+139 s 1664 MB {}
+142 s 1668 MB {}
+145 s 1669 MB {'step': 2}
+148 s 1663 MB {'step': 3}
+151 s 1667 MB {}
+154 s 1676 MB {'step': 4}
+157 s 1683 MB {}
+160 s 1689 MB {}
+163 s 1697 MB {'step': 5}
+166 s 1716 MB {}
+169 s 1722 MB {'step': 4}
+172 s 1722 MB {}
+175 s 1730 MB {}
+178 s 1737 MB {'step': 15}
+181 s 1740 MB {}
+184 s 1745 MB {}
+187 s 1746 MB {}
+190 s 1747 MB {}
+193 s 1749 MB {}
+196 s 1753 MB {}
+199 s 1735 MB {'step': 3}
+202 s 1740 MB {}
+205 s 1744 MB {}
+208 s 1753 MB {}
+211 s 1757 MB {'step': 4}
+214 s 1765 MB {}
+217 s 1767 MB {}
+220 s 1773 MB {}
+223 s 1779 MB {'step': 5}
+226 s 1787 MB {}
+229 s 1791 MB {}
+232 s 1797 MB {}
+235 s 1803 MB {'step': 4}
+238 s 1813 MB {'step': 5}
+241 s 1817 MB {}
+244 s 1826 MB {}
+247 s 1834 MB {}
+250 s 1840 MB {}
+253 s 1848 MB {}
+256 s 1855 MB {}
+259 s 1862 MB {'step': 5}
+262 s 1870 MB {}
+265 s 1864 MB {}
+268 s 1871 MB {}
+271 s 1873 MB {}
+274 s 1876 MB {}
+277 s 1876 MB {}
+280 s 1880 MB {}
+283 s 1899 MB {'step': 5}
+286 s 0 MB {'step': 3}
+longest gaps [(25311, 'step'), (25260, 'step'), (23891, 'step'), (22230, 'step'), (20202, 'step'), (12574, 'step'), (11884, 'step'), (10886, 'step'), (10023, 'step'), (9856, 'step'), (8081, 'step'), (7225, 'step')]
