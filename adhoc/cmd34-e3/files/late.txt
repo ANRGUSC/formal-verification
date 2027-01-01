@@ -1,0 +1,8 @@
+off=late hive_round armv6m inconclusive None 4.6 1586 contract goal not solved [] ends 0 []
+off=late hive_round armv7m inconclusive None 5.2 1583 contract goal not solved [] ends 0 []
+off=late lift_trip armv6m inconclusive None 3.0 1585 contract goal not solved [] ends 0 []
+off=late lift_trip armv7m inconclusive None 3.0 1585 contract goal not solved [] ends 0 []
+off=late water_plan armv6m inconclusive None 8.8 1602 contract goal not solved [] ends 4 []
+off=late water_plan armv7m inconclusive None 8.8 1612 contract goal not solved [] ends 4 []
+off=late knit_row armv6m inconclusive None 2.5 1570 contract goal not solved [] ends 0 []
+off=late knit_row armv7m inconclusive None 2.4 1569 contract goal not solved [] ends 0 []
