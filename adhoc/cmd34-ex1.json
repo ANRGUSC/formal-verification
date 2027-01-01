@@ -1,0 +1,11 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "c6429c480e477ab63330f4a52c24da7cfbf1dddd",
+ "script": "scratch/late/run.sh",
+ "args": [
+  "base:signal_wait,tide_gauge,dial_eighth,board_turn,ticket_record,weather_frame",
+  "late:signal_wait,tide_gauge,dial_eighth,board_turn,ticket_record,weather_frame"
+ ],
+ "build": true,
+ "minutes": 45
+}
