@@ -1,0 +1,39 @@
+{
+ "name": "ra16-rows3",
+ "tool": "arm2lean",
+ "tool_commit": "4f97ac023e2feb49fb1cbd04e41bd26d390c4e75",
+ "script": "scratch/pair.sh",
+ "stage": "script",
+ "args": [
+  "rows",
+  "2",
+  "D25",
+  "D23",
+  "D34"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 1648.8,
+ "lines_total": 15,
+ "output_bytes_total": 822,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3193,
+ "cgroup_peak_mb": 4665,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 15,
+ "files": [
+  "build-base.txt",
+  "build-head.txt",
+  "summary.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53066967147,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53066967147",
+ "runner_result": "success"
+}
