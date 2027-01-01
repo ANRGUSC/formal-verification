@@ -1,0 +1,59 @@
+{
+ "any_data": "contract goal not solved",
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "bytes_checked": 5176,
+ "callable": true,
+ "check_seconds": 18.4,
+ "claim": "meets start data",
+ "contract_sha256": "bdfd6a3fb8e129254c024a7b0ef0ab68d84964379997d9ed9b6e9b284383e751",
+ "elf_sha256": "ad2be1bc07e93ebe4e9ffce35a35f55f738715ea157dadcc79328f6815649212",
+ "label": "start-data",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 3299,
+ "prover_commit": "490a829e3972561be5f09320f61a40dbe0b16e52",
+ "prover_sha256": "f238397158023c06183f6cc0a3beb32075dc7c540fe7a2b85d739bbcb6339f74",
+ "runner_commit": "a75e8f5ff84ec5860c35f458724b6613355a3f94",
+ "runner_sha256": "183567e74737ec63056247a626e7b1f1c8b7dce35c4846435e5bbac13665e864",
+ "seconds": 171.8,
+ "signature_sha256": "f3db217cf2049135742761c6a836f0eee3a53d41946bc83f62ae760c839d0fd2",
+ "upgrade_needs": 126.4,
+ "upgrade_seconds": 0.0,
+ "writable_data": true,
+ "hosted": {
+  "id": "D34",
+  "tool": "cortexm2lean",
+  "profile": "armv6m",
+  "tool_commit": "490a829e3972561be5f09320f61a40dbe0b16e52",
+  "label": "start-data",
+  "judge": "accepted",
+  "seconds": 171.8,
+  "judge_seconds": 18.4,
+  "peak_mb": 3299,
+  "image_sha256": "ad2be1bc07e93ebe4e9ffce35a35f55f738715ea157dadcc79328f6815649212",
+  "wall_seconds": 191.3,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- messages.txt",
+   "D34_meets_any.lean:10: error: [text left out]",
+   "[36 lines with terms left out]",
+   "start data was read as unknown bytes: the run with loop summaries is left to a later attempt",
+   "'Cohort.Armv6m.D34.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "proved by the late run",
+   "loops: 28 summaries, 66 trial runs, at most 1 open conditions at one branch of a path",
+   "the run with loop summaries started after 39641 ms",
+   "'Cohort.Armv6m.D34.meets' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.Armv6m.D34.callable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.Armv6m.D34.start' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.Armv6m.D34.callable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "[3 lines with terms left out]"
+  ]
+ }
+}

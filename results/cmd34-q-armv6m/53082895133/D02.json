@@ -1,0 +1,40 @@
+{
+ "bytes_checked": 817,
+ "cause": "memory limit",
+ "contract_sha256": "4bf37e44c88583e9d1c606414b556ab20f2d96abadb2c75ae0ef613d17dc50b3",
+ "elf_sha256": "53e4fcbd10ddf8038b3903d51fb1c5f6afb08aa951689998f7c0df33de8487a1",
+ "label": "inconclusive",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 6148,
+ "prover_commit": "490a829e3972561be5f09320f61a40dbe0b16e52",
+ "prover_sha256": "f238397158023c06183f6cc0a3beb32075dc7c540fe7a2b85d739bbcb6339f74",
+ "runner_commit": "a75e8f5ff84ec5860c35f458724b6613355a3f94",
+ "runner_sha256": "183567e74737ec63056247a626e7b1f1c8b7dce35c4846435e5bbac13665e864",
+ "seconds": 68.4,
+ "signature_sha256": "9beb573a7cbc40f4d7562eea51704274758815c833e19ba6e7cc62715312d6cf",
+ "writable_data": true,
+ "hosted": {
+  "id": "D02",
+  "tool": "cortexm2lean",
+  "profile": "armv6m",
+  "tool_commit": "490a829e3972561be5f09320f61a40dbe0b16e52",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 68.4,
+  "judge_seconds": null,
+  "peak_mb": 6148,
+  "image_sha256": "53e4fcbd10ddf8038b3903d51fb1c5f6afb08aa951689998f7c0df33de8487a1",
+  "wall_seconds": 69.2,
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- messages.txt",
+   "[2 lines with terms left out]",
+   "D02_fails.lean:10: error: no counterexample at the edges of the types",
+   "'Cohort.Armv6m.D02.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ]
+ }
+}
