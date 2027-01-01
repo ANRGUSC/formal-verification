@@ -1,0 +1,10 @@
+{
+ "tool": "arm2lean",
+ "commit": "f0d487f93bba7f5559f174c421a891f5be957c84",
+ "script": "scratch/build.sh",
+ "args": [
+  "tile_square"
+ ],
+ "build": false,
+ "minutes": 20
+}
