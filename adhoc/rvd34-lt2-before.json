@@ -1,0 +1,11 @@
+{
+ "tool": "rv2lean",
+ "commit": "58efc9906d910f36511f2a4c6b0f15d910d3f0bd",
+ "script": "scratch/before.sh",
+ "args": [
+  "d3a30ae59640329c7e1682311053a30a97b4f20f",
+  "mill_seen"
+ ],
+ "build": true,
+ "minutes": 30
+}
