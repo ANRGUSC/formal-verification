@@ -1,0 +1,15 @@
+/home/runner/work/formal-verification/formal-verification/tool/build/l3/seed_bank_wrong/out/Meetsseed_bank.lean:28:35: error: contract_arith: open
+case right.refine_2.isTrue.isTrue.isTrue
+v0✝ v1✝ : BitVec 64
+r0✝ r1✝ : List (BitVec 8)
+p0✝ p1✝ : Nat
+s✝ : Machine.RiscV.State
+--
+⊢ 165 % 2 ^ 8 = 164 % 2 ^ 8
+omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+contract-run {"frame":0,"leaf_ms":1750,"loaded":[],"loop_trials":9,"loops":1,"ms":26799,"omega":939,"omega_ms":3113,"paths":2,"spared":0,"steps":10816,"tables":0,"written":[]}
+/home/runner/work/formal-verification/formal-verification/tool/build/l3/seed_bank_wrong/out/Meetsseed_bank.lean:28:12: error: (kernel) declaration has metavariables 'RV2Lean.Meetsseed_bank.run.part_1_325'
+'RV2Lean.Meetsseed_bank.meets' depends on axioms: [propext, Classical.choice, Quot.sound, run.part_1_325]
+'RV2Lean.Meetsseed_bank.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]
+contract-run {"frame":0,"leaf_ms":1750,"loaded":[],"loop_trials":9,"loops":1,"ms":26799,"omega":939,"omega_ms":3113,"paths":2,"spared":0,"steps":10816,"tables":0,"written":[]}

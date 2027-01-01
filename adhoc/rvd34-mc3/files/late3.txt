@@ -1,0 +1,2 @@
+seed_bank unconditional  25.3 dry 178464 33 12804 spared 4 loops 0 route summaries
+seed_bank_wrong inconclusive proof: contract_arith: open case right.refine_2.isTrue.isTrue.isTrue v0✝ v1✝ : BitVec 64 r0✝ r1✝ : List (BitVec 8) p0✝ p1✝ : Nat s✝ : Machine.RiscV.St 55.4 dry 178464 33 12746 spared 4 loops 0 route unrolled, after summaries: contract_arith: open case right.refine_2.isTrue.isTrue.isTrue v0✝ v1✝ : BitVec 6
