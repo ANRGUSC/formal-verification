@@ -1,0 +1,11 @@
+the precondition was opened with recursive definitions as they stand (number of steps)
+loops: 1 summaries, 0 trial runs, at most 1 open conditions at one branch of a path
+steps 20 splits 4 omega 49 ms 4244
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 18.4, "peak_mb": 1765, "callable": true, "check_seconds": 2.6, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "30a734b6e791abaf752866b243600d1f3d9c328aaef8041122f9e063ef563fe7", "bytes_checked": 60, "prover_sha256": "a224d7661eb83df3e65a947f366a6f9f35c6f94f5e251db1c359dd8ae9139861", "prover_commit": "7fbdccf47292df3dc569323c362f7e3269ed1ea2", "runner_sha256": "a86ddd676dd0517081e946578b6a63420629a2b57363c8dd76294735f987545d", "runner_commit": "45fb6120d0d4e10b7aec8650a1f9a035e4b550c1", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/linksx8sxdqo_/p/Proof/Image_callable.lean

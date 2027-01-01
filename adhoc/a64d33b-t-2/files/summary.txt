@@ -1,0 +1,1 @@
+treasure_dig exit 0 {'label': 'unconditional', 'claim': 'meets', 'axioms': ['Classical.choice', 'Quot.sound', 'propext'], 'seconds': 18.4, 'peak_mb': 1765} wall 22 steps 38

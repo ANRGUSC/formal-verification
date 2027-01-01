@@ -1,0 +1,15 @@
+questions in outs = [B0, [B1b0, B1b1, B1b2]] ∧
+walk 268435468: 1 questions
+answer: part open w✝¹, 1 facts
+answer: have List.find? (fun x => x.fst == 1) w✝¹
+walk: no record fits
+walk 268435468: #[10] #[] walk: no record fits
+questions in outs = [B0, [B1b0, B1b1, B1b2]] ∧
+walk 268435468: 1 questions
+answer: part open w✝¹, 1 facts
+answer: part open w✝¹, 1 facts
+answer: part open w✝¹, 1 facts
+answer: part open w✝, 1 facts
+answer: have List.find? (fun x => x.fst == 1) w✝
+answer: part open w✝, 1 facts
+answer: part open w✝, 1 facts
