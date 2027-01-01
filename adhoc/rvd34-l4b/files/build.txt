@@ -1,0 +1,12 @@
+✔ [14/24] Built RV2Lean.ContractNorm (8.2s)
+✔ [15/24] Built RV2Lean.ContractLoop (3.4s)
+✔ [16/24] Built RV2Lean.ContractTruth (4.3s)
+✔ [17/24] Built RV2Lean.ContractRuns (1.3s)
+✔ [18/24] Built RV2Lean.ContractTable (1.6s)
+✔ [19/24] Built RV2Lean.ContractTactic (17s)
+✔ [20/24] Built RV2Lean.ContractFacts (2.3s)
+✔ [21/24] Built RV2Lean.ContractClass (5.5s)
+✔ [22/24] Built RV2Lean.ContractFloor (6.9s)
+✔ [23/24] Built RV2Lean.ContractTruthTac (11s)
+✔ [24/24] Built RV2Lean.ContractLeaf (8.8s)
+Build completed successfully (24 jobs).

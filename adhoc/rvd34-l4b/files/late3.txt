@@ -1,0 +1,6 @@
+head
+turnstile_tally unconditional  66.7 dry 147231 41 6066 spared 0 loops 0 route None
+turnstile_tally_wrong inconclusive proof: contract_arith: open case right.refine_2.isTrue v0✝ : BitVec 64 r0✝ r1✝ : List (BitVec 8) p0✝ p1✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat b0✝ b 12.6 dry 147231 41 6023 spared 0 loops 0 route None
+base
+turnstile_tally unconditional  66.6 dry 147231 41 6143 spared None loops 0 route None
+turnstile_tally_wrong inconclusive proof: contract_arith: open case right.refine_1 v0✝ : BitVec 64 r0✝ r1✝ : List (BitVec 8) p0✝ p1✝ : Nat s✝ : Machine.RiscV.State i✝ : Nat b0✝ b1✝ b2✝  12.5 dry 147231 41 6060 spared None loops 0 route None
