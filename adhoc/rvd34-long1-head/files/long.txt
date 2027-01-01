@@ -1,0 +1,42 @@
+== beads
+  "omega_ms": 2310,
+  "paths": 2,
+  "spared": 0,
+  "steps": 41,
+  "tables": 0,
+  "written": [
+   0
+  ]
+ },
+ "seconds": 19.6
+}
+exit 1
+== dial
+  "paths": 2,
+  "spared": 0,
+  "steps": 18,
+  "tables": 0,
+  "written": [
+   1
+  ]
+ },
+ "run": null,
+ "seconds": 300.2
+}
+exit 1
+== ledger
+ledger yes unconditional 15.3 summaries
+long runs and loops over what other loops and single stores have left
+exit 0
+== jar
+jar yes unconditional 74.5 -
+long runs and loops over what other loops and single stores have left
+exit 0
+== beads-clasp
+beads-clasp no inconclusive 15.7 -
+long runs and loops over what other loops and single stores have left
+exit 0
+== dial-less
+dial-less no inconclusive 300.3 -
+long runs and loops over what other loops and single stores have left
+exit 0
