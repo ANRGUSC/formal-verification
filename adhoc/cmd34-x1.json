@@ -1,0 +1,13 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "f424cc8ce1ac72fb5033689b91b5362e9c9d794a",
+ "script": "scratch/late5/run.sh",
+ "args": [
+  "none:lift_trip",
+  "late:lift_trip",
+  "wire:lift_trip",
+  "drop:lift_trip"
+ ],
+ "build": true,
+ "minutes": 45
+}
