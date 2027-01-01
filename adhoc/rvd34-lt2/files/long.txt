@@ -1,0 +1,6 @@
+kettle_chime_m unconditional 11.4 s, route summaries , summaries 1
+turnstile_tally_m unconditional 8.3 s, route summaries , summaries 1
+lantern_parade unconditional 9.3 s, route summaries , summaries 1
+kettle_chime_m_wrong inconclusive 16.8 s, route unrolled, after summaries: contract_arith: open case refine_2 v1✝ : BitVec 64 r0✝ : List (BitVec 8) p0✝ : N , summaries 1
+mill_seen unconditional 40.9 s, route None , summaries 0
+loop summaries in long runs, and unrolling where they do not fit
