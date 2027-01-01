@@ -1,0 +1,55 @@
+=== widen16
+loops: 0 summaries, 9 trial runs, at most 15 open conditions at one branch of a path
+the run with loop summaries started after 2264 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 10.5, "peak_mb": 1832, "callable": true, "check_seconds": 4.0, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "12d105046e5e4c16cd08eba5a1d3e9210a28c25715e7ca61b42b10dc0de2efe9", "bytes_checked": 72, "prover_sha256": "3cdfa83983b2143f4a10976f2a84f8559d0b4072c44670d5e030bf503404aa7c", "prover_commit": "801d946eb401d3ebfcd58c6106afaa7a570436ff", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/formal-verification/formal-verification/tool/out/widen16/Proof/Image_callable.lean
+=== widen20
+loops: 0 summaries, 10 trial runs, at most 19 open conditions at one branch of a path
+the run with loop summaries started after 2238 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 13.1, "peak_mb": 1893, "callable": true, "check_seconds": 4.7, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "af4fb748b836923bb5f596daaa50c7c0836a2f55ac07bc8459ae830759e75381", "bytes_checked": 72, "prover_sha256": "3cdfa83983b2143f4a10976f2a84f8559d0b4072c44670d5e030bf503404aa7c", "prover_commit": "801d946eb401d3ebfcd58c6106afaa7a570436ff", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/formal-verification/formal-verification/tool/out/widen20/Proof/Image_callable.lean
+=== widen24
+loops: 0 summaries, 9 trial runs, at most 23 open conditions at one branch of a path
+the run with loop summaries started after 1672 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 14.1, "peak_mb": 2014, "callable": true, "check_seconds": 5.2, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "4ae0f47d3e664ed0d07312db36a9d3a4186aa9c75b3359b3067a3c25354f0f6c", "bytes_checked": 72, "prover_sha256": "3cdfa83983b2143f4a10976f2a84f8559d0b4072c44670d5e030bf503404aa7c", "prover_commit": "801d946eb401d3ebfcd58c6106afaa7a570436ff", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/formal-verification/formal-verification/tool/out/widen24/Proof/Image_callable.lean
+=== widen28
+loops: 0 summaries, 9 trial runs, at most 27 open conditions at one branch of a path
+the run with loop summaries started after 1636 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 17.6, "peak_mb": 2125, "callable": true, "check_seconds": 6.6, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "e28b5a1e9639082049fe0f5a8a97c7f27b1836a14d5d06b2ca14be161ea54917", "bytes_checked": 72, "prover_sha256": "3cdfa83983b2143f4a10976f2a84f8559d0b4072c44670d5e030bf503404aa7c", "prover_commit": "801d946eb401d3ebfcd58c6106afaa7a570436ff", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/formal-verification/formal-verification/tool/out/widen28/Proof/Image_callable.lean
+=== widen32
+loops: 0 summaries, 9 trial runs, at most 31 open conditions at one branch of a path
+the run with loop summaries started after 1737 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 21.8, "peak_mb": 2229, "callable": true, "check_seconds": 7.7, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "9555d393d97eb422f7e3c8538c07b3e5120c85c355f18138034edb96ffc7a36e", "bytes_checked": 72, "prover_sha256": "3cdfa83983b2143f4a10976f2a84f8559d0b4072c44670d5e030bf503404aa7c", "prover_commit": "801d946eb401d3ebfcd58c6106afaa7a570436ff", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/formal-verification/formal-verification/tool/out/widen32/Proof/Image_callable.lean

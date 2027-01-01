@@ -1,0 +1,6 @@
+model name	: AMD EPYC 9V45 96-Core Processor
+widen16 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 10.5, 'rounds_seconds': None, 'check_seconds': 4.0, 'peak_mb': 1832, 'callable': True} no limit   
+widen20 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 13.1, 'rounds_seconds': None, 'check_seconds': 4.7, 'peak_mb': 1893, 'callable': True} no limit   
+widen24 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 14.1, 'rounds_seconds': None, 'check_seconds': 5.2, 'peak_mb': 2014, 'callable': True} no limit   
+widen28 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 17.6, 'rounds_seconds': None, 'check_seconds': 6.6, 'peak_mb': 2125, 'callable': True} no limit   
+widen32 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 21.8, 'rounds_seconds': None, 'check_seconds': 7.7, 'peak_mb': 2229, 'callable': True} no limit   

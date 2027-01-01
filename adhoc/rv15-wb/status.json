@@ -1,0 +1,38 @@
+{
+ "name": "rv15-wb",
+ "tool": "arm2lean",
+ "tool_commit": "3e3572d4eb9040d54d9a37cf3f30151fcd066924",
+ "script": "scratch/r/run.sh",
+ "stage": "script",
+ "args": [
+  "widen16",
+  "widen20",
+  "widen24",
+  "widen28",
+  "widen32"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 109.4,
+ "lines_total": 6,
+ "output_bytes_total": 970,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2386,
+ "cgroup_peak_mb": 2549,
+ "oom_kills": 0,
+ "lines_left_out": 6,
+ "lines_published": 1,
+ "files": [
+  "rows.txt",
+  "tails.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53080692522,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53080692522",
+ "runner_result": "success"
+}
