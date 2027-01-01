@@ -1,0 +1,5 @@
+b100 unconditional  19.9 dry 68916 17 1129 spared None run 3884 None
+c100 unconditional  19.5 dry 68933 17 1133 spared None run 3706 None
+c200 unconditional  37.7 dry 136933 17 1978 spared None run 6866 None
+c300 unconditional  55.7 dry 204933 17 2891 spared None run 10205 None
+c600 unconditional  106.7 dry 48106 17 6510 spared None run 70322 None
