@@ -1,0 +1,4 @@
+row normal capa:2 unconditional 44.0 3169.61328125 -  []
+row normal capb:2 unconditional 57.6 3357.67578125 -  []
+row normal capc:2 unconditional 68.4 3611.84375 -  []
+row normal capgate:2 unconditional 105.9 2826.90625 -  []

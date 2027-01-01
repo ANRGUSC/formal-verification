@@ -1,0 +1,21 @@
+proved P_capa: 1 cases, 7626 ms before the kernel is done
+assumes the start values of globals [], data segments: false
+steps [(bounds, (1, 0)), (kernel case, (1, 149)), (absurdQ, (1, 0)), (commit, (1, 2)), (splitGoal, (7, 3)), (condNorm, (7, 7)), (facts, (2, 1)), (simpTarget, (7, 19)), (leaf, (7, 1213)), (hyps, (10, 330)), (exfalso, (7, 690)), (finish, (1, 3038)), (kernel run, (1, 0)), (normalize, (7, 205)), (simpHyps, (7, 281)), (search, (1, 2710))]
+note time hyps 49 ms
+note time search 2710 ms
+note time normalize 77 ms
+note time hyps 85 ms
+note time simpHyps 85 ms
+note time exfalso 325 ms
+note time leaf 493 ms
+note time normalize 78 ms
+note time hyps 84 ms
+note time simpHyps 84 ms
+note time exfalso 327 ms
+note time leaf 495 ms
+note time hyps 53 ms
+note time simpHyps 53 ms
+note time leaf 103 ms
+note time leaf 52 ms
+note time kernel case 149 ms
+note time finish 3038 ms
