@@ -1,0 +1,7 @@
+{
+ "tool": "rv2lean",
+ "commit": "f012eb7c7ad0aa1ace697ca47185f0a8c84467a2",
+ "profile": "rv32imc",
+ "ids": "all",
+ "shards": 10
+}
