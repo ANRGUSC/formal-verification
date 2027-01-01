@@ -1,0 +1,6 @@
+6 unconditional  24.0 dry 69029 65 1264 run 4693 None
+12 unconditional  44.4 dry 131429 65 2326 run 8236 None
+16 unconditional  55.6 dry 173029 65 3041 run 10658 None
+20 unconditional  68.2 dry 214629 65 3780 run 12846 None
+24 unconditional  83.9 dry 256229 65 4465 run 15306 None
+30 unconditional  103.4 dry 318629 65 5611 run 19134 None
