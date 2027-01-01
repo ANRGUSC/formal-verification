@@ -1,0 +1,35 @@
+{
+ "name": "a64d34f-g2",
+ "tool": "arm2lean",
+ "tool_commit": "c291ef7e5b7a78923af88a75df28c1f987045082",
+ "script": "scratch/d34pair.sh",
+ "stage": "script",
+ "args": [
+  "D34",
+  "2",
+  "7763"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 0.1,
+ "lines_total": 2,
+ "output_bytes_total": 54,
+ "memory_limit_mb": 6144,
+ "peak_mb": 0,
+ "cgroup_peak_mb": 2,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 2,
+ "files": [
+  "summary.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53060515311,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53060515311",
+ "runner_result": "success"
+}
