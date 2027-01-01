@@ -1,0 +1,5 @@
+deps exit 0
+Routine exit 0 seconds 16
+ShiftSub exit 0 seconds 16
+SoftDivA exit 0 seconds 50
+[3 lines with terms left out]

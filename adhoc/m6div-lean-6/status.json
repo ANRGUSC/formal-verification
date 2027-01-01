@@ -1,0 +1,42 @@
+{
+ "name": "m6div-lean-6",
+ "tool": "cortexm2lean",
+ "tool_commit": "4a7ff125adfd5c821aa5926fcdad8a11f61d30ae",
+ "script": "scratch/lean.sh",
+ "stage": "script",
+ "args": [
+  "SoftDivB",
+  "SoftDivC",
+  "SoftDivD"
+ ],
+ "build": false,
+ "minutes": 25,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 129.2,
+ "lines_total": 7,
+ "output_bytes_total": 174,
+ "memory_limit_mb": 6144,
+ "peak_mb": 249,
+ "cgroup_peak_mb": 479,
+ "oom_kills": 0,
+ "lines_left_out": 3,
+ "lines_published": 5,
+ "files": [
+  "Routine.txt",
+  "ShiftSub.txt",
+  "SoftDivA.txt",
+  "SoftDivB.txt",
+  "SoftDivC.txt",
+  "SoftDivD.txt",
+  "deps.txt",
+  "exits.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53060300315,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53060300315",
+ "runner_result": "success"
+}
