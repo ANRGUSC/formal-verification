@@ -1,0 +1,39 @@
+{
+ "name": "rvd34-lad5-base",
+ "tool": "rv2lean",
+ "tool_commit": "0284ac1cf36c0e0ba2373ef3d38427991e45244a",
+ "script": "scratch/ladder.sh",
+ "stage": "script",
+ "args": [
+  "eaa34d09b45478e991cd8523c413b6f01914b816",
+  "300",
+  "d800",
+  "d1600",
+  "d2600",
+  "d4000"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 533.3,
+ "lines_total": 1,
+ "output_bytes_total": 8,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3382,
+ "cgroup_peak_mb": 4463,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "build.txt",
+  "ladder.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53066793446,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53066793446",
+ "runner_result": "success"
+}
