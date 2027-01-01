@@ -1,0 +1,9 @@
+head
+m1600 unconditional  56.4 dry 136101 17 3788 spared 4 run 9789 unrolled, after summaries: con attempt 5.6
+m4000 unconditional  133.7 dry 340118 17 7853 spared 4 run 17808 unrolled, after summaries: con attempt 12.0
+base
+m1600 unconditional  51.2 dry 136101 17 3779 spared None run 9802 - attempt None
+m4000 unconditional  121.8 dry 340118 17 7854 spared None run 17590 - attempt None
+head
+m1600 unconditional  55.8 dry 136101 17 3798 spared 4 run 9832 unrolled, after summaries: con attempt 5.3
+m4000 unconditional  133.0 dry 340118 17 7845 spared 4 run 17685 unrolled, after summaries: con attempt 11.9

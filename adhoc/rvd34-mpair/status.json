@@ -1,0 +1,36 @@
+{
+ "name": "rvd34-mpair",
+ "tool": "rv2lean",
+ "tool_commit": "550bdd1dc19d6fad8abba795122e3f7737a7084b",
+ "script": "scratch/pair.sh",
+ "stage": "script",
+ "args": [
+  "5f99d4d7ac84b652747f41aed6f858b5e53826e2",
+  "m1600",
+  "m4000"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 639.3,
+ "lines_total": 1,
+ "output_bytes_total": 8,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2395,
+ "cgroup_peak_mb": 3223,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "build.txt",
+  "ladder.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53079639080,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53079639080",
+ "runner_result": "success"
+}
