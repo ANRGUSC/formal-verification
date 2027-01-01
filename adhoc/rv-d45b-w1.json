@@ -1,0 +1,10 @@
+{
+ "tool": "rv2lean",
+ "commit": "05c6d77b2cb356369dc14b6c743d4efda9b623e8",
+ "script": "scratch/rounds.sh",
+ "args": [
+  "scarf_rows"
+ ],
+ "build": true,
+ "minutes": 20
+}
