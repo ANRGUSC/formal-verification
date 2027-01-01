@@ -1,0 +1,39 @@
+{
+ "name": "cmd34-w1-armv7m",
+ "tool": "cortexm2lean",
+ "tool_commit": "fb21ecc8e8f80ae23cb24fba6a402884fcecb91d",
+ "script": "scratch/wires.sh",
+ "stage": "script",
+ "args": [
+  "armv7m",
+  "all",
+  "maskFlip,wireAnd",
+  "maskFlip,wireAnd,wireSet",
+  "maskFlip,wireAnd,wireSet,wireShl,wireShr",
+  "maskFlip,wireAnd,wireShl,wireShr",
+  "all"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 683.5,
+ "lines_total": 111,
+ "output_bytes_total": 6771,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1171,
+ "cgroup_peak_mb": 1728,
+ "oom_kills": 0,
+ "lines_left_out": 105,
+ "lines_published": 13,
+ "files": [
+  "diag.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53073217601,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53073217601",
+ "runner_result": "success"
+}

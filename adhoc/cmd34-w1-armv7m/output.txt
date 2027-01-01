@@ -1,0 +1,13 @@
+[2 lines with terms left out]
+D34 MeetsContract: proved (not judged), 90.5 s, 1950 MB, loops message: 28 summaries, 66 trial runs, 1 open conditions
+[17 lines with terms left out]
+D34 MeetsContract: time limit / no output, 200.1 s, 2696 MB
+[17 lines with terms left out]
+D34 MeetsContract: error / contract goal not solved, 58.1 s, 1966 MB
+[17 lines with terms left out]
+D34 MeetsContract: proved (not judged), 105.9 s, 2017 MB, loops message: 28 summaries, 66 trial runs, 1 open conditions
+[18 lines with terms left out]
+D34 MeetsContract: proved (not judged), 134.4 s, 2119 MB, loops message: 28 summaries, 66 trial runs, 1 open conditions
+[18 lines with terms left out]
+D34 MeetsContract: proved (not judged), 90.5 s, 1950 MB, loops message: 28 summaries, 66 trial runs, 1 open conditions
+[16 lines with terms left out]
