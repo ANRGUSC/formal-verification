@@ -1,0 +1,6 @@
+Routine exit 0 seconds 13
+ShiftSub exit 0 seconds 13
+SoftDivA exit 0 seconds 17
+SoftDivD exit 0 seconds 19
+SoftDivB exit 0 seconds 49
+SoftDivC exit 0 seconds 81

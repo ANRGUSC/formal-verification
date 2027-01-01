@@ -1,0 +1,16 @@
+theorem 1 0.038 s
+theorem 2 0.018 s
+theorem 3 0.021 s
+theorem 4 0.01 s
+theorem 5 0.038 s
+theorem 6 0.028 s
+theorem 7 0.011 s
+theorem 8 0.009 s
+theorem 9 0.01 s
+theorem 10 0.01 s
+theorem 11 0.272 s
+theorem 12 60.707 s
+theorem 13 0.168 s
+theorem 14 0.659 s
+theorem 15 0.171 s
+      1 elaboration took 60.6s
