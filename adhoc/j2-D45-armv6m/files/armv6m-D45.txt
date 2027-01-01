@@ -1,0 +1,135 @@
+['armv6m D45 unconditional  52.3 s 2633 MB, check 14.4 s']
+steps 2588 last step at 35.6
+visits of the most visited [40, 40, 40]
+slow steps (start s, ms) [(13.0, 5470)]
+event 0.1 named 22
+event 3.0 round: proved in 21 ms 1
+event 3.0 round: proved in 36 ms 1
+event 3.0 round: proved in 0 ms 1
+event 3.1 round: proved in 80 ms 1
+event 3.1 round: proved in 12 ms 1
+event 3.1 condition: no in 12 ms 1
+event 3.2 round: proved in 26 ms 1
+event 3.2 round: proved in 36 ms 1
+event 3.2 round: proved in 0 ms 1
+event 3.2 round: proved in 80 ms 1
+event 3.2 round: proved in 12 ms 1
+event 3.2 condition: yes in 11 ms 1
+event 3.2 round: proved in 404 ms 1
+event 3.2 round: proved in 12 ms 1
+event 3.2 condition: open in 12 ms 1
+event 3.2 round: proved in 414 ms 1
+event 3.2 round: proved in 1676 ms 1
+event 3.2 condition: open in 119 ms 1
+event 3.2 premise in 2413 ms 1
+event 5.7 round: proved in 1727 ms 1
+event 5.7 goal by rounds 1
+event 5.7 value 50
+event 6.3 path 1
+event 7.2 named 12
+event 7.3 round: proved in 1 ms 1
+event 7.3 round: proved in 12 ms 1
+event 7.3 condition: no in 16 ms 1
+event 9.2 named 1
+event 9.2 condition: no in 10 ms 1
+event 9.2 round: proved in 17 ms 1
+event 9.2 round: proved in 89 ms 1
+event 9.2 round: proved in 22 ms 1
+event 9.2 condition: yes in 18 ms 1
+event 9.2 round: proved in 18 ms 1
+event 9.2 condition: open in 28 ms 1
+event 9.2 round: proved in 1736 ms 1
+event 9.2 condition: open in 128 ms 1
+event 9.2 condition: open in 52 ms 1
+event 9.2 premise in 1983 ms 1
+event 11.4 round: proved in 1762 ms 1
+event 11.4 goal by rounds 1
+event 11.5 value 27
+event 11.8 named 2
+event 11.8 value 2
+event 11.8 named 2
+event 11.9 value 2
+event 11.8 named 2
+event 11.9 value 2
+event 11.8 named 1
+event 11.9 value 1
+event 11.8 named 1
+event 11.9 value 3
+event 11.8 named 4
+event 11.9 value 13
+event 12.0 path 1
+event 13.0 named 1
+event 13.0 round: proved in 0 ms 1
+event 13.0 condition: no in 16 ms 1
+event 13.0 round: proved in 1619 ms 1
+event 13.0 round: proved in 72 ms 1
+event 13.0 round: proved in 87 ms 1
+event 13.0 round: proved in 23 ms 1
+event 13.0 condition: yes in 24 ms 1
+event 13.0 round: proved in 19 ms 1
+event 13.0 condition: open in 27 ms 1
+event 13.0 round: proved in 427 ms 1
+event 13.0 round: proved in 1793 ms 1
+event 13.0 goal by rounds 1
+event 17.4 value 50
+event 18.0 path 1
+event 13.0 condition: no in 16 ms 1
+event 13.0 condition: open in 128 ms 1
+event 13.0 condition: open in 53 ms 1
+event 13.0 premise in 245 ms 1
+event 20.4 named 12
+event 20.6 condition: no in 18 ms 1
+event 20.6 condition: open in 127 ms 1
+event 20.6 condition: open in 53 ms 1
+event 20.6 premise in 259 ms 1
+event 23.5 named 13
+event 24.0 condition: yes in 18 ms 1
+event 24.0 condition: open in 26 ms 1
+event 24.1 goal by rounds 1
+event 24.1 value 50
+event 24.6 path 1
+event 24.8 named 1
+event 24.8 condition: no in 16 ms 1
+event 24.8 condition: yes in 19 ms 1
+event 24.8 condition: open in 27 ms 1
+event 24.8 goal by rounds 1
+event 25.3 value 50
+event 25.8 path 1
+event 24.8 condition: no in 17 ms 1
+event 24.8 condition: open in 127 ms 1
+event 24.8 condition: open in 52 ms 1
+event 24.8 premise in 261 ms 1
+event 28.3 named 12
+event 28.7 condition: no in 16 ms 1
+event 28.8 condition: open in 131 ms 1
+event 28.9 condition: open in 53 ms 1
+event 28.9 premise in 276 ms 1
+event 29.9 named 1
+event 30.2 condition: yes in 19 ms 1
+event 30.2 condition: open in 27 ms 1
+event 30.2 goal by rounds 1
+event 30.2 value 50
+event 30.8 path 1
+event 31.1 named 12
+event 31.4 condition: no in 17 ms 1
+event 31.6 condition: open in 135 ms 1
+event 31.6 condition: open in 53 ms 1
+event 31.6 premise in 290 ms 1
+event 32.7 named 1
+event 32.9 condition: no in 16 ms 1
+event 33.0 condition: yes in 19 ms 1
+event 33.0 condition: open in 28 ms 1
+event 33.0 goal by rounds 1
+event 33.1 value 50
+event 33.6 path 1
+event 33.9 named 12
+event 34.1 condition: no in 17 ms 1
+event 34.1 condition: open in 54 ms 1
+event 34.1 premise in 164 ms, excludes another round 1
+event 35.6 named 1
+event 35.6 condition: no in 16 ms 1
+event 35.6 condition: yes in 19 ms 1
+event 35.6 condition: open in 27 ms 1
+event 35.6 goal by rounds 1
+event 36.1 value 50
+event 36.7 path 1
