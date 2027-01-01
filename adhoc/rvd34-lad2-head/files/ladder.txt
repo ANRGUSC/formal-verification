@@ -1,0 +1,7 @@
+a6 unconditional  22.6 dry 69029 65 1204 spared 0 run 4303 None
+a16 unconditional  55.3 dry 173029 65 2991 spared 0 run 10180 None
+a30 unconditional  99.9 dry 318629 65 5509 spared 0 run 18301 None
+b10 inconclusive proof: Tactic `decide` proved that the proposition yeast.con 16.7 dry 46164 41 1565 spared 0 run 5263 None
+b20 inconclusive proof: Tactic `decide` proved that the proposition yeast.con 28.0 dry 87164 41 2279 spared 0 run 7719 None
+b40 inconclusive proof: Tactic `decide` proved that the proposition yeast.con 50.0 dry 169164 41 3789 spared 0 run 12905 None
+b60 inconclusive proof: Tactic `decide` proved that the proposition yeast.con 70.6 dry 251164 41 5099 spared 0 run 17595 None
