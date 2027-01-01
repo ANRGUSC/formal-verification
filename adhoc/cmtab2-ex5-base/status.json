@@ -1,0 +1,41 @@
+{
+ "name": "cmtab2-ex5-base",
+ "tool": "cortexm2lean",
+ "tool_commit": "b878134f20a046358bf1d455e3273d84ce875e04",
+ "script": "scratch/ex.sh",
+ "stage": "script",
+ "args": [
+  "ctl_small",
+  "ctl_mask",
+  "seat_zone",
+  "organ_wind",
+  "organ_puffs",
+  "crane_reach",
+  "tide_mark",
+  "tier_staged",
+  "tier_small"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V45 96-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 603.2,
+ "lines_total": 21,
+ "output_bytes_total": 1999,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4853,
+ "cgroup_peak_mb": 5024,
+ "oom_kills": 0,
+ "lines_left_out": 18,
+ "lines_published": 4,
+ "files": [
+  "examples.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53058172301,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53058172301",
+ "runner_result": "success"
+}

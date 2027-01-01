@@ -1,0 +1,21 @@
+ctl_small armv6m proved {'seconds': 1.9, 'peak_mb': 1561, 'label': 'unconditional'
+ctl_small armv7m proved {'seconds': 2.1, 'peak_mb': 1535, 'label': 'unconditional'
+ctl_mask armv6m proved {'seconds': 1.6, 'peak_mb': 1563, 'label': 'unconditional'
+ctl_mask armv7m proved {'seconds': 1.6, 'peak_mb': 1562, 'label': 'unconditional'
+seat_zone armv6m proved {'seconds': 47.5, 'peak_mb': 1781, 'label': 'unconditional'
+seat_zone armv7m proved {'seconds': 55.2, 'peak_mb': 1834, 'label': 'unconditional'
+organ_wind armv6m proved {'seconds': 7.7, 'peak_mb': 1622, 'label': 'unconditional'
+organ_wind armv7m proved {'seconds': 8.5, 'peak_mb': 1626, 'label': 'unconditional'
+organ_puffs armv6m proved {'seconds': 9.4, 'peak_mb': 1649, 'label': 'unconditional'
+organ_puffs armv7m proved {'seconds': 8.0, 'peak_mb': 1653, 'label': 'unconditional'
+crane_reach armv6m NOT PROVED {'seconds': 3.7, 'peak_mb': 1561, 'label': 'inconclusive', 'cause': 'load from a table at an unknown index', 
+crane_reach armv7m NOT PROVED {'seconds': 3.6, 'peak_mb': 1560, 'label': 'inconclusive', 'cause': 'load from a table at an unknown index', 
+tide_mark armv6m proved {'seconds': 22.0, 'peak_mb': 1693, 'label': 'unconditional'
+tide_mark armv7m NOT PROVED {'seconds': 10.0, 'peak_mb': 1585, 'label': 'inconclusive', 'cause': 'contract goal not solved', 
+tier_staged armv6m NOT PROVED {'seconds': 285.8, 'peak_mb': 2185, 'label': 'inconclusive', 'cause': 'time limit', 
+tier_staged armv7m NOT PROVED {'seconds': 16.6, 'peak_mb': 1589, 'label': 'inconclusive', 'cause': 'load from a table at an unknown index', 
+tier_small armv6m NOT PROVED {'seconds': 106.6, 'peak_mb': 1793, 'label': 'inconclusive', 'cause': 'a proof step failed', 
+tier_small armv7m NOT PROVED {'seconds': 84.4, 'peak_mb': 1773, 'label': 'inconclusive', 'cause': 'a proof step failed', 
+11 of 18 proved
+several_lists armv7m "seconds": 51.3 "label": "unconditional" "seconds": 300 
+several_lists armv6m "seconds": 43.4 "label": "unconditional" "seconds": 300 
