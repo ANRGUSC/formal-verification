@@ -1,0 +1,4 @@
+m800 unconditional  26.6 dry 68101 17 2247 spared 4 run 6544 None
+m1600 unconditional  52.4 dry 136101 17 3423 spared 4 run 8837 unrolled, after summaries: contract_arith: open case refine_1 v0✝ v1✝ v2✝ : BitVec 64 r0✝ : List (BitVec 8)
+m2600 unconditional  84.3 dry 221118 17 4902 spared 4 run 11988 unrolled, after summaries: contract_arith: open case refine_1 v0✝ v1✝ v2✝ : BitVec 64 r0✝ : List (BitVec 8)
+m4000 unconditional  126.1 dry 340118 17 6965 spared 4 run 16255 unrolled, after summaries: contract_arith: open case refine_1 v0✝ v1✝ v2✝ : BitVec 64 r0✝ : List (BitVec 8)

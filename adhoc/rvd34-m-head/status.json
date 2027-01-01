@@ -1,0 +1,38 @@
+{
+ "name": "rvd34-m-head",
+ "tool": "rv2lean",
+ "tool_commit": "a48d4cd695e98e1c52fc8fc5dac97ff0f9a5ddd4",
+ "script": "scratch/ladder.sh",
+ "stage": "script",
+ "args": [
+  "-",
+  "300",
+  "m800",
+  "m1600",
+  "m2600",
+  "m4000"
+ ],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 289.6,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2389,
+ "cgroup_peak_mb": 3299,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "ladder.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53078509334,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53078509334",
+ "runner_result": "success"
+}
