@@ -1,0 +1,37 @@
+['armv6m D45 inconclusive contract goal not solved 11.6 s 1852 MB, check 0 s']
+steps 529 last step at 9.0 0x800016a
+visits of the most visited [('0x800023c', 8), ('0x800023e', 8), ('0x8000240', 8)]
+slow steps (start s, pc, ms) [(1.9, '0x0', 6307)]
+event 0.1 named 21
+event 1.8 round: proved in 16 ms 1
+event 1.8 round: proved in 28 ms 1
+event 1.9 round: proved in 30 ms 1
+event 1.9 round: proved in 125 ms 1
+event 1.9 round: proved in 20 ms 1
+event 1.9 round: proved in 27 ms 1
+event 1.9 round: OPEN in 108 ms 1
+event 1.9 round: proved in 29 ms 1
+event 1.9 round: proved in 122 ms 1
+event 1.9 round: OPEN in 183 ms 1
+event 1.9 round: OPEN in 193 ms 1
+event 1.9 round: OPEN in 1749 ms 1
+event 1.9 round: OPEN in 1785 ms 1
+event 1.9 round: OPEN in 3271 ms 1
+event 1.9 round: OPEN in 114 ms 1
+event 1.9 round: OPEN in 3303 ms 1
+event 1.9 round: OPEN in 209 ms 1
+event 1.9 round: OPEN in 109 ms 1
+event 1.9 round: OPEN in 213 ms 1
+event 1.9 round: OPEN in 206 ms 1
+event 1.9 round: OPEN in 209 ms 1
+event 1.9 condition: open in 126 ms 2
+event 1.9 premise in 6498 ms 1
+event 8.3 open 1
+event 8.3 condition: open in 279 ms 1
+event 8.3 goal by rounds 1
+event 8.3 value 2
+event 8.6 open 1
+event 8.6 value 2
+event 8.9 open 1
+event 8.9 value 1
+event 8.9 open 1
