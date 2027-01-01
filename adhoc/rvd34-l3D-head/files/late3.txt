@@ -1,0 +1,2 @@
+tram_battery inconclusive proof: memory limit of 6 GB 64.3 dry 173965 41 23017 spared 0 loops 0 route None
+beehive_honey inconclusive symbolic run: time limit 300.1 dry None None None spared None loops None route None

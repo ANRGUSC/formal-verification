@@ -1,0 +1,35 @@
+{
+ "name": "rvd34-l3D-head",
+ "tool": "rv2lean",
+ "tool_commit": "218a781d54f4e38d7146ef1a67519cd3aa5d6ff6",
+ "script": "scratch/late3.sh",
+ "stage": "script",
+ "args": [
+  "-",
+  "tram_battery",
+  "beehive_honey"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 364.7,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4601,
+ "cgroup_peak_mb": 4724,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "late3.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53072508762,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53072508762",
+ "runner_result": "success"
+}
