@@ -1,0 +1,14 @@
+{
+ "tool": "arm2lean",
+ "commit": "3e3572d4eb9040d54d9a37cf3f30151fcd066924",
+ "script": "scratch/r/run.sh",
+ "args": [
+  "widen16",
+  "widen20",
+  "widen24",
+  "widen28",
+  "widen32"
+ ],
+ "build": true,
+ "minutes": 45
+}
