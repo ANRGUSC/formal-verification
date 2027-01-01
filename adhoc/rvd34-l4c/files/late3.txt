@@ -1,0 +1,6 @@
+head
+snowball_roll inconclusive proof: time limit 300.2 dry 158141 40 2833 spared 0 loops 0 route None
+carousel_spin inconclusive proof: time limit 300.1 dry 120139 37 4294 spared 0 loops 0 route None
+base
+snowball_roll inconclusive proof: time limit 300.2 dry 158141 40 2790 spared None loops 0 route None
+carousel_spin inconclusive proof: time limit 300.2 dry 120139 37 4253 spared None loops 0 route None
