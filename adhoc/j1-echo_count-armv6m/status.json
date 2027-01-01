@@ -1,0 +1,37 @@
+{
+ "name": "j1-echo_count-armv6m",
+ "tool": "cortexm2lean",
+ "tool_commit": "1607c07c89cdbc573d5f9e54909fdff21516e7d1",
+ "script": "scratch/many.sh",
+ "stage": "script",
+ "args": [
+  "290",
+  "echo_count:armv6m"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 79.2,
+ "lines_total": 3,
+ "output_bytes_total": 107,
+ "memory_limit_mb": 6144,
+ "peak_mb": 506,
+ "cgroup_peak_mb": 902,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 2,
+ "files": [
+  "build.txt",
+  "echo_count-armv6m.dbg.txt",
+  "echo_count-armv6m.key.txt",
+  "echo_count-armv6m.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53074175944,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53074175944",
+ "runner_result": "success"
+}
