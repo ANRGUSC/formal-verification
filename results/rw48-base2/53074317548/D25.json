@@ -1,0 +1,66 @@
+{
+ "label": "start-data",
+ "sha256": "34827aefbec0e23c663c75ec87ef1638548f5195704f257753153cf09d2f9d39",
+ "seconds": 32.8,
+ "cpu": 52.1,
+ "rss_mb": 2905.5703125,
+ "premises": [
+  "the data segments are in memory as in the file, which an earlier call or the host can change"
+ ],
+ "written": [],
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "all_lengths": false,
+ "stages": {
+  "prove": 11.5,
+  "check": 21.4,
+  "prepare": 0.6
+ },
+ "together": 33.5,
+ "peak_mb": 2905.5703125,
+ "check_clock": "inside the limit",
+ "id": "D25",
+ "cause": "",
+ "commit": "c701b04392c5328cd655197ac87ed5d2ddcbf8c7",
+ "limit": 300,
+ "hosted": {
+  "id": "D25",
+  "tool": "wasm2lean",
+  "profile": "wasm",
+  "tool_commit": "c701b04392c5328cd655197ac87ed5d2ddcbf8c7",
+  "label": "start-data",
+  "judge": "accepted",
+  "seconds": 32.8,
+  "judge_seconds": null,
+  "peak_mb": 2906,
+  "image_sha256": "34827aefbec0e23c663c75ec87ef1638548f5195704f257753153cf09d2f9d39",
+  "wall_seconds": 33.7,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- check.log",
+   "[1 lines with terms left out]",
+   "-- lean.log",
+   "[1 lines with terms left out]",
+   "assumes the start values of globals [], data segments: true",
+   "[1 lines with terms left out]",
+   "note any contents of the data segments: leaves 1, only steer: false",
+   "note the case 0 needs the data segments",
+   "[1 lines with terms left out]",
+   "note constant tables under conditions of the path: 5 leaves",
+   "note time bounds of the input 54 ms",
+   "note time leaf 54 ms",
+   "note table index: at most 8702, table to 8702",
+   "note table index: at most 94718, table to 103422",
+   "note table index: at most 205296, table to 308730",
+   "note time table bound 140 ms",
+   "note block rule: 21 bits",
+   "note time block rule 6275 ms",
+   "note time leaf 6276 ms",
+   "note time finish 6512 ms"
+  ]
+ }
+}
