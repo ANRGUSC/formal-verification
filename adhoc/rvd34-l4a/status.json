@@ -1,0 +1,37 @@
+{
+ "name": "rvd34-l4a",
+ "tool": "rv2lean",
+ "tool_commit": "f2dfe3d49f44b1ac87acf12ad8d9c174be7c332a",
+ "script": "scratch/l4pair.sh",
+ "stage": "script",
+ "args": [
+  "5f99d4d7ac84b652747f41aed6f858b5e53826e2",
+  "kettle_chime",
+  "kettle_chime_wrong",
+  "kiln_glaze"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 336.8,
+ "lines_total": 1,
+ "output_bytes_total": 8,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2033,
+ "cgroup_peak_mb": 2505,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "build.txt",
+  "late3.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53080670903,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53080670903",
+ "runner_result": "success"
+}

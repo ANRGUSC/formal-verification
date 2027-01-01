@@ -1,0 +1,8 @@
+head
+kettle_chime unconditional  65.7 dry 161974 38 4059 spared 0 loops 0 route None
+kettle_chime_wrong inconclusive proof: contract_arith: open r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.RiscV.State f✝¹⁰ : look s✝ 2 % 16 = 0 f✝⁹ : look s✝ 2 ≤ s✝.memory.length f✝⁸  11.6 dry 161974 38 4059 spared 0 loops 0 route None
+kiln_glaze unconditional  72.5 dry 97819 34 3002 spared 0 loops 0 route None
+base
+kettle_chime unconditional  62.8 dry 161974 38 4030 spared None loops 0 route None
+kettle_chime_wrong inconclusive proof: contract_arith: open r0✝ : List (BitVec 8) p0✝ : Nat s✝ : Machine.RiscV.State f✝¹⁰ : look s✝ 2 % 16 = 0 f✝⁹ : look s✝ 2 ≤ s✝.memory.length f✝⁸  11.1 dry 161974 38 3958 spared None loops 0 route None
+kiln_glaze unconditional  66.8 dry 97819 34 2958 spared None loops 0 route None
