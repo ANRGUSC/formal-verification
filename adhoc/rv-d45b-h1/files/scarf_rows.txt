@@ -1,0 +1,536 @@
+⚠ [20/30] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:56:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (30 jobs).
+{
+ "id": "scarf_rows",
+ "elf_sha256": "0a04b0fa3761016fea4a0ebfba3408bd50db895bd787359dd98e840948412c7d",
+ "label": "inconclusive",
+ "cause": "proof by rounds: memory limit of 6 GB",
+ "probe": {
+  "cut": 0,
+  "frame": 0,
+  "joined": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 4,
+  "loops": 0,
+  "ms": 3076,
+  "named": 67,
+  "omega": 50,
+  "omega_ms": 2959,
+  "paths": 17,
+  "steps": 247,
+  "tables": 0,
+  "written": []
+ },
+ "run": null,
+ "rounds": "a loop that depends on data goes on after 63 rounds at pc 131166",
+ "seconds": 191.0
+}
+== build/rounds/scarf_rows/out/scarf_rows.probe.log
+note 1909089 steps 5 paths 0 omega 2: open branch at 131124, time 1, facts 0
+note 1909090 steps 6 paths 0 omega 2: end of a path at 131168, facts 1, names 0
+note 1909684 steps 21 paths 1 omega 4: open branch at 131166, time 1, facts 1
+note 1909684 steps 21 paths 1 omega 4: plan for the loop at 131128, asked at 131166
+note 1910341 steps 35 paths 1 omega 6: open branch at 131166, time 1, facts 1, trial
+note 1910477 steps 49 paths 1 omega 8: open branch at 131166, time 1, facts 1, trial
+note 1910479 steps 21 paths 1 omega 8: plan none
+note 1912846 steps 35 paths 1 omega 10: open branch at 131166, time 1, facts 2
+note 1912846 steps 35 paths 1 omega 10: plan for the loop at 131128, asked at 131166
+note 1913645 steps 49 paths 1 omega 12: open branch at 131166, time 1, facts 1, trial
+note 1913786 steps 63 paths 1 omega 14: open branch at 131166, time 1, facts 1, trial
+note 1913787 steps 35 paths 1 omega 14: plan none
+note 1922849 steps 49 paths 1 omega 16: open branch at 131166, time 1, facts 3
+note 1922850 steps 49 paths 1 omega 16: plan for the loop at 131128, asked at 131166
+note 1923641 steps 63 paths 1 omega 18: open branch at 131166, time 1, facts 1, trial
+note 1923792 steps 77 paths 1 omega 20: open branch at 131166, time 1, facts 1, trial
+note 1923793 steps 49 paths 1 omega 20: plan none
+== build/rounds/scarf_rows/out/scarf_rows.rounds.log
+a 40: head of a loop at 131128: names for 4 registers
+note 1801022 steps 175 paths 1 omega 42: open branch at 131166, time 12, facts 12
+note 1801023 steps 175 paths 1 omega 42: head of a loop at 131128: names for 4 registers
+note 1801024 steps 175 paths 1 omega 42: ask the premises at the head 131128
+note 1801024 steps 175 paths 1 omega 42: end of a path at 131128, facts 13, names 51, for a contradiction
+note 1801028 leaf: start, 1 goals
+note 1801054 leaf: unfolded once, 1 goals
+note 1801155 leaf: unfolded, 1 goals
+note 1801156 rounds: 51 names, 1 inputs
+note 1801378 rounds: 98 words with values
+note 1801380 rounds: a match, depth 5
+note 1801381 rounds: proved and replaced
+note 1801383 rounds: a match, depth 9
+note 1801384 rounds: proved and replaced
+note 1801386 rounds: a match, depth 10
+note 1801387 rounds: proved and replaced
+note 1801389 rounds: a match, depth 10
+note 1801390 rounds: proved and replaced
+note 1801392 rounds: a match, depth 8
+note 1801392 rounds: not proved
+note 1801394 rounds: a match, depth 9
+note 1801395 rounds: proved and replaced
+note 1801397 rounds: a match, depth 10
+note 1801398 rounds: proved and replaced
+note 1801400 rounds: a match, depth 10
+note 1801402 rounds: proved and replaced
+note 1801403 rounds: a match, depth 9
+note 1801405 rounds: proved and replaced
+note 1801407 rounds: a match, depth 10
+note 1801408 rounds: proved and replaced
+note 1801410 rounds: a match, depth 10
+note 1801411 rounds: proved and replaced
+note 1801413 rounds: a match, depth 9
+note 1801415 rounds: proved and replaced
+note 1801417 rounds: a match, depth 10
+note 1801418 rounds: proved and replaced
+note 1801420 rounds: a match, depth 10
+note 1801422 rounds: proved and replaced
+note 1801424 rounds: a match, depth 9
+note 1801425 rounds: proved and replaced
+note 1801427 rounds: a match, depth 10
+note 1801429 rounds: proved and replaced
+note 1801431 rounds: a match, depth 10
+note 1801432 rounds: proved and replaced
+note 1801434 rounds: a match, depth 9
+note 1801436 rounds: proved and replaced
+note 1801438 rounds: a match, depth 10
+note 1801440 rounds: proved and replaced
+note 1801442 rounds: a match, depth 10
+note 1801443 rounds: proved and replaced
+note 1801445 rounds: a match, depth 9
+note 1801447 rounds: proved and replaced
+note 1801449 rounds: a match, depth 10
+note 1801451 rounds: proved and replaced
+note 1801453 rounds: a match, depth 10
+note 1801455 rounds: proved and replaced
+note 1801458 rounds: a match, depth 9
+note 1801459 rounds: proved and replaced
+note 1801462 rounds: a match, depth 10
+note 1801463 rounds: proved and replaced
+note 1801466 rounds: a match, depth 10
+note 1801467 rounds: proved and replaced
+note 1801470 rounds: a match, depth 9
+note 1801471 rounds: proved and replaced
+note 1801474 rounds: a match, depth 10
+note 1801475 rounds: proved and replaced
+note 1801478 rounds: a match, depth 10
+note 1801479 rounds: proved and replaced
+note 1801530 rounds: 28 replaced, 27 words named
+note 1801531 leaf: rounds done, 1 goals
+note 1806025 steps 175 paths 1 omega 42: not excluded, 10 conditionals left
+note 1806165 steps 189 paths 1 omega 44: open branch at 131166, time 13, facts 13
+note 1806166 steps 189 paths 1 omega 44: head of a loop at 131128: names for 4 registers
+note 1806311 steps 203 paths 1 omega 46: open branch at 131166, time 14, facts 14
+note 1806313 steps 203 paths 1 omega 46: head of a loop at 131128: names for 4 registers
+note 1806453 steps 217 paths 1 omega 48: open branch at 131166, time 15, facts 15
+note 1806454 steps 217 paths 1 omega 48: head of a loop at 131128: names for 4 registers
+note 1806600 steps 231 paths 1 omega 50: open branch at 131166, time 16, facts 16
+note 1806601 steps 231 paths 1 omega 50: head of a loop at 131128: names for 4 registers
+note 1806745 steps 245 paths 1 omega 52: open branch at 131166, time 17, facts 17
+note 1806746 steps 245 paths 1 omega 52: head of a loop at 131128: names for 4 registers
+note 1806898 steps 259 paths 1 omega 54: open branch at 131166, time 18, facts 18
+note 1806899 steps 259 paths 1 omega 54: head of a loop at 131128: names for 4 registers
+note 1807046 steps 273 paths 1 omega 56: open branch at 131166, time 19, facts 19
+note 1807047 steps 273 paths 1 omega 56: head of a loop at 131128: names for 4 registers
+note 1807192 steps 287 paths 1 omega 58: open branch at 131166, time 20, facts 20
+note 1807194 steps 287 paths 1 omega 58: head of a loop at 131128: names for 4 registers
+note 1807339 steps 301 paths 1 omega 60: open branch at 131166, time 21, facts 21
+note 1807340 steps 301 paths 1 omega 60: head of a loop at 131128: names for 4 registers
+note 1807484 steps 315 paths 1 omega 62: open branch at 131166, time 22, facts 22
+note 1807485 steps 315 paths 1 omega 62: head of a loop at 131128: names for 4 registers
+note 1807485 steps 315 paths 1 omega 62: ask the premises at the head 131128
+note 1807485 steps 315 paths 1 omega 62: end of a path at 131128, facts 23, names 91, for a contradiction
+note 1807491 leaf: start, 1 goals
+note 1807531 leaf: unfolded once, 1 goals
+note 1807661 leaf: unfolded, 1 goals
+note 1807662 rounds: 91 names, 1 inputs
+note 1808324 rounds: 178 words with values
+note 1808325 rounds: a match, depth 5
+note 1808327 rounds: proved and replaced
+note 1808329 rounds: a match, depth 9
+note 1808331 rounds: proved and replaced
+note 1808333 rounds: a match, depth 10
+note 1808334 rounds: proved and replaced
+note 1808336 rounds: a match, depth 10
+note 1808338 rounds: proved and replaced
+note 1808340 rounds: a match, depth 8
+note 1808340 rounds: not proved
+note 1808342 rounds: a match, depth 9
+note 1808344 rounds: proved and replaced
+note 1808346 rounds: a match, depth 10
+note 1808348 rounds: proved and replaced
+note 1808350 rounds: a match, depth 10
+note 1808351 rounds: proved and replaced
+note 1808354 rounds: a match, depth 9
+note 1808355 rounds: proved and replaced
+note 1808357 rounds: a match, depth 10
+note 1808359 rounds: proved and replaced
+note 1808361 rounds: a match, depth 10
+note 1808363 rounds: proved and replaced
+note 1808365 rounds: a match, depth 9
+note 1808367 rounds: proved and replaced
+note 1808369 rounds: a match, depth 10
+note 1808371 rounds: proved and replaced
+note 1808374 rounds: a match, depth 10
+note 1808375 rounds: proved and replaced
+note 1808378 rounds: a match, depth 9
+note 1808379 rounds: proved and replaced
+note 1808382 rounds: a match, depth 10
+note 1808384 rounds: proved and replaced
+note 1808386 rounds: a match, depth 10
+note 1808388 rounds: proved and replaced
+note 1808390 rounds: a match, depth 9
+note 1808392 rounds: proved and replaced
+note 1808394 rounds: a match, depth 10
+note 1808396 rounds: proved and replaced
+note 1808399 rounds: a match, depth 10
+note 1808400 rounds: proved and replaced
+note 1808403 rounds: a match, depth 9
+note 1808405 rounds: proved and replaced
+note 1808407 rounds: a match, depth 10
+note 1808409 rounds: proved and replaced
+note 1808412 rounds: a match, depth 10
+note 1808413 rounds: proved and replaced
+note 1808416 rounds: a match, depth 9
+note 1808418 rounds: proved and replaced
+note 1808420 rounds: a match, depth 10
+note 1808422 rounds: proved and replaced
+note 1808425 rounds: a match, depth 10
+note 1808427 rounds: proved and replaced
+note 1808430 rounds: a match, depth 9
+note 1808431 rounds: proved and replaced
+note 1808434 rounds: a match, depth 10
+note 1808436 rounds: proved and replaced
+note 1808439 rounds: a match, depth 10
+note 1808441 rounds: proved and replaced
+note 1808531 rounds: 28 replaced, 27 words named
+note 1808531 leaf: rounds done, 1 goals
+note 1814014 steps 315 paths 1 omega 62: not excluded, 10 conditionals left
+note 1814159 steps 329 paths 1 omega 64: open branch at 131166, time 23, facts 23
+note 1814161 steps 329 paths 1 omega 64: head of a loop at 131128: names for 4 registers
+note 1814307 steps 343 paths 1 omega 66: open branch at 131166, time 24, facts 24
+note 1814308 steps 343 paths 1 omega 66: head of a loop at 131128: names for 4 registers
+note 1814450 steps 357 paths 1 omega 68: open branch at 131166, time 25, facts 25
+note 1814452 steps 357 paths 1 omega 68: head of a loop at 131128: names for 4 registers
+note 1814598 steps 371 paths 1 omega 70: open branch at 131166, time 26, facts 26
+note 1814599 steps 371 paths 1 omega 70: head of a loop at 131128: names for 4 registers
+note 1814745 steps 385 paths 1 omega 72: open branch at 131166, time 27, facts 27
+note 1814747 steps 385 paths 1 omega 72: head of a loop at 131128: names for 4 registers
+note 1814894 steps 399 paths 1 omega 74: open branch at 131166, time 28, facts 28
+note 1814896 steps 399 paths 1 omega 74: head of a loop at 131128: names for 4 registers
+note 1815044 steps 413 paths 1 omega 76: open branch at 131166, time 29, facts 29
+note 1815046 steps 413 paths 1 omega 76: head of a loop at 131128: names for 4 registers
+note 1815199 steps 427 paths 1 omega 78: open branch at 131166, time 30, facts 30
+note 1815200 steps 427 paths 1 omega 78: head of a loop at 131128: names for 4 registers
+note 1815347 steps 441 paths 1 omega 80: open branch at 131166, time 31, facts 31
+note 1815349 steps 441 paths 1 omega 80: head of a loop at 131128: names for 4 registers
+note 1815496 steps 455 paths 1 omega 82: open branch at 131166, time 32, facts 32
+note 1815498 steps 455 paths 1 omega 82: head of a loop at 131128: names for 4 registers
+note 1815498 steps 455 paths 1 omega 82: ask the premises at the head 131128
+note 1815498 steps 455 paths 1 omega 82: end of a path at 131128, facts 33, names 131, for a contradiction
+note 1815507 leaf: start, 1 goals
+note 1815559 leaf: unfolded once, 1 goals
+note 1815719 leaf: unfolded, 1 goals
+note 1815720 rounds: 131 names, 1 inputs
+note 1816599 rounds: 200 words with values
+note 1816601 rounds: a match, depth 5
+note 1816603 rounds: proved and replaced
+note 1816605 rounds: a match, depth 9
+note 1816608 rounds: proved and replaced
+note 1816610 rounds: a match, depth 10
+note 1816612 rounds: proved and replaced
+note 1816614 rounds: a match, depth 10
+note 1816616 rounds: proved and replaced
+note 1816618 rounds: a match, depth 8
+note 1816619 rounds: not proved
+note 1816621 rounds: a match, depth 9
+note 1816623 rounds: proved and replaced
+note 1816626 rounds: a match, depth 10
+note 1816628 rounds: proved and replaced
+note 1816630 rounds: a match, depth 10
+note 1816632 rounds: proved and replaced
+note 1816634 rounds: a match, depth 9
+note 1816636 rounds: proved and replaced
+note 1816639 rounds: a match, depth 10
+note 1816641 rounds: proved and replaced
+note 1816644 rounds: a match, depth 10
+note 1816646 rounds: proved and replaced
+note 1816648 rounds: a match, depth 9
+note 1816650 rounds: proved and replaced
+note 1816653 rounds: a match, depth 10
+note 1816655 rounds: proved and replaced
+note 1816658 rounds: a match, depth 10
+note 1816660 rounds: proved and replaced
+note 1816662 rounds: a match, depth 9
+note 1816664 rounds: proved and replaced
+note 1816667 rounds: a match, depth 10
+note 1816669 rounds: proved and replaced
+note 1816672 rounds: a match, depth 10
+note 1816674 rounds: proved and replaced
+note 1816677 rounds: a match, depth 9
+note 1816679 rounds: proved and replaced
+note 1816682 rounds: a match, depth 10
+note 1816684 rounds: proved and replaced
+note 1816687 rounds: a match, depth 10
+note 1816689 rounds: proved and replaced
+note 1816691 rounds: a match, depth 9
+note 1816694 rounds: proved and replaced
+note 1816697 rounds: a match, depth 10
+note 1816699 rounds: proved and replaced
+note 1816702 rounds: a match, depth 10
+note 1816704 rounds: proved and replaced
+note 1816707 rounds: a match, depth 9
+note 1816709 rounds: proved and replaced
+note 1816712 rounds: a match, depth 10
+note 1816714 rounds: proved and replaced
+note 1816717 rounds: a match, depth 10
+note 1816720 rounds: proved and replaced
+note 1816723 rounds: a match, depth 9
+note 1816725 rounds: proved and replaced
+note 1816728 rounds: a match, depth 10
+note 1816730 rounds: proved and replaced
+note 1816734 rounds: a match, depth 10
+note 1816736 rounds: proved and replaced
+note 1816859 rounds: 28 replaced, 27 words named
+note 1816860 leaf: rounds done, 1 goals
+note 1825731 steps 455 paths 1 omega 82: not excluded, 10 conditionals left
+note 1825872 steps 469 paths 1 omega 84: open branch at 131166, time 33, facts 33
+note 1825874 steps 469 paths 1 omega 84: head of a loop at 131128: names for 4 registers
+note 1826026 steps 483 paths 1 omega 86: open branch at 131166, time 34, facts 34
+note 1826028 steps 483 paths 1 omega 86: head of a loop at 131128: names for 4 registers
+note 1826181 steps 497 paths 1 omega 88: open branch at 131166, time 35, facts 35
+note 1826183 steps 497 paths 1 omega 88: head of a loop at 131128: names for 4 registers
+note 1826339 steps 511 paths 1 omega 90: open branch at 131166, time 36, facts 36
+note 1826341 steps 511 paths 1 omega 90: head of a loop at 131128: names for 4 registers
+note 1826494 steps 525 paths 1 omega 92: open branch at 131166, time 37, facts 37
+note 1826496 steps 525 paths 1 omega 92: head of a loop at 131128: names for 4 registers
+note 1826660 steps 539 paths 1 omega 94: open branch at 131166, time 38, facts 38
+note 1826662 steps 539 paths 1 omega 94: head of a loop at 131128: names for 4 registers
+note 1826809 steps 553 paths 1 omega 96: open branch at 131166, time 39, facts 39
+note 1826811 steps 553 paths 1 omega 96: head of a loop at 131128: names for 4 registers
+note 1826961 steps 567 paths 1 omega 98: open branch at 131166, time 40, facts 40
+note 1826963 steps 567 paths 1 omega 98: head of a loop at 131128: names for 4 registers
+note 1827118 steps 581 paths 1 omega 100: open branch at 131166, time 41, facts 41
+note 1827120 steps 581 paths 1 omega 100: head of a loop at 131128: names for 4 registers
+note 1827283 steps 595 paths 1 omega 102: open branch at 131166, time 42, facts 42
+note 1827285 steps 595 paths 1 omega 102: head of a loop at 131128: names for 4 registers
+note 1827285 steps 595 paths 1 omega 102: ask the premises at the head 131128
+note 1827285 steps 595 paths 1 omega 102: end of a path at 131128, facts 43, names 171, for a contradiction
+note 1827297 leaf: start, 1 goals
+note 1827362 leaf: unfolded once, 1 goals
+note 1827552 leaf: unfolded, 1 goals
+note 1827553 rounds: 171 names, 1 inputs
+note 1828557 rounds: 200 words with values
+note 1828560 rounds: a match, depth 5
+note 1828563 rounds: proved and replaced
+note 1828565 rounds: a match, depth 9
+note 1828568 rounds: proved and replaced
+note 1828570 rounds: a match, depth 10
+note 1828573 rounds: proved and replaced
+note 1828575 rounds: a match, depth 10
+note 1828578 rounds: proved and replaced
+note 1828580 rounds: a match, depth 8
+note 1828582 rounds: not proved
+note 1828584 rounds: a match, depth 9
+note 1828586 rounds: proved and replaced
+note 1828589 rounds: a match, depth 10
+note 1828591 rounds: proved and replaced
+note 1828594 rounds: a match, depth 10
+note 1828597 rounds: proved and replaced
+note 1828599 rounds: a match, depth 9
+note 1828602 rounds: proved and replaced
+note 1828605 rounds: a match, depth 10
+note 1828607 rounds: proved and replaced
+note 1828610 rounds: a match, depth 10
+note 1828612 rounds: proved and replaced
+note 1828615 rounds: a match, depth 9
+note 1828618 rounds: proved and replaced
+note 1828620 rounds: a match, depth 10
+note 1828623 rounds: proved and replaced
+note 1828626 rounds: a match, depth 10
+note 1828628 rounds: proved and replaced
+note 1828631 rounds: a match, depth 9
+note 1828634 rounds: proved and replaced
+note 1828637 rounds: a match, depth 10
+note 1828639 rounds: proved and replaced
+note 1828642 rounds: a match, depth 10
+note 1828645 rounds: proved and replaced
+note 1828648 rounds: a match, depth 9
+note 1828650 rounds: proved and replaced
+note 1828653 rounds: a match, depth 10
+note 1828656 rounds: proved and replaced
+note 1828659 rounds: a match, depth 10
+note 1828661 rounds: proved and replaced
+note 1828664 rounds: a match, depth 9
+note 1828667 rounds: proved and replaced
+note 1828670 rounds: a match, depth 10
+note 1828673 rounds: proved and replaced
+note 1828676 rounds: a match, depth 10
+note 1828679 rounds: proved and replaced
+note 1828682 rounds: a match, depth 9
+note 1828684 rounds: proved and replaced
+note 1828688 rounds: a match, depth 10
+note 1828691 rounds: proved and replaced
+note 1828694 rounds: a match, depth 10
+note 1828697 rounds: proved and replaced
+note 1828700 rounds: a match, depth 9
+note 1828703 rounds: proved and replaced
+note 1828706 rounds: a match, depth 10
+note 1828709 rounds: proved and replaced
+note 1828713 rounds: a match, depth 10
+note 1828715 rounds: proved and replaced
+note 1828848 rounds: 28 replaced, 27 words named
+note 1828849 leaf: rounds done, 1 goals
+note 1839875 steps 595 paths 1 omega 102: not excluded, 10 conditionals left
+note 1840020 steps 609 paths 1 omega 104: open branch at 131166, time 43, facts 43
+note 1840022 steps 609 paths 1 omega 104: head of a loop at 131128: names for 4 registers
+note 1840173 steps 623 paths 1 omega 106: open branch at 131166, time 44, facts 44
+note 1840176 steps 623 paths 1 omega 106: head of a loop at 131128: names for 4 registers
+note 1840325 steps 637 paths 1 omega 108: open branch at 131166, time 45, facts 45
+note 1840328 steps 637 paths 1 omega 108: head of a loop at 131128: names for 4 registers
+note 1840473 steps 651 paths 1 omega 110: open branch at 131166, time 46, facts 46
+note 1840476 steps 651 paths 1 omega 110: head of a loop at 131128: names for 4 registers
+note 1840626 steps 665 paths 1 omega 112: open branch at 131166, time 47, facts 47
+note 1840629 steps 665 paths 1 omega 112: head of a loop at 131128: names for 4 registers
+note 1840780 steps 679 paths 1 omega 114: open branch at 131166, time 48, facts 48
+note 1840783 steps 679 paths 1 omega 114: head of a loop at 131128: names for 4 registers
+note 1840947 steps 693 paths 1 omega 116: open branch at 131166, time 49, facts 49
+note 1840949 steps 693 paths 1 omega 116: head of a loop at 131128: names for 4 registers
+note 1841108 steps 707 paths 1 omega 118: open branch at 131166, time 50, facts 50
+note 1841110 steps 707 paths 1 omega 118: head of a loop at 131128: names for 4 registers
+note 1841264 steps 721 paths 1 omega 120: open branch at 131166, time 51, facts 51
+note 1841267 steps 721 paths 1 omega 120: head of a loop at 131128: names for 4 registers
+note 1841414 steps 735 paths 1 omega 122: open branch at 131166, time 52, facts 52
+note 1841416 steps 735 paths 1 omega 122: head of a loop at 131128: names for 4 registers
+note 1841416 steps 735 paths 1 omega 122: ask the premises at the head 131128
+note 1841416 steps 735 paths 1 omega 122: end of a path at 131128, facts 53, names 211, for a contradiction
+note 1841430 leaf: start, 1 goals
+note 1841506 leaf: unfolded once, 1 goals
+note 1841721 leaf: unfolded, 1 goals
+note 1841723 rounds: 211 names, 1 inputs
+note 1842915 rounds: 200 words with values
+note 1842918 rounds: a match, depth 5
+note 1842921 rounds: proved and replaced
+note 1842924 rounds: a match, depth 9
+note 1842927 rounds: proved and replaced
+note 1842930 rounds: a match, depth 10
+note 1842933 rounds: proved and replaced
+note 1842935 rounds: a match, depth 10
+note 1842938 rounds: proved and replaced
+note 1842941 rounds: a match, depth 8
+note 1842943 rounds: not proved
+note 1842945 rounds: a match, depth 9
+note 1842948 rounds: proved and replaced
+note 1842951 rounds: a match, depth 10
+note 1842954 rounds: proved and replaced
+note 1842957 rounds: a match, depth 10
+note 1842960 rounds: proved and replaced
+note 1842963 rounds: a match, depth 9
+note 1842966 rounds: proved and replaced
+note 1842969 rounds: a match, depth 10
+note 1842972 rounds: proved and replaced
+note 1842975 rounds: a match, depth 10
+note 1842977 rounds: proved and replaced
+note 1842980 rounds: a match, depth 9
+note 1842983 rounds: proved and replaced
+note 1842986 rounds: a match, depth 10
+note 1842989 rounds: proved and replaced
+note 1842993 rounds: a match, depth 10
+note 1842995 rounds: proved and replaced
+note 1842999 rounds: a match, depth 9
+note 1843002 rounds: proved and replaced
+note 1843005 rounds: a match, depth 10
+note 1843008 rounds: proved and replaced
+note 1843012 rounds: a match, depth 10
+note 1843017 rounds: proved and replaced
+note 1843020 rounds: a match, depth 9
+note 1843023 rounds: proved and replaced
+note 1843026 rounds: a match, depth 10
+note 1843029 rounds: proved and replaced
+note 1843033 rounds: a match, depth 10
+note 1843036 rounds: proved and replaced
+note 1843039 rounds: a match, depth 9
+note 1843042 rounds: proved and replaced
+note 1843045 rounds: a match, depth 10
+note 1843048 rounds: proved and replaced
+note 1843052 rounds: a match, depth 10
+note 1843055 rounds: proved and replaced
+note 1843058 rounds: a match, depth 9
+note 1843061 rounds: proved and replaced
+note 1843065 rounds: a match, depth 10
+note 1843068 rounds: proved and replaced
+note 1843071 rounds: a match, depth 10
+note 1843075 rounds: proved and replaced
+note 1843078 rounds: a match, depth 12
+note 1843092 rounds: not proved
+note 1843232 rounds: 25 replaced, 24 words named
+note 1843233 leaf: rounds done, 1 goals
+note 1861994 steps 735 paths 1 omega 122: not excluded, 10 conditionals left
+note 1862138 steps 749 paths 1 omega 124: open branch at 131166, time 53, facts 53
+note 1862140 steps 749 paths 1 omega 124: head of a loop at 131128: names for 4 registers
+note 1862278 steps 763 paths 1 omega 126: open branch at 131166, time 54, facts 54
+note 1862280 steps 763 paths 1 omega 126: head of a loop at 131128: names for 4 registers
+note 1862427 steps 777 paths 1 omega 128: open branch at 131166, time 55, facts 55
+note 1862429 steps 777 paths 1 omega 128: head of a loop at 131128: names for 4 registers
+note 1862578 steps 791 paths 1 omega 130: open branch at 131166, time 56, facts 56
+note 1862581 steps 791 paths 1 omega 130: head of a loop at 131128: names for 4 registers
+note 1862731 steps 805 paths 1 omega 132: open branch at 131166, time 57, facts 57
+note 1862734 steps 805 paths 1 omega 132: head of a loop at 131128: names for 4 registers
+note 1862887 steps 819 paths 1 omega 134: open branch at 131166, time 58, facts 58
+note 1862890 steps 819 paths 1 omega 134: head of a loop at 131128: names for 4 registers
+note 1863050 steps 833 paths 1 omega 136: open branch at 131166, time 59, facts 59
+note 1863052 steps 833 paths 1 omega 136: head of a loop at 131128: names for 4 registers
+note 1863213 steps 847 paths 1 omega 138: open branch at 131166, time 60, facts 60
+note 1863216 steps 847 paths 1 omega 138: head of a loop at 131128: names for 4 registers
+note 1863371 steps 861 paths 1 omega 140: open branch at 131166, time 61, facts 61
+note 1863374 steps 861 paths 1 omega 140: head of a loop at 131128: names for 4 registers
+note 1863534 steps 875 paths 1 omega 142: open branch at 131166, time 62, facts 62
+note 1863536 steps 875 paths 1 omega 142: head of a loop at 131128: names for 4 registers
+note 1863537 steps 875 paths 1 omega 142: ask the premises at the head 131128
+note 1863537 steps 875 paths 1 omega 142: end of a path at 131128, facts 63, names 251, for a contradiction
+note 1863557 leaf: start, 1 goals
+note 1863646 leaf: unfolded once, 1 goals
+note 1863892 leaf: unfolded, 1 goals
+note 1863894 rounds: 251 names, 1 inputs
+note 1865270 rounds: 200 words with values
+note 1865273 rounds: a match, depth 5
+note 1865277 rounds: proved and replaced
+note 1865280 rounds: a match, depth 9
+note 1865283 rounds: proved and replaced
+note 1865287 rounds: a match, depth 10
+note 1865290 rounds: proved and replaced
+note 1865293 rounds: a match, depth 10
+note 1865296 rounds: proved and replaced
+note 1865299 rounds: a match, depth 8
+note 1865301 rounds: not proved
+note 1865304 rounds: a match, depth 9
+note 1865307 rounds: proved and replaced
+note 1865310 rounds: a match, depth 10
+note 1865313 rounds: proved and replaced
+note 1865317 rounds: a match, depth 10
+note 1865320 rounds: proved and replaced
+note 1865323 rounds: a match, depth 12
+note 1865325 rounds: not proved
+note 1865328 rounds: a match, depth 17
+note 1865638 rounds: not proved
+note 1865642 rounds: a match, depth 22
+note 1867319 rounds: not proved
+note 1867324 rounds: a match, depth 27
+note 1870607 rounds: not proved
+note 1870611 rounds: a match, depth 32
+note 1874490 rounds: not proved
+note 1874494 rounds: a match, depth 37
+note 1878460 rounds: not proved
+note 1878464 rounds: a match, depth 42
+note 1882648 rounds: not proved
+note 1882741 rounds: 7 replaced, 6 words named
+note 1882743 leaf: rounds done, 1 goals
+note 1906579 steps 875 paths 1 omega 142: not excluded, 10 conditionals left
+note 1906746 steps 889 paths 1 omega 144: open branch at 131166, time 63, facts 63
+note 1906749 steps 889 paths 1 omega 144: head of a loop at 131128: names for 4 registers
+note 1906914 steps 903 paths 1 omega 146: open branch at 131166, time 64, facts 64
+/home/runner/work/formal-verification/formal-verification/tool/build/rounds/scarf_rows/out/Meetsscarf_rows.lean:28:12: error: a loop that depends on data goes on after 63 rounds at pc 131166

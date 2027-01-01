@@ -1,0 +1,37 @@
+{
+ "name": "rv-d45b-h1",
+ "tool": "rv2lean",
+ "tool_commit": "808e3208f986ff8f9941502256cd08dabdf0db8e",
+ "script": "scratch/rounds.sh",
+ "stage": "script",
+ "args": [
+  "scarf_rows",
+  "echo_count",
+  "ctl_peel"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 439.4,
+ "lines_total": 4,
+ "output_bytes_total": 396,
+ "memory_limit_mb": 6144,
+ "peak_mb": 4635,
+ "cgroup_peak_mb": 5222,
+ "oom_kills": 0,
+ "lines_left_out": 4,
+ "lines_published": 1,
+ "files": [
+  "ctl_peel.txt",
+  "echo_count.txt",
+  "scarf_rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53060727273,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53060727273",
+ "runner_result": "success"
+}
