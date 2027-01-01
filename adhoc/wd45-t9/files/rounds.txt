@@ -1,0 +1,24 @@
+note time hyps 97
+note time hyps 59
+note no proof by rounds: needs the start value of a global
+note time hyps 61
+note time hyps 60
+note no proof by rounds: needs a start value: the data segments
+note time hyps 61
+note time hyps 59
+note a table of 52
+note a return
+note round 0
+note round 1
+note round 2
+note round 3
+note round 4
+note round 5
+note round 6
+note round 7
+note the precondition ends
+note a table of 52
+note a return
+note rounds: a value
+note rounds: a value
+note no proof by rounds: postcondition: (match

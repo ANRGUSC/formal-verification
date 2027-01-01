@@ -1,0 +1,26 @@
+0.0 time hyps 97 
+0.1 time hyps 59 
+0.1 no proof by rounds: needs the start value of a global
+0.3 time hyps 61 
+0.4 time hyps 60 
+0.7 no proof by rounds: needs a start value: the data segments
+0.9 time hyps 61 
+1.0 time hyps 59 
+1.3 a table of 52 
+1.3 a return
+1.5 regions done
+2.4 round 0
+2.6 round 1
+3.2 round 2
+3.8 round 3
+3.9 round 4
+4.1 round 5
+4.3 round 6
+4.5 round 7
+4.6 the precondition ends the loop
+4.6 a table of 52 
+4.6 a return
+4.9 regions done
+5.0 rounds: a value of the code that was not proved: 
+5.0 rounds: a value of the code that was not proved: 
+5.1 no proof by rounds: postcondition: 

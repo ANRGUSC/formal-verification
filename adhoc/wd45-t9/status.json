@@ -1,0 +1,35 @@
+{
+ "name": "wd45-t9",
+ "tool": "wasm2lean",
+ "tool_commit": "b874d935b6e839ded78279057f67539debc234ec",
+ "script": "scratch/bd.sh",
+ "stage": "script",
+ "args": [
+  "D45",
+  "rounds"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 6.9,
+ "lines_total": 27,
+ "output_bytes_total": 697,
+ "memory_limit_mb": 6144,
+ "peak_mb": 331,
+ "cgroup_peak_mb": 392,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 27,
+ "files": [
+  "notes.txt",
+  "rounds.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53060312601,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53060312601",
+ "runner_result": "success"
+}
