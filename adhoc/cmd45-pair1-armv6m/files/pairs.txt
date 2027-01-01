@@ -1,0 +1,13 @@
+model name	: Intel(R) Xeon(R) 6975P-C
+base 1 armv6m D19 unconditional  83.1 s 2789 MB, check 14.9 s
+base 1 armv6m D25 unconditional  113.5 s 2758 MB, check 66.5 s
+base 1 armv6m D04 unconditional  13.8 s 1772 MB, check 3.9 s
+head 1 armv6m D19 unconditional  84.8 s 2824 MB, check 15.3 s
+head 1 armv6m D25 unconditional  120.0 s 2808 MB, check 70.0 s
+head 1 armv6m D04 unconditional  13.6 s 1782 MB, check 4.0 s
+base 2 armv6m D19 unconditional  86.5 s 2805 MB, check 15.1 s
+base 2 armv6m D25 unconditional  119.0 s 2611 MB, check 67.3 s
+base 2 armv6m D04 unconditional  13.4 s 1778 MB, check 3.9 s
+head 2 armv6m D19 unconditional  80.7 s 2824 MB, check 14.8 s
+head 2 armv6m D25 unconditional  112.5 s 2589 MB, check 63.6 s
+head 2 armv6m D04 unconditional  13.1 s 1783 MB, check 3.9 s
