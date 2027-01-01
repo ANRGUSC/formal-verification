@@ -1,0 +1,14 @@
+{
+ "tool": "arm2lean",
+ "commit": "4f97ac023e2feb49fb1cbd04e41bd26d390c4e75",
+ "script": "scratch/pair.sh",
+ "args": [
+  "rows",
+  "2",
+  "D25",
+  "D23",
+  "D34"
+ ],
+ "build": true,
+ "minutes": 45
+}
