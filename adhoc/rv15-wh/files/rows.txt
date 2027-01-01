@@ -1,0 +1,6 @@
+model name	: Intel(R) Xeon(R) 6975P-C
+widen16 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 11.7, 'rounds_seconds': None, 'check_seconds': 4.1, 'peak_mb': 1842, 'callable': True} limited   
+widen20 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 14.3, 'rounds_seconds': None, 'check_seconds': 4.9, 'peak_mb': 1925, 'callable': True} limited   
+widen24 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 17.0, 'rounds_seconds': None, 'check_seconds': 6.0, 'peak_mb': 2014, 'callable': True} limited   
+widen28 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 21.1, 'rounds_seconds': None, 'check_seconds': 7.3, 'peak_mb': 2136, 'callable': True} limited   
+widen32 exit 0 {'label': 'unconditional', 'cause': None, 'claim': 'meets', 'seconds': 25.0, 'rounds_seconds': None, 'check_seconds': 8.7, 'peak_mb': 2274, 'callable': True} limited   

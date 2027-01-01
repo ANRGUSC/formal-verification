@@ -1,0 +1,60 @@
+=== widen16
+recursive precondition and a loop: this proof has a limit
+loops: 0 summaries, 9 trial runs, at most 15 open conditions at one branch of a path
+the run with loop summaries started after 2799 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 11.7, "peak_mb": 1842, "callable": true, "check_seconds": 4.1, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "12d105046e5e4c16cd08eba5a1d3e9210a28c25715e7ca61b42b10dc0de2efe9", "bytes_checked": 72, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/formal-verification/formal-verification/tool/out/widen16/Proof/Image_callable.lean
+=== widen20
+recursive precondition and a loop: this proof has a limit
+loops: 0 summaries, 10 trial runs, at most 19 open conditions at one branch of a path
+the run with loop summaries started after 2860 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 14.3, "peak_mb": 1925, "callable": true, "check_seconds": 4.9, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "af4fb748b836923bb5f596daaa50c7c0836a2f55ac07bc8459ae830759e75381", "bytes_checked": 72, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/formal-verification/formal-verification/tool/out/widen20/Proof/Image_callable.lean
+=== widen24
+recursive precondition and a loop: this proof has a limit
+loops: 0 summaries, 9 trial runs, at most 23 open conditions at one branch of a path
+the run with loop summaries started after 2100 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 17.0, "peak_mb": 2014, "callable": true, "check_seconds": 6.0, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "4ae0f47d3e664ed0d07312db36a9d3a4186aa9c75b3359b3067a3c25354f0f6c", "bytes_checked": 72, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/formal-verification/formal-verification/tool/out/widen24/Proof/Image_callable.lean
+=== widen28
+recursive precondition and a loop: this proof has a limit
+loops: 0 summaries, 9 trial runs, at most 27 open conditions at one branch of a path
+the run with loop summaries started after 2113 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 21.1, "peak_mb": 2136, "callable": true, "check_seconds": 7.3, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "e28b5a1e9639082049fe0f5a8a97c7f27b1836a14d5d06b2ca14be161ea54917", "bytes_checked": 72, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/formal-verification/formal-verification/tool/out/widen28/Proof/Image_callable.lean
+=== widen32
+recursive precondition and a loop: this proof has a limit
+loops: 0 summaries, 9 trial runs, at most 31 open conditions at one branch of a path
+the run with loop summaries started after 2124 ms
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 25.0, "peak_mb": 2274, "callable": true, "check_seconds": 8.7, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "9555d393d97eb422f7e3c8538c07b3e5120c85c355f18138034edb96ffc7a36e", "bytes_checked": 72, "prover_sha256": "9cc81a1d585d30ed42a1df14770aca7565440b436a15fad3c1d9804e54f05662", "prover_commit": "9391d84197afa988f9357b1d9c1e09d0ad0a07b2", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/formal-verification/formal-verification/tool/out/widen32/Proof/Image_callable.lean
