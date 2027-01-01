@@ -1,0 +1,124 @@
+label inconclusive seconds 300.2 cause proof by rounds: time limit
+probe {'cut': 0, 'frame': 28, 'joined': 17, 'leaf_ms': 0, 'loop_trials': 4, 'loops': 0, 'ms': 2014, 'named': 202, 'omega': 278, 'omega_ms': 1639, 'paths': 17, 'steps': 1734, 'tables': 17}
+run {'cut': 1, 'frame': 28, 'joined': 8, 'leaf_ms': 136836, 'loop_trials': 4, 'loops': 0, 'ms': 147916, 'named': 94, 'omega': 174, 'omega_ms': 1630, 'paths': 8, 'steps': 852, 'tables': 8}
+0.1 end of a path path 0
+0.2 leaf: start 
+0.3 leaf: unfolded once 
+0.6 leaf: unfolded 
+0.6 rounds: 0 names 
+1.6 rounds: 10 replaced, 6 words named 
+1.6 leaf: rounds done 
+1.7 rounds: 6 names 
+5.1 rounds: 5 replaced, 0 words named 
+5.6 leaf: conditionals asked 
+5.8 leaf: the rules 
+7.0 shared: 0 goals left 
+7.8 end of a path path 1
+7.9 leaf: start 
+7.9 leaf: unfolded once 
+8.1 leaf: unfolded 
+8.1 rounds: 34 names 
+10.4 rounds: 18 replaced, 0 words named 
+10.4 leaf: rounds done 
+11.3 not excluded, 5 conditionals left path 1
+11.8 end of a path path 1
+11.8 leaf: start 
+11.9 leaf: unfolded once 
+12.2 leaf: unfolded 
+12.2 rounds: 82 names 
+13.0 rounds: 34 replaced, 0 words named 
+13.0 leaf: rounds done 
+16.8 not excluded, 1 conditionals left path 1
+16.9 end of a path path 1
+16.9 leaf: start 
+17.0 leaf: unfolded once 
+17.3 leaf: unfolded 
+17.3 rounds: 94 names 
+18.3 rounds: 36 replaced, 0 words named 
+18.3 leaf: rounds done 
+19.1 excluded path 1
+19.2 end of a path path 1
+19.3 leaf: start 
+19.4 leaf: unfolded once 
+19.8 leaf: unfolded 
+19.8 rounds: 82 names 
+21.2 rounds: 36 replaced, 2 words named 
+21.2 leaf: rounds done 
+21.3 rounds: 84 names 
+22.6 rounds: 4 replaced, 4 words named 
+23.6 leaf: conditionals asked 
+23.9 leaf: the rules 
+24.4 shared: 0 goals left 
+24.6 end of a path path 2
+24.6 leaf: start 
+24.7 leaf: unfolded once 
+25.2 leaf: unfolded 
+25.2 rounds: 70 names 
+26.2 rounds: 34 replaced, 6 words named 
+26.2 leaf: rounds done 
+26.3 rounds: 76 names 
+42.6 rounds: 6 replaced, 0 words named 
+43.7 leaf: conditionals asked 
+43.9 leaf: the rules 
+44.0 shared: 0 goals left 
+44.2 end of a path path 3
+44.3 leaf: start 
+44.4 leaf: unfolded once 
+44.8 leaf: unfolded 
+44.8 rounds: 58 names 
+45.7 rounds: 30 replaced, 6 words named 
+45.7 leaf: rounds done 
+45.7 rounds: 64 names 
+61.5 rounds: 6 replaced, 0 words named 
+62.3 leaf: conditionals asked 
+62.6 leaf: the rules 
+62.6 shared: 0 goals left 
+62.9 end of a path path 4
+63.0 leaf: start 
+63.1 leaf: unfolded once 
+63.5 leaf: unfolded 
+63.5 rounds: 46 names 
+64.2 rounds: 26 replaced, 6 words named 
+64.2 leaf: rounds done 
+64.3 rounds: 52 names 
+80.4 rounds: 6 replaced, 0 words named 
+81.1 leaf: conditionals asked 
+81.4 leaf: the rules 
+81.4 shared: 0 goals left 
+81.8 end of a path path 5
+81.8 leaf: start 
+82.0 leaf: unfolded once 
+82.4 leaf: unfolded 
+82.4 rounds: 34 names 
+82.9 rounds: 22 replaced, 6 words named 
+82.9 leaf: rounds done 
+83.0 rounds: 40 names 
+101.4 rounds: 6 replaced, 0 words named 
+102.0 leaf: conditionals asked 
+102.2 leaf: the rules 
+102.3 shared: 0 goals left 
+102.7 end of a path path 6
+102.8 leaf: start 
+103.0 leaf: unfolded once 
+103.4 leaf: unfolded 
+103.4 rounds: 22 names 
+103.9 rounds: 18 replaced, 6 words named 
+103.9 leaf: rounds done 
+103.9 rounds: 28 names 
+127.4 rounds: 6 replaced, 0 words named 
+127.8 leaf: conditionals asked 
+128.1 leaf: the rules 
+128.2 shared: 0 goals left 
+128.6 end of a path path 7
+128.6 leaf: start 
+128.7 leaf: unfolded once 
+129.3 leaf: unfolded 
+129.3 rounds: 10 names 
+131.0 rounds: 14 replaced, 6 words named 
+131.0 leaf: rounds done 
+131.0 rounds: 16 names 
+146.6 rounds: 6 replaced, 0 words named 
+146.8 leaf: conditionals asked 
+147.0 leaf: the rules 
+147.1 shared: 0 goals left 
+
