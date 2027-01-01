@@ -1,0 +1,35 @@
+{
+ "name": "a64d33b-diag1",
+ "tool": "arm2lean",
+ "tool_commit": "3e13b714085718009e8bb00b0f48ded77443e37a",
+ "script": "scratch/a64-d33b/diag.sh",
+ "stage": "script",
+ "args": [
+  "D33",
+  "285",
+  "base"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 286.2,
+ "lines_total": 35,
+ "output_bytes_total": 2116,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1736,
+ "cgroup_peak_mb": 2052,
+ "oom_kills": 0,
+ "lines_left_out": 33,
+ "lines_published": 3,
+ "files": [
+  "diag.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53075157531,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53075157531",
+ "runner_result": "success"
+}
