@@ -1,0 +1,34 @@
+{
+ "name": "rvd34-unr",
+ "tool": "rv2lean",
+ "tool_commit": "d27a84f0c59fa811585a005425340fd8cd209626",
+ "script": "scratch/unroll.sh",
+ "stage": "script",
+ "args": [
+  "seed_bank"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 256.3,
+ "lines_total": 2,
+ "output_bytes_total": 20,
+ "memory_limit_mb": 6144,
+ "peak_mb": 3943,
+ "cgroup_peak_mb": 5081,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 2,
+ "files": [
+  "ends.txt",
+  "late3.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53081747657,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53081747657",
+ "runner_result": "success"
+}
