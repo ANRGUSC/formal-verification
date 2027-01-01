@@ -1,0 +1,38 @@
+kiln_none-armv6m reached [] startData [('0x20000000', 12), ('0x2000000c', 1200), ('0x200004bc', 4), ('0x200004c0', 1504)] check 4
+kiln_step-armv6m reached [('0x20000000', 4)] startData [('0x20000000', 12), ('0x2000000c', 1200), ('0x200004bc', 4), ('0x200004c0', 1504)] check 20
+kiln_tick-armv6m reached [('0x200004c0', 4)] startData [('0x20000000', 12), ('0x2000000c', 1200), ('0x200004bc', 4), ('0x200004c0', 1504)] check 16
+kiln_vault-armv6m reached [('0x2000000c', 1200)] startData [('0x20000000', 12), ('0x2000000c', 1200), ('0x200004bc', 4), ('0x200004c0', 1504)] check 1228
+park_step-armv6m reached [('0x20000000', 4)] startData [('0x20000000', 12), ('0x2000000c', 1200), ('0x200004bc', 4), ('0x200004c0', 1504), ('0x50001000', 8192)] check 20
+armv6m one list for four entries: True
+kiln_none-armv7m reached [] startData [('0x20000000', 12), ('0x2000000c', 1200), ('0x200004bc', 4), ('0x200004c0', 1504)] check 4
+kiln_step-armv7m reached [('0x20000000', 4)] startData [('0x20000000', 12), ('0x2000000c', 1200), ('0x200004bc', 4), ('0x200004c0', 1504)] check 22
+kiln_tick-armv7m reached [('0x200004c0', 4)] startData [('0x20000000', 12), ('0x2000000c', 1200), ('0x200004bc', 4), ('0x200004c0', 1504)] check 18
+kiln_vault-armv7m reached [('0x2000000c', 1200)] startData [('0x20000000', 12), ('0x2000000c', 1200), ('0x200004bc', 4), ('0x200004c0', 1504)] check 1222
+park_step-armv7m reached [('0x20000000', 4)] startData [('0x20000000', 12), ('0x2000000c', 1200), ('0x200004bc', 4), ('0x200004c0', 1504), ('0x50001000', 8192)] check 22
+armv7m one list for four entries: True
+tls flag -> a writable section is thread-local | reader 2: 22 | bytes as loaded: []
+outside segments -> a writable section is not in one writable segment | reader 2: 22 | bytes as loaded: []
+one byte past the segment -> a writable section is not in one writable segment | reader 2: 22 | bytes as loaded: []
+overlap by one byte -> writable sections overlap | reader 2: 22 | bytes as loaded: []
+same section twice -> writable sections overlap | reader 2: 22 | bytes as loaded: []
+wraps -> a writable section is not in one writable segment | reader 2: 22 | bytes as loaded: []
+size 2^32-1 -> a writable section is not in one writable segment | reader 2: 22 | bytes as loaded: []
+type NULL -> [('0x20000000', 12), ('0x2000000c', 1200), ('0x200004bc', 4), ('0x200004c0', 1504)] | reader 2: the start data is not every writable section of the ELF | bytes as loaded: True
+vault not writable -> [('0x20000000', 12), ('0x200004bc', 4), ('0x200004c0', 1504)] | reader 2: 22 | bytes as loaded: True
+vault not allocated -> [('0x20000000', 12), ('0x200004bc', 4), ('0x200004c0', 1504)] | reader 2: 22 | bytes as loaded: True
+vault execinstr too -> [('0x20000000', 12), ('0x2000000c', 1200), ('0x200004bc', 4), ('0x200004c0', 1504)] | reader 2: 22 | bytes as loaded: True
+bss typed PROGBITS -> [('0x20000000', 12), ('0x2000000c', 1200), ('0x200004bc', 4), ('0x200004c0', 1504)] | reader 2: 22 | bytes as loaded: True
+vault typed NOBITS -> [('0x20000000', 12), ('0x2000000c', 1200), ('0x200004bc', 4), ('0x200004c0', 1504)] | reader 2: 22 | bytes as loaded: True
+wrong file offset of vault in its header -> [('0x20000000', 12), ('0x2000000c', 1200), ('0x200004bc', 4), ('0x200004c0', 1504)] | reader 2: 22 | bytes as loaded: True
+bss of size 0 -> [('0x20000000', 12), ('0x2000000c', 1200), ('0x200004bc', 4)] | reader 2: 22 | bytes as loaded: True
+a writable header over code -> a writable section is not in one writable segment | reader 2: 22 | bytes as loaded: []
+wrong list: reached only -> the start data is not every writable section of the ELF
+wrong list: without 0 -> the start data is not every writable section of the ELF
+wrong list: without 1 -> the start data is not every writable section of the ELF
+wrong list: without 2 -> the start data is not every writable section of the ELF
+wrong list: without 3 -> the start data is not every writable section of the ELF
+wrong list: reordered -> the start data is not every writable section of the ELF
+wrong list: twice -> the start data is not every writable section of the ELF
+wrong list: unreached byte changed -> the start data is not every writable section of the ELF
+wrong list: vault in two halves -> the start data is not every writable section of the ELF
+wrong list: extra element through append -> the start data is not every writable section of the ELF
