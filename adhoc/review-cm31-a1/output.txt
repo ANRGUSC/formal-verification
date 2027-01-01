@@ -1,0 +1,6 @@
+[5 lines with terms left out]
+armv6m one list for four entries: True
+[5 lines with terms left out]
+armv7m one list for four entries: True
+[73 lines with terms left out]
+WRONG cases: 1
