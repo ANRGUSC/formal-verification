@@ -1,0 +1,10 @@
+{
+ "tool": "rv2lean",
+ "commit": "c9b2f1d5c2f4272596579f964d0ee98c0fb34c5f",
+ "script": "scratch/marks.sh",
+ "args": [
+  "D45"
+ ],
+ "build": true,
+ "minutes": 20
+}
