@@ -1,0 +1,37 @@
+{
+ "name": "j1-ball_drop-armv6m",
+ "tool": "cortexm2lean",
+ "tool_commit": "1607c07c89cdbc573d5f9e54909fdff21516e7d1",
+ "script": "scratch/many.sh",
+ "stage": "script",
+ "args": [
+  "290",
+  "ball_drop:armv6m"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 86.3,
+ "lines_total": 3,
+ "output_bytes_total": 107,
+ "memory_limit_mb": 6144,
+ "peak_mb": 473,
+ "cgroup_peak_mb": 870,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 2,
+ "files": [
+  "ball_drop-armv6m.dbg.txt",
+  "ball_drop-armv6m.key.txt",
+  "ball_drop-armv6m.txt",
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53074168402,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53074168402",
+ "runner_result": "success"
+}
