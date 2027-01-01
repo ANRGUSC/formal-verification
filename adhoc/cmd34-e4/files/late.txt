@@ -1,0 +1,8 @@
+off=none hive_round armv6m inconclusive None 3.8 1585 contract goal not solved [] ends 0 []
+off=none hive_round armv7m inconclusive None 4.2 1584 contract goal not solved [] ends 0 []
+off=none lift_trip armv6m inconclusive None 2.6 1585 contract goal not solved [] ends 0 []
+off=none lift_trip armv7m inconclusive None 2.6 1587 contract goal not solved [] ends 0 []
+off=none water_plan armv6m inconclusive None 7.4 1617 contract goal not solved [] ends 4 []
+off=none water_plan armv7m inconclusive None 7.1 1627 contract goal not solved [] ends 4 []
+off=none knit_row armv6m inconclusive None 2.2 1569 contract goal not solved [] ends 0 []
+off=none knit_row armv7m inconclusive None 2.1 1568 contract goal not solved [] ends 0 []

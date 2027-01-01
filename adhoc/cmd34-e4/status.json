@@ -1,0 +1,33 @@
+{
+ "name": "cmd34-e4",
+ "tool": "cortexm2lean",
+ "tool_commit": "5f62b9b5e43d30404e5e0225ddd8e55db6b2d113",
+ "script": "scratch/late2/run.sh",
+ "stage": "script",
+ "args": [
+  "none:hive_round,lift_trip,water_plan,knit_row"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 37.9,
+ "lines_total": 9,
+ "output_bytes_total": 775,
+ "memory_limit_mb": 6144,
+ "peak_mb": 147,
+ "cgroup_peak_mb": 216,
+ "oom_kills": 0,
+ "lines_left_out": 9,
+ "lines_published": 1,
+ "files": [
+  "late.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53068142002,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53068142002",
+ "runner_result": "success"
+}
