@@ -1,0 +1,54 @@
+{
+ "any_data": "contract goal not solved",
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "bytes_checked": 5176,
+ "callable": true,
+ "check_seconds": 16.7,
+ "claim": "meets start data",
+ "contract_sha256": "bdfd6a3fb8e129254c024a7b0ef0ab68d84964379997d9ed9b6e9b284383e751",
+ "elf_sha256": "ad2be1bc07e93ebe4e9ffce35a35f55f738715ea157dadcc79328f6815649212",
+ "label": "start-data",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 3502,
+ "prover_commit": "91bf64d878646d998f1151031b2afd5627491afd",
+ "prover_sha256": "784571e917f23eb2c6310181c5f8e6579c8fc955180532a63c4d46207e49766c",
+ "runner_commit": "d08d0ae017b735c3c4f8dcdeb1ed1235511b3f26",
+ "runner_sha256": "24150f3d5460bf1778178c1a5078c3e5e76b0247fdf87c17e4962dffbdbfc641",
+ "seconds": 149.9,
+ "signature_sha256": "f3db217cf2049135742761c6a836f0eee3a53d41946bc83f62ae760c839d0fd2",
+ "writable_data": true,
+ "hosted": {
+  "id": "D34",
+  "tool": "cortexm2lean",
+  "profile": "armv6m",
+  "tool_commit": "91bf64d878646d998f1151031b2afd5627491afd",
+  "label": "start-data",
+  "judge": "accepted",
+  "seconds": 149.9,
+  "judge_seconds": 16.7,
+  "peak_mb": 3502,
+  "image_sha256": "ad2be1bc07e93ebe4e9ffce35a35f55f738715ea157dadcc79328f6815649212",
+  "wall_seconds": 167.5,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": [
+   "-- messages.txt",
+   "D34_meets_any.lean:10: error: [text left out]",
+   "[36 lines with terms left out]",
+   "'Cohort.Armv6m.D34.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "loops: 28 summaries, 66 trial runs, at most 1 open conditions at one branch of a path",
+   "'Cohort.Armv6m.D34.meets' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.Armv6m.D34.callable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.Armv6m.D34.start' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.Armv6m.D34.callable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "[3 lines with terms left out]"
+  ]
+ }
+}
