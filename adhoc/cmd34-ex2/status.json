@@ -1,0 +1,33 @@
+{
+ "name": "cmd34-ex2",
+ "tool": "cortexm2lean",
+ "tool_commit": "c6429c480e477ab63330f4a52c24da7cfbf1dddd",
+ "script": "scratch/late/run.sh",
+ "stage": "script",
+ "args": [
+  "base:recipe_left,climb_gap,wrong_ticket_order,wrong_recipe_index,ctl_parking,ctl_greenhouse,ctl_tank"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 60.8,
+ "lines_total": 15,
+ "output_bytes_total": 1131,
+ "memory_limit_mb": 6144,
+ "peak_mb": 209,
+ "cgroup_peak_mb": 323,
+ "oom_kills": 0,
+ "lines_left_out": 15,
+ "lines_published": 1,
+ "files": [
+  "late.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53062116654,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53062116654",
+ "runner_result": "success"
+}
