@@ -1,0 +1,3 @@
+e800 inconclusive proof: contract_arith: open case refine_1 v0✝ v1✝ v2✝ : BitV 12.6 dry 68182 17 1240 spared 4 run 8200 None
+e1600 inconclusive proof: contract_arith: open case refine_1 v0✝ v1✝ v2✝ : BitV 19.6 dry 136182 17 2153 spared 4 run 8682 unrolled, after summaries: contract_arith: open case refine_1 v0✝ v1✝ v2✝ : BitVec 64 r0✝ : List (BitVec 8)
+e2600 inconclusive proof: contract_arith: open case refine_1 v0✝ v1✝ v2✝ : BitV 24.7 dry 221199 17 3284 spared 4 run 9277 unrolled, after summaries: contract_arith: open case refine_1 v0✝ v1✝ v2✝ : BitVec 64 r0✝ : List (BitVec 8)
