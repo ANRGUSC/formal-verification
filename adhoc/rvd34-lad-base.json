@@ -1,0 +1,17 @@
+{
+ "tool": "rv2lean",
+ "commit": "f54f665df6a0f39366460ab3b5b338d549c0876c",
+ "script": "scratch/ladder.sh",
+ "args": [
+  "eaa34d09b45478e991cd8523c413b6f01914b816",
+  "300",
+  "6",
+  "12",
+  "16",
+  "20",
+  "24",
+  "30"
+ ],
+ "build": true,
+ "minutes": 40
+}
