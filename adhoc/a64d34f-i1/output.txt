@@ -1,0 +1,7 @@
+[1 lines with terms left out]
+base build exit 0 seconds 30
+head build exit 0 seconds 0
+round 1 base D34 start-data  202.9 s 4665 MB, check 48.7 s
+round 1 head D34 start-data  162.2 s 4659 MB, check 49.0 s
+round 2 head D34 start-data  164.7 s 4662 MB, check 48.9 s
+round 2 base D34 start-data  203.4 s 4657 MB, check 48.1 s
