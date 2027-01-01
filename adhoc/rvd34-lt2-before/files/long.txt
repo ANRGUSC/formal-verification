@@ -1,0 +1,4 @@
+mill_seen start-data 46.3 s, route unrolled, after summaries: contract_arith: open case refine_1 v0✝ v1✝ v2✝ : BitVec 64 r0✝ : List (BitVec 8) , summaries 0
+Traceback (most recent call last):
+  File "<stdin>", line 9, in <module>
+AssertionError: assumes that the writable data at 0x21030 still holds its start value
