@@ -1,0 +1,96 @@
+== base round 1 awning
+with loop summaries, since: a loop with a summary
+== head round 1 awning
+with loop summaries, since: a loop with a summary
+== head round 2 awning
+with loop summaries, since: a loop with a summary
+== base round 2 awning
+with loop summaries, since: a loop with a summary
+== base round 1 stencil
+with loop summaries, since: a loop with a summary
+== head round 1 stencil
+with loop summaries, since: a loop with a summary
+== head round 2 stencil
+with loop summaries, since: a loop with a summary
+== base round 2 stencil
+with loop summaries, since: a loop with a summary
+== base round 1 border
+with loop summaries, since: a loop with a summary
+== head round 1 border
+with loop summaries, since: a loop with a summary
+== head round 2 border
+with loop summaries, since: a loop with a summary
+== base round 2 border
+with loop summaries, since: a loop with a summary
+== base round 1 border_same
+with loop summaries, since: a loop with a summary
+== head round 1 border_same
+with loop summaries, since: a loop with a summary
+== head round 2 border_same
+with loop summaries, since: a loop with a summary
+== base round 2 border_same
+with loop summaries, since: a loop with a summary
+== base round 1 turnstile
+/tmp/tmp.BXPZffQDjR/o/Proof/Image_fails.lean:10:73: error: no counterexample at the edges of the types
+== head round 1 turnstile
+/tmp/tmp.vPM8MkUUiU/o/Proof/Image_fails.lean:10:73: error: no counterexample at the edges of the types
+== head round 2 turnstile
+/tmp/tmp.zev1mCCqxa/o/Proof/Image_fails.lean:10:73: error: no counterexample at the edges of the types
+== base round 2 turnstile
+/tmp/tmp.TvQVTXLdVf/o/Proof/Image_fails.lean:10:73: error: no counterexample at the edges of the types
+== base round 1 porch
+== head round 1 porch
+== head round 2 porch
+== base round 2 porch
+== base round 1 awning_bad
+with loop summaries, since: not solved: b : Word
+/tmp/tmp.O3Lmrmfa9t/o/Proof/Image_meets.lean:10:72: error: not solved: case refine_2.left.isTrue.h
+== head round 1 awning_bad
+with loop summaries, since: not solved: b : Word
+/tmp/tmp.ViD1AmxO7G/o/Proof/Image_meets.lean:10:72: error: not solved: case refine_2.left.isTrue.h
+== head round 2 awning_bad
+with loop summaries, since: not solved: b : Word
+/tmp/tmp.Jl9y768zj0/o/Proof/Image_meets.lean:10:72: error: not solved: case refine_2.left.isTrue.h
+== base round 2 awning_bad
+with loop summaries, since: not solved: b : Word
+/tmp/tmp.aY4oi80WwP/o/Proof/Image_meets.lean:10:72: error: not solved: case refine_2.left.isTrue.h
+== base round 1 stencil_bad
+with loop summaries, since: not solved: b : Word
+/tmp/tmp.IFh5Xea8Dn/o/Proof/Image_meets.lean:10:73: error: not solved: b : Word
+/tmp/tmp.IFh5Xea8Dn/o/Proof/Image_fails.lean:10:75: error: no counterexample at the edges of the types
+== head round 1 stencil_bad
+with loop summaries, since: not solved: b : Word
+/tmp/tmp.aKOQRxZUwh/o/Proof/Image_meets.lean:10:73: error: not solved: b : Word
+/tmp/tmp.aKOQRxZUwh/o/Proof/Image_fails.lean:10:75: error: no counterexample at the edges of the types
+== head round 2 stencil_bad
+with loop summaries, since: not solved: b : Word
+/tmp/tmp.Amff08Dw5T/o/Proof/Image_meets.lean:10:73: error: not solved: b : Word
+/tmp/tmp.Amff08Dw5T/o/Proof/Image_fails.lean:10:75: error: no counterexample at the edges of the types
+== base round 2 stencil_bad
+with loop summaries, since: not solved: b : Word
+/tmp/tmp.NB2iv5c3eF/o/Proof/Image_meets.lean:10:73: error: not solved: b : Word
+/tmp/tmp.NB2iv5c3eF/o/Proof/Image_fails.lean:10:75: error: no counterexample at the edges of the types
+== base round 1 turnstile_bad
+with loop summaries, since: not solved: case refine_2.isFalse.isFalse
+/tmp/tmp.cC0I3IeQeT/o/Proof/Image_meets.lean:10:75: error: not solved: case refine_2.isFalse.isFalse
+== head round 1 turnstile_bad
+with loop summaries, since: not solved: case refine_2.isFalse.isFalse
+/tmp/tmp.uiuktLoI6E/o/Proof/Image_meets.lean:10:75: error: not solved: case refine_2.isFalse.isFalse
+== head round 2 turnstile_bad
+with loop summaries, since: not solved: case refine_2.isFalse.isFalse
+/tmp/tmp.hMWITkPPwW/o/Proof/Image_meets.lean:10:75: error: not solved: case refine_2.isFalse.isFalse
+== base round 2 turnstile_bad
+with loop summaries, since: not solved: case refine_2.isFalse.isFalse
+/tmp/tmp.MgU1kStsku/o/Proof/Image_meets.lean:10:75: error: not solved: case refine_2.isFalse.isFalse
+== base round 1 border_bad
+with loop summaries, since: not solved: case refine_2
+/tmp/tmp.OTPN7PFxE9/o/Proof/Image_meets.lean:10:72: error: not solved: case refine_2
+== head round 1 border_bad
+with loop summaries, since: not solved: case refine_2
+/tmp/tmp.82gfYUcoEG/o/Proof/Image_meets.lean:10:72: error: not solved: case refine_2
+== head round 2 border_bad
+with loop summaries, since: not solved: case refine_2
+/tmp/tmp.ReEnLuX5Wd/o/Proof/Image_meets.lean:10:72: error: not solved: case refine_2
+== base round 2 border_bad
+with loop summaries, since: not solved: case refine_2
+/tmp/tmp.BGDt9960lK/o/Proof/Image_meets.lean:10:72: error: not solved: case refine_2
