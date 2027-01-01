@@ -1,0 +1,14 @@
+{
+ "tool": "rv2lean",
+ "commit": "58efc9906d910f36511f2a4c6b0f15d910d3f0bd",
+ "script": "scratch/l4pair.sh",
+ "args": [
+  "5f99d4d7ac84b652747f41aed6f858b5e53826e2",
+  "kettle_chime_m",
+  "turnstile_tally_m",
+  "lantern_parade",
+  "kettle_chime_m_wrong"
+ ],
+ "build": true,
+ "minutes": 45
+}
