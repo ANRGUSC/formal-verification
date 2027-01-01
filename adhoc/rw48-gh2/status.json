@@ -1,0 +1,42 @@
+{
+ "name": "rw48-gh2",
+ "tool": "wasm2lean",
+ "tool_commit": "ec2f53ea495159970495e02291f9bcf140033928",
+ "script": "scratch/rv.sh",
+ "stage": "script",
+ "args": [
+  "normal",
+  "capped:2",
+  "capgate:2",
+  "gate:1:wrong",
+  "capped:2:wrong"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 541.5,
+ "lines_total": 4,
+ "output_bytes_total": 499,
+ "memory_limit_mb": 6144,
+ "peak_mb": 983,
+ "cgroup_peak_mb": 1056,
+ "oom_kills": 0,
+ "lines_left_out": 4,
+ "lines_published": 1,
+ "files": [
+  "all.txt",
+  "capgate-2.txt",
+  "capped-2-wrong.txt",
+  "capped-2.txt",
+  "gate-1-wrong.txt",
+  "rows.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53078016461,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53078016461",
+ "runner_result": "success"
+}

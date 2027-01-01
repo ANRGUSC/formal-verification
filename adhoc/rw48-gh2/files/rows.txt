@@ -1,0 +1,4 @@
+row normal capped:2 unconditional 28.6 2825.89453125 -  []
+row normal capgate:2 unconditional 209.2 2846.66015625 -  ['terms that grow with every round', 'the cases have used their budget', 'no proof by rounds']
+row normal gate:1:wrong inconclusive 2.0 1964.9765625 - leaf open: gate.contract.post { scalars := [x0], regions := [ofF w✝ 1 0] } { ret := BitVec.ofNat 64 (0 % 42949 ['failed: now by rounds', 'no proof by rounds']
+row normal capped:2:wrong inconclusive 299.7 2270.375 - time limit []

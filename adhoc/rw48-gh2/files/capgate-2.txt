@@ -1,0 +1,33 @@
+proved P_capgate: 2 cases, 184438 ms before the kernel is done
+assumes the start values of globals [], data segments: false
+steps [(bounds, (2, 0)), (kernel case, (1, 120)), (absurdQ, (2, 1)), (commit, (2, 4)), (splitGoal, (9, 4)), (condNorm, (9, 13)), (facts, (4, 0)), (simpTarget, (10, 38)), (leaf, (9, 87413)), (hyps, (16, 570)), (exfalso, (9, 86724)), (finish, (1, 88911)), (kernel run, (2, 0)), (normalize, (10, 328)), (simpHyps, (10, 498)), (search, (2, 5627))]
+note time hyps 64 ms
+note terms that grow with every round: now by rounds
+note no proof by rounds: load Wasm2Lean.LoadOp.i32_8s
+note time search 2828 ms
+note time normalize 82 ms
+note time hyps 114 ms
+note time simpHyps 114 ms
+note the cases have used their budget
+note terms that grow with every round: now by rounds
+note time search 2799 ms
+note time normalize 92 ms
+note time hyps 111 ms
+note time simpHyps 111 ms
+note time exfalso 86055 ms
+note time leaf 86264 ms
+note time normalize 82 ms
+note time hyps 113 ms
+note time simpHyps 113 ms
+note time exfalso 591 ms
+note time leaf 792 ms
+note time hyps 70 ms
+note time simpHyps 70 ms
+note time exfalso 48 ms
+note time leaf 150 ms
+note time hyps 41 ms
+note time simpHyps 41 ms
+note time leaf 73 ms
+note time leaf 41 ms
+note time kernel case 120 ms
+note time finish 88911 ms

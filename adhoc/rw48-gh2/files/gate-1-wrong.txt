@@ -1,0 +1,136 @@
+/tmp/tmpzog6ip9z/out/Proof.lean:174:0: error: leaf open: gate.contract.post { scalars := [x0], regions := [ofF w✝ 1 0] }
+    { ret := BitVec.ofNat 64 (0 % 4294967296), regions := [[w✝ 0]] } =
+  true
+steps [(bounds, (1, 5)), (absurdQ, (1, 4)), (commit, (1, 2)), (splitGoal, (1, 480)), (condNorm, (1, 29)), (facts, (2, 0)), (simpTarget, (1, 8)), (leaf, (1, 633)), (hyps, (6, 94)), (exfalso, (1, 4)), (kernel run, (1, 0)), (normalize, (1, 5)), (simpHyps, (1, 6)), (search, (1, 60))]
+note time hyps 66 ms
+note time search 60 ms
+note branch: case isTrue
+x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+right✝ : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0
+w✝ : Nat → BitVec 8
+left✝ : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [{ b := w✝, n := 1, rest := none }].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc :
+  Wasm2Lean.Contract.sg32 ((BitVec.signExtend 32 (BitVec.ofNat 8 ((w✝ 0).toNat % 256))).toNat % 4294967296) <
+    Wasm2Lean.Contract.sg32 0
+h✝ : CC2Lean.le (Wasm2Lean.Contract.ofF w✝ 1 0) < 128
+⊢ 0 = if x0.toNat % 2 = 0 then x0.toNat else x0.toNat / 2
+note branch: case isTrue.isTrue
+x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+right✝ : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0
+w✝ : Nat → BitVec 8
+left✝ : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [{ b := w✝, n := 1, rest := none }].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc :
+  Wasm2Lean.Contract.sg32 ((BitVec.signExtend 32 (BitVec.ofNat 8 ((w✝ 0).toNat % 256))).toNat % 4294967296) <
+    Wasm2Lean.Contract.sg32 0
+h✝¹ : CC2Lean.le (Wasm2Lean.Contract.ofF w✝ 1 0) < 128
+h✝ : x0.toNat % 2 = 0
+⊢ 0 = x0.toNat
+note open:y : BitVec 64
+h✝¹ : y.toNat < 4294967296
+h✝ : y.toNat % 2 = 0 ∨ y.toNat / 2 % 2 = 0
+h : y.toNat % 2 = 0
+⊢ 0 = y.toNat
+note general open: ∀ (y : BitVec 64),
+  y.toNat < 4294967296 → y.toNat % 2 = 0 ∨ y.toNat / 2 % 2 = 0 → y.toNat % 2 = 0 → 0 = y.toNat
+note open:case isTrue.isTrue
+x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+right✝ : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0
+w✝ : Nat → BitVec 8
+ps : List (BitVec 32)
+m0 : Nat → Nat
+h✝ : x0.toNat % 2 = 0
+⊢ 0 = x0.toNat
+note branch: case isTrue.isFalse
+x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+right✝ : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0
+w✝ : Nat → BitVec 8
+left✝ : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [{ b := w✝, n := 1, rest := none }].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc :
+  Wasm2Lean.Contract.sg32 ((BitVec.signExtend 32 (BitVec.ofNat 8 ((w✝ 0).toNat % 256))).toNat % 4294967296) <
+    Wasm2Lean.Contract.sg32 0
+h✝¹ : CC2Lean.le (Wasm2Lean.Contract.ofF w✝ 1 0) < 128
+h✝ : ¬x0.toNat % 2 = 0
+⊢ 0 = x0.toNat / 2
+note open:y : BitVec 64
+h✝¹ : y.toNat < 4294967296
+h✝ : y.toNat % 2 = 0 ∨ y.toNat / 2 % 2 = 0
+h : y.toNat % 2 = 1
+⊢ 0 = y.toNat / 2
+note general open: ∀ (y : BitVec 64),
+  y.toNat < 4294967296 → y.toNat % 2 = 0 ∨ y.toNat / 2 % 2 = 0 → ¬y.toNat % 2 = 0 → 0 = y.toNat / 2
+note open:case isTrue.isFalse
+x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+right✝ : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0
+w✝ : Nat → BitVec 8
+ps : List (BitVec 32)
+m0 : Nat → Nat
+h✝ : x0.toNat % 2 = 1
+⊢ 0 = x0.toNat / 2
+note branch: case isFalse
+x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+right✝ : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0
+w✝ : Nat → BitVec 8
+left✝ : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : ∀ (k : Nat), k < [{ b := w✝, n := 1, rest := none }].length → 66560 ≤ (ps.getD k 0#32).toNat
+hpc :
+  Wasm2Lean.Contract.sg32 ((BitVec.signExtend 32 (BitVec.ofNat 8 ((w✝ 0).toNat % 256))).toNat % 4294967296) <
+    Wasm2Lean.Contract.sg32 0
+h✝ : ¬CC2Lean.le (Wasm2Lean.Contract.ofF w✝ 1 0) < 128
+⊢ False
+note open:case isFalse
+x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+right✝ : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0
+w✝ : Nat → BitVec 8
+left✝ : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : 66560 ≤ (ps[0]?.getD 0#32).toNat
+hpc :
+  (if (if 256 ≤ 2 * (w✝ 0).toNat then (w✝ 0).toNat + 4294967040 else (w✝ 0).toNat) < 2147483648 then
+      ↑(if 256 ≤ 2 * (w✝ 0).toNat then (w✝ 0).toNat + 4294967040 else (w✝ 0).toNat)
+    else ↑(if 256 ≤ 2 * (w✝ 0).toNat then (w✝ 0).toNat + 4294967040 else (w✝ 0).toNat) - 4294967296) <
+    0
+h✝ : 128 ≤ (w✝ 0).toNat
+⊢ False
+note time splitGoal 480 ms
+note not excluded: x0 : BitVec 64
+ht0 : x0.toNat < 4294967296
+right✝ : x0.toNat % 2 = 0 ∨ x0.toNat / 2 % 2 = 0
+w✝ : Nat → BitVec 8
+left✝ : True
+ps : List (BitVec 32)
+m0 : Nat → Nat
+hp : 66560 ≤ (ps[0]?.getD 0#32).toNat
+hpc :
+  (if (if 256 ≤ 2 * (w✝ 0).toNat then (w✝ 0).toNat + 4294967040 else (w✝ 0).toNat) < 2147483648 then
+      ↑(if 256 ≤ 2 * (w✝ 0).toNat then (w✝ 0).toNat + 4294967040 else (w✝ 0).toNat)
+    else ↑(if 256 ≤ 2 * (w✝ 0).toNat then (w✝ 0).toNat + 4294967040 else (w✝ 0).toNat) - 4294967296) <
+    0
+⊢ [w✝ 0] = Wasm2Lean.Contract.ofF w✝ 1 0 ∧
+    0 =
+      if CC2Lean.le (Wasm2Lean.Contract.ofF w✝ 1 0) < 128 then if x0.toNat % 2 = 0 then x0.toNat else x0.toNat / 2
+      else 1
+note time leaf 633 ms
+note failed: now all lengths at once
+note no proof with loops: load Wasm2Lean.LoadOp.i32_8s
+note failed: now by rounds
+note no proof by rounds: load Wasm2Lean.LoadOp.i32_8s
+/tmp/tmpzog6ip9z/out/Proof.lean:176:0: error: P_gate is not proved
