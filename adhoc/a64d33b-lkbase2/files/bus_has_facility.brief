@@ -1,0 +1,2 @@
+loop 268435484: no summary: several stores to a segment
+split on #[B1b0, B1b1, B1b2, B1b3, B1b4, B1b5, x1]: fD : Nat → Nat → Byte

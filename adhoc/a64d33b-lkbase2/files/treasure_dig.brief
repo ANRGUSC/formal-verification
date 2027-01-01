@@ -1,0 +1,5 @@
+split on #[x1]: b : Word
+split on #[]: b : Word
+with loop summaries, since: at 268435456#64: bound not proved: (BitVec.setWidth 64 x1).toNat + 1 ≤ B1.length
+split on #[x1]: b : Word
+split on #[]: b : Word

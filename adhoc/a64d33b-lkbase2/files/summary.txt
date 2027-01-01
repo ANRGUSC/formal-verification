@@ -1,0 +1,3 @@
+choir_badge exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'seconds': 89.2, 'peak_mb': 1756} wall 90 steps 5
+treasure_dig exit 1 {'label': 'inconclusive', 'cause': 'memory bound not proved', 'seconds': 19.8, 'peak_mb': 1741} wall 21 steps 2
+bus_has_facility exit 1 {'label': 'inconclusive', 'cause': 'time limit', 'seconds': 285.7, 'peak_mb': 2198} wall 287 steps 63

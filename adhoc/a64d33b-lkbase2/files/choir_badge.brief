@@ -1,0 +1,3 @@
+split on #[x3, x2]: case refine_2.right
+split on #[x3, x2]: case refine_2.right.isTrue
+split on #[x0]: b : Word

@@ -1,0 +1,4 @@
+/tmp/linksnaq0cc_r/p/Proof/Image_fails.lean:10:80: error: no counterexample at the edges of the types
+'Proof.Image.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+{"seconds": 285.7, "peak_mb": 2198, "label": "inconclusive", "cause": "time limit", "elf_sha256": "af36e4339eaa2215700209d97fb25104060b483b6998c4db96071372efe1c118", "bytes_checked": 3992, "prover_sha256": "3cdfa83983b2143f4a10976f2a84f8559d0b4072c44670d5e030bf503404aa7c", "prover_commit": "801d946eb401d3ebfcd58c6106afaa7a570436ff", "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28", "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737", "limits": {"seconds": 300, "memory_mb": 6144}} /tmp/linksnaq0cc_r/p/Proof/Image_meets_any.lean
