@@ -1,0 +1,35 @@
+{
+ "name": "a64-d45-e9",
+ "tool": "arm2lean",
+ "tool_commit": "f0d487f93bba7f5559f174c421a891f5be957c84",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [
+  "tile_square"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 133.6,
+ "lines_total": 1,
+ "output_bytes_total": 8,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2325,
+ "cgroup_peak_mb": 2804,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "build.txt",
+  "tile_square.log",
+  "tile_square.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53075150115,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53075150115",
+ "runner_result": "success"
+}
