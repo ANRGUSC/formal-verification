@@ -1,0 +1,11 @@
+{
+ "tool": "cortexm2lean",
+ "commit": "5f62b9b5e43d30404e5e0225ddd8e55db6b2d113",
+ "script": "scratch/late2/run.sh",
+ "args": [
+  "late:ctl_parcel,ctl_chess,ctl_bus",
+  "none:ctl_parcel,ctl_chess,ctl_bus"
+ ],
+ "build": true,
+ "minutes": 45
+}
