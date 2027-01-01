@@ -1,0 +1,108 @@
+⚠ [20/30] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:56:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (30 jobs).
+{
+ "id": "ball_drop",
+ "elf_sha256": "feea300cff583a06249bbdcd8afeb5efd26d2606533963c10f4f2cebc47ca674",
+ "label": "inconclusive",
+ "cause": "proof by rounds: time limit",
+ "probe": {
+  "cut": 0,
+  "frame": 0,
+  "joined": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 4,
+  "loops": 0,
+  "ms": 1223,
+  "named": 16,
+  "omega": 54,
+  "omega_ms": 1191,
+  "paths": 17,
+  "steps": 83,
+  "tables": 0,
+  "written": []
+ },
+ "run": null,
+ "rounds": "time limit",
+ "seconds": 131.3
+}
+== build/rounds/ball_drop/out/ball_drop.probe.log
+note 508646 steps 1 paths 0 omega 2: open branch at 131278, time 1, facts 0
+note 508647 steps 3 paths 0 omega 2: end of a path at 131292, facts 1, names 0
+note 508653 steps 6 paths 1 omega 4: open branch at 131286, time 1, facts 1
+note 508653 steps 6 paths 1 omega 4: plan for the loop at 131282, asked at 131286
+note 508658 steps 9 paths 1 omega 6: open branch at 131286, time 1, facts 1, trial
+note 508665 steps 12 paths 1 omega 8: open branch at 131286, time 1, facts 1, trial
+note 508700 steps 6 paths 1 omega 9: plan none
+note 508708 steps 9 paths 1 omega 11: open branch at 131286, time 1, facts 2
+note 508708 steps 9 paths 1 omega 11: plan for the loop at 131282, asked at 131286
+note 508714 steps 12 paths 1 omega 13: open branch at 131286, time 1, facts 1, trial
+note 508720 steps 15 paths 1 omega 15: open branch at 131286, time 1, facts 1, trial
+note 508752 steps 9 paths 1 omega 16: plan none
+note 508765 steps 12 paths 1 omega 18: open branch at 131286, time 1, facts 3
+note 508765 steps 12 paths 1 omega 18: plan for the loop at 131282, asked at 131286
+note 508771 steps 15 paths 1 omega 20: open branch at 131286, time 1, facts 1, trial
+note 508777 steps 18 paths 1 omega 22: open branch at 131286, time 1, facts 1, trial
+note 508809 steps 12 paths 1 omega 23: plan none
+note 508827 steps 15 paths 1 omega 25: open branch at 131286, time 1, facts 4
+note 508827 steps 15 paths 1 omega 25: plan for the loop at 131282, asked at 131286
+note 508833 steps 18 paths 1 omega 27: open branch at 131286, time 1, facts 1, trial
+note 508840 steps 21 paths 1 omega 29: open branch at 131286, time 1, facts 1, trial
+note 508873 steps 15 paths 1 omega 30: plan none
+note 508898 steps 18 paths 1 omega 32: open branch at 131286, time 1, facts 5
+note 508932 steps 21 paths 1 omega 34: open branch at 131286, time 1, facts 6
+note 508980 steps 24 paths 1 omega 36: open branch at 131286, time 1, facts 7
+note 509041 steps 27 paths 1 omega 38: open branch at 131286, time 1, facts 8
+== build/rounds/ball_drop/out/ball_drop.rounds.log
+note 396888 steps 1 paths 0 omega 2: open branch at 131278, time 1, facts 0
+note 396888 steps 3 paths 0 omega 2: end of a path at 131292, facts 1, names 0
+note 396891 leaf: start, 1 goals
+note 396906 leaf: unfolded once, 1 goals
+note 396961 leaf: unfolded, 1 goals
+note 396961 rounds: 0 names, 2 inputs
+note 396964 rounds: 2 words with values
+note 396965 rounds: a match, depth 9
+note 396975 rounds: the match said: v1✝.toNat % 4294967296 % 18446744073709551616 = v1✝.toNat `simp` made no progress
+note 396975 rounds: not proved
+note 396978 rounds: 0 replaced, 0 words named
+note 396978 leaf: rounds done, 1 goals
+note 396984 rounds: 0 names, 2 inputs
+note 396986 rounds: 2 words with values
+note 396987 rounds: a match, depth 9
+note 396987 rounds: not proved
+note 396989 rounds: 0 replaced, 0 words named
+note 396993 leaf: conditionals asked, 1 goals
+note 397009 leaf: the rules, 1 goals
+note 397010 shared: 0 goals left
+note 397013 steps 3 paths 1 omega 2: head of a loop at 131282: names for 0 registers
+note 397019 steps 6 paths 1 omega 4: open branch at 131286, time 1, facts 1
+note 397019 steps 6 paths 1 omega 4: plan for the loop at 131282, asked at 131286
+note 397025 steps 9 paths 1 omega 6: open branch at 131286, time 1, facts 1, trial
+note 397034 steps 12 paths 1 omega 8: open branch at 131286, time 1, facts 1, trial
+note 397074 steps 6 paths 1 omega 9: plan none
+note 397074 steps 6 paths 1 omega 9: head of a loop at 131282: names for 1 registers
+note 397083 steps 9 paths 1 omega 11: open branch at 131286, time 2, facts 2
+note 397083 steps 9 paths 1 omega 11: plan for the loop at 131282, asked at 131286
+note 397089 steps 12 paths 1 omega 13: open branch at 131286, time 1, facts 1, trial
+note 397097 steps 15 paths 1 omega 15: open branch at 131286, time 1, facts 1, trial
+note 397132 steps 9 paths 1 omega 16: plan none
+note 397133 steps 9 paths 1 omega 16: head of a loop at 131282: names for 1 registers
+note 397133 steps 9 paths 1 omega 16: ask the premises at the head 131282
+note 397133 steps 9 paths 1 omega 16: end of a path at 131282, facts 3, names 2, for a contradiction
+note 397135 leaf: start, 1 goals
+note 397143 leaf: unfolded once, 1 goals
+note 397170 leaf: unfolded, 1 goals
+note 397170 rounds: 2 names, 2 inputs
+note 397174 rounds: 6 words with values
+note 397175 rounds: a match, depth 11
+note 397192 rounds: proved and replaced
+note 397194 rounds: a match, depth 14
+note 397207 rounds: proved and replaced
+note 397210 rounds: 2 replaced, 0 words named
+note 397210 leaf: rounds done, 1 goals
