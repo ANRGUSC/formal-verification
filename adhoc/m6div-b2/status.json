@@ -1,0 +1,31 @@
+{
+ "name": "m6div-b2",
+ "tool": "cortexm2lean",
+ "tool_commit": "bd1506d545a2232a7f53195f49d305c0ccc6defb",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [],
+ "build": false,
+ "minutes": 25,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 52.0,
+ "lines_total": 1,
+ "output_bytes_total": 24,
+ "memory_limit_mb": 6144,
+ "peak_mb": 486,
+ "cgroup_peak_mb": 898,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53062397907,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53062397907",
+ "runner_result": "success"
+}
