@@ -1,0 +1,4 @@
+row normal capg:2 unconditional 64.3 3198.46484375 -  ['terms that grow with every round', 'no proof by rounds']
+row normal caph:2 inconclusive 299.7 2730.8359375 - time limit []
+row normal capk:2 inconclusive 81.2 7943.63671875 -  []
+row normal capd:2 inconclusive 174.5 5504.0390625 - libc++abi: terminating due to uncaught exception of type lean::memory_exception: excessive memory consumption  []
