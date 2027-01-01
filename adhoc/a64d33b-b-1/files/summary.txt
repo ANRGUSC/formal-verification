@@ -1,0 +1,1 @@
+bus_has_facility exit 1 {'label': 'inconclusive', 'cause': 'time limit', 'seconds': 285.7, 'peak_mb': 2198} wall 287 steps 63

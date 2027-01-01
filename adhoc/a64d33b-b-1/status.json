@@ -1,0 +1,38 @@
+{
+ "name": "a64d33b-b-1",
+ "tool": "arm2lean",
+ "tool_commit": "e16bfef8d85c54bb9eaf0a6930eac326988f4560",
+ "script": "scratch/links/run.sh",
+ "stage": "script",
+ "args": [
+  "290",
+  "JUDGE=1",
+  "bus_has_facility"
+ ],
+ "build": true,
+ "minutes": 15,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 286.7,
+ "lines_total": 1,
+ "output_bytes_total": 126,
+ "memory_limit_mb": 6144,
+ "peak_mb": 672,
+ "cgroup_peak_mb": 845,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 1,
+ "files": [
+  "bus_has_facility.brief",
+  "bus_has_facility.judge",
+  "bus_has_facility.steps",
+  "summary.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53081427510,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53081427510",
+ "runner_result": "success"
+}

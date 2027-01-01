@@ -1,0 +1,1016 @@
+                          0#8).toNat +
+                                                                      3)
+                                                                    0#8).toNat +
+                                                              3)
+                                                            0#8).toNat +
+                                                      1)
+                                                    0#8).toNat ::
+                                                rest)).bind
+                                    fun rest =>
+                                    some
+                                      ((B0.getD
+                                            (4 *
+                                                (B0.getD
+                                                    (4 *
+                                                        (B0.getD
+                                                            (4 *
+                                                                (B0.getD
+                                                                    (4 *
+                                                                        ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD
+                                                                            x1.toNat 0#8).toNat +
+                                                                      3)
+                                                                    0#8).toNat +
+                                                              3)
+                                                            0#8).toNat +
+                                                      3)
+                                                    0#8).toNat +
+                                              1)
+                                            0#8).toNat ::
+                                        rest)).bind
+                            fun rest =>
+                            some
+                              ((B0.getD
+                                    (4 *
+                                        (B0.getD
+                                            (4 *
+                                                (B0.getD
+                                                    (4 *
+                                                        ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8).toNat +
+                                                      3)
+                                                    0#8).toNat +
+                                              3)
+                                            0#8).toNat +
+                                      1)
+                                    0#8).toNat ::
+                                rest)).bind
+                    fun rest =>
+                    some
+                      ((B0.getD
+                            (4 *
+                                (B0.getD (4 * ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8).toNat + 3)
+                                    0#8).toNat +
+                              1)
+                            0#8).toNat ::
+                        rest)).bind
+            fun rest =>
+            some
+              ((B0.getD (4 * ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8).toNat + 1) 0#8).toNat ::
+                rest)).isSome =
+        true
+hE : E.Ok image [(536870912#64, 3840), (b, 8192), (a0, B0.length), (a1, 6)]
+right✝ : BitVec.toNat a1 + 6 < 2 ^ 64
+h✝² : BitVec.setWidth 64 x0 <<< 2 = 4#64
+h✝¹ : ¬x0 ≤ BitVec.setWidth 32 ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8)
+h✝ : BitVec.setWidth 32 (B0.getD 1 0#8) &&& x2 = 0#32
+h :
+  BitVec.setWidth 32 (B0.getD 3 0#8) < x0 ∧ BitVec.setWidth 64 (B0.getD 3 0#8) <<< 4 = 18446744073172680704#64 ∨
+    ¬BitVec.setWidth 32 (B0.getD 3 0#8) < x0
+⊢ bus_has_facility.contract.post
+      { scalars := [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1, BitVec.setWidth 64 x2],
+        regions := [B0, [B1b0, B1b1, B1b2, B1b3, B1b4, B1b5]] }
+      { ret := 0#64,
+        regions :=
+          [Arm64.Prove.mout B0.length (Arm64.Prove.Mm.base fun j => B0.getD j 0#8),
+            [B1b0, B1b1, B1b2, B1b3, B1b4, B1b5]] } =
+    true
+split on #[B1b0, B1b1, B1b2, B1b3, B1b4, B1b5, x1]: fD : Nat → Nat → Byte
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 : Word
+x0 : BitVec 32
+a1 : Word
+x1 x2 u1 u3 u4 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝⁴ : ¬a0 = 0#64
+right✝⁵ : ¬a1 = 0#64
+left✝³ : (536870912#64).toNat + 3840 < 2 ^ 64
+left✝² : BitVec.toNat b + 8192 < 2 ^ 64
+right✝⁴ : x1.toNat < 6
+left✝¹ : BitVec.toNat a0 + B0.length < 2 ^ 64
+right✝³ : B0.length = 4 * x0.toNat
+left✝ : 1 ≤ x0.toNat
+right✝² : x0.toNat ≤ 240
+B1b0 B1b1 B1b2 B1b3 B1b4 B1b5 : Byte
+right✝¹ :
+  ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8).toNat = 254 ∨
+    ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8).toNat < x0.toNat ∧
+      ((if (B0.getD (4 * ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8).toNat + 3) 0#8).toNat = 254 then
+                some []
+              else
+                if
+                    x0.toNat ≤
+                      (B0.getD (4 * ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8).toNat + 3) 0#8).toNat then
+                  none
+                else
+                  (if
+                          (B0.getD
+                                (4 *
+                                    (B0.getD (4 * ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8).toNat + 3)
+                                        0#8).toNat +
+                                  3)
+                                0#8).toNat =
+                            254 then
+                        some []
+                      else
+                        if
+                            x0.toNat ≤
+                              (B0.getD
+                                  (4 *
+                                      (B0.getD (4 * ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8).toNat + 3)
+                                          0#8).toNat +
+                                    3)
+                                  0#8).toNat then
+                          none
+                        else
+                          (if
+                                  (B0.getD
+                                        (4 *
+                                            (B0.getD
+                                                (4 *
+                                                    (B0.getD
+                                                        (4 *
+                                                            ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat
+                                                                0#8).toNat +
+                                                          3)
+                                                        0#8).toNat +
+                                                  3)
+                                                0#8).toNat +
+                                          3)
+                                        0#8).toNat =
+                                    254 then
+                                some []
+                              else
+                                if
+                                    x0.toNat ≤
+                                      (B0.getD
+                                          (4 *
+                                              (B0.getD
+                                                  (4 *
+                                                      (B0.getD
+                                                          (4 *
+                                                              ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat
+                                                                  0#8).toNat +
+                                                            3)
+                                                          0#8).toNat +
+                                                    3)
+                                                  0#8).toNat +
+                                            3)
+                                          0#8).toNat then
+                                  none
+                                else
+                                  (if
+                                          (B0.getD
+                                                (4 *
+                                                    (B0.getD
+                                                        (4 *
+                                                            (B0.getD
+                                                                (4 *
+                                                                    (B0.getD
+                                                                        (4 *
+                                                                            ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD
+                                                                                x1.toNat 0#8).toNat +
+                                                                          3)
+                                                                        0#8).toNat +
+                                                                  3)
+                                                                0#8).toNat +
+                                                          3)
+                                                        0#8).toNat +
+                                                  3)
+                                                0#8).toNat =
+                                            254 then
+                                        some []
+                                      else
+                                        if
+                                            x0.toNat ≤
+                                              (B0.getD
+                                                  (4 *
+                                                      (B0.getD
+                                                          (4 *
+                                                              (B0.getD
+                                                                  (4 *
+                                                                      (B0.getD
+                                                                          (4 *
+                                                                              ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD
+                                                                                  x1.toNat 0#8).toNat +
+                                                                            3)
+                                                                          0#8).toNat +
+                                                                    3)
+                                                                  0#8).toNat +
+                                                            3)
+                                                          0#8).toNat +
+                                                    3)
+                                                  0#8).toNat then
+                                          none
+                                        else
+                                          (if
+                                                  (B0.getD
+                                                        (4 *
+                                                            (B0.getD
+                                                                (4 *
+                                                                    (B0.getD
+                                                                        (4 *
+                                                                            (B0.getD
+                                                                                (4 *
+                                                                                    (B0.getD
+                                                                                        (4 *
+                                                                                            ([B1b0, B1b1, B1b2, B1b3,
+                                                                                                    B1b4, B1b5].getD
+                                                                                                x1.toNat 0#8).toNat +
+                                                                                          3)
+                                                                                        0#8).toNat +
+                                                                                  3)
+                                                                                0#8).toNat +
+                                                                          3)
+                                                                        0#8).toNat +
+                                                                  3)
+                                                                0#8).toNat +
+                                                          3)
+                                                        0#8).toNat =
+                                                    254 then
+                                                some []
+                                              else
+                                                if
+                                                    x0.toNat ≤
+                                                      (B0.getD
+                                                          (4 *
+                                                              (B0.getD
+                                                                  (4 *
+                                                                      (B0.getD
+                                                                          (4 *
+                                                                              (B0.getD
+                                                                                  (4 *
+                                                                                      (B0.getD
+                                                                                          (4 *
+                                                                                              ([B1b0, B1b1, B1b2, B1b3,
+                                                                                                      B1b4, B1b5].getD
+                                                                                                  x1.toNat 0#8).toNat +
+                                                                                            3)
+                                                                                          0#8).toNat +
+                                                                                    3)
+                                                                                  0#8).toNat +
+                                                                            3)
+                                                                          0#8).toNat +
+                                                                    3)
+                                                                  0#8).toNat +
+                                                            3)
+                                                          0#8).toNat then
+                                                  none
+                                                else
+                                                  (if
+                                                          (B0.getD
+                                                                (4 *
+                                                                    (B0.getD
+                                                                        (4 *
+                                                                            (B0.getD
+                                                                                (4 *
+                                                                                    (B0.getD
+                                                                                        (4 *
+                                                                                            (B0.getD
+                                                                                                (4 *
+                                                                                                    (B0.getD
+                                                                                                        (4 *
+                                                                                                            ([B1b0,
+                                                                                                                    B1b1,
+                                                                                                                    B1b2,
+                                                                                                                    B1b3,
+                                                                                                                    B1b4,
+                                                                                                                    B1b5].getD
+                                                                                                                x1.toNat
+                                                                                                                0#8).toNat +
+                                                                                                          3)
+                                                                                                        0#8).toNat +
+                                                                                                  3)
+                                                                                                0#8).toNat +
+                                                                                          3)
+                                                                                        0#8).toNat +
+                                                                                  3)
+                                                                                0#8).toNat +
+                                                                          3)
+                                                                        0#8).toNat +
+                                                                  3)
+                                                                0#8).toNat =
+                                                            254 then
+                                                        some []
+                                                      else
+                                                        if
+                                                            x0.toNat ≤
+                                                              (B0.getD
+                                                                  (4 *
+                                                                      (B0.getD
+                                                                          (4 *
+                                                                              (B0.getD
+                                                                                  (4 *
+                                                                                      (B0.getD
+                                                                                          (4 *
+                                                                                              (B0.getD
+                                                                                                  (4 *
+                                                                                                      (B0.getD
+                                                                                                          (4 *
+                                                                                                              ([B1b0,
+                                                                                                                      B1b1,
+                                                                                                                      B1b2,
+                                                                                                                      B1b3,
+                                                                                                                      B1b4,
+                                                                                                                      B1b5].getD
+                                                                                                                  x1.toNat
+                                                                                                                  0#8).toNat +
+                                                                                                            3)
+                                                                                                          0#8).toNat +
+                                                                                                    3)
+                                                                                                  0#8).toNat +
+                                                                                            3)
+                                                                                          0#8).toNat +
+                                                                                    3)
+                                                                                  0#8).toNat +
+                                                                            3)
+                                                                          0#8).toNat +
+                                                                    3)
+                                                                  0#8).toNat then
+                                                          none
+                                                        else
+                                                          (if
+                                                                  (B0.getD
+                                                                        (4 *
+                                                                            (B0.getD
+                                                                                (4 *
+                                                                                    (B0.getD
+                                                                                        (4 *
+                                                                                            (B0.getD
+                                                                                                (4 *
+                                                                                                    (B0.getD
+                                                                                                        (4 *
+                                                                                                            (B0.getD
+                                                                                                                (4 *
+                                                                                                                    (B0.getD
+                                                                                                                        ⋯
+                                                                                                                        0#8).toNat +
+                                                                                                                  3)
+                                                                                                                0#8).toNat +
+                                                                                                          3)
+                                                                                                        0#8).toNat +
+                                                                                                  3)
+                                                                                                0#8).toNat +
+                                                                                          3)
+                                                                                        0#8).toNat +
+                                                                                  3)
+                                                                                0#8).toNat +
+                                                                          3)
+                                                                        0#8).toNat =
+                                                                    254 then
+                                                                some []
+                                                              else
+                                                                if
+                                                                    x0.toNat ≤
+                                                                      (B0.getD
+                                                                          (4 *
+                                                                              (B0.getD
+                                                                                  (4 *
+                                                                                      (B0.getD
+                                                                                          (4 *
+                                                                                              (B0.getD
+                                                                                                  (4 *
+                                                                                                      (B0.getD
+                                                                                                          (4 *
+                                                                                                              (B0.getD
+                                                                                                                  (4 *
+                                                                                                                      ⋯.toNat +
+                                                                                                                    3)
+                                                                                                                  0#8).toNat +
+                                                                                                            3)
+                                                                                                          0#8).toNat +
+                                                                                                    3)
+                                                                                                  0#8).toNat +
+                                                                                            3)
+                                                                                          0#8).toNat +
+                                                                                    3)
+                                                                                  0#8).toNat +
+                                                                            3)
+                                                                          0#8).toNat then
+                                                                  none
+                                                                else
+                                                                  (if
+                                                                          (B0.getD
+                                                                                (4 *
+                                                                                    (B0.getD
+                                                                                        (4 *
+                                                                                            (B0.getD
+                                                                                                (4 *
+                                                                                                    (B0.getD
+                                                                                                        (4 *
+                                                                                                            (B0.getD
+                                                                                                                (4 *
+                                                                                                                    (B0.getD
+                                                                                                                        (⋯ +
+                                                                                                                          3)
+                                                                                                                        0#8).toNat +
+                                                                                                                  3)
+                                                                                                                0#8).toNat +
+                                                                                                          3)
+                                                                                                        0#8).toNat +
+                                                                                                  3)
+                                                                                                0#8).toNat +
+                                                                                          3)
+                                                                                        0#8).toNat +
+                                                                                  3)
+                                                                                0#8).toNat =
+                                                                            254 then
+                                                                        some []
+                                                                      else
+                                                                        if
+                                                                            x0.toNat ≤
+                                                                              (B0.getD
+                                                                                  (4 *
+                                                                                      (B0.getD
+                                                                                          (4 *
+                                                                                              (B0.getD
+                                                                                                  (4 *
+                                                                                                      (B0.getD
+                                                                                                          (4 *
+                                                                                                              (B0.getD
+                                                                                                                  (4 *
+                                                                                                                      (B0.getD
+                                                                                                                          ⋯
+                                                                                                                          0#8).toNat +
+                                                                                                                    3)
+                                                                                                                  0#8).toNat +
+                                                                                                            3)
+                                                                                                          0#8).toNat +
+                                                                                                    3)
+                                                                                                  0#8).toNat +
+                                                                                            3)
+                                                                                          0#8).toNat +
+                                                                                    3)
+                                                                                  0#8).toNat then
+                                                                          none
+                                                                        else
+                                                                          (if
+                                                                                  (B0.getD
+                                                                                        (4 *
+                                                                                            (B0.getD
+                                                                                                (4 *
+                                                                                                    (B0.getD
+                                                                                                        (4 *
+                                                                                                            (B0.getD
+                                                                                                                (4 *
+                                                                                                                    (B0.getD
+                                                                                                                        (4 *
+                                                                                                                            ⋯ +
+                                                                                                                          3)
+                                                                                                                        0#8).toNat +
+                                                                                                                  3)
+                                                                                                                0#8).toNat +
+                                                                                                          3)
+                                                                                                        0#8).toNat +
+                                                                                                  3)
+                                                                                                0#8).toNat +
+                                                                                          3)
+                                                                                        0#8).toNat =
+                                                                                    254 then
+                                                                                some []
+                                                                              else
+                                                                                if
+                                                                                    x0.toNat ≤
+                                                                                      (B0.getD
+                                                                                          (4 *
+                                                                                              (B0.getD
+                                                                                                  (4 *
+                                                                                                      (B0.getD
+                                                                                                          (4 *
+                                                                                                              (B0.getD
+                                                                                                                  (4 *
+                                                                                                                      (B0.getD
+                                                                                                                          (⋯ +
+                                                                                                                            3)
+                                                                                                                          0#8).toNat +
+                                                                                                                    3)
+                                                                                                                  0#8).toNat +
+                                                                                                            3)
+                                                                                                          0#8).toNat +
+                                                                                                    3)
+                                                                                                  0#8).toNat +
+                                                                                            3)
+                                                                                          0#8).toNat then
+                                                                                  none
+                                                                                else
+                                                                                  (if
+                                                                                          (B0.getD
+                                                                                                (4 *
+                                                                                                    (B0.getD
+                                                                                                        (4 *
+                                                                                                            (B0.getD
+                                                                                                                (4 *
+                                                                                                                    (B0.getD
+                                                                                                                        (4 *
+                                                                                                                            ⋯.toNat +
+                                                                                                                          3)
+                                                                                                                        0#8).toNat +
+                                                                                                                  3)
+                                                                                                                0#8).toNat +
+                                                                                                          3)
+                                                                                                        0#8).toNat +
+                                                                                                  3)
+                                                                                                0#8).toNat =
+                                                                                            254 then
+                                                                                        some []
+                                                                                      else
+                                                                                        if
+                                                                                            x0.toNat ≤
+                                                                                              (B0.getD
+                                                                                                  (4 *
+                                                                                                      (B0.getD
+                                                                                                          (4 *
+                                                                                                              (B0.getD
+                                                                                                                  (4 *
+                                                                                                                      (B0.getD
+                                                                                                                          (4 *
+                                                                                                                              ⋯ +
+                                                                                                                            3)
+                                                                                                                          0#8).toNat +
+                                                                                                                    3)
+                                                                                                                  0#8).toNat +
+                                                                                                            3)
+                                                                                                          0#8).toNat +
+                                                                                                    3)
+                                                                                                  0#8).toNat then
+                                                                                          none
+                                                                                        else
+                                                                                          (if
+                                                                                                  (B0.getD
+                                                                                                        (4 *
+                                                                                                            (B0.getD
+                                                                                                                (4 *
+                                                                                                                    (B0.getD
+                                                                                                                        (4 *
+                                                                                                                            (B0.getD
+                                                                                                                                ⋯
+                                                                                                                                0#8).toNat +
+                                                                                                                          3)
+                                                                                                                        0#8).toNat +
+                                                                                                                  3)
+                                                                                                                0#8).toNat +
+                                                                                                          3)
+                                                                                                        0#8).toNat =
+                                                                                                    254 then
+                                                                                                some []
+                                                                                              else
+                                                                                                if
+                                                                                                    x0.toNat ≤
+                                                                                                      (B0.getD
+                                                                                                          (4 *
+                                                                                                              (B0.getD
+                                                                                                                  (4 *
+                                                                                                                      (B0.getD
+                                                                                                                          (4 *
+                                                                                                                              ⋯.toNat +
+                                                                                                                            3)
+                                                                                                                          0#8).toNat +
+                                                                                                                    3)
+                                                                                                                  0#8).toNat +
+                                                                                                            3)
+                                                                                                          0#8).toNat then
+                                                                                                  none
+                                                                                                else
+                                                                                                  (if
+                                                                                                          (B0.getD
+                                                                                                                (4 *
+                                                                                                                    (B0.getD
+                                                                                                                        (4 *
+                                                                                                                            (B0.getD
+                                                                                                                                (⋯ +
+                                                                                                                                  3)
+                                                                                                                                0#8).toNat +
+                                                                                                                          3)
+                                                                                                                        0#8).toNat +
+                                                                                                                  3)
+                                                                                                                0#8).toNat =
+                                                                                                            254 then
+                                                                                                        some []
+                                                                                                      else
+                                                                                                        if
+                                                                                                            x0.toNat ≤
+                                                                                                              (B0.getD
+                                                                                                                  (4 *
+                                                                                                                      (B0.getD
+                                                                                                                          (4 *
+                                                                                                                              (B0.getD
+                                                                                                                                  ⋯
+                                                                                                                                  0#8).toNat +
+                                                                                                                            3)
+                                                                                                                          0#8).toNat +
+                                                                                                                    3)
+                                                                                                                  0#8).toNat then
+                                                                                                          none
+                                                                                                        else
+                                                                                                          (if
+                                                                                                                  (B0.getD
+                                                                                                                        (4 *
+                                                                                                                            (B0.getD
+                                                                                                                                (4 *
+                                                                                                                                    ⋯ +
+                                                                                                                                  3)
+                                                                                                                                0#8).toNat +
+                                                                                                                          3)
+                                                                                                                        0#8).toNat =
+                                                                                                                    254 then
+                                                                                                                some []
+                                                                                                              else
+                                                                                                                if
+                                                                                                                    x0.toNat ≤
+                                                                                                                      (B0.getD
+                                                                                                                          (4 *
+                                                                                                                              (B0.getD
+                                                                                                                                  (⋯ +
+                                                                                                                                    3)
+                                                                                                                                  0#8).toNat +
+                                                                                                                            3)
+                                                                                                                          0#8).toNat then
+                                                                                                                  none
+                                                                                                                else
+                                                                                                                  (if
+                                                                                                                          (B0.getD
+                                                                                                                                (4 *
+                                                                                                                                    ⋯.toNat +
+                                                                                                                                  3)
+                                                                                                                                0#8).toNat =
+                                                                                                                            254 then
+                                                                                                                        some
+                                                                                                                          []
+                                                                                                                      else
+                                                                                                                        if
+                                                                                                                            x0.toNat ≤
+                                                                                                                              (B0.getD
+                                                                                                                                  (4 *
+                                                                                                                                      ⋯ +
+                                                                                                                                    3)
+                                                                                                                                  0#8).toNat then
+                                                                                                                          none
+                                                                                                                        else
+                                                                                                                          (if
+                                                                                                                                  (B0.getD
+                                                                                                                                        ⋯
+                                                                                                                                        0#8).toNat =
+                                                                                                                                    254 then
+                                                                                                                                some
+                                                                                                                                  []
+                                                                                                                              else
+                                                                                                                                if
+                                                                                                                                    x0.toNat ≤
+                                                                                                                                      ⋯.toNat then
+                                                                                                                                  none
+                                                                                                                                else
+                                                                                                                                  (if
+                                                                                                                                          ⋯ then
+                                                                                                                                        some
+                                                                                                                                          []
+                                                                                                                                      else
+                                                                                                                                        ⋯).bind
+                                                                                                                                    fun
+                                                                                                                                      rest =>
+                                                                                                                                    ⋯).bind
+                                                                                                                            fun
+                                                                                                                              rest =>
+                                                                                                                            some
+                                                                                                                              (⋯.toNat ::
+                                                                                                                                rest)).bind
+                                                                                                                    fun
+                                                                                                                      rest =>
+                                                                                                                    some
+                                                                                                                      ((B0.getD
+                                                                                                                            (4 *
+                                                                                                                                ⋯ +
+                                                                                                                              1)
+                                                                                                                            0#8).toNat ::
+                                                                                                                        rest)).bind
+                                                                                                            fun rest =>
+                                                                                                            some
+                                                                                                              ((B0.getD
+                                                                                                                    (4 *
+                                                                                                                        (B0.getD
+                                                                                                                            (⋯ +
+                                                                                                                              3)
+                                                                                                                            0#8).toNat +
+                                                                                                                      1)
+                                                                                                                    0#8).toNat ::
+                                                                                                                rest)).bind
+                                                                                                    fun rest =>
+                                                                                                    some
+                                                                                                      ((B0.getD
+                                                                                                            (4 *
+                                                                                                                (B0.getD
+                                                                                                                    (4 *
+                                                                                                                        (B0.getD
+                                                                                                                            ⋯
+                                                                                                                            0#8).toNat +
+                                                                                                                      3)
+                                                                                                                    0#8).toNat +
+                                                                                                              1)
+                                                                                                            0#8).toNat ::
+                                                                                                        rest)).bind
+                                                                                            fun rest =>
+                                                                                            some
+                                                                                              ((B0.getD
+                                                                                                    (4 *
+                                                                                                        (B0.getD
+                                                                                                            (4 *
+                                                                                                                (B0.getD
+                                                                                                                    (4 *
+                                                                                                                        ⋯.toNat +
+                                                                                                                      3)
+                                                                                                                    0#8).toNat +
+                                                                                                              3)
+                                                                                                            0#8).toNat +
+                                                                                                      1)
+                                                                                                    0#8).toNat ::
+                                                                                                rest)).bind
+                                                                                    fun rest =>
+                                                                                    some
+                                                                                      ((B0.getD
+                                                                                            (4 *
+                                                                                                (B0.getD
+                                                                                                    (4 *
+                                                                                                        (B0.getD
+                                                                                                            (4 *
+                                                                                                                (B0.getD
+                                                                                                                    (4 *
+                                                                                                                        ⋯ +
+                                                                                                                      3)
+                                                                                                                    0#8).toNat +
+                                                                                                              3)
+                                                                                                            0#8).toNat +
+                                                                                                      3)
+                                                                                                    0#8).toNat +
+                                                                                              1)
+                                                                                            0#8).toNat ::
+                                                                                        rest)).bind
+                                                                            fun rest =>
+                                                                            some
+                                                                              ((B0.getD
+                                                                                    (4 *
+                                                                                        (B0.getD
+                                                                                            (4 *
+                                                                                                (B0.getD
+                                                                                                    (4 *
+                                                                                                        (B0.getD
+                                                                                                            (4 *
+                                                                                                                (B0.getD
+                                                                                                                    (⋯ +
+                                                                                                                      3)
+                                                                                                                    0#8).toNat +
+                                                                                                              3)
+                                                                                                            0#8).toNat +
+                                                                                                      3)
+                                                                                                    0#8).toNat +
+                                                                                              3)
+                                                                                            0#8).toNat +
+                                                                                      1)
+                                                                                    0#8).toNat ::
+                                                                                rest)).bind
+                                                                    fun rest =>
+                                                                    some
+                                                                      ((B0.getD
+                                                                            (4 *
+                                                                                (B0.getD
+                                                                                    (4 *
+                                                                                        (B0.getD
+                                                                                            (4 *
+                                                                                                (B0.getD
+                                                                                                    (4 *
+                                                                                                        (B0.getD
+                                                                                                            (4 *
+                                                                                                                (B0.getD
+                                                                                                                    ⋯
+                                                                                                                    0#8).toNat +
+                                                                                                              3)
+                                                                                                            0#8).toNat +
+                                                                                                      3)
+                                                                                                    0#8).toNat +
+                                                                                              3)
+                                                                                            0#8).toNat +
+                                                                                      3)
+                                                                                    0#8).toNat +
+                                                                              1)
+                                                                            0#8).toNat ::
+                                                                        rest)).bind
+                                                            fun rest =>
+                                                            some
+                                                              ((B0.getD
+                                                                    (4 *
+                                                                        (B0.getD
+                                                                            (4 *
+                                                                                (B0.getD
+                                                                                    (4 *
+                                                                                        (B0.getD
+                                                                                            (4 *
+                                                                                                (B0.getD
+                                                                                                    (4 *
+                                                                                                        (B0.getD
+                                                                                                            (4 *
+                                                                                                                ⋯.toNat +
+                                                                                                              3)
+                                                                                                            0#8).toNat +
+                                                                                                      3)
+                                                                                                    0#8).toNat +
+                                                                                              3)
+                                                                                            0#8).toNat +
+                                                                                      3)
+                                                                                    0#8).toNat +
+                                                                              3)
+                                                                            0#8).toNat +
+                                                                      1)
+                                                                    0#8).toNat ::
+                                                                rest)).bind
+                                                    fun rest =>
+                                                    some
+                                                      ((B0.getD
+                                                            (4 *
+                                                                (B0.getD
+                                                                    (4 *
+                                                                        (B0.getD
+                                                                            (4 *
+                                                                                (B0.getD
+                                                                                    (4 *
+                                                                                        (B0.getD
+                                                                                            (4 *
+                                                                                                (B0.getD
+                                                                                                    (4 *
+                                                                                                        ([B1b0, B1b1,
+                                                                                                                B1b2,
+                                                                                                                B1b3,
+                                                                                                                B1b4,
+                                                                                                                B1b5].getD
+                                                                                                            x1.toNat
+                                                                                                            0#8).toNat +
+                                                                                                      3)
+                                                                                                    0#8).toNat +
+                                                                                              3)
+                                                                                            0#8).toNat +
+                                                                                      3)
+                                                                                    0#8).toNat +
+                                                                              3)
+                                                                            0#8).toNat +
+                                                                      3)
+                                                                    0#8).toNat +
+                                                              1)
+                                                            0#8).toNat ::
+                                                        rest)).bind
+                                            fun rest =>
+                                            some
+                                              ((B0.getD
+                                                    (4 *
+                                                        (B0.getD
+                                                            (4 *
+                                                                (B0.getD
+                                                                    (4 *
+                                                                        (B0.getD
+                                                                            (4 *
+                                                                                (B0.getD
+                                                                                    (4 *
+                                                                                        ([B1b0, B1b1, B1b2, B1b3, B1b4,
+                                                                                                B1b5].getD
+                                                                                            x1.toNat 0#8).toNat +
+                                                                                      3)
+                                                                                    0#8).toNat +
+                                                                              3)
+                                                                            0#8).toNat +
+                                                                      3)
+                                                                    0#8).toNat +
+                                                              3)
+                                                            0#8).toNat +
+                                                      1)
+                                                    0#8).toNat ::
+                                                rest)).bind
+                                    fun rest =>
+                                    some
+                                      ((B0.getD
+                                            (4 *
+                                                (B0.getD
+                                                    (4 *
+                                                        (B0.getD
+                                                            (4 *
+                                                                (B0.getD
+                                                                    (4 *
+                                                                        ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD
+                                                                            x1.toNat 0#8).toNat +
+                                                                      3)
+                                                                    0#8).toNat +
+                                                              3)
+                                                            0#8).toNat +
+                                                      3)
+                                                    0#8).toNat +
+                                              1)
+                                            0#8).toNat ::
+                                        rest)).bind
+                            fun rest =>
+                            some
+                              ((B0.getD
+                                    (4 *
+                                        (B0.getD
+                                            (4 *
+                                                (B0.getD
+                                                    (4 *
+                                                        ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8).toNat +
+                                                      3)
+                                                    0#8).toNat +
+                                              3)
+                                            0#8).toNat +
+                                      1)
+                                    0#8).toNat ::
+                                rest)).bind
+                    fun rest =>
+                    some
+                      ((B0.getD
+                            (4 *
+                                (B0.getD (4 * ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8).toNat + 3)
+                                    0#8).toNat +
+                              1)
+                            0#8).toNat ::
+                        rest)).bind
+            fun rest =>
+            some
+              ((B0.getD (4 * ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8).toNat + 1) 0#8).toNat ::
+                rest)).isSome =
+        true
+hE : E.Ok image [(536870912#64, 3840), (b, 8192), (a0, B0.length), (a1, 6)]
+right✝ : BitVec.toNat a1 + 6 < 2 ^ 64
+h✝² : ¬BitVec.setWidth 64 x0 <<< 2 = 4#64
+h✝¹ : BitVec.setWidth 64 x0 <<< 2 = 8#64
+h✝ : ¬x0 ≤ BitVec.setWidth 32 ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8)
+h :
+  (if 25 = (BitVec.setWidth 64 ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8) <<< 4 + 9#64).toNat then
+        BitVec.setWidth 32 (B0.getD 5 0#8)
+      else
+        if 9 = (BitVec.setWidth 64 ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8) <<< 4 + 9#64).toNat then
+          BitVec.setWidth 32 (B0.getD 1 0#8)
+        else
+          BitVec.setWidth 32
+            (fD 0 (BitVec.setWidth 64 ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8) <<< 4 + 9#64).toNat)) &&&
+      x2 =
+    0#32
+⊢ Arm64.Prove.WP E [(536870912#64, 3840), (b, 8192), (a0, B0.length), (a1, 6)]
+    (Arm64.Prove.regs a0 (u1 ++ x0) a1 (u3 ++ x1) (u4 ++ x2) r5 r6 r7
+      (BitVec.setWidth 64 ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8) <<< 4 + 536870912#64)
+      (if 25 = (BitVec.setWidth 64 ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8) <<< 4 + 9#64).toNat then
+        BitVec.setWidth 64 (B0.getD 5 0#8)
+      else
+        if 9 = (BitVec.setWidth 64 ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8) <<< 4 + 9#64).toNat then
+          BitVec.setWidth 64 (B0.getD 1 0#8)
+        else
+          BitVec.setWidth 64
+            (fD 0 (BitVec.setWidth 64 ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8) <<< 4 + 9#64).toNat))
+      (8#64) (536870954#64)
+      (if BitVec.setWidth 32 (B0.getD 7 0#8) < x0 then BitVec.setWidth 64 (B0.getD 7 0#8) <<< 4 + 536870912#64
+      else 0#64)
+      (BitVec.setWidth 64 (B0.getD 7 0#8)) (BitVec.setWidth 64 (B0.getD 6 0#8)) r15 r16 r17 r18 r19 r20 r21 r22 r23 r24
+      r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+    (268435584#64)
+    (logicFlags
+      ((if 25 = (BitVec.setWidth 64 ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8) <<< 4 + 9#64).toNat then
+          BitVec.setWidth 32 (B0.getD 5 0#8)
+        else
+          if 9 = (BitVec.setWidth 64 ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8) <<< 4 + 9#64).toNat then
+            BitVec.setWidth 32 (B0.getD 1 0#8)
+          else
+            BitVec.setWidth 32
+              (fD 0
+                (BitVec.setWidth 64 ([B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD x1.toNat 0#8) <<< 4 + 9#64).toNat)) &&&
+        x2))
+    [Arm64.Prove.Mm.wr 16 Size.x
+        (if BitVec.setWidth 32 (B0.getD 7 0#8) < x0 then BitVec.setWidth 64 (B0.getD 7 0#8) <<< 4 + 536870912#64
+        else 0#64)
+        (Arm64.Prove.Mm.wr 26 Size.b (BitVec.setWidth 64 (B0.getD 6 0#8))
+          (Arm64.Prove.Mm.wr 25 Size.b (BitVec.setWidth 64 (B0.getD 5 0#8))
+            (Arm64.Prove.Mm.wr 24 Size.b (BitVec.setWidth 64 (B0.getD 4 0#8))
+              (Arm64.Prove.Mm.wr 0 Size.x
+                (if BitVec.setWidth 32 (B0.getD 3 0#8) < x0 then BitVec.setWidth 64 (B0.getD 3 0#8) <<< 4 + 536870912#64
+                else 0#64)
+                (Arm64.Prove.Mm.wr 10 Size.b (BitVec.setWidth 64 (B0.getD 2 0#8))
+                  (Arm64.Prove.Mm.wr 9 Size.b (BitVec.setWidth 64 (B0.getD 1 0#8))
+                    (Arm64.Prove.Mm.wr 8 Size.b (BitVec.setWidth 64 (B0.getD 0 0#8))
+                      (Arm64.Prove.Mm.base (fD 0))))))))),
+      Arm64.Prove.Mm.base fS, Arm64.Prove.Mm.base fun j => B0.getD j 0#8,
+      Arm64.Prove.Mm.base fun j => [B1b0, B1b1, B1b2, B1b3, B1b4, B1b5].getD j 0#8]
+    (Arm64.Prove.Post image
+      { params := [Param.region false, Param.int 4 false, Param.region false, Param.int 4 false, Param.int 4 false],
+        result := some (4, false), stack := 8192 }
+      bus_has_facility.contract [BitVec.setWidth 64 x0, BitVec.setWidth 64 x1, BitVec.setWidth 64 x2]
+      [B0, [B1b0, B1b1, B1b2, B1b3, B1b4, B1b5]]
+      (Arm64.Prove.regs a0 (u1 ++ x0) a1 (u3 ++ x1) (u4 ++ x2) r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19
+        r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32))
+tt: bits 3, nodes 7, facts 1
+423880 tt: nodes done
+tt: bits 3, nodes 6, facts 1
+423882 tt: nodes done
