@@ -1,0 +1,8 @@
+off=none lift_trip armv6m inconclusive None 285.9 6083 time limit [] ends 68 ['the other run starts', 'the other run fails: internal exception #0']
+off=none lift_trip armv7m inconclusive None 265.4 6146 memory limit [] ends 60 ['the other run starts', 'the other run fails: internal exception #0']
+off=late lift_trip armv6m inconclusive None 258.9 6144 memory limit [] ends 61 ['the other run starts', 'the other run fails: internal exception #0']
+off=late lift_trip armv7m inconclusive None 274.1 6145 memory limit [] ends 60 ['the other run starts', 'the other run fails: internal exception #0']
+off=wire lift_trip armv6m inconclusive None 265.0 6154 memory limit [] ends 61 ['the other run starts', 'the other run fails: internal exception #0']
+off=wire lift_trip armv7m inconclusive None 285.6 6020 time limit [] ends 66 ['the other run starts', 'the other run fails: internal exception #0']
+off=drop lift_trip armv6m inconclusive None 285.8 5937 time limit [] ends 68 ['the other run starts', 'the other run fails: internal exception #0']
+off=drop lift_trip armv7m inconclusive None 265.6 6156 memory limit [] ends 62 ['the other run starts', 'the other run fails: internal exception #0']
