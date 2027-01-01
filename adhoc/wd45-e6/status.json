@@ -1,0 +1,35 @@
+{
+ "name": "wd45-e6",
+ "tool": "wasm2lean",
+ "tool_commit": "0b45a5c1dbfb971c9b76f0cdec190c0d9af4d0aa",
+ "script": "scratch/own.sh",
+ "stage": "script",
+ "args": [
+  "rounds"
+ ],
+ "build": false,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 1,
+ "timed_out": false,
+ "seconds": 158.2,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 928,
+ "cgroup_peak_mb": 1193,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "errors.txt",
+  "log2.txt",
+  "test.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53062758933,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53062758933",
+ "runner_result": "success"
+}
