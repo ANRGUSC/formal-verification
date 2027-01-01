@@ -1,0 +1,12 @@
+{
+ "tool": "rv2lean",
+ "commit": "550bdd1dc19d6fad8abba795122e3f7737a7084b",
+ "script": "scratch/pair.sh",
+ "args": [
+  "5f99d4d7ac84b652747f41aed6f858b5e53826e2",
+  "m1600",
+  "m4000"
+ ],
+ "build": true,
+ "minutes": 40
+}
