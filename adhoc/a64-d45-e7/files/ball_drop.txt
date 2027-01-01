@@ -1,0 +1,15 @@
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has reached its limit
+
+loops: 0 summaries, 0 trial runs, at most 6 open conditions at one branch of a path
+proved by rounds
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 44.7, "peak_mb": 1656, "rounds_seconds": 3.7, "callable": true, "check_seconds": 2.7, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "f9d412a88b8ab6ee00afa5151eddc62b07dff12437605fbdad3c93a8df6bbda6", "bytes_checked": 28, "prover_sha256": "127889e82dd0a1f425fea9ee5d885eb15328dfeeafb858dafd5f3dbd39ed62c0", "prover_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/formal-verification/formal-verification/tool/out/ball_drop/Proof/Image_callable.lean
+loops: 0 summaries, 0 trial runs, at most 6 open conditions at one branch of a path
+proved by rounds

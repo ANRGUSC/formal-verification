@@ -1,0 +1,48 @@
+{
+ "name": "a64-d45-e7",
+ "tool": "arm2lean",
+ "tool_commit": "892c71138e226fef62a2525fca9ad0fb8c57b10d",
+ "script": "scratch/build.sh",
+ "stage": "script",
+ "args": [
+  "pond_days",
+  "ball_drop",
+  "tile_square",
+  "scarf_rows",
+  "echo_count"
+ ],
+ "build": false,
+ "minutes": 40,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 269.5,
+ "lines_total": 1,
+ "output_bytes_total": 8,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2328,
+ "cgroup_peak_mb": 2816,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "ball_drop.log",
+  "ball_drop.txt",
+  "build.txt",
+  "echo_count.log",
+  "echo_count.txt",
+  "pond_days.log",
+  "pond_days.txt",
+  "scarf_rows.log",
+  "scarf_rows.txt"
+ ],
+ "files_skipped": [
+  "'tile_square.log': more than 1000000 bytes together",
+  "'tile_square.txt': more than 1000000 bytes together"
+ ],
+ "run_id": 53068066401,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53068066401",
+ "runner_result": "success"
+}

@@ -1,0 +1,255 @@
+error: not solved: case refine_2.left.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+x0 : BitVec 64
+x1 : BitVec 32
+a0 : Word
+hnn : ¬a0 = 0#64
+u1 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝ : BitVec.toNat b + 8192 < 2 ^ 64
+right✝¹ :
+  x0.toNat < 5000000000 ∨
+    (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 < 5000000000 ∨
+      ((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+              x1.toNat) %
+            18446744073709551616 <
+          5000000000 ∨
+        (((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                        (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                      x1.toNat) %
+                    18446744073709551616 -
+                  ((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                          (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                        x1.toNat) %
+                      18446744073709551616 /
+                    8 +
+                x1.toNat) %
+              18446744073709551616 <
+            5000000000 ∨
+          ((((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                              x1.toNat) %
+                            18446744073709551616 -
+                          ((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                  (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                x1.toNat) %
+                              18446744073709551616 /
+                            8 +
+                        x1.toNat) %
+                      18446744073709551616 -
+                    (((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                  (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                x1.toNat) %
+                              18446744073709551616 -
+                            ((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                    (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                  x1.toNat) %
+                                18446744073709551616 /
+                              8 +
+                          x1.toNat) %
+                        18446744073709551616 /
+                      8 +
+                  x1.toNat) %
+                18446744073709551616 <
+              5000000000 ∨
+            (((((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                        (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                      x1.toNat) %
+                                    18446744073709551616 -
+                                  ((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                          (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                        x1.toNat) %
+                                      18446744073709551616 /
+                                    8 +
+                                x1.toNat) %
+                              18446744073709551616 -
+                            (((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                          (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                        x1.toNat) %
+                                      18446744073709551616 -
+                                    ((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                            (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                          x1.toNat) %
+                                        18446744073709551616 /
+                                      8 +
+                                  x1.toNat) %
+                                18446744073709551616 /
+                              8 +
+                          x1.toNat) %
+                        18446744073709551616 -
+                      ((((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                          (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                        x1.toNat) %
+                                      18446744073709551616 -
+                                    ((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                            (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                          x1.toNat) %
+                                        18446744073709551616 /
+                                      8 +
+                                  x1.toNat) %
+                                18446744073709551616 -
+                              (((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                            (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                          x1.toNat) %
+                                        18446744073709551616 -
+                                      ((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                              (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                            x1.toNat) %
+                                          18446744073709551616 /
+                                        8 +
+                                    x1.toNat) %
+                                  18446744073709551616 /
+                                8 +
+                            x1.toNat) %
+                          18446744073709551616 /
+                        8 +
+                    x1.toNat) %
+                  18446744073709551616 <
+                5000000000 ∨
+              ((((((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                              (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                            x1.toNat) %
+                                          18446744073709551616 -
+                                        ((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                                (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                              x1.toNat) %
+                                            18446744073709551616 /
+                                          8 +
+                                      x1.toNat) %
+                                    18446744073709551616 -
+                                  (((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                                (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                              x1.toNat) %
+                                            18446744073709551616 -
+                                          ((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                                  (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                                x1.toNat) %
+                                              18446744073709551616 /
+                                            8 +
+                                        x1.toNat) %
+                                      18446744073709551616 /
+                                    8 +
+                                x1.toNat) %
+                              18446744073709551616 -
+                            ((((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                                (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                              x1.toNat) %
+                                            18446744073709551616 -
+                                          ((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                                  (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                                x1.toNat) %
+                                              18446744073709551616 /
+                                            8 +
+                                        x1.toNat) %
+                                      18446744073709551616 -
+                                    (((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                                  (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                                x1.toNat) %
+                                              18446744073709551616 -
+                                            ((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                                    (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                                  x1.toNat) %
+                                                18446744073709551616 /
+                                              8 +
+                                          x1.toNat) %
+                                        18446744073709551616 /
+                                      8 +
+                                  x1.toNat) %
+                                18446744073709551616 /
+                              8 +
+                          x1.toNat) %
+                        18446744073709551616 -
+                      (((((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                                (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                              x1.toNat) %
+                                            18446744073709551616 -
+                                          ((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                                  (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                                x1.toNat) %
+                                              18446744073709551616 /
+                                            8 +
+                                        x1.toNat) %
+                                      18446744073709551616 -
+                                    (((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                                  (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                                x1.toNat) %
+                                              18446744073709551616 -
+                                            ((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                                    (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                                  x1.toNat) %
+                                                18446744073709551616 /
+                                              8 +
+                                          x1.toNat) %
+                                        18446744073709551616 /
+                                      8 +
+                                  x1.toNat) %
+                                18446744073709551616 -
+                              ((((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                                  (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                                x1.toNat) %
+                                              18446744073709551616 -
+                                            ((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                                    (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                                  x1.toNat) %
+                                                18446744073709551616 /
+                                              8 +
+                                          x1.toNat) %
+                                        18446744073709551616 -
+                                      (((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                                    (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                                  x1.toNat) %
+                                                18446744073709551616 -
+                                              ((x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 -
+                                                      (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 / 8 +
+                                                    x1.toNat) %
+                                                  18446744073709551616 /
+                                                8 +
+                                            x1.toNat) %
+                                          18446744073709551616 /
+                                        8 +
+                                    x1.toNat) %
+                                  18446744073709551616 /
+                                8 +
+                            x1.toNat) %
+                          18446744073709551616 /
+                        8 +
+                    x1.toNat) %
+                  18446744073709551616 <
+                5000000000
+B0b0 B0b1 B0b2 B0b3 : Byte
+hE : E.Ok image [(b, 8192), (a0, 4)]
+right✝ : BitVec.toNat a0 + 4 < 2 ^ 64
+hbnd✝ : 5000000000 ≤ x0.toNat
+hbnd : (x0 + BitVec.setWidth 64 x1 - x0 >>> 3).toNat ≤ 4999999999
+h : (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616 < 5000000000
+⊢ (x0 + BitVec.setWidth 64 x1 - x0 >>> 3).toNat = (x0.toNat - x0.toNat / 8 + x1.toNat) % 18446744073709551616
+recursive precondition and a loop: this proof has a limit
+the run by rounds is next: this proof has failed
+
+loops: 0 summaries, 0 trial runs, at most 5 open conditions at one branch of a path
+proved by rounds
+'Proof.Image.meets' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Proof.Image.callable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+meets; no data; unconditional; -; Classical.choice, Quot.sound, propext
+callable; no data; -; -; Classical.choice, Quot.sound, propext
+
+{"seconds": 12.8, "peak_mb": 1978, "rounds_seconds": 4.3, "callable": true, "check_seconds": 2.7, "label": "unconditional", "claim": "meets", "axioms": ["Classical.choice", "Quot.sound", "propext"], "elf_sha256": "00e695ebee17896ecce90960d2935b54604c6f3410ebf7a1abd643390ee41baf", "bytes_checked": 56, "prover_sha256": "127889e82dd0a1f425fea9ee5d885eb15328dfeeafb858dafd5f3dbd39ed62c0", "prover_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "runner_sha256": "69806a8689e749a0090693cd57fc4ac08c57667136053e57d13c30958790ded6", "runner_commit": "19d1dda81d64996bd1a88ef2cf66719f430f10e0", "limits": {"seconds": 300, "memory_mb": 6144}} /home/runner/work/formal-verification/formal-verification/tool/out/pond_days/Proof/Image_callable.lean
+loops: 0 summaries, 0 trial runs, at most 5 open conditions at one branch of a path
+proved by rounds
