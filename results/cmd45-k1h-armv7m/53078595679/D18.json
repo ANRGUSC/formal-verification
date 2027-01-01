@@ -1,0 +1,50 @@
+{
+ "bytes_checked": 6948,
+ "cause": "jump to an unknown target",
+ "contract_sha256": "3ab931f888cc236425e88e87a1b5d9c309a0be0ef4348dbff9dd1f26f0c52e3d",
+ "elf_sha256": "8c94c76f54b80737383a5e7ec57cca1ade60eb89150af6da20984838e03b3d00",
+ "label": "inconclusive",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 1557,
+ "prover_commit": "ff325a09156068c3c27db8cf72d7acc8ca4e4dec",
+ "prover_sha256": "936f6c16d6349b85dfdb06851dff7f328d83aaf2975fa862c4ac7ab7dd6c2e3b",
+ "rounds_seconds": 4.6,
+ "runner_commit": "ff325a09156068c3c27db8cf72d7acc8ca4e4dec",
+ "runner_sha256": "4ad1fd97d37aeb31cc2047437f5ba63bac1331c684ebf35ccb98733784e13da3",
+ "seconds": 10.1,
+ "signature_sha256": "c269b960305e42bf68c3541d0f5de1dbe93250a72e73489c7ba3d93bbadc0511",
+ "writable_data": true,
+ "hosted": {
+  "id": "D18",
+  "tool": "cortexm2lean",
+  "profile": "armv7m",
+  "tool_commit": "ff325a09156068c3c27db8cf72d7acc8ca4e4dec",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 10.1,
+  "judge_seconds": null,
+  "peak_mb": 1557,
+  "image_sha256": "8c94c76f54b80737383a5e7ec57cca1ade60eb89150af6da20984838e03b3d00",
+  "wall_seconds": 11.2,
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- messages.txt",
+   "[88 lines with terms left out]",
+   "the run by rounds is next: this proof has failed",
+   "D18_meets_any.lean:10: error: [text left out]",
+   "[81 lines with terms left out]",
+   "'Cohort.Armv7m.D18.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "[93 lines with terms left out]",
+   "the run by rounds is next: this proof has failed",
+   "D18_meets.lean:10: error: [text left out]",
+   "[86 lines with terms left out]",
+   "'Cohort.Armv7m.D18.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "D18_fails.lean:10: error: no counterexample at the edges of the types",
+   "'Cohort.Armv7m.D18.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ]
+ }
+}
