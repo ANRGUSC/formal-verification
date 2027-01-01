@@ -1,0 +1,11 @@
+[1 lines with terms left out]
+base build exit 0 seconds 41
+head build exit 0 seconds 0
+round 1 base D19 unconditional  108.2 s 3044 MB, check 20.1 s
+round 1 head D19 unconditional  97.4 s 3095 MB, check 19.8 s
+round 2 head D19 unconditional  96.9 s 3088 MB, check 20.3 s
+round 2 base D19 unconditional  110.2 s 3044 MB, check 19.8 s
+round 1 base D22 unconditional  166.3 s 3883 MB, check 13.2 s
+round 1 head D22 unconditional  157.3 s 3879 MB, check 12.4 s
+round 2 head D22 unconditional  149.2 s 3880 MB, check 12.3 s
+round 2 base D22 unconditional  152.0 s 3881 MB, check 12.9 s
