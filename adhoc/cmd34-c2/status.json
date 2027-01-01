@@ -1,0 +1,34 @@
+{
+ "name": "cmd34-c2",
+ "tool": "cortexm2lean",
+ "tool_commit": "5f62b9b5e43d30404e5e0225ddd8e55db6b2d113",
+ "script": "scratch/late2/run.sh",
+ "stage": "script",
+ "args": [
+  "late:ctl_parcel,ctl_chess,ctl_bus",
+  "none:ctl_parcel,ctl_chess,ctl_bus"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 1177.9,
+ "lines_total": 13,
+ "output_bytes_total": 1066,
+ "memory_limit_mb": 6144,
+ "peak_mb": 460,
+ "cgroup_peak_mb": 622,
+ "oom_kills": 0,
+ "lines_left_out": 13,
+ "lines_published": 1,
+ "files": [
+  "late.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53068133121,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53068133121",
+ "runner_result": "success"
+}
