@@ -1,0 +1,21 @@
+ctl_small armv6m proved {'seconds': 1.9, 'peak_mb': 1573, 'label': 'unconditional'
+ctl_small armv7m proved {'seconds': 2.2, 'peak_mb': 1617, 'label': 'unconditional'
+ctl_mask armv6m proved {'seconds': 1.6, 'peak_mb': 1578, 'label': 'unconditional'
+ctl_mask armv7m proved {'seconds': 1.5, 'peak_mb': 1565, 'label': 'unconditional'
+seat_zone armv6m proved {'seconds': 63.2, 'peak_mb': 1779, 'label': 'unconditional'
+seat_zone armv7m proved {'seconds': 80.4, 'peak_mb': 1837, 'label': 'unconditional'
+organ_wind armv6m proved {'seconds': 8.6, 'peak_mb': 1619, 'label': 'unconditional'
+organ_wind armv7m proved {'seconds': 8.8, 'peak_mb': 1624, 'label': 'unconditional'
+organ_puffs armv6m proved {'seconds': 9.3, 'peak_mb': 1635, 'label': 'unconditional'
+organ_puffs armv7m proved {'seconds': 10.6, 'peak_mb': 1641, 'label': 'unconditional'
+crane_reach armv6m proved {'seconds': 4.9, 'peak_mb': 1797, 'label': 'unconditional'
+crane_reach armv7m proved {'seconds': 5.0, 'peak_mb': 1801, 'label': 'unconditional'
+tide_mark armv6m proved {'seconds': 8.7, 'peak_mb': 1621, 'label': 'unconditional'
+tide_mark armv7m proved {'seconds': 7.5, 'peak_mb': 1610, 'label': 'unconditional'
+tier_staged armv6m proved {'seconds': 55.6, 'peak_mb': 1705, 'label': 'unconditional'
+tier_staged armv7m proved {'seconds': 46.7, 'peak_mb': 1683, 'label': 'unconditional'
+tier_small armv6m proved {'seconds': 52.9, 'peak_mb': 1668, 'label': 'unconditional'
+tier_small armv7m proved {'seconds': 44.4, 'peak_mb': 1672, 'label': 'unconditional'
+18 of 18 proved
+several_lists armv7m "seconds": 58.4 "label": "unconditional" "seconds": 300 
+several_lists armv6m "seconds": 44.9 "label": "unconditional" "seconds": 300 
