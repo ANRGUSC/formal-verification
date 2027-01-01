@@ -1,0 +1,35 @@
+{
+ "name": "rv-d45b-ah3",
+ "tool": "rv2lean",
+ "tool_commit": "43630d31774213263b2918389ec053fd7a1d1d37",
+ "script": "scratch/rounds.sh",
+ "stage": "script",
+ "args": [
+  "ball_drop",
+  "echo_count"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 9V74 80-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 55.3,
+ "lines_total": 2,
+ "output_bytes_total": 141,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2146,
+ "cgroup_peak_mb": 2210,
+ "oom_kills": 0,
+ "lines_left_out": 2,
+ "lines_published": 1,
+ "files": [
+  "ball_drop.txt",
+  "echo_count.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53075482045,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53075482045",
+ "runner_result": "success"
+}
