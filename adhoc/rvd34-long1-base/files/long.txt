@@ -1,0 +1,39 @@
+== beads
+beads no inconclusive 300.2 -
+{
+ "id": "beads",
+ "elf_sha256": "75a7484cc8e80e752114b034525616a0897ff524b1faf2f8fbfd75dbb01349ed",
+ "label": "inconclusive",
+ "cause": "symbolic run: time limit",
+ "seconds": 300.2
+}
+exit 1
+== dial
+  "omega_ms": 371,
+  "paths": 2,
+  "steps": 18,
+  "tables": 0,
+  "written": [
+   1
+  ]
+ },
+ "run": null,
+ "seconds": 300.2
+}
+exit 1
+== ledger
+ledger yes unconditional 69.7 -
+ledger took another route
+exit 1
+== jar
+jar yes unconditional 61.1 -
+long runs and loops over what other loops and single stores have left
+exit 0
+== beads-clasp
+beads-clasp no inconclusive 300.1 -
+long runs and loops over what other loops and single stores have left
+exit 0
+== dial-less
+dial-less no inconclusive 300.2 -
+long runs and loops over what other loops and single stores have left
+exit 0
