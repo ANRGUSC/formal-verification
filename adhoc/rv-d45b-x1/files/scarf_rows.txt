@@ -1,0 +1,307 @@
+⚠ [20/30] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:56:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (30 jobs).
+{
+ "id": "scarf_rows",
+ "elf_sha256": "0a04b0fa3761016fea4a0ebfba3408bd50db895bd787359dd98e840948412c7d",
+ "label": "inconclusive",
+ "cause": "proof by rounds: time limit",
+ "probe": {
+  "cut": 0,
+  "frame": 0,
+  "joined": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 4,
+  "loops": 0,
+  "ms": 2511,
+  "named": 67,
+  "omega": 50,
+  "omega_ms": 2412,
+  "paths": 17,
+  "steps": 247,
+  "tables": 0,
+  "written": []
+ },
+ "run": null,
+ "rounds": "time limit",
+ "seconds": 131.3
+}
+== build/rounds/scarf_rows/out/scarf_rows.probe.log
+note 1343243 steps 5 paths 0 omega 2: open branch at 131124, time 1, facts 0
+note 1343243 steps 6 paths 0 omega 2: end of a path at 131168, facts 1, names 0
+note 1343699 steps 21 paths 1 omega 4: open branch at 131166, time 1, facts 1
+note 1343699 steps 21 paths 1 omega 4: plan for the loop at 131128, asked at 131166
+== build/rounds/scarf_rows/out/scarf_rows.rounds.log
+note 1233712 steps 5 paths 0 omega 2: open branch at 131124, time 1, facts 0
+note 1233713 steps 6 paths 0 omega 2: end of a path at 131168, facts 1, names 0
+note 1233716 leaf: start, 1 goals
+note 1233767 leaf: unfolded once, 1 goals
+note 1233883 leaf: unfolded, 1 goals
+note 1233883 rounds: 0 names, 1 inputs
+note 1233888 rounds: 2 words with values
+note 1233889 rounds: a match, depth 5
+note 1233896 rounds: proved and replaced
+note 1233901 rounds: 1 replaced, 0 words named
+note 1233902 leaf: rounds done, 1 goals
+note 1233918 rounds: 0 names, 1 inputs
+note 1233923 rounds: 2 words with values
+note 1233925 rounds: a match, depth 5
+note 1233926 rounds: proved and replaced
+note 1233928 rounds: a match, depth 9
+note 1233930 rounds: proved and replaced
+note 1233935 rounds: 2 replaced, 0 words named
+note 1235127 leaf: conditionals asked, 1 goals
+note 1235379 leaf: the rules, 1 goals
+note 1235430 shared: 0 goals left
+note 1235439 steps 7 paths 1 omega 2: head of a loop at 131128: names for 3 registers
+note 1235558 steps 21 paths 1 omega 4: open branch at 131166, time 1, facts 1
+note 1235558 steps 21 paths 1 omega 4: plan for the loop at 131128, asked at 131166
+note 1235663 steps 35 paths 1 omega 6: open branch at 131166, time 1, facts 1, trial
+note 1235772 steps 49 paths 1 omega 8: open branch at 131166, time 1, facts 1, trial
+note 1235773 steps 21 paths 1 omega 8: plan none
+note 1235773 steps 21 paths 1 omega 8: head of a loop at 131128: names for 4 registers
+note 1235884 steps 35 paths 1 omega 10: open branch at 131166, time 2, facts 2
+note 1235884 steps 35 paths 1 omega 10: plan for the loop at 131128, asked at 131166
+note 1235997 steps 49 paths 1 omega 12: open branch at 131166, time 1, facts 1, trial
+note 1236111 steps 63 paths 1 omega 14: open branch at 131166, time 1, facts 1, trial
+note 1236112 steps 35 paths 1 omega 14: plan none
+note 1236112 steps 35 paths 1 omega 14: head of a loop at 131128: names for 4 registers
+note 1236113 steps 35 paths 1 omega 14: ask the premises at the head 131128
+note 1236113 steps 35 paths 1 omega 14: end of a path at 131128, facts 3, names 11, for a contradiction
+note 1236115 leaf: start, 1 goals
+note 1236126 leaf: unfolded once, 1 goals
+note 1236192 leaf: unfolded, 1 goals
+note 1236192 rounds: 11 names, 1 inputs
+note 1236206 rounds: 18 words with values
+note 1236207 rounds: a match, depth 5
+note 1236215 rounds: proved and replaced
+note 1236216 rounds: a match, depth 9
+note 1236236 rounds: proved and replaced
+note 1236238 rounds: a match, depth 10
+note 1236263 rounds: proved and replaced
+note 1236265 rounds: a match, depth 10
+note 1236272 rounds: proved and replaced
+note 1236273 rounds: a match, depth 8
+note 1236320 rounds: the match said: 2 * (n6✝ + 4294967296 * n5✝) = n8✝ + 4294967296 * V.add (V.shl n5✝ 1) (V.shr n6✝ 31) omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  d + 4294967296*e - f + 4294967296*g ≥ 1
+  0 ≤ c ≤ 4294967295
+  0 ≤ b ≤ 4294967295
+  0 ≤ b - 2147483648*d ≤ 21474
+note 1236321 rounds: not proved
+note 1236322 rounds: a match, depth 9
+note 1236344 rounds: proved and replaced
+note 1236348 rounds: named V.shr n2✝ 1
+note 1236349 rounds: named V.shr n5✝ 1
+note 1236350 rounds: named V.add (V.shl n2✝ 31) (V.shr n1✝ 1)
+note 1236351 rounds: named V.add (V.shl n2✝ 1) (V.shr n1✝ 31)
+note 1236352 rounds: named V.add (V.shl n5✝ 31) (V.shr n6✝ 1)
+note 1236352 rounds: 5 replaced, 5 words named
+note 1236353 leaf: rounds done, 1 goals
+note 1237734 refute: left v0✝ : BitVec 64 s✝ : Machine.RiscV.State n1✝ n2✝ n3✝ n4✝ n5✝ n6✝ n7✝ n8✝ n9✝ n10✝ n11✝ : Nat f✝³⁰ : n1✝ < 4294967296 f✝²⁹ : n1✝ = v0✝.toNat % 4294967296 f✝²⁸ : n2✝ < 4294967296 f✝²⁷ : n2✝ = v0✝.toNat / 4294967296 f✝²⁶ : n3✝ < 4294967296 f✝²⁵ : n3✝ = n1✝ % 2 f✝²⁴ : n4✝ < 4294967296 f✝²³ : n4✝ = V.shl n1✝ 1 f✝²² : n5✝ < 4294967296 f✝²¹ : n5✝ = V.xor (V.shr n2✝ 1) (V.add (V.shl n2✝ 1) (V.shr n1✝ 31)) f✝²⁰ : n6✝ < 4294967296 f✝¹⁹ : n6✝ = V.xor (V.add (V.shl n2✝ 31) (V.shr n1✝ 1)) n4✝ f✝¹⁸ : n7✝ < 4294967296 f✝¹⁷ : n7✝ = n6✝ % 2 f✝¹⁶ : n8✝ < 4294967296 f✝¹⁵ : n8✝ = V.shl n6✝ 1 f✝¹⁴ : n9✝ < 4294967296 f✝¹³ : n9✝ = V.xor (V.shr n5✝ 1) (V.add (V.shl n5✝ 1) (V.shr n6✝ 31)) f✝¹² : n10✝ < 4294967296 f✝¹¹ : n10✝ = V.xor (V.add (V.shl n5✝ 31) (V.shr n6✝ 1)) n8✝ f✝¹⁰ : n11✝ < 4294967296 f✝⁹ : n11✝ = n10✝ % 2 w✝³ : Nat hw✝³ : w✝³ < 4294967296 he✝³ : w✝³ = V.shr n2✝ 1 w✝² : Nat hw✝² : w✝² < 4294967296 he✝² : w✝² = V.shr n5✝ 1 w✝¹ : Nat hw✝¹ : w✝¹ < 4294967296 he✝¹ : w✝¹ = V.add (V.shl n2✝ 31) (V.shr n1✝ 1) w✝ : Nat hw✝ : w✝ < 4294967296 he✝ : w✝ = V.add (V.shl n2✝ 1) (V.shr n1✝ 31) w : Nat hw : w < 4294967296 he : w = V.add (V.shl n5✝ 31) (V.shr n6✝ 1) f✝⁸ :   ((n1✝ + 4294967296 * n2✝) % 2 = 1 ∨ (n1✝ + 4294967296 * n2✝) / 9223372036854775808 = 1) ∨     ((w✝¹ + 4294967296 * w✝³) % 2 = 1 ∨ (n6✝ + 4294967296 * n5✝) / 9223372036854775808 = 1) ∨       ((w + 4294967296 * w✝²) % 2 = 1 ∨           (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^ w + 4294967296 * w✝²) / 9223372036854775808 = 1) ∨         ((2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^ w + 4294967296 * w✝²) / 2 % 2 = 1 ∨             (2 * (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^ w + 4294967296 * w✝²) %                     18446744073709551616 ^^^                   (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^ w + 4294967296 * w✝²) / 2) /                 9223372036854775808 =               1) ∨           ((2 * (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^ w + 4294967296 * w✝²) %                         18446744073709551616 ^^^                       (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^ w + 4294967296 * w✝²) / 2) /                     2 %                   2 =                 1 ∨               (2 *                         (2 * (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^ w + 4294967296 * w✝²) %                             18446744073709551616 ^^^                           (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^ w + 4294967296 * w✝²) / 2) %                       18446744073709551616 ^^^                     (2 * (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^ w + 4294967296 * w✝²) %                           18446744073709551616 ^^^                         (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^ w + 4294967296 * w✝²) / 2) /                       2) /                   9223372036854775808 =                 1) ∨             ((2 *                             (2 * (2 * (n6✝ + 4294967296 ....                                                    (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) %                                                           18446744073709551616 ^^^                                                         (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) /                                                           2) /                                                       2) %                                                 18446744073709551616 ^^^                                               (2 *                                                       (2 *                                                             (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) %                                                           18446744073709551616 ^^^                                                         (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) /                                                           2) %                                                     18446744073709551616 ^^^                                                   (2 *                                                           (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) %                                                         18446744073709551616 ^^^                                                       (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                           w + 4294967296 * w✝²) /                                                         2) /                                                     2) /                                                 2) %                                           18446744073709551616 ^^^                                         (2 *                                                 (2 *                                                       (2 *                                                             (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) %                                                           18446744073709551616 ^^^                                                         (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) /                                                           2) %                                                     18446744073709551616 ^^^                                                   (2 *                                                           (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) %                                                         18446744073709551616 ^^^                                                       (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                           w + 4294967296 * w✝²) /                                                         2) /                                                     2) %                                               18446744073709551616 ^^^                                             (2 *                                                     (2 *                                                           (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) %                                                         18446744073709551616 ^^^                                                       (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                           w + 4294967296 * w✝²) /                                                         2) %                                                   18446744073709551616 ^^^                                                 (2 *                                                         (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                           w + 4294967296 * w✝²) %                                                       18446744073709551616 ^^^                                                     (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                         w + 4294967296 * w✝²) /                                                       2) /                                                   2) /                                               2) /                                           2) /                                       2) %                                 18446744073709551616 ^^^                               (2 *                                       (2 *                                             (2 *                                                   (2 *                                                         (2 *                                                               (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                                 w + 4294967296 * w✝²) %                                                             18446744073709551616 ^^^                                                           (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) /                                                             2) %                                                       18446744073709551616 ^^^                                                     (2 *                                                             (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) %                                                           18446744073709551616 ^^^                                                         (⋯ ^^^ ⋯) / ⋯) /                                                       ⋯) %                                                 ⋯ ^^^                                               ⋯) %                                           ⋯ ^^^                                         ⋯) %                                     ⋯ ^^^                                   ⋯) /                                 ⋯) /                             ⋯ %                           ⋯ =                         ⋯ ∨                       ⋯ ⊢ False
+note 1237761 steps 35 paths 1 omega 14: the leaf said: leaf at end of path 1 open: contract_refute: no premise against the tests of the path
+note 1237761 steps 35 paths 1 omega 14: not excluded, 10 conditionals left
+note 1237878 steps 49 paths 1 omega 16: plan for the loop at 131128, asked at 131166
+note 1237878 steps 49 paths 1 omega 16: open branch at 131166, time 3, facts 3
+note 1237993 steps 63 paths 1 omega 18: open branch at 131166, time 1, facts 1, trial
+note 1238113 steps 77 paths 1 omega 20: open branch at 131166, time 1, facts 1, trial
+note 1238114 steps 49 paths 1 omega 20: plan none
+note 1238115 steps 49 paths 1 omega 20: head of a loop at 131128: names for 4 registers
+note 1238234 steps 63 paths 1 omega 22: open branch at 131166, time 4, facts 4
+note 1238234 steps 63 paths 1 omega 22: plan for the loop at 131128, asked at 131166
+note 1238355 steps 77 paths 1 omega 24: open branch at 131166, time 1, facts 1, trial
+note 1238478 steps 91 paths 1 omega 26: open branch at 131166, time 1, facts 1, trial
+note 1238478 steps 63 paths 1 omega 26: plan none
+note 1238479 steps 63 paths 1 omega 26: head of a loop at 131128: names for 4 registers
+note 1238598 steps 77 paths 1 omega 28: open branch at 131166, time 5, facts 5
+note 1238599 steps 77 paths 1 omega 28: head of a loop at 131128: names for 4 registers
+note 1238722 steps 91 paths 1 omega 30: open branch at 131166, time 6, facts 6
+note 1238723 steps 91 paths 1 omega 30: head of a loop at 131128: names for 4 registers
+note 1238847 steps 105 paths 1 omega 32: open branch at 131166, time 7, facts 7
+note 1238848 steps 105 paths 1 omega 32: head of a loop at 131128: names for 4 registers
+note 1238972 steps 119 paths 1 omega 34: open branch at 131166, time 8, facts 8
+note 1238973 steps 119 paths 1 omega 34: head of a loop at 131128: names for 4 registers
+note 1239093 steps 133 paths 1 omega 36: open branch at 131166, time 9, facts 9
+note 1239094 steps 133 paths 1 omega 36: head of a loop at 131128: names for 4 registers
+note 1239217 steps 147 paths 1 omega 38: open branch at 131166, time 10, facts 10
+note 1239218 steps 147 paths 1 omega 38: head of a loop at 131128: names for 4 registers
+note 1239340 steps 161 paths 1 omega 40: open branch at 131166, time 11, facts 11
+note 1239341 steps 161 paths 1 omega 40: head of a loop at 131128: names for 4 registers
+note 1239462 steps 175 paths 1 omega 42: open branch at 131166, time 12, facts 12
+note 1239464 steps 175 paths 1 omega 42: head of a loop at 131128: names for 4 registers
+note 1239464 steps 175 paths 1 omega 42: ask the premises at the head 131128
+note 1239464 steps 175 paths 1 omega 42: end of a path at 131128, facts 13, names 51, for a contradiction
+note 1239468 leaf: start, 1 goals
+note 1239488 leaf: unfolded once, 1 goals
+note 1239584 leaf: unfolded, 1 goals
+note 1239584 rounds: 51 names, 1 inputs
+note 1239777 rounds: 98 words with values
+note 1239779 rounds: a match, depth 5
+note 1239780 rounds: proved and replaced
+note 1239782 rounds: a match, depth 9
+note 1239784 rounds: proved and replaced
+note 1239786 rounds: a match, depth 10
+note 1239787 rounds: proved and replaced
+note 1239790 rounds: a match, depth 10
+note 1239791 rounds: proved and replaced
+note 1239793 rounds: a match, depth 8
+note 1239794 rounds: not proved
+note 1239796 rounds: a match, depth 9
+note 1239797 rounds: proved and replaced
+note 1239818 rounds: named V.shr n2✝ 1
+note 1239820 rounds: named V.shr n5✝ 1
+note 1239821 rounds: named V.add (V.shl n2✝ 31) (V.shr n1✝ 1)
+note 1239823 rounds: named V.add (V.shl n2✝ 1) (V.shr n1✝ 31)
+note 1239824 rounds: named V.add (V.shl n5✝ 31) (V.shr n6✝ 1)
+note 1239824 rounds: 5 replaced, 5 words named
+note 1239825 leaf: rounds done, 1 goals
+note 1242822 refute: left v0✝ : BitVec 64 s✝ : Machine.RiscV.State n1✝ n2✝ n3✝ n4✝ n5✝ n6✝ n7✝ n8✝ n9✝ n10✝ n11✝ n12✝ n13✝ n14✝ n15✝ n16✝ n17✝ n18✝ n19✝ n20✝ n21✝ n22✝ n23✝ n24✝ n25✝ n26✝ n27✝ n28✝ n29✝ n30✝ n31✝ n32✝ n33✝ n34✝ n35✝ n36✝ n37✝ n38✝ n39✝ n40✝ n41✝ n42✝ n43✝ n44✝ n45✝ n46✝ n47✝ n48✝ n49✝ n50✝ n51✝ :   Nat f✝¹²⁰ : n1✝ < 4294967296 f✝¹¹⁹ : n1✝ = v0✝.toNat % 4294967296 f✝¹¹⁸ : n2✝ < 4294967296 f✝¹¹⁷ : n2✝ = v0✝.toNat / 4294967296 f✝¹¹⁶ : n3✝ < 4294967296 f✝¹¹⁵ : n3✝ = n1✝ % 2 f✝¹¹⁴ : n4✝ < 4294967296 f✝¹¹³ : n4✝ = V.shl n1✝ 1 f✝¹¹² : n5✝ < 4294967296 f✝¹¹¹ : n5✝ = V.xor (V.shr n2✝ 1) (V.add (V.shl n2✝ 1) (V.shr n1✝ 31)) f✝¹¹⁰ : n6✝ < 4294967296 f✝¹⁰⁹ : n6✝ = V.xor (V.add (V.shl n2✝ 31) (V.shr n1✝ 1)) n4✝ f✝¹⁰⁸ : n7✝ < 4294967296 f✝¹⁰⁷ : n7✝ = n6✝ % 2 f✝¹⁰⁶ : n8✝ < 4294967296 f✝¹⁰⁵ : n8✝ = V.shl n6✝ 1 f✝¹⁰⁴ : n9✝ < 4294967296 f✝¹⁰³ : n9✝ = V.xor (V.shr n5✝ 1) (V.add (V.shl n5✝ 1) (V.shr n6✝ 31)) f✝¹⁰² : n10✝ < 4294967296 f✝¹⁰¹ : n10✝ = V.xor (V.add (V.shl n5✝ 31) (V.shr n6✝ 1)) n8✝ f✝¹⁰⁰ : n11✝ < 4294967296 f✝⁹⁹ : n11✝ = n10✝ % 2 f✝⁹⁸ : n12✝ < 4294967296 f✝⁹⁷ : n12✝ = V.shl n10✝ 1 f✝⁹⁶ : n13✝ < 4294967296 f✝⁹⁵ : n13✝ = V.xor (V.shr n9✝ 1) (V.add (V.shl n9✝ 1) (V.shr n10✝ 31)) f✝⁹⁴ : n14✝ < 4294967296 f✝⁹³ : n14✝ = V.xor (V.add (V.shl n9✝ 31) (V.shr n10✝ 1)) n12✝ f✝⁹² : n15✝ < 4294967296 f✝⁹¹ : n15✝ = n14✝ % 2 f✝⁹⁰ : n16✝ < 4294967296 f✝⁸⁹ : n16✝ = V.shl n14✝ 1 f✝⁸⁸ : n17✝ < 4294967296 f✝⁸⁷ : n17✝ = V.xor (V.shr n13✝ 1) (V.add (V.shl n13✝ 1) (V.shr n14✝ 31)) f✝⁸⁶ : n18✝ < 4294967296 f✝⁸⁵ : n18✝ = V.xor (V.add (V.shl n13✝ 31) (V.shr n14✝ 1)) n16✝ f✝⁸⁴ : n19✝ < 4294967296 f✝⁸³ : n19✝ = n18✝ % 2 f✝⁸² : n20✝ < 4294967296 f✝⁸¹ : n20✝ = V.shl n18✝ 1 f✝⁸⁰ : n21✝ < 4294967296 f✝⁷⁹ : n21✝ = V.xor (V.shr n17✝ 1) (V.add (V.shl n17✝ 1) (V.shr n18✝ 31)) f✝⁷⁸ : n22✝ < 4294967296 f✝⁷⁷ : n22✝ = V.xor (V.add (V.shl n17✝ 31) (V.shr n18✝ 1)) n20✝ f✝⁷⁶ : n23✝ < 4294967296 f✝⁷⁵ : n23✝ = n22✝ % 2 f✝⁷⁴ : n24✝ < 4294967296 f✝⁷³ : n24✝ = V.shl n22✝ 1 f✝⁷² : n25✝ < 4294967296 f✝⁷¹ : n25✝ = V.xor (V.shr n21✝ 1) (V.add (V.shl n21✝ 1) (V.shr n22✝ 31)) f✝⁷⁰ : n26✝ < 4294967296 f✝⁶⁹ : n26✝ = V.xor (V.add (V.shl n21✝ 31) (V.shr n22✝ 1)) n24✝ f✝⁶⁸ : n27✝ < 4294967296 f✝⁶⁷ : n27✝ = n26✝ % 2 f✝⁶⁶ : n28✝ < 4294967296 f✝⁶⁵ : n28✝ = V.shl n26✝ 1 f✝⁶⁴ : n29✝ < 4294967296 f✝⁶³ : n29✝ = V.xor (V.shr n25✝ 1) (V.add (V.shl n25✝ 1) (V.shr n26✝ 31)) f✝⁶² : n30✝ < 4294967296 f✝⁶¹ : n30✝ = V.xor (V.add (V.shl n25✝ 31) (V.shr n26✝ 1)) n28✝ f✝⁶⁰ : n31✝ < 4294967296 f✝⁵⁹ : n31✝ = n30✝ % 2 f✝⁵⁸ : n32✝ < 4294967296 f✝⁵⁷ : n32✝ = V.shl n30✝ 1 f✝⁵⁶ : n33✝ < 4294967296 f✝⁵⁵ : n33✝ = V.xor (V.shr n29✝ 1) (V.add (V.shl n29✝ 1) (V.shr n30✝ 31)) f✝⁵⁴ : n34✝ < 4294967296 f✝⁵³ : n34✝ = V.xor (V.add (V.shl n29✝ 31) (V.shr n30✝ 1)) n32✝ f✝⁵² : n35✝ < 4294967296 f✝⁵¹ : n35✝ = n34✝ % 2 f✝⁵⁰ : n36✝ < 4294967296 f✝⁴⁹ : n36✝ = V.shl n34✝ 1 f✝⁴⁸ : n37✝ < 4294967296 f✝⁴⁷ : n37✝ = V.xor (V.shr n33✝ 1) (V.add (V.shl n33✝ 1) (V.shr n34✝ 31)) f✝⁴⁶ : n38✝ < 4294967296 f✝⁴⁵ : n38✝ = V.xor (V.add (V.shl n33✝ 31) (V.shr n34✝ 1)) n36✝ f✝⁴⁴  ....                                                    (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) %                                                           18446744073709551616 ^^^                                                         (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) /                                                           2) /                                                       2) %                                                 18446744073709551616 ^^^                                               (2 *                                                       (2 *                                                             (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) %                                                           18446744073709551616 ^^^                                                         (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) /                                                           2) %                                                     18446744073709551616 ^^^                                                   (2 *                                                           (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) %                                                         18446744073709551616 ^^^                                                       (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                           w + 4294967296 * w✝²) /                                                         2) /                                                     2) /                                                 2) %                                           18446744073709551616 ^^^                                         (2 *                                                 (2 *                                                       (2 *                                                             (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) %                                                           18446744073709551616 ^^^                                                         (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) /                                                           2) %                                                     18446744073709551616 ^^^                                                   (2 *                                                           (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) %                                                         18446744073709551616 ^^^                                                       (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                           w + 4294967296 * w✝²) /                                                         2) /                                                     2) %                                               18446744073709551616 ^^^                                             (2 *                                                     (2 *                                                           (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) %                                                         18446744073709551616 ^^^                                                       (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                           w + 4294967296 * w✝²) /                                                         2) %                                                   18446744073709551616 ^^^                                                 (2 *                                                         (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                           w + 4294967296 * w✝²) %                                                       18446744073709551616 ^^^                                                     (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                         w + 4294967296 * w✝²) /                                                       2) /                                                   2) /                                               2) /                                           2) /                                       2) %                                 18446744073709551616 ^^^                               (2 *                                       (2 *                                             (2 *                                                   (2 *                                                         (2 *                                                               (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                                 w + 4294967296 * w✝²) %                                                             18446744073709551616 ^^^                                                           (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) /                                                             2) %                                                       18446744073709551616 ^^^                                                     (2 *                                                             (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) %                                                           18446744073709551616 ^^^                                                         (⋯ ^^^ ⋯) / ⋯) /                                                       ⋯) %                                                 ⋯ ^^^                                               ⋯) %                                           ⋯ ^^^                                         ⋯) %                                     ⋯ ^^^                                   ⋯) /                                 ⋯) /                             ⋯ %                           ⋯ =                         ⋯ ∨                       ⋯ ⊢ False
+note 1242825 steps 175 paths 1 omega 42: not excluded, 10 conditionals left
+note 1242825 steps 175 paths 1 omega 42: the leaf said: leaf at end of path 1 open: contract_refute: no premise against the tests of the path
+note 1242949 steps 189 paths 1 omega 44: open branch at 131166, time 13, facts 13
+note 1242950 steps 189 paths 1 omega 44: head of a loop at 131128: names for 4 registers
+note 1243069 steps 203 paths 1 omega 46: open branch at 131166, time 14, facts 14
+note 1243070 steps 203 paths 1 omega 46: head of a loop at 131128: names for 4 registers
+note 1243190 steps 217 paths 1 omega 48: open branch at 131166, time 15, facts 15
+note 1243191 steps 217 paths 1 omega 48: head of a loop at 131128: names for 4 registers
+note 1243307 steps 231 paths 1 omega 50: open branch at 131166, time 16, facts 16
+note 1243309 steps 231 paths 1 omega 50: head of a loop at 131128: names for 4 registers
+note 1243427 steps 245 paths 1 omega 52: open branch at 131166, time 17, facts 17
+note 1243429 steps 245 paths 1 omega 52: head of a loop at 131128: names for 4 registers
+note 1243549 steps 259 paths 1 omega 54: open branch at 131166, time 18, facts 18
+note 1243550 steps 259 paths 1 omega 54: head of a loop at 131128: names for 4 registers
+note 1243668 steps 273 paths 1 omega 56: open branch at 131166, time 19, facts 19
+note 1243669 steps 273 paths 1 omega 56: head of a loop at 131128: names for 4 registers
+note 1243786 steps 287 paths 1 omega 58: open branch at 131166, time 20, facts 20
+note 1243787 steps 287 paths 1 omega 58: head of a loop at 131128: names for 4 registers
+note 1243906 steps 301 paths 1 omega 60: open branch at 131166, time 21, facts 21
+note 1243908 steps 301 paths 1 omega 60: head of a loop at 131128: names for 4 registers
+note 1244028 steps 315 paths 1 omega 62: open branch at 131166, time 22, facts 22
+note 1244030 steps 315 paths 1 omega 62: head of a loop at 131128: names for 4 registers
+note 1244030 steps 315 paths 1 omega 62: ask the premises at the head 131128
+note 1244030 steps 315 paths 1 omega 62: end of a path at 131128, facts 23, names 91, for a contradiction
+note 1244035 leaf: start, 1 goals
+note 1244063 leaf: unfolded once, 1 goals
+note 1244188 leaf: unfolded, 1 goals
+note 1244188 rounds: 91 names, 1 inputs
+note 1244771 rounds: 178 words with values
+note 1244773 rounds: a match, depth 5
+note 1244775 rounds: proved and replaced
+note 1244778 rounds: a match, depth 9
+note 1244780 rounds: proved and replaced
+note 1244783 rounds: a match, depth 10
+note 1244786 rounds: proved and replaced
+note 1244789 rounds: a match, depth 10
+note 1244791 rounds: proved and replaced
+note 1244794 rounds: a match, depth 8
+note 1244794 rounds: not proved
+note 1244797 rounds: a match, depth 9
+note 1244799 rounds: proved and replaced
+note 1244836 rounds: named V.shr n2✝ 1
+note 1244838 rounds: named V.shr n5✝ 1
+note 1244840 rounds: named V.add (V.shl n2✝ 31) (V.shr n1✝ 1)
+note 1244842 rounds: named V.add (V.shl n2✝ 1) (V.shr n1✝ 31)
+note 1244845 rounds: named V.add (V.shl n5✝ 31) (V.shr n6✝ 1)
+note 1244845 leaf: rounds done, 1 goals
+note 1244845 rounds: 5 replaced, 5 words named
+note 1249014 refute: left v0✝ : BitVec 64 s✝ : Machine.RiscV.State n1✝ n2✝ n3✝ n4✝ n5✝ n6✝ n7✝ n8✝ n9✝ n10✝ n11✝ n12✝ n13✝ n14✝ n15✝ n16✝ n17✝ n18✝ n19✝ n20✝ n21✝ n22✝ n23✝ n24✝ n25✝ n26✝ n27✝ n28✝ n29✝ n30✝ n31✝ n32✝ n33✝ n34✝ n35✝ n36✝ n37✝ n38✝ n39✝ n40✝ n41✝ n42✝ n43✝ n44✝ n45✝ n46✝ n47✝ n48✝ n49✝ n50✝ n51✝ n52✝ n53✝ n54✝ n55✝ n56✝ n57✝ n58✝ n59✝ n60✝ n61✝ n62✝ n63✝ n64✝ n65✝ n66✝ n67✝ n68✝ n69✝ n70✝ n71✝ n72✝ n73✝ n74✝ n75✝ n76✝ n77✝ n78✝ n79✝ n80✝ n81✝ n82✝ n83✝ n84✝ n85✝ n86✝ n87✝ n88✝ n89✝ n90✝ n91✝ :   Nat f✝²¹⁰ : n1✝ < 4294967296 f✝²⁰⁹ : n1✝ = v0✝.toNat % 4294967296 f✝²⁰⁸ : n2✝ < 4294967296 f✝²⁰⁷ : n2✝ = v0✝.toNat / 4294967296 f✝²⁰⁶ : n3✝ < 4294967296 f✝²⁰⁵ : n3✝ = n1✝ % 2 f✝²⁰⁴ : n4✝ < 4294967296 f✝²⁰³ : n4✝ = V.shl n1✝ 1 f✝²⁰² : n5✝ < 4294967296 f✝²⁰¹ : n5✝ = V.xor (V.shr n2✝ 1) (V.add (V.shl n2✝ 1) (V.shr n1✝ 31)) f✝²⁰⁰ : n6✝ < 4294967296 f✝¹⁹⁹ : n6✝ = V.xor (V.add (V.shl n2✝ 31) (V.shr n1✝ 1)) n4✝ f✝¹⁹⁸ : n7✝ < 4294967296 f✝¹⁹⁷ : n7✝ = n6✝ % 2 f✝¹⁹⁶ : n8✝ < 4294967296 f✝¹⁹⁵ : n8✝ = V.shl n6✝ 1 f✝¹⁹⁴ : n9✝ < 4294967296 f✝¹⁹³ : n9✝ = V.xor (V.shr n5✝ 1) (V.add (V.shl n5✝ 1) (V.shr n6✝ 31)) f✝¹⁹² : n10✝ < 4294967296 f✝¹⁹¹ : n10✝ = V.xor (V.add (V.shl n5✝ 31) (V.shr n6✝ 1)) n8✝ f✝¹⁹⁰ : n11✝ < 4294967296 f✝¹⁸⁹ : n11✝ = n10✝ % 2 f✝¹⁸⁸ : n12✝ < 4294967296 f✝¹⁸⁷ : n12✝ = V.shl n10✝ 1 f✝¹⁸⁶ : n13✝ < 4294967296 f✝¹⁸⁵ : n13✝ = V.xor (V.shr n9✝ 1) (V.add (V.shl n9✝ 1) (V.shr n10✝ 31)) f✝¹⁸⁴ : n14✝ < 4294967296 f✝¹⁸³ : n14✝ = V.xor (V.add (V.shl n9✝ 31) (V.shr n10✝ 1)) n12✝ f✝¹⁸² : n15✝ < 4294967296 f✝¹⁸¹ : n15✝ = n14✝ % 2 f✝¹⁸⁰ : n16✝ < 4294967296 f✝¹⁷⁹ : n16✝ = V.shl n14✝ 1 f✝¹⁷⁸ : n17✝ < 4294967296 f✝¹⁷⁷ : n17✝ = V.xor (V.shr n13✝ 1) (V.add (V.shl n13✝ 1) (V.shr n14✝ 31)) f✝¹⁷⁶ : n18✝ < 4294967296 f✝¹⁷⁵ : n18✝ = V.xor (V.add (V.shl n13✝ 31) (V.shr n14✝ 1)) n16✝ f✝¹⁷⁴ : n19✝ < 4294967296 f✝¹⁷³ : n19✝ = n18✝ % 2 f✝¹⁷² : n20✝ < 4294967296 f✝¹⁷¹ : n20✝ = V.shl n18✝ 1 f✝¹⁷⁰ : n21✝ < 4294967296 f✝¹⁶⁹ : n21✝ = V.xor (V.shr n17✝ 1) (V.add (V.shl n17✝ 1) (V.shr n18✝ 31)) f✝¹⁶⁸ : n22✝ < 4294967296 f✝¹⁶⁷ : n22✝ = V.xor (V.add (V.shl n17✝ 31) (V.shr n18✝ 1)) n20✝ f✝¹⁶⁶ : n23✝ < 4294967296 f✝¹⁶⁵ : n23✝ = n22✝ % 2 f✝¹⁶⁴ : n24✝ < 4294967296 f✝¹⁶³ : n24✝ = V.shl n22✝ 1 f✝¹⁶² : n25✝ < 4294967296 f✝¹⁶¹ : n25✝ = V.xor (V.shr n21✝ 1) (V.add (V.shl n21✝ 1) (V.shr n22✝ 31)) f✝¹⁶⁰ : n26✝ < 4294967296 f✝¹⁵⁹ : n26✝ = V.xor (V.add (V.shl n21✝ 31) (V.shr n22✝ 1)) n24✝ f✝¹⁵⁸ : n27✝ < 4294967296 f✝¹⁵⁷ : n27✝ = n26✝ % 2 f✝¹⁵⁶ : n28✝ < 4294967296 f✝¹⁵⁵ : n28✝ = V.shl n26✝ 1 f✝¹⁵⁴ : n29✝ < 4294967296 f✝¹⁵³ : n29✝ = V.xor (V.shr n25✝ 1) (V.add (V.shl n25✝ 1) (V.shr n26✝ 31)) f✝¹⁵² : n30✝ < 4294967296 f✝¹⁵¹ : n30✝ = V.xor (V.add (V.shl n25✝ 31) (V.shr n26✝ 1)) n28✝ f✝¹⁵⁰ : n31✝ < 4294967296 f✝¹⁴⁹ : n31✝ = n30✝ % 2 f✝¹⁴⁸ : n32✝ < 4294967296 f✝¹⁴⁷ : n32✝ = V.shl n30✝ 1 f✝¹⁴⁶ : n33✝ < 4294967296 f✝¹⁴⁵ : n33✝ = V.xor (V.shr n29✝ 1) (V.add (V.shl n29✝ 1) (V.shr n30✝ 31)) f✝¹⁴⁴ : n34✝ < 4294967296 f✝¹⁴³ : n34✝ = V.xor (V.add (V.shl n29✝ 31) (V.shr n30✝ 1)) n32✝ f✝¹⁴² : n35✝ < 4294967296 f✝¹⁴¹ : n35✝ = n34✝  ....                                                    (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) %                                                           18446744073709551616 ^^^                                                         (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) /                                                           2) /                                                       2) %                                                 18446744073709551616 ^^^                                               (2 *                                                       (2 *                                                             (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) %                                                           18446744073709551616 ^^^                                                         (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) /                                                           2) %                                                     18446744073709551616 ^^^                                                   (2 *                                                           (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) %                                                         18446744073709551616 ^^^                                                       (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                           w + 4294967296 * w✝²) /                                                         2) /                                                     2) /                                                 2) %                                           18446744073709551616 ^^^                                         (2 *                                                 (2 *                                                       (2 *                                                             (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) %                                                           18446744073709551616 ^^^                                                         (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) /                                                           2) %                                                     18446744073709551616 ^^^                                                   (2 *                                                           (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) %                                                         18446744073709551616 ^^^                                                       (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                           w + 4294967296 * w✝²) /                                                         2) /                                                     2) %                                               18446744073709551616 ^^^                                             (2 *                                                     (2 *                                                           (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) %                                                         18446744073709551616 ^^^                                                       (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                           w + 4294967296 * w✝²) /                                                         2) %                                                   18446744073709551616 ^^^                                                 (2 *                                                         (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                           w + 4294967296 * w✝²) %                                                       18446744073709551616 ^^^                                                     (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                         w + 4294967296 * w✝²) /                                                       2) /                                                   2) /                                               2) /                                           2) /                                       2) %                                 18446744073709551616 ^^^                               (2 *                                       (2 *                                             (2 *                                                   (2 *                                                         (2 *                                                               (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                                 w + 4294967296 * w✝²) %                                                             18446744073709551616 ^^^                                                           (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) /                                                             2) %                                                       18446744073709551616 ^^^                                                     (2 *                                                             (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) %                                                           18446744073709551616 ^^^                                                         (⋯ ^^^ ⋯) / ⋯) /                                                       ⋯) %                                                 ⋯ ^^^                                               ⋯) %                                           ⋯ ^^^                                         ⋯) %                                     ⋯ ^^^                                   ⋯) /                                 ⋯) /                             ⋯ %                           ⋯ =                         ⋯ ∨                       ⋯ ⊢ False
+note 1249019 steps 315 paths 1 omega 62: not excluded, 10 conditionals left
+note 1249019 steps 315 paths 1 omega 62: the leaf said: leaf at end of path 1 open: contract_refute: no premise against the tests of the path
+note 1249151 steps 329 paths 1 omega 64: open branch at 131166, time 23, facts 23
+note 1249152 steps 329 paths 1 omega 64: head of a loop at 131128: names for 4 registers
+note 1249271 steps 343 paths 1 omega 66: open branch at 131166, time 24, facts 24
+note 1249273 steps 343 paths 1 omega 66: head of a loop at 131128: names for 4 registers
+note 1249393 steps 357 paths 1 omega 68: open branch at 131166, time 25, facts 25
+note 1249394 steps 357 paths 1 omega 68: head of a loop at 131128: names for 4 registers
+note 1249515 steps 371 paths 1 omega 70: open branch at 131166, time 26, facts 26
+note 1249516 steps 371 paths 1 omega 70: head of a loop at 131128: names for 4 registers
+note 1249636 steps 385 paths 1 omega 72: open branch at 131166, time 27, facts 27
+note 1249637 steps 385 paths 1 omega 72: head of a loop at 131128: names for 4 registers
+note 1249757 steps 399 paths 1 omega 74: open branch at 131166, time 28, facts 28
+note 1249759 steps 399 paths 1 omega 74: head of a loop at 131128: names for 4 registers
+note 1249881 steps 413 paths 1 omega 76: open branch at 131166, time 29, facts 29
+note 1249883 steps 413 paths 1 omega 76: head of a loop at 131128: names for 4 registers
+note 1250007 steps 427 paths 1 omega 78: open branch at 131166, time 30, facts 30
+note 1250008 steps 427 paths 1 omega 78: head of a loop at 131128: names for 4 registers
+note 1250132 steps 441 paths 1 omega 80: open branch at 131166, time 31, facts 31
+note 1250133 steps 441 paths 1 omega 80: head of a loop at 131128: names for 4 registers
+note 1250255 steps 455 paths 1 omega 82: open branch at 131166, time 32, facts 32
+note 1250257 steps 455 paths 1 omega 82: head of a loop at 131128: names for 4 registers
+note 1250257 steps 455 paths 1 omega 82: ask the premises at the head 131128
+note 1250257 steps 455 paths 1 omega 82: end of a path at 131128, facts 33, names 131, for a contradiction
+note 1250265 leaf: start, 1 goals
+note 1250301 leaf: unfolded once, 1 goals
+note 1250456 leaf: unfolded, 1 goals
+note 1250457 rounds: 131 names, 1 inputs
+note 1251221 rounds: 200 words with values
+note 1251224 rounds: a match, depth 5
+note 1251227 rounds: proved and replaced
+note 1251231 rounds: a match, depth 9
+note 1251233 rounds: proved and replaced
+note 1251237 rounds: a match, depth 10
+note 1251240 rounds: proved and replaced
+note 1251244 rounds: a match, depth 10
+note 1251246 rounds: proved and replaced
+note 1251250 rounds: a match, depth 8
+note 1251251 rounds: not proved
+note 1251254 rounds: a match, depth 9
+note 1251257 rounds: proved and replaced
+note 1251321 rounds: named V.shr n2✝ 1
+note 1251324 rounds: named V.shr n5✝ 1
+note 1251326 rounds: named V.add (V.shl n2✝ 31) (V.shr n1✝ 1)
+note 1251329 rounds: named V.add (V.shl n2✝ 1) (V.shr n1✝ 31)
+note 1251332 rounds: 5 replaced, 5 words named
+note 1251332 rounds: named V.add (V.shl n5✝ 31) (V.shr n6✝ 1)
+note 1251332 leaf: rounds done, 1 goals
+note 1257366 refute: left v0✝ : BitVec 64 s✝ : Machine.RiscV.State n1✝ n2✝ n3✝ n4✝ n5✝ n6✝ n7✝ n8✝ n9✝ n10✝ n11✝ n12✝ n13✝ n14✝ n15✝ n16✝ n17✝ n18✝ n19✝ n20✝ n21✝ n22✝ n23✝ n24✝ n25✝ n26✝ n27✝ n28✝ n29✝ n30✝ n31✝ n32✝ n33✝ n34✝ n35✝ n36✝ n37✝ n38✝ n39✝ n40✝ n41✝ n42✝ n43✝ n44✝ n45✝ n46✝ n47✝ n48✝ n49✝ n50✝ n51✝ n52✝ n53✝ n54✝ n55✝ n56✝ n57✝ n58✝ n59✝ n60✝ n61✝ n62✝ n63✝ n64✝ n65✝ n66✝ n67✝ n68✝ n69✝ n70✝ n71✝ n72✝ n73✝ n74✝ n75✝ n76✝ n77✝ n78✝ n79✝ n80✝ n81✝ n82✝ n83✝ n84✝ n85✝ n86✝ n87✝ n88✝ n89✝ n90✝ n91✝ n92✝ n93✝ n94✝ n95✝ n96✝ n97✝ n98✝ n99✝ n100✝ n101✝ n102✝ n103✝ n104✝ n105✝ n106✝ n107✝ n108✝ n109✝ n110✝ n111✝ n112✝ n113✝ n114✝ n115✝ n116✝ n117✝ n118✝ n119✝ n120✝ n121✝ n122✝ n123✝ n124✝ n125✝ n126✝ n127✝ n128✝ n129✝ n130✝ n131✝ :   Nat f✝³⁰⁰ : n1✝ < 4294967296 f✝²⁹⁹ : n1✝ = v0✝.toNat % 4294967296 f✝²⁹⁸ : n2✝ < 4294967296 f✝²⁹⁷ : n2✝ = v0✝.toNat / 4294967296 f✝²⁹⁶ : n3✝ < 4294967296 f✝²⁹⁵ : n3✝ = n1✝ % 2 f✝²⁹⁴ : n4✝ < 4294967296 f✝²⁹³ : n4✝ = V.shl n1✝ 1 f✝²⁹² : n5✝ < 4294967296 f✝²⁹¹ : n5✝ = V.xor (V.shr n2✝ 1) (V.add (V.shl n2✝ 1) (V.shr n1✝ 31)) f✝²⁹⁰ : n6✝ < 4294967296 f✝²⁸⁹ : n6✝ = V.xor (V.add (V.shl n2✝ 31) (V.shr n1✝ 1)) n4✝ f✝²⁸⁸ : n7✝ < 4294967296 f✝²⁸⁷ : n7✝ = n6✝ % 2 f✝²⁸⁶ : n8✝ < 4294967296 f✝²⁸⁵ : n8✝ = V.shl n6✝ 1 f✝²⁸⁴ : n9✝ < 4294967296 f✝²⁸³ : n9✝ = V.xor (V.shr n5✝ 1) (V.add (V.shl n5✝ 1) (V.shr n6✝ 31)) f✝²⁸² : n10✝ < 4294967296 f✝²⁸¹ : n10✝ = V.xor (V.add (V.shl n5✝ 31) (V.shr n6✝ 1)) n8✝ f✝²⁸⁰ : n11✝ < 4294967296 f✝²⁷⁹ : n11✝ = n10✝ % 2 f✝²⁷⁸ : n12✝ < 4294967296 f✝²⁷⁷ : n12✝ = V.shl n10✝ 1 f✝²⁷⁶ : n13✝ < 4294967296 f✝²⁷⁵ : n13✝ = V.xor (V.shr n9✝ 1) (V.add (V.shl n9✝ 1) (V.shr n10✝ 31)) f✝²⁷⁴ : n14✝ < 4294967296 f✝²⁷³ : n14✝ = V.xor (V.add (V.shl n9✝ 31) (V.shr n10✝ 1)) n12✝ f✝²⁷² : n15✝ < 4294967296 f✝²⁷¹ : n15✝ = n14✝ % 2 f✝²⁷⁰ : n16✝ < 4294967296 f✝²⁶⁹ : n16✝ = V.shl n14✝ 1 f✝²⁶⁸ : n17✝ < 4294967296 f✝²⁶⁷ : n17✝ = V.xor (V.shr n13✝ 1) (V.add (V.shl n13✝ 1) (V.shr n14✝ 31)) f✝²⁶⁶ : n18✝ < 4294967296 f✝²⁶⁵ : n18✝ = V.xor (V.add (V.shl n13✝ 31) (V.shr n14✝ 1)) n16✝ f✝²⁶⁴ : n19✝ < 4294967296 f✝²⁶³ : n19✝ = n18✝ % 2 f✝²⁶² : n20✝ < 4294967296 f✝²⁶¹ : n20✝ = V.shl n18✝ 1 f✝²⁶⁰ : n21✝ < 4294967296 f✝²⁵⁹ : n21✝ = V.xor (V.shr n17✝ 1) (V.add (V.shl n17✝ 1) (V.shr n18✝ 31)) f✝²⁵⁸ : n22✝ < 4294967296 f✝²⁵⁷ : n22✝ = V.xor (V.add (V.shl n17✝ 31) (V.shr n18✝ 1)) n20✝ f✝²⁵⁶ : n23✝ < 4294967296 f✝²⁵⁵ : n23✝ = n22✝ % 2 f✝²⁵⁴ : n24✝ < 4294967296 f✝²⁵³ : n24✝ = V.shl n22✝ 1 f✝²⁵² : n25✝ < 4294967296 f✝²⁵¹ : n25✝ = V.xor (V.shr n21✝ 1) (V.add (V.shl n21✝ 1) (V.shr n22✝ 31)) f✝²⁵⁰ : n26✝ < 4294967296 f✝²⁴⁹ : n26✝ = V.xor (V.add (V.shl n21✝ 31) (V.shr n22✝ 1)) n24✝ f✝²⁴⁸ : n27✝ < 4294967296 f✝²⁴⁷ : n27✝ = n26✝ % 2 f✝²⁴⁶ : n28✝ < 4294967296 f✝²⁴⁵ : n28✝ = V.shl n26✝ 1 f✝²⁴⁴ : n29✝ < 4294967296 f✝²⁴³ : n29✝ = V.xor (V.shr n25✝ 1) (V.add (V.shl n25✝ 1) (V.shr n26✝ 31)) f✝²⁴² : n30✝ < 4294967296 f✝²⁴¹ : n30✝ = V.xor (V.add (V.shl n25✝ 31) (V.shr n26✝ 1)) n28✝ f✝²⁴⁰ : n31✝ < 4294967296 f✝²³⁹ : n31✝ = n30✝ % 2 f✝²³⁸ : n32✝ < 4294967296 f✝²³⁷ : n32✝ = V.shl n30✝ 1 f✝²³⁶  ....                                                    (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) %                                                           18446744073709551616 ^^^                                                         (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) /                                                           2) /                                                       2) %                                                 18446744073709551616 ^^^                                               (2 *                                                       (2 *                                                             (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) %                                                           18446744073709551616 ^^^                                                         (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) /                                                           2) %                                                     18446744073709551616 ^^^                                                   (2 *                                                           (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) %                                                         18446744073709551616 ^^^                                                       (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                           w + 4294967296 * w✝²) /                                                         2) /                                                     2) /                                                 2) %                                           18446744073709551616 ^^^                                         (2 *                                                 (2 *                                                       (2 *                                                             (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) %                                                           18446744073709551616 ^^^                                                         (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) /                                                           2) %                                                     18446744073709551616 ^^^                                                   (2 *                                                           (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) %                                                         18446744073709551616 ^^^                                                       (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                           w + 4294967296 * w✝²) /                                                         2) /                                                     2) %                                               18446744073709551616 ^^^                                             (2 *                                                     (2 *                                                           (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                             w + 4294967296 * w✝²) %                                                         18446744073709551616 ^^^                                                       (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                           w + 4294967296 * w✝²) /                                                         2) %                                                   18446744073709551616 ^^^                                                 (2 *                                                         (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                           w + 4294967296 * w✝²) %                                                       18446744073709551616 ^^^                                                     (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                         w + 4294967296 * w✝²) /                                                       2) /                                                   2) /                                               2) /                                           2) /                                       2) %                                 18446744073709551616 ^^^                               (2 *                                       (2 *                                             (2 *                                                   (2 *                                                         (2 *                                                               (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                                 w + 4294967296 * w✝²) %                                                             18446744073709551616 ^^^                                                           (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) /                                                             2) %                                                       18446744073709551616 ^^^                                                     (2 *                                                             (2 * (n6✝ + 4294967296 * n5✝) % 18446744073709551616 ^^^                                                               w + 4294967296 * w✝²) %                                                           18446744073709551616 ^^^                                                         (⋯ ^^^ ⋯) / ⋯) /                                                       ⋯) %                                                 ⋯ ^^^                                               ⋯) %                                           ⋯ ^^^                                         ⋯) %                                     ⋯ ^^^                                   ⋯) /                                 ⋯) /                             ⋯ %                           ⋯ =                         ⋯ ∨                       ⋯ ⊢ False
+note 1257372 steps 455 paths 1 omega 82: not excluded, 10 conditionals left
+note 1257372 steps 455 paths 1 omega 82: the leaf said: leaf at end of path 1 open: contract_refute: no premise against the tests of the path
+note 1257494 steps 469 paths 1 omega 84: open branch at 131166, time 33, facts 33
+note 1257495 steps 469 paths 1 omega 84: head of a loop at 131128: names for 4 registers
+note 1257614 steps 483 paths 1 omega 86: open branch at 131166, time 34, facts 34
+note 1257615 steps 483 paths 1 omega 86: head of a loop at 131128: names for 4 registers
+note 1257733 steps 497 paths 1 omega 88: open branch at 131166, time 35, facts 35
+note 1257735 steps 497 paths 1 omega 88: head of a loop at 131128: names for 4 registers
+note 1257854 steps 511 paths 1 omega 90: open branch at 131166, time 36, facts 36
+note 1257855 steps 511 paths 1 omega 90: head of a loop at 131128: names for 4 registers
+note 1257974 steps 525 paths 1 omega 92: open branch at 131166, time 37, facts 37
+note 1257976 steps 525 paths 1 omega 92: head of a loop at 131128: names for 4 registers
+note 1258096 steps 539 paths 1 omega 94: open branch at 131166, time 38, facts 38
+note 1258098 steps 539 paths 1 omega 94: head of a loop at 131128: names for 4 registers
+note 1258216 steps 553 paths 1 omega 96: open branch at 131166, time 39, facts 39
+note 1258218 steps 553 paths 1 omega 96: head of a loop at 131128: names for 4 registers
+note 1258338 steps 567 paths 1 omega 98: open branch at 131166, time 40, facts 40
+note 1258339 steps 567 paths 1 omega 98: head of a loop at 131128: names for 4 registers
+note 1258461 steps 581 paths 1 omega 100: open branch at 131166, time 41, facts 41
+note 1258463 steps 581 paths 1 omega 100: head of a loop at 131128: names for 4 registers
+note 1258583 steps 595 paths 1 omega 102: open branch at 131166, time 42, facts 42
+note 1258585 steps 595 paths 1 omega 102: head of a loop at 131128: names for 4 registers
+note 1258586 steps 595 paths 1 omega 102: ask the premises at the head 131128
+note 1258586 steps 595 paths 1 omega 102: end of a path at 131128, facts 43, names 171, for a contradiction
+note 1258595 leaf: start, 1 goals
+note 1258640 leaf: unfolded once, 1 goals
+note 1258827 leaf: unfolded, 1 goals
+note 1258828 rounds: 171 names, 1 inputs
+note 1259747 rounds: 200 words with values
+note 1259750 rounds: a match, depth 5
+note 1259754 rounds: proved and replaced
+note 1259759 rounds: a match, depth 12
+note 1259790 rounds: the match said: 2 * (n1✝ + 4294967296 * n2✝) % 18446744073709551616 ^^^ (n1✝ + 4294967296 * n2✝) / 2 = n6✝ + 4294967296 * n5✝ omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  h ≥ 0
+  g ≥ 0
+  f ≥ 0
+  f + 4294967296*g - h ≥ 1
+  0 ≤ e ≤ 4294967295
+  0 ≤ d ≤ 4294967295
+  0 ≤ c ≤ 4294967295
+
+note 1259791 rounds: not proved
+note 1259845 rounds: 1 replaced, 0 words named
+note 1259848 leaf: rounds done, 1 goals
