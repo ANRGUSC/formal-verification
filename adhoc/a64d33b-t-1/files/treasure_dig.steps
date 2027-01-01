@@ -1,0 +1,2038 @@
+8, nodes 8, facts 1
+332761 tt: nodes done
+tt: bits 8, nodes 13, facts 2
+332777 tt: nodes done
+332781 value 3 256 =   match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 8 12 0).getD []) with   | some x => x.snd   | none => 256
+tt: bits 0, nodes 3, facts 0
+332785 tt: nodes done
+332788 value 1 256 =   match     List.find? (fun x => x.fst == 1)       ((treasure_dig.F B0 9 12 ([B1b0, B1b1, B1b2].getD x1.toNat 0#8).toNat).getD []) with   | some x => x.sn
+tt: number match
+  List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 ([B1b0, B1b1, B1b2].getD x1.toNat 0#8).toNat).getD []) with
+| some x => x.snd
+| none => 256
+tt: number match
+  List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 ([B1b0, B1b1, B1b2].getD x1.toNat 0#8).toNat).getD []) with
+| some x => x.snd
+| none => 256
+tt: number match
+  List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 ([B1b0, B1b1, B1b2].getD x1.toNat 0#8).toNat).getD []) with
+| some x => x.snd
+| none => 256
+open: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+x1 u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝³ : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+right✝² : x1.toNat < 3
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+h : [B1b0, B1b1, B1b2].getD x1.toNat 0#8 = 0#8
+m : Nat
+right✝ : B0.length = 36
+⊢ 256 =
+    match
+      List.find? (fun x => x.fst == 1)
+        ((treasure_dig.F B0 9 12 ([B1b0, B1b1, B1b2].getD x1.toNat 0#8).toNat).getD []) with
+    | some x => x.snd
+    | none => 256
+tt: number B0.length
+tt: bits 10, nodes 8, facts 1
+332852 tt: nodes done
+tt: too many input bits: BitVec.toNat a1
+tt: bits 10, nodes 8, facts 1
+332856 tt: nodes done
+split on #[B1b0, B1b1, B1b2, x1]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+x1 u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝³ : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+right✝² : x1.toNat < 3
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+h : [B1b0, B1b1, B1b2].getD x1.toNat 0#8 = 0#8
+m : Nat
+right✝ : B0.length = 36
+⊢ 256 =
+    match
+      List.find? (fun x => x.fst == 1)
+        ((treasure_dig.F B0 9 12 ([B1b0, B1b1, B1b2].getD x1.toNat 0#8).toNat).getD []) with
+    | some x => x.snd
+    | none => 256
+open: case right.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝² : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+l✝ : List (Nat × Nat)
+n : Nat
+k : BitVec 32
+l : List (Nat × Nat)
+p0 : B0.length = 4 * k.toNat
+p1 : 1 ≤ k.toNat
+p2 : k.toNat ≤ 12
+hsame : List.find? (fun x => x.fst == 1) l = List.find? (fun x => x.fst == 1) l✝
+fl : Flags
+right✝ : B0.length = 8
+m : Nat
+hanswer0 : List.find? (fun x => x.fst == 1) l✝ = List.find? (fun x => x.fst == 1) l
+hbnd : 1 ≤ BitVec.toNat ([B1b0, B1b1, B1b2].getD 0 0#8)
+h✝³ : ¬([B1b0, B1b1, B1b2].getD 0 0#8).toNat = 0
+h✝² : ¬([B1b0, B1b1, B1b2].getD 0 0#8).toNat ≥ k.toNat
+h : B0.getD (BitVec.setWidth 64 ([B1b0, B1b1, B1b2].getD 0 0#8) <<< 2).toNat 0#8 = 1#8
+h✝¹ : ¬([B1b0, B1b1, B1b2].getD 0 0#8).toNat = 0
+h✝ : ¬([B1b0, B1b1, B1b2].getD 0 0#8).toNat ≥ 2
+hl✝¹ :
+  ((treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          k.toNat n
+          ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun a =>
+      (treasure_dig.F
+            [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+              B0.getD 7 0#8]
+            k.toNat n
+            ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+                (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+        fun b =>
+        some
+          (a ++
+            (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+                ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+              b)) =
+    some l
+hl✝ :
+  Arm64.Prove.Below 268435468
+    (∀ (k : BitVec 32) (l_1 : List (Nat × Nat)),
+      treasure_dig.F
+            [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+              B0.getD 7 0#8]
+            k.toNat n ([B1b0, B1b1, B1b2].getD (0#32).toNat 0#8).toNat =
+          some l_1 →
+        B0.length = 4 * k.toNat →
+          1 ≤ k.toNat →
+            k.toNat ≤ 12 →
+              List.find? (fun x => x.fst == 1) l_1 = List.find? (fun x => x.fst == 1) l →
+                ∀ (fl : Flags),
+                  Arm64.Prove.WP E [(b, 8192), (a0, B0.length), (a1, 3)]
+                    (Arm64.Prove.regs a0 (u1 ++ k) a1 (u3 ++ 0#32) r4 r5 r6 r7 (2#64)
+                      (BitVec.setWidth 64 ([B1b0, B1b1, B1b2].getD (0#32).toNat 0#8)) r10 r11 r12 r13 r14 r15 r16 r17
+                      r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+                    (268435468#64) fl
+                    [Arm64.Prove.Mm.base fS, Arm64.Prove.Mm.base fun j => B0.getD j 0#8,
+                      Arm64.Prove.Mm.base fun j => [B1b0, B1b1, B1b2].getD j 0#8]
+                    (Arm64.Prove.Post image
+                      { params := [Param.region false, Param.int 4 false, Param.region false, Param.int 4 false],
+                        result := some (4, false), stack := 8192 }
+                      { pre := treasure_dig.pre, post := treasure_dig.post } [2#64, BitVec.setWidth 64 0#32]
+                      [[B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8,
+                          B0.getD 6 0#8, B0.getD 7 0#8],
+                        [B1b0, B1b1, B1b2]]
+                      (Arm64.Prove.regs a0 (u1 ++ 2#32) a1 (u3 ++ 0#32) r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16
+                        r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)))
+hl :
+  ((treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 m
+          ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun a =>
+      (treasure_dig.F
+            [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+              B0.getD 7 0#8]
+            2 m
+            ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+                (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+        fun b =>
+        some
+          (a ++
+            (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+                ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+              b)) =
+    some l✝
+⊢ BitVec.toNat (B0.getD ((BitVec.setWidth 64 B1b0 <<< 2).toNat + 1) 0#8) =
+    match
+      List.find? (fun x => x.fst == 1)
+        ((treasure_dig.F
+              [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                B0.getD 7 0#8]
+              2 12 (BitVec.toNat B1b0)).getD
+          []) with
+    | some x => x.snd
+    | none => 256
+tt: equation ((treasure_dig.F
+        [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+          B0.getD 7 0#8]
+        2 m
+        ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+            (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+    fun a =>
+    (treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 m
+          ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun b =>
+      some
+        (a ++
+          (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                      B0.getD 7 0#8].getD
+                  (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+              ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                      B0.getD 7 0#8].getD
+                  (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+            b)) =
+  some l✝
+tt: bits 2, nodes 7, facts 1
+332942 tt: nodes done
+tt: bits 2, nodes 6, facts 1
+332945 tt: nodes done
+tt: bits 2, nodes 11, facts 2
+332950 tt: nodes done
+tt: bits 2, nodes 10, facts 2
+332953 tt: nodes done
+tt: equation ((treasure_dig.F
+        [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+          B0.getD 7 0#8]
+        k.toNat n
+        ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+            (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+    fun a =>
+    (treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          k.toNat n
+          ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun b =>
+      some
+        (a ++
+          (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                      B0.getD 7 0#8].getD
+                  (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+              ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                      B0.getD 7 0#8].getD
+                  (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+            b)) =
+  some l
+tt: bits 2, nodes 15, facts 3
+332958 tt: nodes done
+tt: bits 2, nodes 14, facts 3
+tt: bits 12, nodes 20, facts 6
+332961 tt: nodes done
+332962 tt: nodes done
+tt: bits 12, nodes 20, facts 6
+332967 tt: nodes done
+tt: bits 2, nodes 19, facts 4
+332969 tt: nodes done
+tt: bits 10, nodes 24, facts 5
+332976 tt: nodes done
+332982 value 2 256 =   match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 ([B1b0, B1b1, B1b2].getD 0 0#8).toNat).getD []) with   | some x => x.snd   | none => 256
+tt: number match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 (BitVec.toNat B1b0)).getD []) with
+| some x => x.snd
+| none => 256
+tt: number match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 (BitVec.toNat B1b0)).getD []) with
+| some x => x.snd
+| none => 256
+tt: number match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 (BitVec.toNat B1b0)).getD []) with
+| some x => x.snd
+| none => 256
+open: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝² : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+m : Nat
+right✝ : B0.length = 36
+h : [B1b0, B1b1, B1b2].getD 0 0#8 = 0#8
+⊢ 256 =
+    match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 (BitVec.toNat B1b0)).getD []) with
+    | some x => x.snd
+    | none => 256
+tt: bits 8, nodes 6, facts 0
+333035 tt: nodes done
+tt: number B0.length
+tt: too many input bits: BitVec.toNat a1
+tt: too many input bits: BitVec.toNat a0
+split on #[B1b0]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝² : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+m : Nat
+right✝ : B0.length = 36
+h : [B1b0, B1b1, B1b2].getD 0 0#8 = 0#8
+⊢ 256 =
+    match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 (BitVec.toNat B1b0)).getD []) with
+    | some x => x.snd
+    | none => 256
+split on #[B1b0]: case right.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝² : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+l✝ : List (Nat × Nat)
+n : Nat
+k : BitVec 32
+l : List (Nat × Nat)
+p0 : B0.length = 4 * k.toNat
+p1 : 1 ≤ k.toNat
+p2 : k.toNat ≤ 12
+hsame : List.find? (fun x => x.fst == 1) l = List.find? (fun x => x.fst == 1) l✝
+fl : Flags
+right✝ : B0.length = 8
+m : Nat
+hanswer0 : List.find? (fun x => x.fst == 1) l✝ = List.find? (fun x => x.fst == 1) l
+hbnd : 1 ≤ BitVec.toNat ([B1b0, B1b1, B1b2].getD 0 0#8)
+h✝³ : ¬([B1b0, B1b1, B1b2].getD 0 0#8).toNat = 0
+h✝² : ¬([B1b0, B1b1, B1b2].getD 0 0#8).toNat ≥ k.toNat
+h : B0.getD (BitVec.setWidth 64 ([B1b0, B1b1, B1b2].getD 0 0#8) <<< 2).toNat 0#8 = 1#8
+h✝¹ : ¬([B1b0, B1b1, B1b2].getD 0 0#8).toNat = 0
+h✝ : ¬([B1b0, B1b1, B1b2].getD 0 0#8).toNat ≥ 2
+hl✝¹ :
+  ((treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          k.toNat n
+          ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun a =>
+      (treasure_dig.F
+            [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+              B0.getD 7 0#8]
+            k.toNat n
+            ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+                (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+        fun b =>
+        some
+          (a ++
+            (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+                ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+              b)) =
+    some l
+hl✝ :
+  Arm64.Prove.Below 268435468
+    (∀ (k : BitVec 32) (l_1 : List (Nat × Nat)),
+      treasure_dig.F
+            [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+              B0.getD 7 0#8]
+            k.toNat n ([B1b0, B1b1, B1b2].getD (0#32).toNat 0#8).toNat =
+          some l_1 →
+        B0.length = 4 * k.toNat →
+          1 ≤ k.toNat →
+            k.toNat ≤ 12 →
+              List.find? (fun x => x.fst == 1) l_1 = List.find? (fun x => x.fst == 1) l →
+                ∀ (fl : Flags),
+                  Arm64.Prove.WP E [(b, 8192), (a0, B0.length), (a1, 3)]
+                    (Arm64.Prove.regs a0 (u1 ++ k) a1 (u3 ++ 0#32) r4 r5 r6 r7 (2#64)
+                      (BitVec.setWidth 64 ([B1b0, B1b1, B1b2].getD (0#32).toNat 0#8)) r10 r11 r12 r13 r14 r15 r16 r17
+                      r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+                    (268435468#64) fl
+                    [Arm64.Prove.Mm.base fS, Arm64.Prove.Mm.base fun j => B0.getD j 0#8,
+                      Arm64.Prove.Mm.base fun j => [B1b0, B1b1, B1b2].getD j 0#8]
+                    (Arm64.Prove.Post image
+                      { params := [Param.region false, Param.int 4 false, Param.region false, Param.int 4 false],
+                        result := some (4, false), stack := 8192 }
+                      { pre := treasure_dig.pre, post := treasure_dig.post } [2#64, BitVec.setWidth 64 0#32]
+                      [[B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8,
+                          B0.getD 6 0#8, B0.getD 7 0#8],
+                        [B1b0, B1b1, B1b2]]
+                      (Arm64.Prove.regs a0 (u1 ++ 2#32) a1 (u3 ++ 0#32) r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16
+                        r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)))
+hl :
+  ((treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 m
+          ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun a =>
+      (treasure_dig.F
+            [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+              B0.getD 7 0#8]
+            2 m
+            ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+                (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+        fun b =>
+        some
+          (a ++
+            (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+                ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([B1b0, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+              b)) =
+    some l✝
+⊢ BitVec.toNat (B0.getD ((BitVec.setWidth 64 B1b0 <<< 2).toNat + 1) 0#8) =
+    match
+      List.find? (fun x => x.fst == 1)
+        ((treasure_dig.F
+              [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                B0.getD 7 0#8]
+              2 12 (BitVec.toNat B1b0)).getD
+          []) with
+    | some x => x.snd
+    | none => 256
+tt: bits 8, nodes 5, facts 0
+333096 tt: nodes done
+tt: bits 8, nodes 4, facts 0
+333097 tt: nodes done
+tt: bits 8, nodes 5, facts 0
+333122 tt: nodes done
+tt: bits 8, nodes 4, facts 0
+333123 tt: nodes done
+tt: bits 8, nodes 9, facts 1
+333133 tt: nodes done
+tt: bits 8, nodes 8, facts 1
+333134 tt: nodes done
+tt: bits 8, nodes 9, facts 1
+333140 tt: nodes done
+tt: bits 8, nodes 8, facts 1
+333141 tt: nodes done
+tt: bits 8, nodes 13, facts 2
+333150 tt: nodes done
+333155 value 3 256 =   match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 0).getD []) with   | some x => x.snd   | none => 256
+tt: bits 0, nodes 3, facts 0
+333158 tt: nodes done
+333165 value 2 256 =   match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 ([B1b0, B1b1, B1b2].getD 1 0#8).toNat).getD []) with   | some x => x.snd   | none => 256
+tt: number match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 (BitVec.toNat B1b1)).getD []) with
+| some x => x.snd
+| none => 256
+tt: number match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 (BitVec.toNat B1b1)).getD []) with
+| some x => x.snd
+| none => 256
+tt: number match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 (BitVec.toNat B1b1)).getD []) with
+| some x => x.snd
+| none => 256
+open: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝² : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+m : Nat
+right✝ : B0.length = 36
+h : [B1b0, B1b1, B1b2].getD 1 0#8 = 0#8
+⊢ 256 =
+    match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 (BitVec.toNat B1b1)).getD []) with
+    | some x => x.snd
+    | none => 256
+tt: bits 8, nodes 6, facts 0
+333221 tt: nodes done
+tt: number B0.length
+tt: too many input bits: BitVec.toNat a1
+tt: too many input bits: BitVec.toNat a0
+tt: bits 12, nodes 28, facts 8
+333228 tt: nodes done
+333236 value 2 BitVec.toNat (B0.getD 5 0#8) =   match     List.find? (fun x => x.fst == 1)       ((treasure_dig.F             [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.
+tt: number match
+  List.find? (fun x => x.fst == 1)
+    ((treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 12 1).getD
+      []) with
+| some x => x.snd
+| none => 256
+tt: number match
+  List.find? (fun x => x.fst == 1)
+    ((treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 12 1).getD
+      []) with
+| some x => x.snd
+| none => 256
+split on #[B1b1]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝² : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+m : Nat
+right✝ : B0.length = 36
+h : [B1b0, B1b1, B1b2].getD 1 0#8 = 0#8
+⊢ 256 =
+    match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 (BitVec.toNat B1b1)).getD []) with
+    | some x => x.snd
+    | none => 256
+tt: number match
+  List.find? (fun x => x.fst == 1)
+    ((treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 12 1).getD
+      []) with
+| some x => x.snd
+| none => 256
+tt: bits 8, nodes 5, facts 0
+333276 tt: nodes done
+tt: bits 8, nodes 4, facts 0
+333277 tt: nodes done
+tt: bits 8, nodes 9, facts 1
+333312 tt: nodes done
+tt: bits 8, nodes 8, facts 1
+333313 tt: nodes done
+tt: bits 8, nodes 13, facts 2
+333328 tt: nodes done
+333333 value 3 256 =   match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 0).getD []) with   | some x => x.snd   | none => 256
+tt: bits 0, nodes 3, facts 0
+333337 tt: nodes done
+333341 value 2 256 =   match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 ([B1b0, B1b1, B1b2].getD 2 0#8).toNat).getD []) with   | some x => x.snd   | none => 256
+tt: number match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 (BitVec.toNat B1b2)).getD []) with
+| some x => x.snd
+| none => 256
+tt: number match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 (BitVec.toNat B1b2)).getD []) with
+| some x => x.snd
+| none => 256
+tt: number match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 (BitVec.toNat B1b2)).getD []) with
+| some x => x.snd
+| none => 256
+open: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isFalse.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝² : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+m : Nat
+right✝ : B0.length = 36
+h : [B1b0, B1b1, B1b2].getD 2 0#8 = 0#8
+⊢ 256 =
+    match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 (BitVec.toNat B1b2)).getD []) with
+    | some x => x.snd
+    | none => 256
+tt: bits 8, nodes 6, facts 0
+333394 tt: nodes done
+tt: number B0.length
+tt: too many input bits: BitVec.toNat a1
+tt: too many input bits: BitVec.toNat a0
+open: case right.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝² : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+l✝ : List (Nat × Nat)
+n : Nat
+k : BitVec 32
+l : List (Nat × Nat)
+p0 : B0.length = 4 * k.toNat
+p1 : 1 ≤ k.toNat
+p2 : k.toNat ≤ 12
+hsame : List.find? (fun x => x.fst == 1) l = List.find? (fun x => x.fst == 1) l✝
+fl : Flags
+right✝ : B0.length = 8
+m : Nat
+hanswer0 : List.find? (fun x => x.fst == 1) l✝ = List.find? (fun x => x.fst == 1) l
+hbnd : 1 ≤ BitVec.toNat ([1#8, B1b1, B1b2].getD 0 0#8)
+h✝³ : ¬([1#8, B1b1, B1b2].getD 0 0#8).toNat = 0
+h✝² : ¬([1#8, B1b1, B1b2].getD 0 0#8).toNat ≥ k.toNat
+h : B0.getD (BitVec.setWidth 64 ([1#8, B1b1, B1b2].getD 0 0#8) <<< 2).toNat 0#8 = 1#8
+h✝¹ : ¬([1#8, B1b1, B1b2].getD 0 0#8).toNat = 0
+h✝ : ¬([1#8, B1b1, B1b2].getD 0 0#8).toNat ≥ 2
+hl✝¹ :
+  ((treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          k.toNat n
+          ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun a =>
+      (treasure_dig.F
+            [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+              B0.getD 7 0#8]
+            k.toNat n
+            ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+                (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+        fun b =>
+        some
+          (a ++
+            (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+                ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+              b)) =
+    some l
+hl✝ :
+  Arm64.Prove.Below 268435468
+    (∀ (k : BitVec 32) (l_1 : List (Nat × Nat)),
+      treasure_dig.F
+            [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+              B0.getD 7 0#8]
+            k.toNat n ([1#8, B1b1, B1b2].getD (0#32).toNat 0#8).toNat =
+          some l_1 →
+        B0.length = 4 * k.toNat →
+          1 ≤ k.toNat →
+            k.toNat ≤ 12 →
+              List.find? (fun x => x.fst == 1) l_1 = List.find? (fun x => x.fst == 1) l →
+                ∀ (fl : Flags),
+                  Arm64.Prove.WP E [(b, 8192), (a0, B0.length), (a1, 3)]
+                    (Arm64.Prove.regs a0 (u1 ++ k) a1 (u3 ++ 0#32) r4 r5 r6 r7 (2#64)
+                      (BitVec.setWidth 64 ([1#8, B1b1, B1b2].getD (0#32).toNat 0#8)) r10 r11 r12 r13 r14 r15 r16 r17 r18
+                      r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+                    (268435468#64) fl
+                    [Arm64.Prove.Mm.base fS, Arm64.Prove.Mm.base fun j => B0.getD j 0#8,
+                      Arm64.Prove.Mm.base fun j => [1#8, B1b1, B1b2].getD j 0#8]
+                    (Arm64.Prove.Post image
+                      { params := [Param.region false, Param.int 4 false, Param.region false, Param.int 4 false],
+                        result := some (4, false), stack := 8192 }
+                      { pre := treasure_dig.pre, post := treasure_dig.post } [2#64, BitVec.setWidth 64 0#32]
+                      [[B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8,
+                          B0.getD 6 0#8, B0.getD 7 0#8],
+                        [1#8, B1b1, B1b2]]
+                      (Arm64.Prove.regs a0 (u1 ++ 2#32) a1 (u3 ++ 0#32) r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16
+                        r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)))
+hl :
+  ((treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 m
+          ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun a =>
+      (treasure_dig.F
+            [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+              B0.getD 7 0#8]
+            2 m
+            ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+                (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+        fun b =>
+        some
+          (a ++
+            (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+                ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+              b)) =
+    some l✝
+⊢ BitVec.toNat (B0.getD 5 0#8) =
+    match
+      List.find? (fun x => x.fst == 1)
+        ((treasure_dig.F
+              [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                B0.getD 7 0#8]
+              2 12 1).getD
+          []) with
+    | some x => x.snd
+    | none => 256
+split on #[B1b2]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isFalse.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝² : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+m : Nat
+right✝ : B0.length = 36
+h : [B1b0, B1b1, B1b2].getD 2 0#8 = 0#8
+⊢ 256 =
+    match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 (BitVec.toNat B1b2)).getD []) with
+    | some x => x.snd
+    | none => 256
+tt: equation ((treasure_dig.F
+        [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+          B0.getD 7 0#8]
+        2 m
+        ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+            (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+    fun a =>
+    (treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 m
+          ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun b =>
+      some
+        (a ++
+          (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                      B0.getD 7 0#8].getD
+                  (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+              ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                      B0.getD 7 0#8].getD
+                  (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+            b)) =
+  some l✝
+tt: bits 8, nodes 5, facts 0
+333448 tt: nodes done
+tt: bits 8, nodes 4, facts 0
+333449 tt: nodes done
+tt: equation ((treasure_dig.F
+        [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+          B0.getD 7 0#8]
+        k.toNat n
+        ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+            (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+    fun a =>
+    (treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          k.toNat n
+          ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun b =>
+      some
+        (a ++
+          (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                      B0.getD 7 0#8].getD
+                  (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+              ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                      B0.getD 7 0#8].getD
+                  (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+            b)) =
+  some l
+tt: bits 12, nodes 23, facts 7
+333458 tt: nodes done
+tt: bits 12, nodes 23, facts 7
+333463 tt: nodes done
+tt: bits 8, nodes 9, facts 1
+333484 tt: nodes done
+tt: bits 8, nodes 8, facts 1
+333485 tt: nodes done
+tt: bits 8, nodes 13, facts 2
+333501 tt: nodes done
+333505 value 3 256 =   match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 9 12 0).getD []) with   | some x => x.snd   | none => 256
+tt: bits 0, nodes 3, facts 0
+333509 tt: nodes done
+333512 value 1 256 =   match     List.find? (fun x => x.fst == 1)       ((treasure_dig.F B0 10 12 ([B1b0, B1b1, B1b2].getD x1.toNat 0#8).toNat).getD []) with   | some x => x.s
+tt: number match
+  List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 ([B1b0, B1b1, B1b2].getD x1.toNat 0#8).toNat).getD []) with
+| some x => x.snd
+| none => 256
+tt: number match
+  List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 ([B1b0, B1b1, B1b2].getD x1.toNat 0#8).toNat).getD []) with
+| some x => x.snd
+| none => 256
+tt: number match
+  List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 ([B1b0, B1b1, B1b2].getD x1.toNat 0#8).toNat).getD []) with
+| some x => x.snd
+| none => 256
+open: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+x1 u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝³ : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+right✝² : x1.toNat < 3
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+h : [B1b0, B1b1, B1b2].getD x1.toNat 0#8 = 0#8
+m : Nat
+right✝ : B0.length = 40
+⊢ 256 =
+    match
+      List.find? (fun x => x.fst == 1)
+        ((treasure_dig.F B0 10 12 ([B1b0, B1b1, B1b2].getD x1.toNat 0#8).toNat).getD []) with
+    | some x => x.snd
+    | none => 256
+split on #[B1b1, B1b2, k, b, a0, a1, u1, u3, r4, r5, r6, r7, r10, r11, r12, r13, r14, r15, r16, r17, r18, r19, r20, r21, r22, r23, r24, r25, r26, r27, r28, r29, r32, r8, r9]: case right.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝² : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+l✝ : List (Nat × Nat)
+n : Nat
+k : BitVec 32
+l : List (Nat × Nat)
+p0 : B0.length = 4 * k.toNat
+p1 : 1 ≤ k.toNat
+p2 : k.toNat ≤ 12
+hsame : List.find? (fun x => x.fst == 1) l = List.find? (fun x => x.fst == 1) l✝
+fl : Flags
+right✝ : B0.length = 8
+m : Nat
+hanswer0 : List.find? (fun x => x.fst == 1) l✝ = List.find? (fun x => x.fst == 1) l
+hbnd : 1 ≤ BitVec.toNat ([1#8, B1b1, B1b2].getD 0 0#8)
+h✝³ : ¬([1#8, B1b1, B1b2].getD 0 0#8).toNat = 0
+h✝² : ¬([1#8, B1b1, B1b2].getD 0 0#8).toNat ≥ k.toNat
+h : B0.getD (BitVec.setWidth 64 ([1#8, B1b1, B1b2].getD 0 0#8) <<< 2).toNat 0#8 = 1#8
+h✝¹ : ¬([1#8, B1b1, B1b2].getD 0 0#8).toNat = 0
+h✝ : ¬([1#8, B1b1, B1b2].getD 0 0#8).toNat ≥ 2
+hl✝¹ :
+  ((treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          k.toNat n
+          ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun a =>
+      (treasure_dig.F
+            [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+              B0.getD 7 0#8]
+            k.toNat n
+            ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+                (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+        fun b =>
+        some
+          (a ++
+            (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+                ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+              b)) =
+    some l
+hl✝ :
+  Arm64.Prove.Below 268435468
+    (∀ (k : BitVec 32) (l_1 : List (Nat × Nat)),
+      treasure_dig.F
+            [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+              B0.getD 7 0#8]
+            k.toNat n ([1#8, B1b1, B1b2].getD (0#32).toNat 0#8).toNat =
+          some l_1 →
+        B0.length = 4 * k.toNat →
+          1 ≤ k.toNat →
+            k.toNat ≤ 12 →
+              List.find? (fun x => x.fst == 1) l_1 = List.find? (fun x => x.fst == 1) l →
+                ∀ (fl : Flags),
+                  Arm64.Prove.WP E [(b, 8192), (a0, B0.length), (a1, 3)]
+                    (Arm64.Prove.regs a0 (u1 ++ k) a1 (u3 ++ 0#32) r4 r5 r6 r7 (2#64)
+                      (BitVec.setWidth 64 ([1#8, B1b1, B1b2].getD (0#32).toNat 0#8)) r10 r11 r12 r13 r14 r15 r16 r17 r18
+                      r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+                    (268435468#64) fl
+                    [Arm64.Prove.Mm.base fS, Arm64.Prove.Mm.base fun j => B0.getD j 0#8,
+                      Arm64.Prove.Mm.base fun j => [1#8, B1b1, B1b2].getD j 0#8]
+                    (Arm64.Prove.Post image
+                      { params := [Param.region false, Param.int 4 false, Param.region false, Param.int 4 false],
+                        result := some (4, false), stack := 8192 }
+                      { pre := treasure_dig.pre, post := treasure_dig.post } [2#64, BitVec.setWidth 64 0#32]
+                      [[B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8,
+                          B0.getD 6 0#8, B0.getD 7 0#8],
+                        [1#8, B1b1, B1b2]]
+                      (Arm64.Prove.regs a0 (u1 ++ 2#32) a1 (u3 ++ 0#32) r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16
+                        r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)))
+hl :
+  ((treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 m
+          ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun a =>
+      (treasure_dig.F
+            [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+              B0.getD 7 0#8]
+            2 m
+            ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+                (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+        fun b =>
+        some
+          (a ++
+            (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+                ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+              b)) =
+    some l✝
+⊢ BitVec.toNat (B0.getD 5 0#8) =
+    match
+      List.find? (fun x => x.fst == 1)
+        ((treasure_dig.F
+              [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                B0.getD 7 0#8]
+              2 12 1).getD
+          []) with
+    | some x => x.snd
+    | none => 256
+tt: number B0.length
+tt: bits 10, nodes 8, facts 1
+333587 tt: nodes done
+tt: too many input bits: BitVec.toNat a1
+tt: bits 10, nodes 8, facts 1
+333593 tt: nodes done
+tt: bits 4, nodes 9, facts 2
+333627 tt: nodes done
+tt: bits 4, nodes 8, facts 2
+333630 tt: nodes done
+split on #[B1b0, B1b1, B1b2, x1]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+x1 u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝³ : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+right✝² : x1.toNat < 3
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+h : [B1b0, B1b1, B1b2].getD x1.toNat 0#8 = 0#8
+m : Nat
+right✝ : B0.length = 40
+⊢ 256 =
+    match
+      List.find? (fun x => x.fst == 1)
+        ((treasure_dig.F B0 10 12 ([B1b0, B1b1, B1b2].getD x1.toNat 0#8).toNat).getD []) with
+    | some x => x.snd
+    | none => 256
+tt: bits 4, nodes 13, facts 3
+333648 tt: nodes done
+tt: bits 4, nodes 12, facts 3
+333651 tt: nodes done
+tt: bits 2, nodes 7, facts 1
+333682 tt: nodes done
+tt: bits 2, nodes 6, facts 1
+333685 tt: nodes done
+tt: bits 2, nodes 11, facts 2
+333690 tt: nodes done
+tt: bits 2, nodes 10, facts 2
+333693 tt: nodes done
+tt: bits 2, nodes 15, facts 3
+333698 tt: nodes done
+tt: bits 2, nodes 14, facts 3
+333701 tt: nodes done
+tt: bits 2, nodes 19, facts 4
+333709 tt: nodes done
+tt: bits 10, nodes 24, facts 5
+333715 tt: nodes done
+tt: bits 4, nodes 17, facts 4
+333717 tt: nodes done
+tt: bits 4, nodes 16, facts 4
+333721 tt: nodes done
+333721 value 2 256 =   match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 ([B1b0, B1b1, B1b2].getD 0 0#8).toNat).getD []) with   | some x => x.snd   | none => 25
+tt: number match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 (BitVec.toNat B1b0)).getD []) with
+| some x => x.snd
+| none => 256
+tt: number match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 (BitVec.toNat B1b0)).getD []) with
+| some x => x.snd
+| none => 256
+tt: number match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 (BitVec.toNat B1b0)).getD []) with
+| some x => x.snd
+| none => 256
+tt: bits 4, nodes 21, facts 5
+333738 tt: nodes done
+tt: bits 4, nodes 20, facts 5
+333741 tt: nodes done
+tt: bits 4, nodes 25, facts 6
+333757 tt: nodes done
+tt: bits 4, nodes 24, facts 6
+333761 tt: nodes done
+open: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝² : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+m : Nat
+right✝ : B0.length = 40
+h : [B1b0, B1b1, B1b2].getD 0 0#8 = 0#8
+⊢ 256 =
+    match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 (BitVec.toNat B1b0)).getD []) with
+    | some x => x.snd
+    | none => 256
+tt: bits 8, nodes 6, facts 0
+333775 tt: nodes done
+tt: number B0.length
+tt: too many input bits: BitVec.toNat a1
+tt: too many input bits: BitVec.toNat a0
+tt: bits 4, nodes 29, facts 7
+333778 tt: nodes done
+tt: bits 4, nodes 28, facts 7
+333782 tt: nodes done
+tt: bits 4, nodes 33, facts 8
+333799 tt: nodes done
+tt: bits 4, nodes 32, facts 8
+333803 tt: nodes done
+split on #[B1b0]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝² : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+m : Nat
+right✝ : B0.length = 40
+h : [B1b0, B1b1, B1b2].getD 0 0#8 = 0#8
+⊢ 256 =
+    match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 (BitVec.toNat B1b0)).getD []) with
+    | some x => x.snd
+    | none => 256
+tt: bits 4, nodes 37, facts 9
+333821 tt: nodes done
+tt: bits 4, nodes 36, facts 9
+333825 tt: nodes done
+tt: bits 8, nodes 5, facts 0
+333829 tt: nodes done
+tt: bits 8, nodes 4, facts 0
+333829 tt: nodes done
+tt: bits 4, nodes 41, facts 10
+333842 tt: nodes done
+tt: bits 4, nodes 40, facts 10
+333846 tt: nodes done
+tt: bits 4, nodes 45, facts 11
+tt: bits 8, nodes 9, facts 1
+333864 tt: nodes done
+333864 tt: nodes done
+tt: bits 8, nodes 8, facts 1
+333866 tt: nodes done
+tt: bits 4, nodes 44, facts 11
+333869 tt: nodes done
+tt: bits 8, nodes 13, facts 2
+333881 tt: nodes done
+tt: bits 4, nodes 49, facts 12
+333886 tt: nodes done
+333885 value 3 256 =   match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 0).getD []) with   | some x => x.snd   | none => 256
+tt: bits 0, nodes 3, facts 0
+333889 tt: nodes done
+tt: bits 4, nodes 48, facts 12
+333891 tt: nodes done
+333896 value 2 256 =   match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 ([B1b0, B1b1, B1b2].getD 1 0#8).toNat).getD []) with   | some x => x.snd   | none => 25
+tt: number match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 (BitVec.toNat B1b1)).getD []) with
+| some x => x.snd
+| none => 256
+tt: number match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 (BitVec.toNat B1b1)).getD []) with
+| some x => x.snd
+| none => 256
+tt: number match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 (BitVec.toNat B1b1)).getD []) with
+| some x => x.snd
+| none => 256
+tt: bits 4, nodes 53, facts 13
+333909 tt: nodes done
+tt: bits 4, nodes 52, facts 13
+333914 tt: nodes done
+tt: bits 12, nodes 71, facts 19
+333936 tt: nodes done
+333942 value 3 BitVec.toNat (B0.getD 5 0#8) =   match     List.find? (fun x => x.fst == 1)       ((treasure_dig.F             [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.
+open: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝² : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+m : Nat
+right✝ : B0.length = 40
+h : [B1b0, B1b1, B1b2].getD 1 0#8 = 0#8
+⊢ 256 =
+    match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 (BitVec.toNat B1b1)).getD []) with
+    | some x => x.snd
+    | none => 256
+tt: bits 8, nodes 6, facts 0
+333951 tt: nodes done
+tt: number B0.length
+tt: too many input bits: BitVec.toNat a1
+tt: too many input bits: BitVec.toNat a0
+tt: number match
+  List.find? (fun x => x.fst == 1)
+    ((treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 12 1).getD
+      []) with
+| some x => x.snd
+| none => 256
+tt: number match
+  List.find? (fun x => x.fst == 1)
+    ((treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 12 1).getD
+      []) with
+| some x => x.snd
+| none => 256
+tt: number match
+  List.find? (fun x => x.fst == 1)
+    ((treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 12 1).getD
+      []) with
+| some x => x.snd
+| none => 256
+split on #[B1b1]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝² : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+m : Nat
+right✝ : B0.length = 40
+h : [B1b0, B1b1, B1b2].getD 1 0#8 = 0#8
+⊢ 256 =
+    match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 (BitVec.toNat B1b1)).getD []) with
+    | some x => x.snd
+    | none => 256
+tt: bits 8, nodes 5, facts 0
+334006 tt: nodes done
+tt: bits 8, nodes 4, facts 0
+334007 tt: nodes done
+tt: bits 8, nodes 9, facts 1
+334041 tt: nodes done
+tt: bits 8, nodes 8, facts 1
+334043 tt: nodes done
+tt: bits 8, nodes 13, facts 2
+334058 tt: nodes done
+334063 value 3 256 =   match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 0).getD []) with   | some x => x.snd   | none => 256
+tt: bits 0, nodes 3, facts 0
+334066 tt: nodes done
+334070 value 2 256 =   match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 ([B1b0, B1b1, B1b2].getD 2 0#8).toNat).getD []) with   | some x => x.snd   | none => 25
+tt: number match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 (BitVec.toNat B1b2)).getD []) with
+| some x => x.snd
+| none => 256
+tt: number match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 (BitVec.toNat B1b2)).getD []) with
+| some x => x.snd
+| none => 256
+tt: number match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 (BitVec.toNat B1b2)).getD []) with
+| some x => x.snd
+| none => 256
+open: case right.isTrue.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝² : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+l✝ : List (Nat × Nat)
+n : Nat
+l : List (Nat × Nat)
+hsame : List.find? (fun x => x.fst == 1) l = List.find? (fun x => x.fst == 1) l✝
+fl : Flags
+right✝ : B0.length = 8
+m : Nat
+hanswer0 : List.find? (fun x => x.fst == 1) l✝ = List.find? (fun x => x.fst == 1) l
+hbnd : 1 ≤ BitVec.toNat ([1#8, B1b1, B1b2].getD 0 0#8)
+h✝³ : ¬([1#8, B1b1, B1b2].getD 0 0#8).toNat = 0
+h : B0.getD (BitVec.setWidth 64 ([1#8, B1b1, B1b2].getD 0 0#8) <<< 2).toNat 0#8 = 1#8
+h✝² : ¬([1#8, B1b1, B1b2].getD 0 0#8).toNat = 0
+h✝¹ : ¬([1#8, B1b1, B1b2].getD 0 0#8).toNat ≥ 2
+hl✝¹ :
+  Arm64.Prove.Below 268435468
+    (∀ (k : BitVec 32) (l_1 : List (Nat × Nat)),
+      treasure_dig.F
+            [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+              B0.getD 7 0#8]
+            k.toNat n ([1#8, B1b1, B1b2].getD (0#32).toNat 0#8).toNat =
+          some l_1 →
+        B0.length = 4 * k.toNat →
+          1 ≤ k.toNat →
+            k.toNat ≤ 12 →
+              List.find? (fun x => x.fst == 1) l_1 = List.find? (fun x => x.fst == 1) l →
+                ∀ (fl : Flags),
+                  Arm64.Prove.WP E [(b, 8192), (a0, B0.length), (a1, 3)]
+                    (Arm64.Prove.regs a0 (u1 ++ k) a1 (u3 ++ 0#32) r4 r5 r6 r7 (2#64)
+                      (BitVec.setWidth 64 ([1#8, B1b1, B1b2].getD (0#32).toNat 0#8)) r10 r11 r12 r13 r14 r15 r16 r17 r18
+                      r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+                    (268435468#64) fl
+                    [Arm64.Prove.Mm.base fS, Arm64.Prove.Mm.base fun j => B0.getD j 0#8,
+                      Arm64.Prove.Mm.base fun j => [1#8, B1b1, B1b2].getD j 0#8]
+                    (Arm64.Prove.Post image
+                      { params := [Param.region false, Param.int 4 false, Param.region false, Param.int 4 false],
+                        result := some (4, false), stack := 8192 }
+                      { pre := treasure_dig.pre, post := treasure_dig.post } [2#64, BitVec.setWidth 64 0#32]
+                      [[B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8,
+                          B0.getD 6 0#8, B0.getD 7 0#8],
+                        [1#8, B1b1, B1b2]]
+                      (Arm64.Prove.regs a0 (u1 ++ 2#32) a1 (u3 ++ 0#32) r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16
+                        r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)))
+hl✝ :
+  ((treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 m
+          ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun a =>
+      (treasure_dig.F
+            [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+              B0.getD 7 0#8]
+            2 m
+            ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+                (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+        fun b =>
+        some
+          (a ++
+            (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+                ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+              b)) =
+    some l✝
+p0 : B0.length = 8
+h✝ : ¬([1#8, B1b1, B1b2].getD 0 0#8).toNat ≥ 2
+hl :
+  ((treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 n
+          ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun a =>
+      (treasure_dig.F
+            [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+              B0.getD 7 0#8]
+            2 n
+            ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+                (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+        fun b =>
+        some
+          (a ++
+            (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+                ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+              b)) =
+    some l
+⊢ BitVec.toNat (B0.getD 5 0#8) =
+    match
+      List.find? (fun x => x.fst == 1)
+        ((treasure_dig.F
+              [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                B0.getD 7 0#8]
+              2 12 1).getD
+          []) with
+    | some x => x.snd
+    | none => 256
+tt: equation ((treasure_dig.F
+        [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+          B0.getD 7 0#8]
+        2 n
+        ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+            (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+    fun a =>
+    (treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 n
+          ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun b =>
+      some
+        (a ++
+          (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                      B0.getD 7 0#8].getD
+                  (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+              ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                      B0.getD 7 0#8].getD
+                  (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+            b)) =
+  some l
+tt: bits 8, nodes 16, facts 5
+334127 tt: nodes done
+open: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isFalse.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝² : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+m : Nat
+right✝ : B0.length = 40
+h : [B1b0, B1b1, B1b2].getD 2 0#8 = 0#8
+⊢ 256 =
+    match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 (BitVec.toNat B1b2)).getD []) with
+    | some x => x.snd
+    | none => 256
+tt: number B0.length
+tt: bits 8, nodes 6, facts 0
+334130 tt: nodes done
+tt: number B0.length
+tt: too many input bits: BitVec.toNat a1
+tt: too many input bits: BitVec.toNat a0
+tt: equation ((treasure_dig.F
+        [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+          B0.getD 7 0#8]
+        2 m
+        ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+            (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+    fun a =>
+    (treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 m
+          ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun b =>
+      some
+        (a ++
+          (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                      B0.getD 7 0#8].getD
+                  (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+              ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                      B0.getD 7 0#8].getD
+                  (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+            b)) =
+  some l✝
+split on #[B1b2]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isFalse.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝² : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+m : Nat
+right✝ : B0.length = 40
+h : [B1b0, B1b1, B1b2].getD 2 0#8 = 0#8
+⊢ 256 =
+    match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 (BitVec.toNat B1b2)).getD []) with
+    | some x => x.snd
+    | none => 256
+tt: bits 8, nodes 5, facts 0
+334185 tt: nodes done
+tt: bits 8, nodes 4, facts 0
+334186 tt: nodes done
+tt: equation ((treasure_dig.F
+        [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+          B0.getD 7 0#8]
+        2 n
+        ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+            (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+    fun a =>
+    (treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 n
+          ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun b =>
+      some
+        (a ++
+          (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                      B0.getD 7 0#8].getD
+                  (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+              ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                      B0.getD 7 0#8].getD
+                  (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+            b)) =
+  some l
+tt: bits 8, nodes 16, facts 5
+334192 tt: nodes done
+tt: number B0.length
+tt: equation ((treasure_dig.F
+        [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+          B0.getD 7 0#8]
+        2 m
+        ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+            (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+    fun a =>
+    (treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 m
+          ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun b =>
+      some
+        (a ++
+          (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                      B0.getD 7 0#8].getD
+                  (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+              ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                      B0.getD 7 0#8].getD
+                  (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+            b)) =
+  some l✝
+tt: bits 8, nodes 9, facts 1
+334222 tt: nodes done
+tt: bits 8, nodes 8, facts 1
+334223 tt: nodes done
+tt: bits 8, nodes 13, facts 2
+334238 tt: nodes done
+334243 value 3 256 =   match List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 10 12 0).getD []) with   | some x => x.snd   | none => 256
+tt: bits 0, nodes 3, facts 0
+334246 tt: nodes done
+334249 value 1 256 =   match     List.find? (fun x => x.fst == 1)       ((treasure_dig.F B0 11 12 ([B1b0, B1b1, B1b2].getD x1.toNat 0#8).toNat).getD []) with   | some x => x.s
+tt: number match
+  List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 11 12 ([B1b0, B1b1, B1b2].getD x1.toNat 0#8).toNat).getD []) with
+| some x => x.snd
+| none => 256
+tt: number match
+  List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 11 12 ([B1b0, B1b1, B1b2].getD x1.toNat 0#8).toNat).getD []) with
+| some x => x.snd
+| none => 256
+tt: number match
+  List.find? (fun x => x.fst == 1) ((treasure_dig.F B0 11 12 ([B1b0, B1b1, B1b2].getD x1.toNat 0#8).toNat).getD []) with
+| some x => x.snd
+| none => 256
+open: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+x1 u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝³ : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+right✝² : x1.toNat < 3
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+h : [B1b0, B1b1, B1b2].getD x1.toNat 0#8 = 0#8
+m : Nat
+right✝ : B0.length = 44
+⊢ 256 =
+    match
+      List.find? (fun x => x.fst == 1)
+        ((treasure_dig.F B0 11 12 ([B1b0, B1b1, B1b2].getD x1.toNat 0#8).toNat).getD []) with
+    | some x => x.snd
+    | none => 256
+tt: number B0.length
+tt: bits 10, nodes 8, facts 1
+334315 tt: nodes done
+tt: too many input bits: BitVec.toNat a1
+tt: bits 10, nodes 8, facts 1
+334319 tt: nodes done
+walk 268435468: #[] #[] not solved: case right.isTrue.isTrue.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝² : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+l✝ : List (Nat × Nat)
+n : Nat
+l : List (Nat × Nat)
+hsame : List.find? (fun x => x.fst == 1) l = List.find? (fun x => x.fst == 1) l✝
+fl : Flags
+right✝ : B0.length = 8
+m : Nat
+hanswer0 : List.find? (fun x => x.fst == 1) l✝ = List.find? (fun x => x.fst == 1) l
+hbnd : 1 ≤ BitVec.toNat ([1#8, B1b1, B1b2].getD 0 0#8)
+h✝³ : ¬([1#8, B1b1, B1b2].getD 0 0#8).toNat = 0
+h : B0.getD (BitVec.setWidth 64 ([1#8, B1b1, B1b2].getD 0 0#8) <<< 2).toNat 0#8 = 1#8
+h✝² : ¬([1#8, B1b1, B1b2].getD 0 0#8).toNat = 0
+h✝¹ : ¬([1#8, B1b1, B1b2].getD 0 0#8).toNat ≥ 2
+hl✝¹ :
+  Arm64.Prove.Below 268435468
+    (∀ (k : BitVec 32) (l_1 : List (Nat × Nat)),
+      treasure_dig.F
+            [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+              B0.getD 7 0#8]
+            k.toNat n ([1#8, B1b1, B1b2].getD (0#32).toNat 0#8).toNat =
+          some l_1 →
+        B0.length = 4 * k.toNat →
+          1 ≤ k.toNat →
+            k.toNat ≤ 12 →
+              List.find? (fun x => x.fst == 1) l_1 = List.find? (fun x => x.fst == 1) l →
+                ∀ (fl : Flags),
+                  Arm64.Prove.WP E [(b, 8192), (a0, B0.length), (a1, 3)]
+                    (Arm64.Prove.regs a0 (u1 ++ k) a1 (u3 ++ 0#32) r4 r5 r6 r7 (2#64)
+                      (BitVec.setWidth 64 ([1#8, B1b1, B1b2].getD (0#32).toNat 0#8)) r10 r11 r12 r13 r14 r15 r16 r17 r18
+                      r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)
+                    (268435468#64) fl
+                    [Arm64.Prove.Mm.base fS, Arm64.Prove.Mm.base fun j => B0.getD j 0#8,
+                      Arm64.Prove.Mm.base fun j => [1#8, B1b1, B1b2].getD j 0#8]
+                    (Arm64.Prove.Post image
+                      { params := [Param.region false, Param.int 4 false, Param.region false, Param.int 4 false],
+                        result := some (4, false), stack := 8192 }
+                      { pre := treasure_dig.pre, post := treasure_dig.post } [2#64, BitVec.setWidth 64 0#32]
+                      [[B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8,
+                          B0.getD 6 0#8, B0.getD 7 0#8],
+                        [1#8, B1b1, B1b2]]
+                      (Arm64.Prove.regs a0 (u1 ++ 2#32) a1 (u3 ++ 0#32) r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16
+                        r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 E.stop (b + 8192#64) r32)))
+hl✝ :
+  ((treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 m
+          ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun a =>
+      (treasure_dig.F
+            [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+              B0.getD 7 0#8]
+            2 m
+            ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+                (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+        fun b =>
+        some
+          (a ++
+            (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+                ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+              b)) =
+    some l✝
+p0 : B0.length = 8
+h✝ : ¬([1#8, B1b1, B1b2].getD 0 0#8).toNat ≥ 2
+hl :
+  ((treasure_dig.F
+          [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+            B0.getD 7 0#8]
+          2 n
+          ([B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+              (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+      fun a =>
+      (treasure_dig.F
+            [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+              B0.getD 7 0#8]
+            2 n
+            ([B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8, B0.getD 7 0#8].getD
+                (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat).bind
+        fun b =>
+        some
+          (a ++
+            (([B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat,
+                ([B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                        B0.getD 7 0#8].getD
+                    (4 * ([1#8, B1b1, B1b2].getD 0 0#8).toNat) 0#8).toNat) ::
+              b)) =
+    some l
+⊢ BitVec.toNat (B0.getD 5 0#8) =
+    match
+      List.find? (fun x => x.fst == 1)
+        ((treasure_dig.F
+              [B0.getD 0 0#8, B0.getD 1 0#8, B0.getD 2 0#8, B0.getD 3 0#8, B0.getD 4 0#8, B0.getD 5 0#8, B0.getD 6 0#8,
+                B0.getD 7 0#8]
+              2 12 1).getD
+          []) with
+    | some x => x.snd
+    | none => 256
+split on #[B1b0, B1b1, B1b2, x1]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue
+b : Word
+E : Arm64.Prove.Env
+r : Reg → Word
+f : Flags
+fS : Nat → Byte
+hb : (BitVec.toNat b + 8192) % 16 = 0
+B0 : List Byte
+a0 a1 : Word
+x1 u1 u3 : BitVec 32
+halign :
+  ∀ (k : Nat),
+    (k % 8 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551608#64 = b + BitVec.ofNat 64 k) ∧
+      (k % 16 = 0 → b + BitVec.ofNat 64 k &&& 18446744073709551600#64 = b + BitVec.ofNat 64 k) ∧
+        BitVec.setWidth 3 (b + BitVec.ofNat 64 k) = BitVec.ofNat 3 k ∧
+          BitVec.setWidth 4 (b + BitVec.ofNat 64 k) = BitVec.ofNat 4 k ∧
+            ∀ (c : Nat),
+              c < 16 → k % 16 &&& c = 0 → b + BitVec.ofNat 64 k ||| BitVec.ofNat 64 c = b + BitVec.ofNat 64 (k + c)
+r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 r15 r16 r17 r18 r19 r20 r21 r22 r23 r24 r25 r26 r27 r28 r29 r30 r31 r32 :
+  Word
+left✝² : ¬a0 = 0#64
+right✝³ : ¬a1 = 0#64
+left✝¹ : BitVec.toNat b + 8192 < 2 ^ 64
+left✝ : BitVec.toNat a0 + B0.length < 2 ^ 64
+right✝² : x1.toNat < 3
+B1b0 B1b1 B1b2 : Byte
+hE : E.Ok image [(b, 8192), (a0, B0.length), (a1, 3)]
+right✝¹ : BitVec.toNat a1 + 3 < 2 ^ 64
+x✝ : Option (List (Nat × Nat))
+h : [B1b0, B1b1, B1b2].getD x1.toNat 0#8 = 0#8
+m : Nat
+right✝ : B0.length = 44
+⊢ 256 =
+    match
+      List.find? (fun x => x.fst == 1)
+        ((treasure_dig.F B0 11 12 ([B1b0, B1b1, B1b2].getD x1.toNat 0#8).toNat).getD []) with
+    | some x => x.snd
+    | none => 256

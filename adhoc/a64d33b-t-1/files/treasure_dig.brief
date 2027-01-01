@@ -1,0 +1,53 @@
+a fact of the precondition is left out
+questions in outs = [B0, [B1b0, B1b1, B1b2]] ∧
+walk 268435468: 1 questions
+split on #[x0, B1b0, B1b1, B1b2, x1]: case right
+split on #[B1b0, B1b1, B1b2, x1]: case right.isTrue
+split on #[B1b0, B1b1, B1b2, x1]: case refine_2.right
+split on #[B1b0]: case right.isTrue.isTrue
+split on #[B1b1]: case right.isTrue.isFalse.isTrue
+split on #[B1b2]: case right.isTrue.isFalse.isFalse.isTrue
+split on #[B1b0]: case refine_2.right.isTrue
+split on #[B1b0, B1b1, B1b2, x1]: case right.isFalse.isTrue
+split on #[B1b0]: case right.isFalse.isTrue.isTrue
+split on #[B1b1]: case right.isFalse.isTrue.isFalse.isTrue
+split on #[B1b2]: case right.isFalse.isTrue.isFalse.isFalse.isTrue
+split on #[B1b0, B1b1, B1b2, x1]: case right.isFalse.isFalse.isTrue
+split on #[B1b0]: case right.isFalse.isFalse.isTrue.isTrue
+split on #[B1b1, B1b2, b, a0, a1, u1, u3, r4, r5, r6, r7, r10, r11, r12, r13, r14, r15, r16, r17, r18, r19, r20, r21, r22, r23, r24, r25, r26, r27, r28, r29, r32, x0, r8, r9]: case refine_2.right.isTrue.isTrue
+split on #[B1b1]: case right.isFalse.isFalse.isTrue.isFalse.isTrue
+split on #[B1b2]: case right.isFalse.isFalse.isTrue.isFalse.isFalse.isTrue
+split on #[B1b0, B1b1, B1b2, x1]: case right.isFalse.isFalse.isFalse.isTrue
+split on #[B1b0]: case right.isFalse.isFalse.isFalse.isTrue.isTrue
+split on #[B1b1]: case right.isFalse.isFalse.isFalse.isTrue.isFalse.isTrue
+split on #[B1b2]: case right.isFalse.isFalse.isFalse.isTrue.isFalse.isFalse.isTrue
+split on #[B1b0, B1b1, B1b2, x1]: case right.isFalse.isFalse.isFalse.isFalse.isTrue
+split on #[B1b0]: case right.isFalse.isFalse.isFalse.isFalse.isTrue.isTrue
+split on #[B1b1]: case right.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isTrue
+split on #[B1b2]: case right.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isFalse.isTrue
+split on #[x0, k]: b : Word
+split on #[B1b0, B1b1, B1b2, x1]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue
+split on #[B1b0]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isTrue
+split on #[B1b1]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isTrue
+split on #[B1b2]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isFalse.isTrue
+split on #[B1b0, B1b1, B1b2, x1]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue
+split on #[B1b0]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isTrue
+split on #[B1b1]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isTrue
+split on #[B1b2]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isFalse.isTrue
+split on #[B1b0, B1b1, B1b2, x1]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue
+split on #[B1b0, B1b1, B1b2, x1]: case right
+split on #[B1b0]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isTrue
+split on #[B1b1]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isTrue
+split on #[B1b2]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isFalse.isTrue
+split on #[B1b0, B1b1, B1b2, x1]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue
+split on #[B1b0]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isTrue
+split on #[B1b0]: case right.isTrue
+split on #[B1b1]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isTrue
+split on #[B1b2]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isFalse.isTrue
+split on #[B1b1, B1b2, k, b, a0, a1, u1, u3, r4, r5, r6, r7, r10, r11, r12, r13, r14, r15, r16, r17, r18, r19, r20, r21, r22, r23, r24, r25, r26, r27, r28, r29, r32, r8, r9]: case right.isTrue.isTrue
+split on #[B1b0, B1b1, B1b2, x1]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue
+split on #[B1b0]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isTrue
+split on #[B1b1]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isTrue
+split on #[B1b2]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue.isFalse.isFalse.isTrue
+walk 268435468: #[] #[] not solved: case right.isTrue.isTrue.isTrue
+split on #[B1b0, B1b1, B1b2, x1]: case right.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isFalse.isTrue

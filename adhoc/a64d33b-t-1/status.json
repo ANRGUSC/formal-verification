@@ -1,0 +1,38 @@
+{
+ "name": "a64d33b-t-1",
+ "tool": "arm2lean",
+ "tool_commit": "e16bfef8d85c54bb9eaf0a6930eac326988f4560",
+ "script": "scratch/links/run.sh",
+ "stage": "script",
+ "args": [
+  "290",
+  "JUDGE=1",
+  "treasure_dig"
+ ],
+ "build": true,
+ "minutes": 15,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 29.4,
+ "lines_total": 1,
+ "output_bytes_total": 134,
+ "memory_limit_mb": 6144,
+ "peak_mb": 283,
+ "cgroup_peak_mb": 352,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 1,
+ "files": [
+  "summary.txt",
+  "treasure_dig.brief",
+  "treasure_dig.judge",
+  "treasure_dig.steps"
+ ],
+ "files_skipped": [],
+ "run_id": 53081421312,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53081421312",
+ "runner_result": "success"
+}

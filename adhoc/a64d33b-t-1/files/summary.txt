@@ -1,0 +1,1 @@
+treasure_dig exit 1 {'label': 'inconclusive', 'cause': 'contract goal not solved', 'seconds': 28.4, 'peak_mb': 1750} wall 29 steps 13
