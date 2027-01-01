@@ -1,0 +1,186 @@
+⚠ [20/30] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:56:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (30 jobs).
+{
+ "id": "echo_count",
+ "elf_sha256": "a343378f511525796f5885ff9aab3aba282451cea51a90a0a3f2265507cb2566",
+ "label": "inconclusive",
+ "cause": "proof by rounds: time limit",
+ "probe": {
+  "cut": 0,
+  "frame": 0,
+  "joined": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 4,
+  "loops": 0,
+  "ms": 683,
+  "named": 16,
+  "omega": 54,
+  "omega_ms": 641,
+  "paths": 17,
+  "steps": 100,
+  "tables": 0,
+  "written": []
+ },
+ "run": null,
+ "rounds": "a loop that depends on data goes on after 63 rounds at pc 131308",
+ "seconds": 130.1
+}
+== build/rounds/echo_count/out/echo_count.probe.log
+note 575364 steps 2 paths 0 omega 2: open branch at 131296, time 1, facts 0
+note 575364 steps 4 paths 0 omega 2: end of a path at 131314, facts 1, names 0
+note 575373 steps 8 paths 1 omega 4: open branch at 131308, time 1, facts 1
+note 575373 steps 8 paths 1 omega 4: plan for the loop at 131300, asked at 131308
+note 575378 steps 12 paths 1 omega 6: open branch at 131308, time 1, facts 1, trial
+note 575384 steps 16 paths 1 omega 8: open branch at 131308, time 1, facts 1, trial
+note 575394 steps 8 paths 1 omega 9: plan none
+note 575402 steps 12 paths 1 omega 11: open branch at 131308, time 1, facts 2
+note 575402 steps 12 paths 1 omega 11: plan for the loop at 131300, asked at 131308
+note 575409 steps 16 paths 1 omega 13: open branch at 131308, time 1, facts 1, trial
+note 575414 steps 20 paths 1 omega 15: open branch at 131308, time 1, facts 1, trial
+note 575421 steps 12 paths 1 omega 16: plan none
+note 575433 steps 16 paths 1 omega 18: open branch at 131308, time 1, facts 3
+note 575433 steps 16 paths 1 omega 18: plan for the loop at 131300, asked at 131308
+note 575440 steps 20 paths 1 omega 20: open branch at 131308, time 1, facts 1, trial
+note 575445 steps 24 paths 1 omega 22: open branch at 131308, time 1, facts 1, trial
+note 575452 steps 16 paths 1 omega 23: plan none
+note 575468 steps 20 paths 1 omega 25: open branch at 131308, time 1, facts 4
+note 575468 steps 20 paths 1 omega 25: plan for the loop at 131300, asked at 131308
+note 575474 steps 24 paths 1 omega 27: open branch at 131308, time 1, facts 1, trial
+note 575480 steps 28 paths 1 omega 29: open branch at 131308, time 1, facts 1, trial
+note 575487 steps 20 paths 1 omega 30: plan none
+note 575506 steps 24 paths 1 omega 32: open branch at 131308, time 1, facts 5
+note 575529 steps 28 paths 1 omega 34: open branch at 131308, time 1, facts 6
+note 575556 steps 32 paths 1 omega 36: open branch at 131308, time 1, facts 7
+note 575588 steps 36 paths 1 omega 38: open branch at 131308, time 1, facts 8
+note 575624 steps 40 paths 1 omega 40: open branch at 131308, time 1, facts 9
+note 575666 steps 44 paths 1 omega 42: open branch at 131308, time 1, facts 10
+note 575711 steps 48 paths 1 omega 44: open branch at 131308, time 1, facts 11
+note 575762 steps 52 paths 1 omega 46: open branch at 131308, time 1, facts 12
+note 575820 steps 56 paths 1 omega 48: open branch at 131308, time 1, facts 13
+note 575883 steps 60 paths 1 omega 50: open branch at 131308, time 1, facts 14
+note 575953 steps 64 paths 1 omega 52: open branch at 131308, time 1, facts 15
+note 576031 steps 68 paths 1 omega 54: open branch at 131308, time 1, facts 16
+note 576114 steps 72 paths 1 omega 56: open branch at 131308, time 1, facts 17
+note 576206 steps 76 paths 1 omega 58: open branch at 131308, time 1, facts 18
+note 576307 steps 80 paths 1 omega 60: open branch at 131308, time 1, facts 19
+note 576417 steps 84 paths 1 omega 62: open branch at 131308, time 1, facts 20
+note 576540 steps 88 paths 1 omega 64: open branch at 131308, time 1, facts 21
+note 576675 steps 92 paths 1 omega 66: open branch at 131308, time 1, facts 22
+note 576818 steps 96 paths 1 omega 68: open branch at 131308, time 1, facts 23
+note 576976 steps 100 paths 1 omega 70: open branch at 131308, time 1, facts 24
+note 577154 steps 104 paths 1 omega 72: open branch at 131308, time 1, facts 25
+note 577339 steps 108 paths 1 omega 74: open branch at 131308, time 1, facts 26
+note 577541 steps 112 paths 1 omega 76: open branch at 131308, time 1, facts 27
+note 577763 steps 116 paths 1 omega 78: open branch at 131308, time 1, facts 28
+note 578006 steps 120 paths 1 omega 80: open branch at 131308, time 1, facts 29
+note 578275 steps 124 paths 1 omega 82: open branch at 131308, time 1, facts 30
+note 578558 steps 128 paths 1 omega 84: open branch at 131308, time 1, facts 31
+note 578867 steps 132 paths 1 omega 86: open branch at 131308, time 1, facts 32
+note 579198 steps 136 paths 1 omega 88: open branch at 131308, time 1, facts 33
+note 579557 steps 140 paths 1 omega 90: open branch at 131308, time 1, facts 34
+note 579947 steps 144 paths 1 omega 92: open branch at 131308, time 1, facts 35
+note 580374 steps 148 paths 1 omega 94: open branch at 131308, time 1, facts 36
+note 580823 steps 152 paths 1 omega 96: open branch at 131308, time 1, facts 37
+note 581305 steps 156 paths 1 omega 98: open branch at 131308, time 1, facts 38
+note 581830 steps 160 paths 1 omega 100: open branch at 131308, time 1, facts 39
+note 582405 steps 164 paths 1 omega 102: open branch at 131308, time 1, facts 40
+note 583007 steps 168 paths 1 omega 104: open branch at 131308, time 1, facts 41
+note 583655 steps 172 paths 1 omega 106: open branch at 131308, time 1, facts 42
+note 584354 steps 176 paths 1 omega 108: open branch at 131308, time 1, facts 43
+note 585088 steps 180 paths 1 omega 110: open branch at 131308, time 1, facts 44
+note 585881 steps 184 paths 1 omega 112: open branch at 131308, time 1, facts 45
+note 586734 steps 188 paths 1 omega 114: open branch at 131308, time 1, facts 46
+note 587633 steps 192 paths 1 omega 116: open branch at 131308, time 1, facts 47
+note 588585 steps 196 paths 1 omega 118: open branch at 131308, time 1, facts 48
+note 589628 steps 200 paths 1 omega 120: open branch at 131308, time 1, facts 49
+note 590719 steps 204 paths 1 omega 122: open branch at 131308, time 1, facts 50
+note 591883 steps 208 paths 1 omega 124: open branch at 131308, time 1, facts 51
+note 593128 steps 212 paths 1 omega 126: open branch at 131308, time 1, facts 52
+note 594444 steps 216 paths 1 omega 128: open branch at 131308, time 1, facts 53
+note 595854 steps 220 paths 1 omega 130: open branch at 131308, time 1, facts 54
+note 597374 steps 224 paths 1 omega 132: open branch at 131308, time 1, facts 55
+note 598969 steps 228 paths 1 omega 134: open branch at 131308, time 1, facts 56
+note 600656 steps 232 paths 1 omega 136: open branch at 131308, time 1, facts 57
+note 602430 steps 236 paths 1 omega 138: open branch at 131308, time 1, facts 58
+note 604334 steps 240 paths 1 omega 140: open branch at 131308, time 1, facts 59
+note 606314 steps 244 paths 1 omega 142: open branch at 131308, time 1, facts 60
+note 608434 steps 248 paths 1 omega 144: open branch at 131308, time 1, facts 61
+note 610666 steps 252 paths 1 omega 146: open branch at 131308, time 1, facts 62
+== build/rounds/echo_count/out/echo_count.rounds.log
+e 53, facts 53
+note 537127 steps 216 paths 1 omega 128: head of a loop at 131300: names for 1 registers
+note 538607 steps 220 paths 1 omega 130: open branch at 131308, time 54, facts 54
+note 538608 steps 220 paths 1 omega 130: head of a loop at 131300: names for 1 registers
+note 540174 steps 224 paths 1 omega 132: open branch at 131308, time 55, facts 55
+note 540175 steps 224 paths 1 omega 132: head of a loop at 131300: names for 1 registers
+note 541818 steps 228 paths 1 omega 134: open branch at 131308, time 56, facts 56
+note 541819 steps 228 paths 1 omega 134: head of a loop at 131300: names for 1 registers
+note 543530 steps 232 paths 1 omega 136: open branch at 131308, time 57, facts 57
+note 543531 steps 232 paths 1 omega 136: head of a loop at 131300: names for 1 registers
+note 543531 steps 232 paths 1 omega 136: ask the premises at the head 131300
+note 543531 steps 232 paths 1 omega 136: end of a path at 131300, facts 58, names 57, for a contradiction
+note 543538 leaf: start, 1 goals
+note 543583 leaf: unfolded once, 1 goals
+note 543674 leaf: unfolded, 1 goals
+note 543674 rounds: 57 names, 3 inputs
+note 544048 rounds: 114 words with values
+note 544050 rounds: a match, depth 9
+note 544052 rounds: proved and replaced
+note 544054 rounds: a match, depth 13
+note 544054 rounds: not proved
+note 544056 rounds: a match, depth 19
+note 544056 rounds: not proved
+note 544058 rounds: a match, depth 25
+note 544059 rounds: not proved
+note 544060 rounds: a match, depth 31
+note 544061 rounds: not proved
+note 544079 rounds: named V.mul v0✝.toNat v1✝.toNat
+note 544079 rounds: 1 replaced, 1 words named
+note 544080 leaf: rounds done, 1 goals
+note 549941 refute: left v0✝ v1✝ v2✝ : BitVec 64 s✝ : Machine.RiscV.State n1✝ n2✝ n3✝ n4✝ n5✝ n6✝ n7✝ n8✝ n9✝ n10✝ n11✝ n12✝ n13✝ n14✝ n15✝ n16✝ n17✝ n18✝ n19✝ n20✝ n21✝ n22✝ n23✝ n24✝ n25✝ n26✝ n27✝ n28✝ n29✝ n30✝ n31✝ n32✝ n33✝ n34✝ n35✝ n36✝ n37✝ n38✝ n39✝ n40✝ n41✝ n42✝ n43✝ n44✝ n45✝ n46✝ n47✝ n48✝ n49✝ n50✝ n51✝ n52✝ n53✝ n54✝ n55✝ n56✝ n57✝ :   Nat f✝¹⁸⁰ : n1✝ < 4294967296 f✝¹⁷⁹ : n1✝ = V.shr (V.mul v0✝.toNat v1✝.toNat) 8 f✝¹⁷⁸ : n2✝ < 4294967296 f✝¹⁷⁷ : n2✝ = V.shr (V.mul n1✝ v1✝.toNat) 8 f✝¹⁷⁶ : n3✝ < 4294967296 f✝¹⁷⁵ : n3✝ = V.shr (V.mul n2✝ v1✝.toNat) 8 f✝¹⁷⁴ : n4✝ < 4294967296 f✝¹⁷³ : n4✝ = V.shr (V.mul n3✝ v1✝.toNat) 8 f✝¹⁷² : n5✝ < 4294967296 f✝¹⁷¹ : n5✝ = V.shr (V.mul n4✝ v1✝.toNat) 8 f✝¹⁷⁰ : n6✝ < 4294967296 f✝¹⁶⁹ : n6✝ = V.shr (V.mul n5✝ v1✝.toNat) 8 f✝¹⁶⁸ : n7✝ < 4294967296 f✝¹⁶⁷ : n7✝ = V.shr (V.mul n6✝ v1✝.toNat) 8 f✝¹⁶⁶ : n8✝ < 4294967296 f✝¹⁶⁵ : n8✝ = V.shr (V.mul n7✝ v1✝.toNat) 8 f✝¹⁶⁴ : n9✝ < 4294967296 f✝¹⁶³ : n9✝ = V.shr (V.mul n8✝ v1✝.toNat) 8 f✝¹⁶² : n10✝ < 4294967296 f✝¹⁶¹ : n10✝ = V.shr (V.mul n9✝ v1✝.toNat) 8 f✝¹⁶⁰ : n11✝ < 4294967296 f✝¹⁵⁹ : n11✝ = V.shr (V.mul n10✝ v1✝.toNat) 8 f✝¹⁵⁸ : n12✝ < 4294967296 f✝¹⁵⁷ : n12✝ = V.shr (V.mul n11✝ v1✝.toNat) 8 f✝¹⁵⁶ : n13✝ < 4294967296 f✝¹⁵⁵ : n13✝ = V.shr (V.mul n12✝ v1✝.toNat) 8 f✝¹⁵⁴ : n14✝ < 4294967296 f✝¹⁵³ : n14✝ = V.shr (V.mul n13✝ v1✝.toNat) 8 f✝¹⁵² : n15✝ < 4294967296 f✝¹⁵¹ : n15✝ = V.shr (V.mul n14✝ v1✝.toNat) 8 f✝¹⁵⁰ : n16✝ < 4294967296 f✝¹⁴⁹ : n16✝ = V.shr (V.mul n15✝ v1✝.toNat) 8 f✝¹⁴⁸ : n17✝ < 4294967296 f✝¹⁴⁷ : n17✝ = V.shr (V.mul n16✝ v1✝.toNat) 8 f✝¹⁴⁶ : n18✝ < 4294967296 f✝¹⁴⁵ : n18✝ = V.shr (V.mul n17✝ v1✝.toNat) 8 f✝¹⁴⁴ : n19✝ < 4294967296 f✝¹⁴³ : n19✝ = V.shr (V.mul n18✝ v1✝.toNat) 8 f✝¹⁴² : n20✝ < 4294967296 f✝¹⁴¹ : n20✝ = V.shr (V.mul n19✝ v1✝.toNat) 8 f✝¹⁴⁰ : n21✝ < 4294967296 f✝¹³⁹ : n21✝ = V.shr (V.mul n20✝ v1✝.toNat) 8 f✝¹³⁸ : n22✝ < 4294967296 f✝¹³⁷ : n22✝ = V.shr (V.mul n21✝ v1✝.toNat) 8 f✝¹³⁶ : n23✝ < 4294967296 f✝¹³⁵ : n23✝ = V.shr (V.mul n22✝ v1✝.toNat) 8 f✝¹³⁴ : n24✝ < 4294967296 f✝¹³³ : n24✝ = V.shr (V.mul n23✝ v1✝.toNat) 8 f✝¹³² : n25✝ < 4294967296 f✝¹³¹ : n25✝ = V.shr (V.mul n24✝ v1✝.toNat) 8 f✝¹³⁰ : n26✝ < 4294967296 f✝¹²⁹ : n26✝ = V.shr (V.mul n25✝ v1✝.toNat) 8 f✝¹²⁸ : n27✝ < 4294967296 f✝¹²⁷ : n27✝ = V.shr (V.mul n26✝ v1✝.toNat) 8 f✝¹²⁶ : n28✝ < 4294967296 f✝¹²⁵ : n28✝ = V.shr (V.mul n27✝ v1✝.toNat) 8 f✝¹²⁴ : n29✝ < 4294967296 f✝¹²³ : n29✝ = V.shr (V.mul n28✝ v1✝.toNat) 8 f✝¹²² : n30✝ < 4294967296 f✝¹²¹ : n30✝ = V.shr (V.mul n29✝ v1✝.toNat) 8 f✝¹²⁰ : n31✝ < 4294967296 f✝¹¹⁹ : n31✝ = V.shr (V.mul n30✝ v1✝.toNat) 8 f✝¹¹⁸ : n32✝ < 4294967296 f✝¹¹⁷ : n32✝ = V.shr (V.mul n31✝ v1✝.toNat) 8 f✝¹¹⁶ : n33✝ < 4294967296 f✝¹¹⁵ : n33✝ = V.shr (V.mul n32✝ v1✝.toNat) 8 f✝¹¹⁴ : n34✝ < 4294967296 f✝¹¹³ : n34✝ = V.shr (V.mul n33✝ v1✝.toNat) 8 f✝¹¹² : n35✝ < 4294967296 f✝¹¹¹ : n35✝ = V.shr (V.mul n34✝ v1✝.toNat) 8 f✝¹¹⁰ : n36✝ < 4294967296 f✝¹⁰⁹ : n36✝ = V.shr (V.mul n35✝ v1✝.toNat) 8 f✝¹⁰⁸ : n37✝ < 4294967296 f✝¹⁰⁷ : n37✝ = V.shr (V.mul n36✝ v1✝.toNat) 8 f✝¹⁰⁶ : n38✝ < 4294967296 f✝¹⁰⁵ : n38✝ = V.shr (V.mul n37✝ v1✝.toNat) 8 f✝¹⁰⁴ : n39✝ < 4294967296 f✝¹⁰³ : n39✝ = V.shr (V.mul n38✝ v1✝.toNat) 8 f✝¹⁰² : n40✝ < 4294967296 f✝¹⁰¹ : n40✝ = V.shr (V.mul n39✝ v1✝.toNat) 8 f✝¹⁰⁰ : n41✝ < 4294967296 f✝⁹⁹ : n41✝ = V.shr (V.mul n40✝ v1✝.toNat) 8 f✝⁹⁸ : n42✝ < 4294967296 f✝⁹⁷ : n42✝ = V.shr (V.mul n41✝ v1✝.toNat) 8 f✝⁹⁶ : n43✝ < 4294967296 f✝⁹⁵ : n43✝ = V.shr (V.mul n42✝ v1✝.toNat) 8 f✝⁹⁴ : n44✝ < 4294967296 f✝⁹³ : n44✝ = V.shr (V.mul n43✝ v1✝.toNat) 8 f✝⁹² : n45✝ < 4294967296 f✝⁹¹ : n45✝ = V.shr (V.mul n44✝ v1✝.toNat) 8 f✝⁹⁰ : n46✝ < 4294967296 f✝⁸⁹ : n46✝ = V.shr (V.mul n45✝ v1✝.toNat) 8 f✝⁸⁸ : n47✝ < 4294967296 f✝⁸⁷ : n47✝ = V.shr (V.mul n46✝ v1✝.toNat) 8 f✝⁸⁶ : n48✝ < 4294967296 f✝⁸⁵ : n48✝ = V.shr (V.mul n47✝ v1✝.toNat) 8 f✝⁸⁴ : n49✝ < 4294967296 f✝⁸³ : n49✝ = V.shr (V.mul n48✝ v1✝.toNat) 8 f✝⁸² : n50✝ < 4294967296 f✝⁸¹ : n50✝ = V.shr (V.mul n49✝ v1✝.toNat) 8 f✝⁸⁰ : n51✝ < 4294967296 f✝⁷⁹ : n51✝ = V.shr (V.mul n50✝ v1✝.toNat) 8 f✝⁷⁸ : n52✝ < 4294967296 f✝⁷⁷ : n52✝ = V.shr (V.mul n51✝ v1✝.toNat) 8 f✝⁷⁶ : n53✝ < 4294967296 f✝⁷⁵ : n53✝ = V.shr (V.mul n52✝ v1✝.toNat) 8 f✝⁷⁴ : n54✝ < 4294967296 f✝⁷³ : n54✝ = V.shr (V.mul n53✝ v1✝.toNat) 8 f✝⁷² : n55✝ < 4294967296 f✝⁷¹ : n55✝ = V.shr (V.mul n54✝ v1✝.toNat) 8 f✝⁷⁰ : n56✝ < 4294967296 f✝⁶⁹ : n56✝ = V.shr (V.mul n55✝ v1✝.toNat) 8 f✝⁶⁸ : n57✝ < 4294967296 f✝⁶⁷ : n57✝ = V.shr (V.mul n56✝ v1✝.toNat) 8 w : Nat hw : w < 4294967296 he : w = V.mul v0✝.toNat v1✝.toNat f✝⁶⁶ : v0✝.toNat < 4294967296 f✝⁶⁵ : v1✝.toNat < 4294967296 f✝⁶⁴ : v2✝.toNat < 4294967296 f✝⁶³ :   v0✝.toNat < v2✝.toNat ∨     decide (w / 256 < v2✝.toNat) = true ∨       decide (w / 256 * v1✝.toNat % 4294967296 / 256 < v2✝.toNat) = true ∨         decide (w / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 < v2✝.toNat) = true ∨           decide                 (w / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 <                   v2✝.toNat) =               true ∨             decide                 (w / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 *                         v1✝.toNat %                       4294967296 /                     256 <                   v2✝.toNat) =               true f✝⁶² : look s✝ 2 % 16 = 0 f✝⁶¹ : look s✝ 2 ≤ s✝.memory.length f✝⁶⁰ : s✝.memory.length ≤ 4294967296 f✝⁵⁹ : ¬V.ltu v0✝.toNat v2✝.toNat f✝⁵⁸ : ¬V.ltu n1✝ v2✝.toNat f✝⁵⁷ : ¬V.ltu n2✝ v2✝.toNat f✝⁵⁶ : ¬V.ltu n3✝ v2✝.toNat f✝⁵⁵ : ¬V.ltu n4✝ v2✝.toNat f✝⁵⁴ : ¬V.ltu n5✝ v2✝.toNat f✝⁵³ : ¬V.ltu n6✝ v2✝.toNat f✝⁵² : ¬V.ltu n7✝ v2✝.toNat f✝⁵¹ : ¬V.ltu n8✝ v2✝.toNat f✝⁵⁰ : ¬V.ltu n9✝ v2✝.toNat f✝⁴⁹ : ¬V.ltu n10✝ v2✝.toNat f✝⁴⁸ : ¬V.ltu n11✝ v2✝.toNat f✝⁴⁷ : ¬V.ltu n12✝ v2✝.toNat f✝⁴⁶ : ¬V.ltu n13✝ v2✝.toNat f✝⁴⁵ : ¬V.ltu n14✝ v2✝.toNat f✝⁴⁴ : ¬V.ltu n15✝ v2✝.toNat f✝⁴³ : ¬V.ltu n16✝ v2✝.toNat f✝⁴² : ¬V.ltu n17✝ v2✝.toNat f✝⁴¹ : ¬V.ltu n18✝ v2✝.toNat f✝⁴⁰ : ¬V.ltu n19✝ v2✝.toNat f✝³⁹ : ¬V.ltu n20✝ v2✝.toNat f✝³⁸ : ¬V.ltu n21✝ v2✝.toNat f✝³⁷ : ¬V.ltu n22✝ v2✝.toNat f✝³⁶ : ¬V.ltu n23✝ v2✝.toNat f✝³⁵ : ¬V.ltu n24✝ v2✝.toNat f✝³⁴ : ¬V.ltu n25✝ v2✝.toNat f✝³³ : ¬V.ltu n26✝ v2✝.toNat f✝³² : ¬V.ltu n27✝ v2✝.toNat f✝³¹ : ¬V.ltu n28✝ v2✝.toNat f✝³⁰ : ¬V.ltu n29✝ v2✝.toNat f✝²⁹ : ¬V.ltu n30✝ v2✝.toNat f✝²⁸ : ¬V.ltu n31✝ v2✝.toNat f✝²⁷ : ¬V.ltu n32✝ v2✝.toNat f✝²⁶ : ¬V.ltu n33✝ v2✝.toNat f✝²⁵ : ¬V.ltu n34✝ v2✝.toNat f✝²⁴ : ¬V.ltu n35✝ v2✝.toNat f✝²³ : ¬V.ltu n36✝ v2✝.toNat f✝²² : ¬V.ltu n37✝ v2✝.toNat f✝²¹ : ¬V.ltu n38✝ v2✝.toNat f✝²⁰ : ¬V.ltu n39✝ v2✝.toNat f✝¹⁹ : ¬V.ltu n40✝ v2✝.toNat f✝¹⁸ : ¬V.ltu n41✝ v2✝.toNat f✝¹⁷ : ¬V.ltu n42✝ v2✝.toNat f✝¹⁶ : ¬V.ltu n43✝ v2✝.toNat f✝¹⁵ : ¬V.ltu n44✝ v2✝.toNat f✝¹⁴ : ¬V.ltu n45✝ v2✝.toNat f✝¹³ : ¬V.ltu n46✝ v2✝.toNat f✝¹² : ¬V.ltu n47✝ v2✝.toNat f✝¹¹ : ¬V.ltu n48✝ v2✝.toNat f✝¹⁰ : ¬V.ltu n49✝ v2✝.toNat f✝⁹ : ¬V.ltu n50✝ v2✝.toNat f✝⁸ : ¬V.ltu n51✝ v2✝.toNat f✝⁷ : ¬V.ltu n52✝ v2✝.toNat f✝⁶ : ¬V.ltu n53✝ v2✝.toNat f✝⁵ : ¬V.ltu n54✝ v2✝.toNat f✝⁴ : ¬V.ltu n55✝ v2✝.toNat f✝³ : ¬V.ltu n56✝ v2✝.toNat f✝² : ¬V.ltu n57✝ v2✝.toNat f✝¹ : ByRounds hpre✝ :   ((v0✝.toNat < 4294967296 ∧ v1✝.toNat < 4294967296) ∧ v2✝.toNat < 4294967296) ∧     (v0✝.toNat < v2✝.toNat ∨       decide (w / 256 < v2✝.toNat) = true ∨         decide (w / 256 * v1✝.toNat % 4294967296 / 256 < v2✝.toNat) = true ∨           decide (w / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 < v2✝.toNat) = true ∨             decide                   (w / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 /                       256 <                     v2✝.toNat) =                 true ∨               decide                   (w / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 /                             256 *                           v1✝.toNat %                         4294967296 /                       256 <                     v2✝.toNat) =                 true) f✝ : True ⊢ False
+note 549946 steps 232 paths 1 omega 136: the leaf said: leaf at end of path 1 open: contract_refute: no premise against the tests of the path
+note 549946 steps 232 paths 1 omega 136: not excluded, 5 conditionals left
+note 551760 steps 236 paths 1 omega 138: open branch at 131308, time 58, facts 58
+note 551761 steps 236 paths 1 omega 138: head of a loop at 131300: names for 1 registers
+note 553708 steps 240 paths 1 omega 140: open branch at 131308, time 59, facts 59
+note 553709 steps 240 paths 1 omega 140: head of a loop at 131300: names for 1 registers
+note 555804 steps 244 paths 1 omega 142: open branch at 131308, time 60, facts 60
+note 555805 steps 244 paths 1 omega 142: head of a loop at 131300: names for 1 registers
+note 557993 steps 248 paths 1 omega 144: open branch at 131308, time 61, facts 61
+note 557994 steps 248 paths 1 omega 144: head of a loop at 131300: names for 1 registers
+note 560247 steps 252 paths 1 omega 146: open branch at 131308, time 62, facts 62
+note 560248 steps 252 paths 1 omega 146: head of a loop at 131300: names for 1 registers
+note 560248 steps 252 paths 1 omega 146: ask the premises at the head 131300
+note 560248 steps 252 paths 1 omega 146: end of a path at 131300, facts 63, names 62, for a contradiction
+note 560255 leaf: start, 1 goals
+note 560304 leaf: unfolded once, 1 goals
+note 560397 leaf: unfolded, 1 goals
+note 560398 rounds: 62 names, 3 inputs
+note 560810 rounds: 123 words with values
+note 560812 rounds: a match, depth 9
+note 560814 rounds: proved and replaced
+note 560815 rounds: a match, depth 13
+note 560816 rounds: not proved
+note 560818 rounds: a match, depth 19
+note 560819 rounds: not proved
+note 560821 rounds: a match, depth 25
+note 560823 rounds: a match, depth 31
+note 560821 rounds: not proved
+note 560824 rounds: not proved
+note 560851 rounds: 1 replaced, 1 words named
+note 560851 rounds: named V.mul v0✝.toNat v1✝.toNat
+note 560852 leaf: rounds done, 1 goals
+note 568886 refute: left v0✝ v1✝ v2✝ : BitVec 64 s✝ : Machine.RiscV.State n1✝ n2✝ n3✝ n4✝ n5✝ n6✝ n7✝ n8✝ n9✝ n10✝ n11✝ n12✝ n13✝ n14✝ n15✝ n16✝ n17✝ n18✝ n19✝ n20✝ n21✝ n22✝ n23✝ n24✝ n25✝ n26✝ n27✝ n28✝ n29✝ n30✝ n31✝ n32✝ n33✝ n34✝ n35✝ n36✝ n37✝ n38✝ n39✝ n40✝ n41✝ n42✝ n43✝ n44✝ n45✝ n46✝ n47✝ n48✝ n49✝ n50✝ n51✝ n52✝ n53✝ n54✝ n55✝ n56✝ n57✝ n58✝ n59✝ n60✝ n61✝ n62✝ :   Nat f✝¹⁹⁵ : n1✝ < 4294967296 f✝¹⁹⁴ : n1✝ = V.shr (V.mul v0✝.toNat v1✝.toNat) 8 f✝¹⁹³ : n2✝ < 4294967296 f✝¹⁹² : n2✝ = V.shr (V.mul n1✝ v1✝.toNat) 8 f✝¹⁹¹ : n3✝ < 4294967296 f✝¹⁹⁰ : n3✝ = V.shr (V.mul n2✝ v1✝.toNat) 8 f✝¹⁸⁹ : n4✝ < 4294967296 f✝¹⁸⁸ : n4✝ = V.shr (V.mul n3✝ v1✝.toNat) 8 f✝¹⁸⁷ : n5✝ < 4294967296 f✝¹⁸⁶ : n5✝ = V.shr (V.mul n4✝ v1✝.toNat) 8 f✝¹⁸⁵ : n6✝ < 4294967296 f✝¹⁸⁴ : n6✝ = V.shr (V.mul n5✝ v1✝.toNat) 8 f✝¹⁸³ : n7✝ < 4294967296 f✝¹⁸² : n7✝ = V.shr (V.mul n6✝ v1✝.toNat) 8 f✝¹⁸¹ : n8✝ < 4294967296 f✝¹⁸⁰ : n8✝ = V.shr (V.mul n7✝ v1✝.toNat) 8 f✝¹⁷⁹ : n9✝ < 4294967296 f✝¹⁷⁸ : n9✝ = V.shr (V.mul n8✝ v1✝.toNat) 8 f✝¹⁷⁷ : n10✝ < 4294967296 f✝¹⁷⁶ : n10✝ = V.shr (V.mul n9✝ v1✝.toNat) 8 f✝¹⁷⁵ : n11✝ < 4294967296 f✝¹⁷⁴ : n11✝ = V.shr (V.mul n10✝ v1✝.toNat) 8 f✝¹⁷³ : n12✝ < 4294967296 f✝¹⁷² : n12✝ = V.shr (V.mul n11✝ v1✝.toNat) 8 f✝¹⁷¹ : n13✝ < 4294967296 f✝¹⁷⁰ : n13✝ = V.shr (V.mul n12✝ v1✝.toNat) 8 f✝¹⁶⁹ : n14✝ < 4294967296 f✝¹⁶⁸ : n14✝ = V.shr (V.mul n13✝ v1✝.toNat) 8 f✝¹⁶⁷ : n15✝ < 4294967296 f✝¹⁶⁶ : n15✝ = V.shr (V.mul n14✝ v1✝.toNat) 8 f✝¹⁶⁵ : n16✝ < 4294967296 f✝¹⁶⁴ : n16✝ = V.shr (V.mul n15✝ v1✝.toNat) 8 f✝¹⁶³ : n17✝ < 4294967296 f✝¹⁶² : n17✝ = V.shr (V.mul n16✝ v1✝.toNat) 8 f✝¹⁶¹ : n18✝ < 4294967296 f✝¹⁶⁰ : n18✝ = V.shr (V.mul n17✝ v1✝.toNat) 8 f✝¹⁵⁹ : n19✝ < 4294967296 f✝¹⁵⁸ : n19✝ = V.shr (V.mul n18✝ v1✝.toNat) 8 f✝¹⁵⁷ : n20✝ < 4294967296 f✝¹⁵⁶ : n20✝ = V.shr (V.mul n19✝ v1✝.toNat) 8 f✝¹⁵⁵ : n21✝ < 4294967296 f✝¹⁵⁴ : n21✝ = V.shr (V.mul n20✝ v1✝.toNat) 8 f✝¹⁵³ : n22✝ < 4294967296 f✝¹⁵² : n22✝ = V.shr (V.mul n21✝ v1✝.toNat) 8 f✝¹⁵¹ : n23✝ < 4294967296 f✝¹⁵⁰ : n23✝ = V.shr (V.mul n22✝ v1✝.toNat) 8 f✝¹⁴⁹ : n24✝ < 4294967296 f✝¹⁴⁸ : n24✝ = V.shr (V.mul n23✝ v1✝.toNat) 8 f✝¹⁴⁷ : n25✝ < 4294967296 f✝¹⁴⁶ : n25✝ = V.shr (V.mul n24✝ v1✝.toNat) 8 f✝¹⁴⁵ : n26✝ < 4294967296 f✝¹⁴⁴ : n26✝ = V.shr (V.mul n25✝ v1✝.toNat) 8 f✝¹⁴³ : n27✝ < 4294967296 f✝¹⁴² : n27✝ = V.shr (V.mul n26✝ v1✝.toNat) 8 f✝¹⁴¹ : n28✝ < 4294967296 f✝¹⁴⁰ : n28✝ = V.shr (V.mul n27✝ v1✝.toNat) 8 f✝¹³⁹ : n29✝ < 4294967296 f✝¹³⁸ : n29✝ = V.shr (V.mul n28✝ v1✝.toNat) 8 f✝¹³⁷ : n30✝ < 4294967296 f✝¹³⁶ : n30✝ = V.shr (V.mul n29✝ v1✝.toNat) 8 f✝¹³⁵ : n31✝ < 4294967296 f✝¹³⁴ : n31✝ = V.shr (V.mul n30✝ v1✝.toNat) 8 f✝¹³³ : n32✝ < 4294967296 f✝¹³² : n32✝ = V.shr (V.mul n31✝ v1✝.toNat) 8 f✝¹³¹ : n33✝ < 4294967296 f✝¹³⁰ : n33✝ = V.shr (V.mul n32✝ v1✝.toNat) 8 f✝¹²⁹ : n34✝ < 4294967296 f✝¹²⁸ : n34✝ = V.shr (V.mul n33✝ v1✝.toNat) 8 f✝¹²⁷ : n35✝ < 4294967296 f✝¹²⁶ : n35✝ = V.shr (V.mul n34✝ v1✝.toNat) 8 f✝¹²⁵ : n36✝ < 4294967296 f✝¹²⁴ : n36✝ = V.shr (V.mul n35✝ v1✝.toNat) 8 f✝¹²³ : n37✝ < 4294967296 f✝¹²² : n37✝ = V.shr (V.mul n36✝ v1✝.toNat) 8 f✝¹²¹ : n38✝ < 4294967296 f✝¹²⁰ : n38✝ = V.shr (V.mul n37✝ v1✝.toNat) 8 f✝¹¹⁹ : n39✝ < 4294967296 f✝¹¹⁸ : n39✝ = V.shr (V.mul n38✝ v1✝.toNat) 8 f✝¹¹⁷ : n40✝ < 4294967296 f✝¹¹⁶ : n40✝ = V.shr (V.mul n39✝ v1✝.toNat) 8 f✝¹¹⁵ : n41✝ < 4294967296 f✝¹¹⁴ : n41✝ = V.shr (V.mul n40✝ v1✝.toNat) 8 f✝¹¹³ : n42✝ < 4294967296 f✝¹¹² : n42✝ = V.shr (V.mul n41✝ v1✝.toNat) 8 f✝¹¹¹ : n43✝ < 4294967296 f✝¹¹⁰ : n43✝ = V.shr (V.mul n42✝ v1✝.toNat) 8 f✝¹⁰⁹ : n44✝ < 4294967296 f✝¹⁰⁸ : n44✝ = V.shr (V.mul n43✝ v1✝.toNat) 8 f✝¹⁰⁷ : n45✝ < 4294967296 f✝¹⁰⁶ : n45✝ = V.shr (V.mul n44✝ v1✝.toNat) 8 f✝¹⁰⁵ : n46✝ < 4294967296 f✝¹⁰⁴ : n46✝ = V.shr (V.mul n45✝ v1✝.toNat) 8 f✝¹⁰³ : n47✝ < 4294967296 f✝¹⁰² : n47✝ = V.shr (V.mul n46✝ v1✝.toNat) 8 f✝¹⁰¹ : n48✝ < 4294967296 f✝¹⁰⁰ : n48✝ = V.shr (V.mul n47✝ v1✝.toNat) 8 f✝⁹⁹ : n49✝ < 4294967296 f✝⁹⁸ : n49✝ = V.shr (V.mul n48✝ v1✝.toNat) 8 f✝⁹⁷ : n50✝ < 4294967296 f✝⁹⁶ : n50✝ = V.shr (V.mul n49✝ v1✝.toNat) 8 f✝⁹⁵ : n51✝ < 4294967296 f✝⁹⁴ : n51✝ = V.shr (V.mul n50✝ v1✝.toNat) 8 f✝⁹³ : n52✝ < 4294967296 f✝⁹² : n52✝ = V.shr (V.mul n51✝ v1✝.toNat) 8 f✝⁹¹ : n53✝ < 4294967296 f✝⁹⁰ : n53✝ = V.shr (V.mul n52✝ v1✝.toNat) 8 f✝⁸⁹ : n54✝ < 4294967296 f✝⁸⁸ : n54✝ = V.shr (V.mul n53✝ v1✝.toNat) 8 f✝⁸⁷ : n55✝ < 4294967296 f✝⁸⁶ : n55✝ = V.shr (V.mul n54✝ v1✝.toNat) 8 f✝⁸⁵ : n56✝ < 4294967296 f✝⁸⁴ : n56✝ = V.shr (V.mul n55✝ v1✝.toNat) 8 f✝⁸³ : n57✝ < 4294967296 f✝⁸² : n57✝ = V.shr (V.mul n56✝ v1✝.toNat) 8 f✝⁸¹ : n58✝ < 4294967296 f✝⁸⁰ : n58✝ = V.shr (V.mul n57✝ v1✝.toNat) 8 f✝⁷⁹ : n59✝ < 4294967296 f✝⁷⁸ : n59✝ = V.shr (V.mul n58✝ v1✝.toNat) 8 f✝⁷⁷ : n60✝ < 4294967296 f✝⁷⁶ : n60✝ = V.shr (V.mul n59✝ v1✝.toNat) 8 f✝⁷⁵ : n61✝ < 4294967296 f✝⁷⁴ : n61✝ = V.shr (V.mul n60✝ v1✝.toNat) 8 f✝⁷³ : n62✝ < 4294967296 f✝⁷² : n62✝ = V.shr (V.mul n61✝ v1✝.toNat) 8 w : Nat hw : w < 4294967296 he : w = V.mul v0✝.toNat v1✝.toNat f✝⁷¹ : v0✝.toNat < 4294967296 f✝⁷⁰ : v1✝.toNat < 4294967296 f✝⁶⁹ : v2✝.toNat < 4294967296 f✝⁶⁸ :   v0✝.toNat < v2✝.toNat ∨     decide (w / 256 < v2✝.toNat) = true ∨       decide (w / 256 * v1✝.toNat % 4294967296 / 256 < v2✝.toNat) = true ∨         decide (w / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 < v2✝.toNat) = true ∨           decide                 (w / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 <                   v2✝.toNat) =               true ∨             decide                 (w / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 *                         v1✝.toNat %                       4294967296 /                     256 <                   v2✝.toNat) =               true f✝⁶⁷ : look s✝ 2 % 16 = 0 f✝⁶⁶ : look s✝ 2 ≤ s✝.memory.length f✝⁶⁵ : s✝.memory.length ≤ 4294967296 f✝⁶⁴ : ¬V.ltu v0✝.toNat v2✝.toNat f✝⁶³ : ¬V.ltu n1✝ v2✝.toNat f✝⁶² : ¬V.ltu n2✝ v2✝.toNat f✝⁶¹ : ¬V.ltu n3✝ v2✝.toNat f✝⁶⁰ : ¬V.ltu n4✝ v2✝.toNat f✝⁵⁹ : ¬V.ltu n5✝ v2✝.toNat f✝⁵⁸ : ¬V.ltu n6✝ v2✝.toNat f✝⁵⁷ : ¬V.ltu n7✝ v2✝.toNat f✝⁵⁶ : ¬V.ltu n8✝ v2✝.toNat f✝⁵⁵ : ¬V.ltu n9✝ v2✝.toNat f✝⁵⁴ : ¬V.ltu n10✝ v2✝.toNat f✝⁵³ : ¬V.ltu n11✝ v2✝.toNat f✝⁵² : ¬V.ltu n12✝ v2✝.toNat f✝⁵¹ : ¬V.ltu n13✝ v2✝.toNat f✝⁵⁰ : ¬V.ltu n14✝ v2✝.toNat f✝⁴⁹ : ¬V.ltu n15✝ v2✝.toNat f✝⁴⁸ : ¬V.ltu n16✝ v2✝.toNat f✝⁴⁷ : ¬V.ltu n17✝ v2✝.toNat f✝⁴⁶ : ¬V.ltu n18✝ v2✝.toNat f✝⁴⁵ : ¬V.ltu n19✝ v2✝.toNat f✝⁴⁴ : ¬V.ltu n20✝ v2✝.toNat f✝⁴³ : ¬V.ltu n21✝ v2✝.toNat f✝⁴² : ¬V.ltu n22✝ v2✝.toNat f✝⁴¹ : ¬V.ltu n23✝ v2✝.toNat f✝⁴⁰ : ¬V.ltu n24✝ v2✝.toNat f✝³⁹ : ¬V.ltu n25✝ v2✝.toNat f✝³⁸ : ¬V.ltu n26✝ v2✝.toNat f✝³⁷ : ¬V.ltu n27✝ v2✝.toNat f✝³⁶ : ¬V.ltu n28✝ v2✝.toNat f✝³⁵ : ¬V.ltu n29✝ v2✝.toNat f✝³⁴ : ¬V.ltu n30✝ v2✝.toNat f✝³³ : ¬V.ltu n31✝ v2✝.toNat f✝³² : ¬V.ltu n32✝ v2✝.toNat f✝³¹ : ¬V.ltu n33✝ v2✝.toNat f✝³⁰ : ¬V.ltu n34✝ v2✝.toNat f✝²⁹ : ¬V.ltu n35✝ v2✝.toNat f✝²⁸ : ¬V.ltu n36✝ v2✝.toNat f✝²⁷ : ¬V.ltu n37✝ v2✝.toNat f✝²⁶ : ¬V.ltu n38✝ v2✝.toNat f✝²⁵ : ¬V.ltu n39✝ v2✝.toNat f✝²⁴ : ¬V.ltu n40✝ v2✝.toNat f✝²³ : ¬V.ltu n41✝ v2✝.toNat f✝²² : ¬V.ltu n42✝ v2✝.toNat f✝²¹ : ¬V.ltu n43✝ v2✝.toNat f✝²⁰ : ¬V.ltu n44✝ v2✝.toNat f✝¹⁹ : ¬V.ltu n45✝ v2✝.toNat f✝¹⁸ : ¬V.ltu n46✝ v2✝.toNat f✝¹⁷ : ¬V.ltu n47✝ v2✝.toNat f✝¹⁶ : ¬V.ltu n48✝ v2✝.toNat f✝¹⁵ : ¬V.ltu n49✝ v2✝.toNat f✝¹⁴ : ¬V.ltu n50✝ v2✝.toNat f✝¹³ : ¬V.ltu n51✝ v2✝.toNat f✝¹² : ¬V.ltu n52✝ v2✝.toNat f✝¹¹ : ¬V.ltu n53✝ v2✝.toNat f✝¹⁰ : ¬V.ltu n54✝ v2✝.toNat f✝⁹ : ¬V.ltu n55✝ v2✝.toNat f✝⁸ : ¬V.ltu n56✝ v2✝.toNat f✝⁷ : ¬V.ltu n57✝ v2✝.toNat f✝⁶ : ¬V.ltu n58✝ v2✝.toNat f✝⁵ : ¬V.ltu n59✝ v2✝.toNat f✝⁴ : ¬V.ltu n60✝ v2✝.toNat f✝³ : ¬V.ltu n61✝ v2✝.toNat f✝² : ¬V.ltu n62✝ v2✝.toNat f✝¹ : ByRounds hpre✝ :   ((v0✝.toNat < 4294967296 ∧ v1✝.toNat < 4294967296) ∧ v2✝.toNat < 4294967296) ∧     (v0✝.toNat < v2✝.toNat ∨       decide (w / 256 < v2✝.toNat) = true ∨         decide (w / 256 * v1✝.toNat % 4294967296 / 256 < v2✝.toNat) = true ∨           decide (w / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 < v2✝.toNat) = true ∨             decide                   (w / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 /                       256 <                     v2✝.toNat) =                 true ∨               decide                   (w / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 /                             256 *                           v1✝.toNat %                         4294967296 /                       256 <                     v2✝.toNat) =                 true) f✝ : True ⊢ False
+note 568891 steps 252 paths 1 omega 146: the leaf said: leaf at end of path 1 open: contract_refute: no premise against the tests of the path
+note 568891 steps 252 paths 1 omega 146: not excluded, 5 conditionals left
+note 571380 steps 256 paths 1 omega 148: open branch at 131308, time 63, facts 63
+note 571381 steps 256 paths 1 omega 148: head of a loop at 131300: names for 1 registers
+note 573987 steps 260 paths 1 omega 150: open branch at 131308, time 64, facts 64
+/home/runner/work/formal-verification/formal-verification/tool/build/rounds/echo_count/out/Meetsecho_count.lean:28:12: error: a loop that depends on data goes on after 63 rounds at pc 131308

@@ -1,0 +1,210 @@
+⚠ [20/30] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:56:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (30 jobs).
+{
+ "id": "ball_drop",
+ "elf_sha256": "feea300cff583a06249bbdcd8afeb5efd26d2606533963c10f4f2cebc47ca674",
+ "label": "inconclusive",
+ "cause": "proof by rounds: time limit",
+ "probe": {
+  "cut": 0,
+  "frame": 0,
+  "joined": 0,
+  "leaf_ms": 0,
+  "loaded": [],
+  "loop_trials": 4,
+  "loops": 0,
+  "ms": 2370,
+  "named": 16,
+  "omega": 54,
+  "omega_ms": 2326,
+  "paths": 17,
+  "steps": 83,
+  "tables": 0,
+  "written": []
+ },
+ "run": null,
+ "rounds": "time limit",
+ "seconds": 131.4
+}
+== build/rounds/ball_drop/out/ball_drop.probe.log
+note 480273 steps 1 paths 0 omega 2: open branch at 131278, time 1, facts 0
+note 480274 steps 3 paths 0 omega 2: end of a path at 131292, facts 1, names 0
+note 480287 steps 6 paths 1 omega 4: open branch at 131286, time 1, facts 1
+note 480287 steps 6 paths 1 omega 4: plan for the loop at 131282, asked at 131286
+note 480297 steps 9 paths 1 omega 6: open branch at 131286, time 1, facts 1, trial
+note 480313 steps 12 paths 1 omega 8: open branch at 131286, time 1, facts 1, trial
+note 480391 steps 6 paths 1 omega 9: plan none
+note 480412 steps 9 paths 1 omega 11: open branch at 131286, time 1, facts 2
+note 480412 steps 9 paths 1 omega 11: plan for the loop at 131282, asked at 131286
+note 480425 steps 12 paths 1 omega 13: open branch at 131286, time 1, facts 1, trial
+note 480440 steps 15 paths 1 omega 15: open branch at 131286, time 1, facts 1, trial
+== build/rounds/ball_drop/out/ball_drop.rounds.log
+ f✝¹ : ByRounds hpre✝ :   (v0✝.toNat < 4294967296 ∧ v1✝.toNat < 4294967296) ∧     (2147483648 ≤ v0✝.toNat ∨       decide (2147483648 ≤ n1✝) = true ∨         decide (2147483648 ≤ n2✝) = true ∨           decide (2147483648 ≤ n3✝) = true ∨             decide (2147483648 ≤ n4✝) = true ∨               decide (2147483648 ≤ n5✝) = true ∨ decide (2147483648 ≤ n6✝) = true ∨ decide (2147483648 ≤ n7✝) = true) f✝ : True ⊢ False
+note 374046 steps 51 paths 1 omega 54: the leaf said: leaf at end of path 1 open: contract_refute: no premise against the tests of the path
+note 374046 steps 51 paths 1 omega 54: not excluded, 7 conditionals left
+note 374480 steps 54 paths 1 omega 56: open branch at 131286, time 17, facts 17
+note 374481 steps 54 paths 1 omega 56: head of a loop at 131282: names for 1 registers
+note 374993 steps 57 paths 1 omega 58: open branch at 131286, time 18, facts 18
+note 374994 steps 57 paths 1 omega 58: head of a loop at 131282: names for 1 registers
+note 375591 steps 60 paths 1 omega 60: open branch at 131286, time 19, facts 19
+note 375592 steps 60 paths 1 omega 60: head of a loop at 131282: names for 1 registers
+note 376283 steps 63 paths 1 omega 62: open branch at 131286, time 20, facts 20
+note 376284 steps 63 paths 1 omega 62: head of a loop at 131282: names for 1 registers
+note 377087 steps 66 paths 1 omega 64: open branch at 131286, time 21, facts 21
+note 377088 steps 66 paths 1 omega 64: head of a loop at 131282: names for 1 registers
+note 378007 steps 69 paths 1 omega 66: open branch at 131286, time 22, facts 22
+note 378008 steps 69 paths 1 omega 66: head of a loop at 131282: names for 1 registers
+note 379080 steps 72 paths 1 omega 68: open branch at 131286, time 23, facts 23
+note 379081 steps 72 paths 1 omega 68: head of a loop at 131282: names for 1 registers
+note 379081 steps 72 paths 1 omega 68: ask the premises at the head 131282
+note 379081 steps 72 paths 1 omega 68: end of a path at 131282, facts 24, names 23, for a contradiction
+note 379085 leaf: start, 1 goals
+note 379112 leaf: unfolded once, 1 goals
+note 379186 leaf: unfolded, 1 goals
+note 379186 rounds: 23 names, 2 inputs
+note 379264 rounds: 48 words with values
+note 379267 rounds: a match, depth 11
+note 379268 rounds: proved and replaced
+note 379270 rounds: a match, depth 14
+note 379272 rounds: proved and replaced
+note 379274 rounds: a match, depth 16
+note 379275 rounds: proved and replaced
+note 379277 rounds: a match, depth 18
+note 379279 rounds: proved and replaced
+note 379281 rounds: a match, depth 18
+note 379282 rounds: proved and replaced
+note 379284 rounds: a match, depth 20
+note 379285 rounds: proved and replaced
+note 379287 rounds: a match, depth 22
+note 379289 rounds: proved and replaced
+note 379291 rounds: a match, depth 22
+note 379292 rounds: proved and replaced
+note 379294 rounds: a match, depth 24
+note 379295 rounds: proved and replaced
+note 379296 rounds: a match, depth 26
+note 379297 rounds: proved and replaced
+note 379299 rounds: a match, depth 30
+note 379300 rounds: proved and replaced
+note 379302 rounds: a match, depth 34
+note 379303 rounds: proved and replaced
+note 379308 rounds: 12 replaced, 0 words named
+note 379308 leaf: rounds done, 1 goals
+note 379714 refute: left v0✝ v1✝ : BitVec 64 s✝ : Machine.RiscV.State n1✝ n2✝ n3✝ n4✝ n5✝ n6✝ n7✝ n8✝ n9✝ n10✝ n11✝ n12✝ n13✝ n14✝ n15✝ n16✝ n17✝ n18✝ n19✝ n20✝ n21✝ n22✝ n23✝ : Nat f✝⁷⁷ : n1✝ < 4294967296 f✝⁷⁶ : n1✝ = V.add (V.add v0✝.toNat v1✝.toNat) 4294967286 f✝⁷⁵ : n2✝ < 4294967296 f✝⁷⁴ : n2✝ = V.add (V.add n1✝ v1✝.toNat) 4294967276 f✝⁷³ : n3✝ < 4294967296 f✝⁷² : n3✝ = V.add (V.add n2✝ v1✝.toNat) 4294967266 f✝⁷¹ : n4✝ < 4294967296 f✝⁷⁰ : n4✝ = V.add (V.add n3✝ v1✝.toNat) 4294967256 f✝⁶⁹ : n5✝ < 4294967296 f✝⁶⁸ : n5✝ = V.add (V.add n4✝ v1✝.toNat) 4294967246 f✝⁶⁷ : n6✝ < 4294967296 f✝⁶⁶ : n6✝ = V.add (V.add n5✝ v1✝.toNat) 4294967236 f✝⁶⁵ : n7✝ < 4294967296 f✝⁶⁴ : n7✝ = V.add (V.add n6✝ v1✝.toNat) 4294967226 f✝⁶³ : n8✝ < 4294967296 f✝⁶² : n8✝ = V.add (V.add n7✝ v1✝.toNat) 4294967216 f✝⁶¹ : n9✝ < 4294967296 f✝⁶⁰ : n9✝ = V.add (V.add n8✝ v1✝.toNat) 4294967206 f✝⁵⁹ : n10✝ < 4294967296 f✝⁵⁸ : n10✝ = V.add (V.add n9✝ v1✝.toNat) 4294967196 f✝⁵⁷ : n11✝ < 4294967296 f✝⁵⁶ : n11✝ = V.add (V.add n10✝ v1✝.toNat) 4294967186 f✝⁵⁵ : n12✝ < 4294967296 f✝⁵⁴ : n12✝ = V.add (V.add n11✝ v1✝.toNat) 4294967176 f✝⁵³ : n13✝ < 4294967296 f✝⁵² : n13✝ = V.add (V.add n12✝ v1✝.toNat) 4294967166 f✝⁵¹ : n14✝ < 4294967296 f✝⁵⁰ : n14✝ = V.add (V.add n13✝ v1✝.toNat) 4294967156 f✝⁴⁹ : n15✝ < 4294967296 f✝⁴⁸ : n15✝ = V.add (V.add n14✝ v1✝.toNat) 4294967146 f✝⁴⁷ : n16✝ < 4294967296 f✝⁴⁶ : n16✝ = V.add (V.add n15✝ v1✝.toNat) 4294967136 f✝⁴⁵ : n17✝ < 4294967296 f✝⁴⁴ : n17✝ = V.add (V.add n16✝ v1✝.toNat) 4294967126 f✝⁴³ : n18✝ < 4294967296 f✝⁴² : n18✝ = V.add (V.add n17✝ v1✝.toNat) 4294967116 f✝⁴¹ : n19✝ < 4294967296 f✝⁴⁰ : n19✝ = V.add (V.add n18✝ v1✝.toNat) 4294967106 f✝³⁹ : n20✝ < 4294967296 f✝³⁸ : n20✝ = V.add (V.add n19✝ v1✝.toNat) 4294967096 f✝³⁷ : n21✝ < 4294967296 f✝³⁶ : n21✝ = V.add (V.add n20✝ v1✝.toNat) 4294967086 f✝³⁵ : n22✝ < 4294967296 f✝³⁴ : n22✝ = V.add (V.add n21✝ v1✝.toNat) 4294967076 f✝³³ : n23✝ < 4294967296 f✝³² : n23✝ = V.add (V.add n22✝ v1✝.toNat) 4294967066 f✝³¹ : v0✝.toNat < 4294967296 f✝³⁰ : v1✝.toNat < 4294967296 f✝²⁹ :   2147483648 ≤ v0✝.toNat ∨     decide (2147483648 ≤ n1✝) = true ∨       decide (2147483648 ≤ n2✝) = true ∨         2147483648 ≤ n3✝ ∨ 2147483648 ≤ n4✝ ∨ 2147483648 ≤ n5✝ ∨ 2147483648 ≤ n6✝ ∨ 2147483648 ≤ n7✝ f✝²⁸ : look s✝ 2 % 16 = 0 f✝²⁷ : look s✝ 2 ≤ s✝.memory.length f✝²⁶ : s✝.memory.length ≤ 4294967296 f✝²⁵ : ¬V.lts v0✝.toNat 0 f✝²⁴ : ¬V.lts n1✝ 0 f✝²³ : ¬V.lts n2✝ 0 f✝²² : ¬V.lts n3✝ 0 f✝²¹ : ¬V.lts n4✝ 0 f✝²⁰ : ¬V.lts n5✝ 0 f✝¹⁹ : ¬V.lts n6✝ 0 f✝¹⁸ : ¬V.lts n7✝ 0 f✝¹⁷ : ¬V.lts n8✝ 0 f✝¹⁶ : ¬V.lts n9✝ 0 f✝¹⁵ : ¬V.lts n10✝ 0 f✝¹⁴ : ¬V.lts n11✝ 0 f✝¹³ : ¬V.lts n12✝ 0 f✝¹² : ¬V.lts n13✝ 0 f✝¹¹ : ¬V.lts n14✝ 0 f✝¹⁰ : ¬V.lts n15✝ 0 f✝⁹ : ¬V.lts n16✝ 0 f✝⁸ : ¬V.lts n17✝ 0 f✝⁷ : ¬V.lts n18✝ 0 f✝⁶ : ¬V.lts n19✝ 0 f✝⁵ : ¬V.lts n20✝ 0 f✝⁴ : ¬V.lts n21✝ 0 f✝³ : ¬V.lts n22✝ 0 f✝² : ¬V.lts n23✝ 0 f✝¹ : ByRounds hpre✝ :   (v0✝.toNat < 4294967296 ∧ v1✝.toNat < 4294967296) ∧     (2147483648 ≤ v0✝.toNat ∨       decide (2147483648 ≤ n1✝) = true ∨         decide (2147483648 ≤ n2✝) = true ∨           decide (2147483648 ≤ n3✝) = true ∨             decide (2147483648 ≤ n4✝) = true ∨               decide (2147483648 ≤ n5✝) = true ∨ decide (2147483648 ≤ n6✝) = true ∨ decide (2147483648 ≤ n7✝) = true) f✝ : True ⊢ False
+note 379716 steps 72 paths 1 omega 68: the leaf said: leaf at end of path 1 open: contract_refute: no premise against the tests of the path
+note 379716 steps 72 paths 1 omega 68: not excluded, 7 conditionals left
+note 381045 steps 75 paths 1 omega 70: open branch at 131286, time 24, facts 24
+note 381046 steps 75 paths 1 omega 70: head of a loop at 131282: names for 1 registers
+note 382581 steps 78 paths 1 omega 72: open branch at 131286, time 25, facts 25
+note 382582 steps 78 paths 1 omega 72: head of a loop at 131282: names for 1 registers
+note 384336 steps 81 paths 1 omega 74: open branch at 131286, time 26, facts 26
+note 384336 steps 81 paths 1 omega 74: head of a loop at 131282: names for 1 registers
+note 386326 steps 84 paths 1 omega 76: open branch at 131286, time 27, facts 27
+note 386327 steps 84 paths 1 omega 76: head of a loop at 131282: names for 1 registers
+note 388517 steps 87 paths 1 omega 78: open branch at 131286, time 28, facts 28
+note 388518 steps 87 paths 1 omega 78: head of a loop at 131282: names for 1 registers
+note 390960 steps 90 paths 1 omega 80: open branch at 131286, time 29, facts 29
+note 390961 steps 90 paths 1 omega 80: head of a loop at 131282: names for 1 registers
+note 393789 steps 93 paths 1 omega 82: open branch at 131286, time 30, facts 30
+note 393790 steps 93 paths 1 omega 82: head of a loop at 131282: names for 1 registers
+note 393790 steps 93 paths 1 omega 82: ask the premises at the head 131282
+note 393790 steps 93 paths 1 omega 82: end of a path at 131282, facts 31, names 30, for a contradiction
+note 393794 leaf: start, 1 goals
+note 393823 leaf: unfolded once, 1 goals
+note 393901 leaf: unfolded, 1 goals
+note 393902 rounds: 30 names, 2 inputs
+note 394026 rounds: 62 words with values
+note 394028 rounds: a match, depth 11
+note 394029 rounds: proved and replaced
+note 394032 rounds: a match, depth 14
+note 394033 rounds: proved and replaced
+note 394035 rounds: a match, depth 16
+note 394036 rounds: proved and replaced
+note 394039 rounds: a match, depth 18
+note 394040 rounds: proved and replaced
+note 394042 rounds: a match, depth 18
+note 394043 rounds: proved and replaced
+note 394045 rounds: a match, depth 20
+note 394046 rounds: proved and replaced
+note 394048 rounds: a match, depth 22
+note 394049 rounds: proved and replaced
+note 394051 rounds: a match, depth 22
+note 394052 rounds: proved and replaced
+note 394055 rounds: a match, depth 24
+note 394056 rounds: proved and replaced
+note 394058 rounds: a match, depth 26
+note 394059 rounds: proved and replaced
+note 394061 rounds: a match, depth 30
+note 394062 rounds: proved and replaced
+note 394064 rounds: a match, depth 34
+note 394065 rounds: proved and replaced
+note 394071 rounds: 12 replaced, 0 words named
+note 394071 leaf: rounds done, 1 goals
+note 394720 refute: left v0✝ v1✝ : BitVec 64 s✝ : Machine.RiscV.State n1✝ n2✝ n3✝ n4✝ n5✝ n6✝ n7✝ n8✝ n9✝ n10✝ n11✝ n12✝ n13✝ n14✝ n15✝ n16✝ n17✝ n18✝ n19✝ n20✝ n21✝ n22✝ n23✝ n24✝ n25✝ n26✝ n27✝ n28✝ n29✝ n30✝ :   Nat f✝⁹⁸ : n1✝ < 4294967296 f✝⁹⁷ : n1✝ = V.add (V.add v0✝.toNat v1✝.toNat) 4294967286 f✝⁹⁶ : n2✝ < 4294967296 f✝⁹⁵ : n2✝ = V.add (V.add n1✝ v1✝.toNat) 4294967276 f✝⁹⁴ : n3✝ < 4294967296 f✝⁹³ : n3✝ = V.add (V.add n2✝ v1✝.toNat) 4294967266 f✝⁹² : n4✝ < 4294967296 f✝⁹¹ : n4✝ = V.add (V.add n3✝ v1✝.toNat) 4294967256 f✝⁹⁰ : n5✝ < 4294967296 f✝⁸⁹ : n5✝ = V.add (V.add n4✝ v1✝.toNat) 4294967246 f✝⁸⁸ : n6✝ < 4294967296 f✝⁸⁷ : n6✝ = V.add (V.add n5✝ v1✝.toNat) 4294967236 f✝⁸⁶ : n7✝ < 4294967296 f✝⁸⁵ : n7✝ = V.add (V.add n6✝ v1✝.toNat) 4294967226 f✝⁸⁴ : n8✝ < 4294967296 f✝⁸³ : n8✝ = V.add (V.add n7✝ v1✝.toNat) 4294967216 f✝⁸² : n9✝ < 4294967296 f✝⁸¹ : n9✝ = V.add (V.add n8✝ v1✝.toNat) 4294967206 f✝⁸⁰ : n10✝ < 4294967296 f✝⁷⁹ : n10✝ = V.add (V.add n9✝ v1✝.toNat) 4294967196 f✝⁷⁸ : n11✝ < 4294967296 f✝⁷⁷ : n11✝ = V.add (V.add n10✝ v1✝.toNat) 4294967186 f✝⁷⁶ : n12✝ < 4294967296 f✝⁷⁵ : n12✝ = V.add (V.add n11✝ v1✝.toNat) 4294967176 f✝⁷⁴ : n13✝ < 4294967296 f✝⁷³ : n13✝ = V.add (V.add n12✝ v1✝.toNat) 4294967166 f✝⁷² : n14✝ < 4294967296 f✝⁷¹ : n14✝ = V.add (V.add n13✝ v1✝.toNat) 4294967156 f✝⁷⁰ : n15✝ < 4294967296 f✝⁶⁹ : n15✝ = V.add (V.add n14✝ v1✝.toNat) 4294967146 f✝⁶⁸ : n16✝ < 4294967296 f✝⁶⁷ : n16✝ = V.add (V.add n15✝ v1✝.toNat) 4294967136 f✝⁶⁶ : n17✝ < 4294967296 f✝⁶⁵ : n17✝ = V.add (V.add n16✝ v1✝.toNat) 4294967126 f✝⁶⁴ : n18✝ < 4294967296 f✝⁶³ : n18✝ = V.add (V.add n17✝ v1✝.toNat) 4294967116 f✝⁶² : n19✝ < 4294967296 f✝⁶¹ : n19✝ = V.add (V.add n18✝ v1✝.toNat) 4294967106 f✝⁶⁰ : n20✝ < 4294967296 f✝⁵⁹ : n20✝ = V.add (V.add n19✝ v1✝.toNat) 4294967096 f✝⁵⁸ : n21✝ < 4294967296 f✝⁵⁷ : n21✝ = V.add (V.add n20✝ v1✝.toNat) 4294967086 f✝⁵⁶ : n22✝ < 4294967296 f✝⁵⁵ : n22✝ = V.add (V.add n21✝ v1✝.toNat) 4294967076 f✝⁵⁴ : n23✝ < 4294967296 f✝⁵³ : n23✝ = V.add (V.add n22✝ v1✝.toNat) 4294967066 f✝⁵² : n24✝ < 4294967296 f✝⁵¹ : n24✝ = V.add (V.add n23✝ v1✝.toNat) 4294967056 f✝⁵⁰ : n25✝ < 4294967296 f✝⁴⁹ : n25✝ = V.add (V.add n24✝ v1✝.toNat) 4294967046 f✝⁴⁸ : n26✝ < 4294967296 f✝⁴⁷ : n26✝ = V.add (V.add n25✝ v1✝.toNat) 4294967036 f✝⁴⁶ : n27✝ < 4294967296 f✝⁴⁵ : n27✝ = V.add (V.add n26✝ v1✝.toNat) 4294967026 f✝⁴⁴ : n28✝ < 4294967296 f✝⁴³ : n28✝ = V.add (V.add n27✝ v1✝.toNat) 4294967016 f✝⁴² : n29✝ < 4294967296 f✝⁴¹ : n29✝ = V.add (V.add n28✝ v1✝.toNat) 4294967006 f✝⁴⁰ : n30✝ < 4294967296 f✝³⁹ : n30✝ = V.add (V.add n29✝ v1✝.toNat) 4294966996 f✝³⁸ : v0✝.toNat < 4294967296 f✝³⁷ : v1✝.toNat < 4294967296 f✝³⁶ :   2147483648 ≤ v0✝.toNat ∨     decide (2147483648 ≤ n1✝) = true ∨       decide (2147483648 ≤ n2✝) = true ∨         2147483648 ≤ n3✝ ∨ 2147483648 ≤ n4✝ ∨ 2147483648 ≤ n5✝ ∨ 2147483648 ≤ n6✝ ∨ 2147483648 ≤ n7✝ f✝³⁵ : look s✝ 2 % 16 = 0 f✝³⁴ : look s✝ 2 ≤ s✝.memory.length f✝³³ : s✝.memory.length ≤ 4294967296 f✝³² : ¬V.lts v0✝.toNat 0 f✝³¹ : ¬V.lts n1✝ 0 f✝³⁰ : ¬V.lts n2✝ 0 f✝²⁹ : ¬V.lts n3✝ 0 f✝²⁸ : ¬V.lts n4✝ 0 f✝²⁷ : ¬V.lts n5✝ 0 f✝²⁶ : ¬V.lts n6✝ 0 f✝²⁵ : ¬V.lts n7✝ 0 f✝²⁴ : ¬V.lts n8✝ 0 f✝²³ : ¬V.lts n9✝ 0 f✝²² : ¬V.lts n10✝ 0 f✝²¹ : ¬V.lts n11✝ 0 f✝²⁰ : ¬V.lts n12✝ 0 f✝¹⁹ : ¬V.lts n13✝ 0 f✝¹⁸ : ¬V.lts n14✝ 0 f✝¹⁷ : ¬V.lts n15✝ 0 f✝¹⁶ : ¬V.lts n16✝ 0 f✝¹⁵ : ¬V.lts n17✝ 0 f✝¹⁴ : ¬V.lts n18✝ 0 f✝¹³ : ¬V.lts n19✝ 0 f✝¹² : ¬V.lts n20✝ 0 f✝¹¹ : ¬V.lts n21✝ 0 f✝¹⁰ : ¬V.lts n22✝ 0 f✝⁹ : ¬V.lts n23✝ 0 f✝⁸ : ¬V.lts n24✝ 0 f✝⁷ : ¬V.lts n25✝ 0 f✝⁶ : ¬V.lts n26✝ 0 f✝⁵ : ¬V.lts n27✝ 0 f✝⁴ : ¬V.lts n28✝ 0 f✝³ : ¬V.lts n29✝ 0 f✝² : ¬V.lts n30✝ 0 f✝¹ : ByRounds hpre✝ :   (v0✝.toNat < 4294967296 ∧ v1✝.toNat < 4294967296) ∧     (2147483648 ≤ v0✝.toNat ∨       decide (2147483648 ≤ n1✝) = true ∨         decide (2147483648 ≤ n2✝) = true ∨           decide (2147483648 ≤ n3✝) = true ∨             decide (2147483648 ≤ n4✝) = true ∨               decide (2147483648 ≤ n5✝) = true ∨ decide (2147483648 ≤ n6✝) = true ∨ decide (2147483648 ≤ n7✝) = true) f✝ : True ⊢ False
+note 394722 steps 93 paths 1 omega 82: the leaf said: leaf at end of path 1 open: contract_refute: no premise against the tests of the path
+note 394723 steps 93 paths 1 omega 82: not excluded, 7 conditionals left
+note 398110 steps 96 paths 1 omega 84: open branch at 131286, time 31, facts 31
+note 398111 steps 96 paths 1 omega 84: head of a loop at 131282: names for 1 registers
+note 401891 steps 99 paths 1 omega 86: open branch at 131286, time 32, facts 32
+note 401892 steps 99 paths 1 omega 86: head of a loop at 131282: names for 1 registers
+note 406143 steps 102 paths 1 omega 88: open branch at 131286, time 33, facts 33
+note 406144 steps 102 paths 1 omega 88: head of a loop at 131282: names for 1 registers
+note 410979 steps 105 paths 1 omega 90: open branch at 131286, time 34, facts 34
+note 410980 steps 105 paths 1 omega 90: head of a loop at 131282: names for 1 registers
+note 416348 steps 108 paths 1 omega 92: open branch at 131286, time 35, facts 35
+note 416349 steps 108 paths 1 omega 92: head of a loop at 131282: names for 1 registers
+note 422155 steps 111 paths 1 omega 94: open branch at 131286, time 36, facts 36
+note 422156 steps 111 paths 1 omega 94: head of a loop at 131282: names for 1 registers
+note 428469 steps 114 paths 1 omega 96: open branch at 131286, time 37, facts 37
+note 428470 steps 114 paths 1 omega 96: head of a loop at 131282: names for 1 registers
+note 428470 steps 114 paths 1 omega 96: ask the premises at the head 131282
+note 428470 steps 114 paths 1 omega 96: end of a path at 131282, facts 38, names 37, for a contradiction
+note 428475 leaf: start, 1 goals
+note 428508 leaf: unfolded once, 1 goals
+note 428593 leaf: unfolded, 1 goals
+note 428594 rounds: 37 names, 2 inputs
+note 428758 rounds: 76 words with values
+note 428761 rounds: a match, depth 11
+note 428762 rounds: proved and replaced
+note 428765 rounds: a match, depth 14
+note 428766 rounds: proved and replaced
+note 428769 rounds: a match, depth 16
+note 428770 rounds: proved and replaced
+note 428772 rounds: a match, depth 18
+note 428774 rounds: proved and replaced
+note 428777 rounds: proved and replaced
+note 428776 rounds: a match, depth 18
+note 428780 rounds: a match, depth 20
+note 428781 rounds: proved and replaced
+note 428783 rounds: a match, depth 22
+note 428784 rounds: proved and replaced
+note 428786 rounds: a match, depth 22
+note 428787 rounds: proved and replaced
+note 428789 rounds: a match, depth 24
+note 428791 rounds: proved and replaced
+note 428792 rounds: a match, depth 26
+note 428793 rounds: proved and replaced
+note 428795 rounds: a match, depth 30
+note 428796 rounds: proved and replaced
+note 428798 rounds: a match, depth 34
+note 428799 rounds: proved and replaced
+note 428808 rounds: 12 replaced, 0 words named
+note 428808 leaf: rounds done, 1 goals
+note 429881 refute: left v0✝ v1✝ : BitVec 64 s✝ : Machine.RiscV.State n1✝ n2✝ n3✝ n4✝ n5✝ n6✝ n7✝ n8✝ n9✝ n10✝ n11✝ n12✝ n13✝ n14✝ n15✝ n16✝ n17✝ n18✝ n19✝ n20✝ n21✝ n22✝ n23✝ n24✝ n25✝ n26✝ n27✝ n28✝ n29✝ n30✝ n31✝ n32✝ n33✝ n34✝ n35✝ n36✝ n37✝ :   Nat f✝¹¹⁹ : n1✝ < 4294967296 f✝¹¹⁸ : n1✝ = V.add (V.add v0✝.toNat v1✝.toNat) 4294967286 f✝¹¹⁷ : n2✝ < 4294967296 f✝¹¹⁶ : n2✝ = V.add (V.add n1✝ v1✝.toNat) 4294967276 f✝¹¹⁵ : n3✝ < 4294967296 f✝¹¹⁴ : n3✝ = V.add (V.add n2✝ v1✝.toNat) 4294967266 f✝¹¹³ : n4✝ < 4294967296 f✝¹¹² : n4✝ = V.add (V.add n3✝ v1✝.toNat) 4294967256 f✝¹¹¹ : n5✝ < 4294967296 f✝¹¹⁰ : n5✝ = V.add (V.add n4✝ v1✝.toNat) 4294967246 f✝¹⁰⁹ : n6✝ < 4294967296 f✝¹⁰⁸ : n6✝ = V.add (V.add n5✝ v1✝.toNat) 4294967236 f✝¹⁰⁷ : n7✝ < 4294967296 f✝¹⁰⁶ : n7✝ = V.add (V.add n6✝ v1✝.toNat) 4294967226 f✝¹⁰⁵ : n8✝ < 4294967296 f✝¹⁰⁴ : n8✝ = V.add (V.add n7✝ v1✝.toNat) 4294967216 f✝¹⁰³ : n9✝ < 4294967296 f✝¹⁰² : n9✝ = V.add (V.add n8✝ v1✝.toNat) 4294967206 f✝¹⁰¹ : n10✝ < 4294967296 f✝¹⁰⁰ : n10✝ = V.add (V.add n9✝ v1✝.toNat) 4294967196 f✝⁹⁹ : n11✝ < 4294967296 f✝⁹⁸ : n11✝ = V.add (V.add n10✝ v1✝.toNat) 4294967186 f✝⁹⁷ : n12✝ < 4294967296 f✝⁹⁶ : n12✝ = V.add (V.add n11✝ v1✝.toNat) 4294967176 f✝⁹⁵ : n13✝ < 4294967296 f✝⁹⁴ : n13✝ = V.add (V.add n12✝ v1✝.toNat) 4294967166 f✝⁹³ : n14✝ < 4294967296 f✝⁹² : n14✝ = V.add (V.add n13✝ v1✝.toNat) 4294967156 f✝⁹¹ : n15✝ < 4294967296 f✝⁹⁰ : n15✝ = V.add (V.add n14✝ v1✝.toNat) 4294967146 f✝⁸⁹ : n16✝ < 4294967296 f✝⁸⁸ : n16✝ = V.add (V.add n15✝ v1✝.toNat) 4294967136 f✝⁸⁷ : n17✝ < 4294967296 f✝⁸⁶ : n17✝ = V.add (V.add n16✝ v1✝.toNat) 4294967126 f✝⁸⁵ : n18✝ < 4294967296 f✝⁸⁴ : n18✝ = V.add (V.add n17✝ v1✝.toNat) 4294967116 f✝⁸³ : n19✝ < 4294967296 f✝⁸² : n19✝ = V.add (V.add n18✝ v1✝.toNat) 4294967106 f✝⁸¹ : n20✝ < 4294967296 f✝⁸⁰ : n20✝ = V.add (V.add n19✝ v1✝.toNat) 4294967096 f✝⁷⁹ : n21✝ < 4294967296 f✝⁷⁸ : n21✝ = V.add (V.add n20✝ v1✝.toNat) 4294967086 f✝⁷⁷ : n22✝ < 4294967296 f✝⁷⁶ : n22✝ = V.add (V.add n21✝ v1✝.toNat) 4294967076 f✝⁷⁵ : n23✝ < 4294967296 f✝⁷⁴ : n23✝ = V.add (V.add n22✝ v1✝.toNat) 4294967066 f✝⁷³ : n24✝ < 4294967296 f✝⁷² : n24✝ = V.add (V.add n23✝ v1✝.toNat) 4294967056 f✝⁷¹ : n25✝ < 4294967296 f✝⁷⁰ : n25✝ = V.add (V.add n24✝ v1✝.toNat) 4294967046 f✝⁶⁹ : n26✝ < 4294967296 f✝⁶⁸ : n26✝ = V.add (V.add n25✝ v1✝.toNat) 4294967036 f✝⁶⁷ : n27✝ < 4294967296 f✝⁶⁶ : n27✝ = V.add (V.add n26✝ v1✝.toNat) 4294967026 f✝⁶⁵ : n28✝ < 4294967296 f✝⁶⁴ : n28✝ = V.add (V.add n27✝ v1✝.toNat) 4294967016 f✝⁶³ : n29✝ < 4294967296 f✝⁶² : n29✝ = V.add (V.add n28✝ v1✝.toNat) 4294967006 f✝⁶¹ : n30✝ < 4294967296 f✝⁶⁰ : n30✝ = V.add (V.add n29✝ v1✝.toNat) 4294966996 f✝⁵⁹ : n31✝ < 4294967296 f✝⁵⁸ : n31✝ = V.add (V.add n30✝ v1✝.toNat) 4294966986 f✝⁵⁷ : n32✝ < 4294967296 f✝⁵⁶ : n32✝ = V.add (V.add n31✝ v1✝.toNat) 4294966976 f✝⁵⁵ : n33✝ < 4294967296 f✝⁵⁴ : n33✝ = V.add (V.add n32✝ v1✝.toNat) 4294966966 f✝⁵³ : n34✝ < 4294967296 f✝⁵² : n34✝ = V.add (V.add n33✝ v1✝.toNat) 4294966956 f✝⁵¹ : n35✝ < 4294967296 f✝⁵⁰ : n35✝ = V.add (V.add n34✝ v1✝.toNat) 4294966946 f✝⁴⁹ : n36✝ < 4294967296 f✝⁴⁸ : n36✝ = V.add (V.add n35✝ v1✝.toNat) 4294966936 f✝⁴⁷ : n37✝ < 4294967296 f✝⁴⁶ : n37✝ = V.add (V.add n36✝ v1✝.toNat) 4294966926 f✝⁴⁵ : v0✝.toNat < 4294967296 f✝⁴⁴ : v1✝.toNat < 4294967296 f✝⁴³ :   2147483648 ≤ v0✝.toNat ∨     decide (2147483648 ≤ n1✝) = true ∨       decide (2147483648 ≤ n2✝) = true ∨         2147483648 ≤ n3✝ ∨ 2147483648 ≤ n4✝ ∨ 2147483648 ≤ n5✝ ∨ 2147483648 ≤ n6✝ ∨ 2147483648 ≤ n7✝ f✝⁴² : look s✝ 2 % 16 = 0 f✝⁴¹ : look s✝ 2 ≤ s✝.memory.length f✝⁴⁰ : s✝.memory.length ≤ 4294967296 f✝³⁹ : ¬V.lts v0✝.toNat 0 f✝³⁸ : ¬V.lts n1✝ 0 f✝³⁷ : ¬V.lts n2✝ 0 f✝³⁶ : ¬V.lts n3✝ 0 f✝³⁵ : ¬V.lts n4✝ 0 f✝³⁴ : ¬V.lts n5✝ 0 f✝³³ : ¬V.lts n6✝ 0 f✝³² : ¬V.lts n7✝ 0 f✝³¹ : ¬V.lts n8✝ 0 f✝³⁰ : ¬V.lts n9✝ 0 f✝²⁹ : ¬V.lts n10✝ 0 f✝²⁸ : ¬V.lts n11✝ 0 f✝²⁷ : ¬V.lts n12✝ 0 f✝²⁶ : ¬V.lts n13✝ 0 f✝²⁵ : ¬V.lts n14✝ 0 f✝²⁴ : ¬V.lts n15✝ 0 f✝²³ : ¬V.lts n16✝ 0 f✝²² : ¬V.lts n17✝ 0 f✝²¹ : ¬V.lts n18✝ 0 f✝²⁰ : ¬V.lts n19✝ 0 f✝¹⁹ : ¬V.lts n20✝ 0 f✝¹⁸ : ¬V.lts n21✝ 0 f✝¹⁷ : ¬V.lts n22✝ 0 f✝¹⁶ : ¬V.lts n23✝ 0 f✝¹⁵ : ¬V.lts n24✝ 0 f✝¹⁴ : ¬V.lts n25✝ 0 f✝¹³ : ¬V.lts n26✝ 0 f✝¹² : ¬V.lts n27✝ 0 f✝¹¹ : ¬V.lts n28✝ 0 f✝¹⁰ : ¬V.lts n29✝ 0 f✝⁹ : ¬V.lts n30✝ 0 f✝⁸ : ¬V.lts n31✝ 0 f✝⁷ : ¬V.lts n32✝ 0 f✝⁶ : ¬V.lts n33✝ 0 f✝⁵ : ¬V.lts n34✝ 0 f✝⁴ : ¬V.lts n35✝ 0 f✝³ : ¬V.lts n36✝ 0 f✝² : ¬V.lts n37✝ 0 f✝¹ : ByRounds hpre✝ :   (v0✝.toNat < 4294967296 ∧ v1✝.toNat < 4294967296) ∧     (2147483648 ≤ v0✝.toNat ∨       decide (2147483648 ≤ n1✝) = true ∨         decide (2147483648 ≤ n2✝) = true ∨           decide (2147483648 ≤ n3✝) = true ∨             decide (2147483648 ≤ n4✝) = true ∨               decide (2147483648 ≤ n5✝) = true ∨ decide (2147483648 ≤ n6✝) = true ∨ decide (2147483648 ≤ n7✝) = true) f✝ : True ⊢ False
+note 429884 steps 114 paths 1 omega 96: the leaf said: leaf at end of path 1 open: contract_refute: no premise against the tests of the path
+note 429884 steps 114 paths 1 omega 96: not excluded, 7 conditionals left
+note 437310 steps 117 paths 1 omega 98: open branch at 131286, time 38, facts 38
+note 437310 steps 117 paths 1 omega 98: head of a loop at 131282: names for 1 registers
+note 445729 steps 120 paths 1 omega 100: open branch at 131286, time 39, facts 39
+note 445730 steps 120 paths 1 omega 100: head of a loop at 131282: names for 1 registers
+note 454977 steps 123 paths 1 omega 102: open branch at 131286, time 40, facts 40
+note 454978 steps 123 paths 1 omega 102: head of a loop at 131282: names for 1 registers
+note 465177 steps 126 paths 1 omega 104: open branch at 131286, time 41, facts 41
+note 465177 steps 126 paths 1 omega 104: head of a loop at 131282: names for 1 registers
+note 476449 steps 129 paths 1 omega 106: open branch at 131286, time 42, facts 42
+note 476450 steps 129 paths 1 omega 106: head of a loop at 131282: names for 1 registers
