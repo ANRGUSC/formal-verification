@@ -1,0 +1,11 @@
+{
+ "tool": "rv2lean",
+ "commit": "08a807725cbfad36df6caba8429f31fb4ccc9616",
+ "script": "scratch/l3log.sh",
+ "args": [
+  "seed_bank",
+  "seed_bank_wrong"
+ ],
+ "build": true,
+ "minutes": 30
+}
