@@ -1,0 +1,39 @@
+{
+ "name": "cmd34-w1-armv6m",
+ "tool": "cortexm2lean",
+ "tool_commit": "fb21ecc8e8f80ae23cb24fba6a402884fcecb91d",
+ "script": "scratch/wires.sh",
+ "stage": "script",
+ "args": [
+  "armv6m",
+  "all",
+  "maskFlip,wireAnd",
+  "maskFlip,wireAnd,wireSet",
+  "maskFlip,wireAnd,wireSet,wireShl,wireShr",
+  "maskFlip,wireAnd,wireShl,wireShr",
+  "all"
+ ],
+ "build": true,
+ "minutes": 30,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 803.9,
+ "lines_total": 112,
+ "output_bytes_total": 6955,
+ "memory_limit_mb": 6144,
+ "peak_mb": 1211,
+ "cgroup_peak_mb": 1894,
+ "oom_kills": 0,
+ "lines_left_out": 106,
+ "lines_published": 13,
+ "files": [
+  "diag.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53073210206,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53073210206",
+ "runner_result": "success"
+}
