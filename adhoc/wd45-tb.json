@@ -1,0 +1,11 @@
+{
+ "tool": "wasm2lean",
+ "commit": "0b45a5c1dbfb971c9b76f0cdec190c0d9af4d0aa",
+ "script": "scratch/bd.sh",
+ "args": [
+  "D45",
+  "rounds"
+ ],
+ "build": true,
+ "minutes": 20
+}
