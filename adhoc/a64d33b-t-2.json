@@ -1,0 +1,12 @@
+{
+ "tool": "arm2lean",
+ "commit": "6ed2f47ce4d931c9259fa367b579b2610a3086bb",
+ "script": "scratch/links/run.sh",
+ "args": [
+  "300",
+  "JUDGE=1",
+  "treasure_dig"
+ ],
+ "build": true,
+ "minutes": 40
+}
