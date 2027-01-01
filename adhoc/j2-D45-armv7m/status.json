@@ -1,0 +1,35 @@
+{
+ "name": "j2-D45-armv7m",
+ "tool": "cortexm2lean",
+ "tool_commit": "d6cf8cabddd3b7cfd8610c7b48387143d929fe47",
+ "script": "scratch/many.sh",
+ "stage": "script",
+ "args": [
+  "290",
+  "D45:armv7m"
+ ],
+ "build": true,
+ "minutes": 20,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 21.1,
+ "lines_total": 122,
+ "output_bytes_total": 3556,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2358,
+ "cgroup_peak_mb": 2443,
+ "oom_kills": 0,
+ "lines_left_out": 1,
+ "lines_published": 122,
+ "files": [
+  "armv7m-D45.txt",
+  "build.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53077043352,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53077043352",
+ "runner_result": "success"
+}
