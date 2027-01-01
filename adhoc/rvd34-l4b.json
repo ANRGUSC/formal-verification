@@ -1,0 +1,12 @@
+{
+ "tool": "rv2lean",
+ "commit": "f2dfe3d49f44b1ac87acf12ad8d9c174be7c332a",
+ "script": "scratch/l4pair.sh",
+ "args": [
+  "5f99d4d7ac84b652747f41aed6f858b5e53826e2",
+  "turnstile_tally",
+  "turnstile_tally_wrong"
+ ],
+ "build": true,
+ "minutes": 45
+}
