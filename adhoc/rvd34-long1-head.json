@@ -1,0 +1,16 @@
+{
+ "tool": "rv2lean",
+ "commit": "a02ab3dfedd34d2b2249b59ce27d1843ca540ed7",
+ "script": "scratch/long.sh",
+ "args": [
+  "-",
+  "beads",
+  "dial",
+  "ledger",
+  "jar",
+  "beads-clasp",
+  "dial-less"
+ ],
+ "build": true,
+ "minutes": 45
+}
