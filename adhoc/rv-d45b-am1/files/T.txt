@@ -1,0 +1,2 @@
+scratch/T.lean:22:92: error: open 1
+scratch/T.lean:26:92: error: open 1
