@@ -1,0 +1,292 @@
+⚠ [20/30] Replayed RV2Lean.RoundMatch
+warning: RV2Lean/RoundMatch.lean:56:58: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (30 jobs).
+accepted {"frame": 0, "conditional": false, "elf_sha256": "a343378f511525796f5885ff9aab3aba282451cea51a90a0a3f2265507cb2566"}
+rounds: ok
+== build/rounds/echo_count/out/echo_count.probe.log
+note 562785 steps 2 paths 0 omega 2: open branch at 131296, time 1, facts 0
+note 562786 steps 4 paths 0 omega 2: end of a path at 131314, facts 1, names 0
+note 562787 steps 4 paths 1 omega 2: head of a loop at 131300: names for 0 registers
+note 562794 steps 8 paths 1 omega 4: open branch at 131308, time 1, facts 1
+note 562794 steps 8 paths 1 omega 4: plan for the loop at 131300, asked at 131308
+note 562800 steps 12 paths 1 omega 6: open branch at 131308, time 1, facts 1, trial
+note 562806 steps 16 paths 1 omega 8: open branch at 131308, time 1, facts 1, trial
+note 562815 steps 8 paths 1 omega 9: plan none
+note 562816 steps 8 paths 1 omega 9: head of a loop at 131300: names for 1 registers
+note 562825 steps 12 paths 1 omega 11: open branch at 131308, time 2, facts 2
+note 562825 steps 12 paths 1 omega 11: plan for the loop at 131300, asked at 131308
+note 562831 steps 16 paths 1 omega 13: open branch at 131308, time 1, facts 1, trial
+note 562837 steps 20 paths 1 omega 15: open branch at 131308, time 1, facts 1, trial
+note 562844 steps 12 paths 1 omega 16: plan none
+note 562844 steps 12 paths 1 omega 16: head of a loop at 131300: names for 1 registers
+note 562856 steps 16 paths 1 omega 18: open branch at 131308, time 3, facts 3
+note 562856 steps 16 paths 1 omega 18: plan for the loop at 131300, asked at 131308
+note 562862 steps 20 paths 1 omega 20: open branch at 131308, time 1, facts 1, trial
+note 562868 steps 24 paths 1 omega 22: open branch at 131308, time 1, facts 1, trial
+note 562875 steps 16 paths 1 omega 23: plan none
+note 562876 steps 16 paths 1 omega 23: head of a loop at 131300: names for 1 registers
+note 562891 steps 20 paths 1 omega 25: open branch at 131308, time 4, facts 4
+note 562891 steps 20 paths 1 omega 25: plan for the loop at 131300, asked at 131308
+note 562898 steps 24 paths 1 omega 27: open branch at 131308, time 1, facts 1, trial
+note 562903 steps 28 paths 1 omega 29: open branch at 131308, time 1, facts 1, trial
+note 562910 steps 20 paths 1 omega 30: plan none
+note 562911 steps 20 paths 1 omega 30: head of a loop at 131300: names for 1 registers
+note 562930 steps 24 paths 1 omega 32: open branch at 131308, time 5, facts 5
+note 562931 steps 24 paths 1 omega 32: head of a loop at 131300: names for 1 registers
+note 562954 steps 28 paths 1 omega 34: open branch at 131308, time 6, facts 6
+note 562954 steps 28 paths 1 omega 34: head of a loop at 131300: names for 1 registers
+note 562981 steps 32 paths 1 omega 36: open branch at 131308, time 7, facts 7
+note 562982 steps 32 paths 1 omega 36: head of a loop at 131300: names for 1 registers
+note 563014 steps 36 paths 1 omega 38: open branch at 131308, time 8, facts 8
+note 563014 steps 36 paths 1 omega 38: head of a loop at 131300: names for 1 registers
+note 563051 steps 40 paths 1 omega 40: open branch at 131308, time 9, facts 9
+note 563052 steps 40 paths 1 omega 40: head of a loop at 131300: names for 1 registers
+note 563093 steps 44 paths 1 omega 42: open branch at 131308, time 10, facts 10
+note 563093 steps 44 paths 1 omega 42: head of a loop at 131300: names for 1 registers
+note 563140 steps 48 paths 1 omega 44: open branch at 131308, time 11, facts 11
+note 563140 steps 48 paths 1 omega 44: head of a loop at 131300: names for 1 registers
+note 563191 steps 52 paths 1 omega 46: open branch at 131308, time 12, facts 12
+note 563192 steps 52 paths 1 omega 46: head of a loop at 131300: names for 1 registers
+note 563249 steps 56 paths 1 omega 48: open branch at 131308, time 13, facts 13
+note 563250 steps 56 paths 1 omega 48: head of a loop at 131300: names for 1 registers
+note 563315 steps 60 paths 1 omega 50: open branch at 131308, time 14, facts 14
+note 563316 steps 60 paths 1 omega 50: head of a loop at 131300: names for 1 registers
+note 563384 steps 64 paths 1 omega 52: open branch at 131308, time 15, facts 15
+note 563385 steps 64 paths 1 omega 52: head of a loop at 131300: names for 1 registers
+note 563460 steps 68 paths 1 omega 54: open branch at 131308, time 16, facts 16
+note 563460 steps 68 paths 1 omega 54: head of a loop at 131300: names for 1 registers
+note 563461 steps 70 paths 1 omega 54: end of a path at 131314, facts 17, names 15
+note 563461 steps 72 paths 2 omega 54: end of a path at 131314, facts 16, names 14
+note 563463 steps 78 paths 5 omega 54: end of a path at 131314, facts 13, names 11
+note 563463 steps 80 paths 6 omega 54: end of a path at 131314, facts 12, names 10
+note 563462 steps 74 paths 3 omega 54: end of a path at 131314, facts 15, names 13
+note 563462 steps 76 paths 4 omega 54: end of a path at 131314, facts 14, names 12
+note 563463 steps 82 paths 7 omega 54: end of a path at 131314, facts 11, names 9
+note 563464 steps 84 paths 8 omega 54: end of a path at 131314, facts 10, names 8
+note 563464 steps 86 paths 9 omega 54: end of a path at 131314, facts 9, names 7
+note 563464 steps 88 paths 10 omega 54: end of a path at 131314, facts 8, names 6
+note 563465 steps 90 paths 11 omega 54: end of a path at 131314, facts 7, names 5
+note 563465 steps 92 paths 12 omega 54: end of a path at 131314, facts 6, names 4
+note 563465 steps 94 paths 13 omega 54: end of a path at 131314, facts 5, names 3
+note 563466 steps 96 paths 14 omega 54: end of a path at 131314, facts 4, names 2
+note 563466 steps 98 paths 15 omega 54: end of a path at 131314, facts 3, names 1
+note 563467 steps 100 paths 16 omega 54: end of a path at 131314, facts 2, names 0
+contract-run {"cut":0,"frame":0,"joined":0,"leaf_ms":0,"loaded":[],"loop_trials":4,"loops":0,"ms":687,"named":16,"omega":54,"omega_ms":641,"paths":17,"steps":100,"tables":0,"written":[]}
+/home/runner/work/formal-verification/formal-verification/tool/build/rounds/echo_count/out/Probeecho_count.lean:23:8: warning: declaration uses `sorry`
+== build/rounds/echo_count/out/echo_count.rounds.log
+note 564509 steps 2 paths 0 omega 2: open branch at 131296, time 1, facts 0
+note 564510 steps 4 paths 0 omega 2: end of a path at 131314, facts 1, names 0
+note 564514 leaf: start, 1 goals
+note 564539 leaf: unfolded once, 1 goals
+note 564632 leaf: unfolded, 1 goals
+note 564633 rounds: 0 names, 3 inputs
+note 564651 rounds: 3 words with values
+note 564653 rounds: 0 replaced, 0 words named
+note 564654 leaf: rounds done, 1 goals
+note 564659 leaf: conditionals asked, 0 goals
+note 564659 leaf: the rules, 0 goals
+note 564662 steps 4 paths 1 omega 2: head of a loop at 131300: names for 0 registers
+note 564670 steps 8 paths 1 omega 4: open branch at 131308, time 1, facts 1
+note 564670 steps 8 paths 1 omega 4: plan for the loop at 131300, asked at 131308
+note 564677 steps 12 paths 1 omega 6: open branch at 131308, time 1, facts 1, trial
+note 564684 steps 16 paths 1 omega 8: open branch at 131308, time 1, facts 1, trial
+note 564694 steps 8 paths 1 omega 9: head of a loop at 131300: names for 1 registers
+note 564694 steps 8 paths 1 omega 9: plan none
+note 564704 steps 12 paths 1 omega 11: open branch at 131308, time 2, facts 2
+note 564704 steps 12 paths 1 omega 11: plan for the loop at 131300, asked at 131308
+note 564709 steps 16 paths 1 omega 13: open branch at 131308, time 1, facts 1, trial
+note 564715 steps 20 paths 1 omega 15: open branch at 131308, time 1, facts 1, trial
+note 564722 steps 12 paths 1 omega 16: plan none
+note 564723 steps 12 paths 1 omega 16: head of a loop at 131300: names for 1 registers
+note 564723 steps 12 paths 1 omega 16: ask the premises at the head 131300
+note 564723 steps 12 paths 1 omega 16: end of a path at 131300, facts 3, names 2, for a contradiction
+note 564726 leaf: start, 1 goals
+note 564742 leaf: unfolded once, 1 goals
+note 564789 leaf: unfolded, 1 goals
+note 564789 rounds: 2 names, 3 inputs
+note 564808 rounds: 7 words with values
+note 564809 rounds: a match, depth 9
+note 564817 rounds: proved and replaced
+note 564818 rounds: a match, depth 9
+note 564827 rounds: proved and replaced
+note 564828 rounds: a match, depth 8
+note 564833 rounds: proved and replaced
+note 564834 rounds: a match, depth 8
+note 564844 rounds: proved and replaced
+note 564846 rounds: named V.mul n1✝ v1✝.toNat
+note 564847 rounds: named V.mul v0✝.toNat v1✝.toNat
+note 564848 leaf: rounds done, 1 goals
+note 564847 rounds: 4 replaced, 2 words named
+note 564892 refute: left v0✝ v1✝ v2✝ : BitVec 64 s✝ : Machine.RiscV.State n1✝ n2✝ : Nat f✝¹⁵ : n1✝ < 4294967296 f✝¹⁴ : n1✝ = V.shr (V.mul v0✝.toNat v1✝.toNat) 8 f✝¹³ : n2✝ < 4294967296 f✝¹² : n2✝ = V.shr (V.mul n1✝ v1✝.toNat) 8 w✝ : Nat hw✝ : w✝ < 4294967296 he✝ : w✝ = V.mul n1✝ v1✝.toNat w : Nat hw : w < 4294967296 he : w = V.mul v0✝.toNat v1✝.toNat f✝¹¹ : v0✝.toNat < 4294967296 f✝¹⁰ : v1✝.toNat < 4294967296 f✝⁹ : v2✝.toNat < 4294967296 f✝⁸ :   v0✝.toNat < v2✝.toNat ∨     decide (n1✝ < v2✝.toNat) = true ∨       decide (n2✝ < v2✝.toNat) = true ∨         decide (n2✝ * v1✝.toNat % 4294967296 / 256 < v2✝.toNat) = true ∨           decide (n2✝ * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 < v2✝.toNat) = true ∨             decide                 (n2✝ * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 <                   v2✝.toNat) =               true f✝⁷ : look s✝ 2 % 16 = 0 f✝⁶ : look s✝ 2 ≤ s✝.memory.length f✝⁵ : s✝.memory.length ≤ 4294967296 f✝⁴ : ¬V.ltu v0✝.toNat v2✝.toNat f✝³ : ¬V.ltu n1✝ v2✝.toNat f✝² : ¬V.ltu n2✝ v2✝.toNat f✝¹ : ByRounds hpre✝ :   ((v0✝.toNat < 4294967296 ∧ v1✝.toNat < 4294967296) ∧ v2✝.toNat < 4294967296) ∧     (v0✝.toNat < v2✝.toNat ∨       decide (n1✝ < v2✝.toNat) = true ∨         decide (n2✝ < v2✝.toNat) = true ∨           decide (n2✝ * v1✝.toNat % 4294967296 / 256 < v2✝.toNat) = true ∨             decide (n2✝ * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 < v2✝.toNat) = true ∨               decide                   (n2✝ * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 * v1✝.toNat % 4294967296 / 256 <                     v2✝.toNat) =                 true) f✝ : True ⊢ False
+note 564893 steps 12 paths 1 omega 16: the leaf said: leaf at end of path 1 open: contract_refute: no premise against the tests of the path
+note 564893 steps 12 paths 1 omega 16: not excluded, 3 conditionals left
+note 564906 steps 16 paths 1 omega 18: plan for the loop at 131300, asked at 131308
+note 564906 steps 16 paths 1 omega 18: open branch at 131308, time 3, facts 3
+note 564912 steps 20 paths 1 omega 20: open branch at 131308, time 1, facts 1, trial
+note 564918 steps 24 paths 1 omega 22: open branch at 131308, time 1, facts 1, trial
+note 564926 steps 16 paths 1 omega 23: plan none
+note 564926 steps 16 paths 1 omega 23: head of a loop at 131300: names for 1 registers
+note 564943 steps 20 paths 1 omega 25: open branch at 131308, time 4, facts 4
+note 564943 steps 20 paths 1 omega 25: plan for the loop at 131300, asked at 131308
+note 564949 steps 24 paths 1 omega 27: open branch at 131308, time 1, facts 1, trial
+note 564955 steps 28 paths 1 omega 29: open branch at 131308, time 1, facts 1, trial
+note 564963 steps 20 paths 1 omega 30: plan none
+note 564963 steps 20 paths 1 omega 30: head of a loop at 131300: names for 1 registers
+note 564984 steps 24 paths 1 omega 32: open branch at 131308, time 5, facts 5
+note 564984 steps 24 paths 1 omega 32: head of a loop at 131300: names for 1 registers
+note 564985 steps 24 paths 1 omega 32: ask the premises at the head 131300
+note 564985 steps 24 paths 1 omega 32: end of a path at 131300, facts 6, names 5, for a contradiction
+note 564987 leaf: start, 1 goals
+note 565004 leaf: unfolded once, 1 goals
+note 565056 leaf: unfolded, 1 goals
+note 565056 rounds: 5 names, 3 inputs
+note 565079 rounds: 13 words with values
+note 565080 rounds: a match, depth 9
+note 565080 rounds: proved and replaced
+note 565081 rounds: a match, depth 9
+note 565082 rounds: proved and replaced
+note 565083 rounds: a match, depth 8
+note 565083 rounds: proved and replaced
+note 565084 rounds: a match, depth 8
+note 565085 rounds: proved and replaced
+note 565085 rounds: a match, depth 8
+note 565086 rounds: proved and replaced
+note 565087 rounds: a match, depth 8
+note 565087 rounds: proved and replaced
+note 565088 rounds: a match, depth 8
+note 565089 rounds: proved and replaced
+note 565090 rounds: a match, depth 8
+note 565090 rounds: proved and replaced
+note 565091 rounds: a match, depth 8
+note 565091 rounds: proved and replaced
+note 565092 rounds: a match, depth 8
+note 565093 rounds: proved and replaced
+note 565094 rounds: named V.mul n4✝ v1✝.toNat
+note 565095 rounds: named V.mul n2✝ v1✝.toNat
+note 565096 rounds: named V.mul n1✝ v1✝.toNat
+note 565096 rounds: named V.mul n3✝ v1✝.toNat
+note 565097 rounds: named V.mul v0✝.toNat v1✝.toNat
+note 565097 rounds: 10 replaced, 5 words named
+note 565098 leaf: rounds done, 1 goals
+note 565116 steps 24 paths 1 omega 32: excluded
+note 565117 steps 26 paths 1 omega 32: end of a path at 131314, facts 6, names 4
+note 565120 leaf: start, 1 goals
+note 565147 leaf: unfolded once, 1 goals
+note 565227 leaf: unfolded, 1 goals
+note 565228 rounds: 4 names, 3 inputs
+note 565254 rounds: 13 words with values
+note 565255 rounds: a match, depth 9
+note 565256 rounds: proved and replaced
+note 565257 rounds: a match, depth 9
+note 565258 rounds: proved and replaced
+note 565259 rounds: a match, depth 8
+note 565260 rounds: proved and replaced
+note 565261 rounds: a match, depth 8
+note 565262 rounds: proved and replaced
+note 565263 rounds: a match, depth 8
+note 565263 rounds: proved and replaced
+note 565264 rounds: a match, depth 8
+note 565265 rounds: proved and replaced
+note 565266 rounds: a match, depth 8
+note 565267 rounds: proved and replaced
+note 565268 rounds: a match, depth 8
+note 565269 rounds: proved and replaced
+note 565269 rounds: a match, depth 8
+note 565270 rounds: proved and replaced
+note 565272 rounds: named V.mul n4✝ v1✝.toNat
+note 565273 rounds: named V.mul n2✝ v1✝.toNat
+note 565274 rounds: named V.mul n1✝ v1✝.toNat
+note 565275 rounds: named V.mul n3✝ v1✝.toNat
+note 565276 rounds: named V.mul v0✝.toNat v1✝.toNat
+note 565276 leaf: rounds done, 1 goals
+note 565276 rounds: 9 replaced, 5 words named
+note 565306 leaf: conditionals asked, 0 goals
+note 565306 leaf: the rules, 0 goals
+note 565311 steps 28 paths 2 omega 32: end of a path at 131314, facts 5, names 3
+note 565313 leaf: start, 1 goals
+note 565340 leaf: unfolded once, 1 goals
+note 565419 leaf: unfolded, 1 goals
+note 565419 rounds: 3 names, 3 inputs
+note 565443 rounds: 11 words with values
+note 565444 rounds: a match, depth 9
+note 565445 rounds: proved and replaced
+note 565446 rounds: a match, depth 9
+note 565446 rounds: proved and replaced
+note 565448 rounds: a match, depth 8
+note 565448 rounds: proved and replaced
+note 565449 rounds: a match, depth 8
+note 565450 rounds: proved and replaced
+note 565451 rounds: a match, depth 8
+note 565452 rounds: proved and replaced
+note 565453 rounds: a match, depth 8
+note 565454 rounds: proved and replaced
+note 565455 rounds: a match, depth 8
+note 565455 rounds: proved and replaced
+note 565458 rounds: named V.mul n3✝ v1✝.toNat
+note 565458 rounds: named V.mul n1✝ v1✝.toNat
+note 565459 rounds: named V.mul n2✝ v1✝.toNat
+note 565460 rounds: named V.mul v0✝.toNat v1✝.toNat
+note 565460 rounds: 7 replaced, 4 words named
+note 565460 leaf: rounds done, 1 goals
+note 565486 leaf: conditionals asked, 0 goals
+note 565486 leaf: the rules, 0 goals
+note 565490 steps 30 paths 3 omega 32: end of a path at 131314, facts 4, names 2
+note 565492 leaf: start, 1 goals
+note 565518 leaf: unfolded once, 1 goals
+note 565594 leaf: unfolded, 1 goals
+note 565595 rounds: 2 names, 3 inputs
+note 565616 rounds: 9 words with values
+note 565617 rounds: a match, depth 9
+note 565618 rounds: proved and replaced
+note 565619 rounds: a match, depth 9
+note 565620 rounds: proved and replaced
+note 565621 rounds: a match, depth 8
+note 565622 rounds: proved and replaced
+note 565623 rounds: a match, depth 8
+note 565624 rounds: proved and replaced
+note 565625 rounds: a match, depth 8
+note 565626 rounds: proved and replaced
+note 565629 rounds: named V.mul n2✝ v1✝.toNat
+note 565630 rounds: named V.mul n1✝ v1✝.toNat
+note 565630 rounds: named V.mul v0✝.toNat v1✝.toNat
+note 565631 rounds: 5 replaced, 3 words named
+note 565631 leaf: rounds done, 1 goals
+note 565651 leaf: conditionals asked, 0 goals
+note 565651 leaf: the rules, 0 goals
+note 565656 steps 32 paths 4 omega 32: end of a path at 131314, facts 3, names 1
+note 565658 leaf: start, 1 goals
+note 565685 leaf: unfolded once, 1 goals
+note 565761 leaf: unfolded, 1 goals
+note 565762 rounds: 1 names, 3 inputs
+note 565782 rounds: 7 words with values
+note 565783 rounds: a match, depth 9
+note 565784 rounds: proved and replaced
+note 565785 rounds: a match, depth 9
+note 565786 rounds: proved and replaced
+note 565787 rounds: a match, depth 8
+note 565788 rounds: proved and replaced
+note 565791 rounds: named V.mul n1✝ v1✝.toNat
+note 565791 rounds: named V.mul v0✝.toNat v1✝.toNat
+note 565792 leaf: rounds done, 1 goals
+note 565792 rounds: 3 replaced, 2 words named
+note 565806 leaf: conditionals asked, 0 goals
+note 565806 leaf: the rules, 0 goals
+note 565810 steps 34 paths 5 omega 32: end of a path at 131314, facts 2, names 0
+note 565812 leaf: start, 1 goals
+note 565838 leaf: unfolded once, 1 goals
+note 565915 leaf: unfolded, 1 goals
+note 565915 rounds: 0 names, 3 inputs
+note 565934 rounds: 5 words with values
+note 565935 rounds: a match, depth 9
+note 565936 rounds: proved and replaced
+note 565938 rounds: named V.mul v0✝.toNat v1✝.toNat
+note 565938 rounds: 1 replaced, 1 words named
+note 565939 leaf: rounds done, 1 goals
+note 565949 leaf: conditionals asked, 0 goals
+note 565949 leaf: the rules, 0 goals
+contract-run {"cut":1,"frame":0,"joined":0,"leaf_ms":1105,"loaded":[],"loop_trials":4,"loops":0,"ms":1452,"named":5,"omega":32,"omega_ms":136,"paths":6,"steps":34,"tables":0,"written":[]}
