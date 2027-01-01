@@ -1,0 +1,51 @@
+{
+ "bytes_checked": 6580,
+ "cause": "memory bound not proved",
+ "contract_sha256": "5064fa951dd14905d8bc8f5c30bb3bc5cc05dc17c9b0a37e00af98ab95b27a87",
+ "elf_sha256": "fdfa64be3810b4a9ba71f533c792750e0a8d99636a87be592cdaa8db4fdd913b",
+ "label": "inconclusive",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 1626,
+ "prover_commit": "801d946eb401d3ebfcd58c6106afaa7a570436ff",
+ "prover_sha256": "3cdfa83983b2143f4a10976f2a84f8559d0b4072c44670d5e030bf503404aa7c",
+ "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737",
+ "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28",
+ "seconds": 8.4,
+ "signature_sha256": "fc11ca434f5f6397ecd1ca90e9849c32f6483fae0c01ac3a9338fec1341094cb",
+ "upgrade_needs": 0,
+ "upgrade_seconds": 2.2,
+ "writable_data": true,
+ "hosted": {
+  "id": "D16",
+  "tool": "arm2lean",
+  "profile": "a64",
+  "tool_commit": "5e35ea032c16f4347b0b97ca2ebe7627101f7cbe",
+  "label": "inconclusive",
+  "judge": "-",
+  "seconds": 8.4,
+  "judge_seconds": null,
+  "peak_mb": 1626,
+  "image_sha256": "fdfa64be3810b4a9ba71f533c792750e0a8d99636a87be592cdaa8db4fdd913b",
+  "wall_seconds": 9.2,
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "cores": "0,2",
+  "log_tail": [
+   "-- messages.txt",
+   "D16_meets_any.lean:10: error: [text left out]",
+   "[104 lines with terms left out]",
+   "start data was read as unknown bytes: the run with loop summaries is left to a later attempt",
+   "'Cohort.A64.D16.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "D16_meets.lean:10: error: [text left out]",
+   "[104 lines with terms left out]",
+   "'Cohort.A64.D16.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "D16_meets_any.lean:10: error: [text left out]",
+   "[104 lines with terms left out]",
+   "'Cohort.A64.D16.meets' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]",
+   "D16_fails.lean:10: error: no counterexample at the edges of the types",
+   "'Cohort.A64.D16.fails' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+  ]
+ }
+}

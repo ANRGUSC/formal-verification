@@ -1,0 +1,48 @@
+{
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "bytes_checked": 432,
+ "callable": true,
+ "check_seconds": 6.0,
+ "claim": "meets",
+ "contract_sha256": "f7aa67696d20625df1d1f7712dd19e1816f520bd1e75d079a30682e1b398f68d",
+ "elf_sha256": "fcb1369e84c28f5b4fa58cf2b7ace117bf32ab8bec5880179e3ed28aaae44d48",
+ "label": "unconditional",
+ "limits": {
+  "memory_mb": 6144,
+  "seconds": 300
+ },
+ "peak_mb": 3202,
+ "prover_commit": "801d946eb401d3ebfcd58c6106afaa7a570436ff",
+ "prover_sha256": "3cdfa83983b2143f4a10976f2a84f8559d0b4072c44670d5e030bf503404aa7c",
+ "runner_commit": "b0bf45b351253aa762dbd73ca88d99527292d737",
+ "runner_sha256": "a9fb11cdda9737b4c50251e6ae6a65795b507e0211c3b9ba87f902459ea31f28",
+ "seconds": 23.8,
+ "signature_sha256": "724076d8e1ed1f578a8a923116e83b50e9fe53d1eea8f6ccb332ab724ef0d67d",
+ "writable_data": false,
+ "hosted": {
+  "id": "D47",
+  "tool": "arm2lean",
+  "profile": "a64",
+  "tool_commit": "5e35ea032c16f4347b0b97ca2ebe7627101f7cbe",
+  "label": "unconditional",
+  "judge": "accepted",
+  "seconds": 23.8,
+  "judge_seconds": 6.0,
+  "peak_mb": 3202,
+  "image_sha256": "fcb1369e84c28f5b4fa58cf2b7ace117bf32ab8bec5880179e3ed28aaae44d48",
+  "wall_seconds": 30.7,
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "cores": "0,1",
+  "log_tail": [
+   "-- messages.txt",
+   "loops: 0 summaries, 0 trial runs, at most 0 open conditions at one branch of a path",
+   "'Cohort.A64.D47.meets' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "'Cohort.A64.D47.callable' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "[2 lines with terms left out]"
+  ]
+ }
+}
