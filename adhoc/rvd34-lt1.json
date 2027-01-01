@@ -1,0 +1,8 @@
+{
+ "tool": "rv2lean",
+ "commit": "49a5cb95c911599358013fed9ed0d56250891130",
+ "script": "scratch/longtest.sh",
+ "args": [],
+ "build": true,
+ "minutes": 40
+}
