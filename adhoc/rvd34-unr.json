@@ -1,0 +1,10 @@
+{
+ "tool": "rv2lean",
+ "commit": "d27a84f0c59fa811585a005425340fd8cd209626",
+ "script": "scratch/unroll.sh",
+ "args": [
+  "seed_bank"
+ ],
+ "build": true,
+ "minutes": 20
+}
