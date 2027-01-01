@@ -1,0 +1,13 @@
+model name	: AMD EPYC 7763 64-Core Processor
+base 1 armv7m D19 unconditional  68.8 s 2305 MB, check 11.8 s
+base 1 armv7m D25 unconditional  98.6 s 2613 MB, check 73.7 s
+base 1 armv7m D04 unconditional  18.2 s 1786 MB, check 5.5 s
+head 1 armv7m D19 unconditional  65.2 s 2301 MB, check 11.9 s
+head 1 armv7m D25 unconditional  98.2 s 2614 MB, check 74.5 s
+head 1 armv7m D04 unconditional  18.2 s 1785 MB, check 5.5 s
+base 2 armv7m D19 unconditional  92.0 s 2151 MB, check 11.8 s
+base 2 armv7m D25 unconditional  94.3 s 2645 MB, check 75.0 s
+base 2 armv7m D04 unconditional  18.9 s 1759 MB, check 5.5 s
+head 2 armv7m D19 unconditional  68.1 s 2329 MB, check 12.7 s
+head 2 armv7m D25 unconditional  102.1 s 2640 MB, check 78.3 s
+head 2 armv7m D04 unconditional  19.0 s 1786 MB, check 5.6 s

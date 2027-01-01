@@ -1,0 +1,37 @@
+{
+ "name": "cmd45-pair1-armv7m",
+ "tool": "cortexm2lean",
+ "tool_commit": "1d46fe1ca99701bab9376bf7e312fadf32827d87",
+ "script": "scratch/pair.sh",
+ "stage": "script",
+ "args": [
+  "0b06697d626fdab69c07583342eade0e3976b8bc",
+  "armv7m",
+  "D19",
+  "D25",
+  "D04"
+ ],
+ "build": true,
+ "minutes": 45,
+ "cores": "0,2",
+ "cpu": "AMD EPYC 7763 64-Core Processor",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 1191.5,
+ "lines_total": 0,
+ "output_bytes_total": 0,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2567,
+ "cgroup_peak_mb": 3204,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 0,
+ "files": [
+  "pairs.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53083213873,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53083213873",
+ "runner_result": "success"
+}
