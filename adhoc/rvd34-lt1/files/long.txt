@@ -1,0 +1,9 @@
+lighthouse_sweep unconditional 4.6 s, route None , summaries 2
+loom_weave unconditional 5.1 s, route None , summaries 2
+ski_lift unconditional 111.6 s, route None , summaries 4
+seed_bank unconditional 17.3 s, route summaries , summaries 1
+lighthouse_sweep_wrong inconclusive 7.0 s, route None , summaries 2
+seed_bank_wrong inconclusive 36.8 s, route unrolled, after summaries: contract_arith: open case right.refine_2.isTrue.isTrue.isTrue v0✝ v1✝ : BitVec 6 , summaries 1
+mill unconditional 53.7 s, route unrolled, after summaries: contract_arith: open case refine_1 v0✝ v1✝ v2✝ : BitVec 64 r0✝ : List (BitVec 8) , summaries 0
+jar unconditional 56.4 s, route None , summaries 0
+loop summaries in long runs, and unrolling where they do not fit

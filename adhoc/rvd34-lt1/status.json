@@ -1,0 +1,31 @@
+{
+ "name": "rvd34-lt1",
+ "tool": "rv2lean",
+ "tool_commit": "49a5cb95c911599358013fed9ed0d56250891130",
+ "script": "scratch/longtest.sh",
+ "stage": "script",
+ "args": [],
+ "build": true,
+ "minutes": 40,
+ "cores": "0,1",
+ "cpu": "Intel(R) Xeon(R) 6975P-C",
+ "exit_code": 0,
+ "timed_out": false,
+ "seconds": 384.1,
+ "lines_total": 1,
+ "output_bytes_total": 7,
+ "memory_limit_mb": 6144,
+ "peak_mb": 2509,
+ "cgroup_peak_mb": 2984,
+ "oom_kills": 0,
+ "lines_left_out": 0,
+ "lines_published": 1,
+ "files": [
+  "long.txt"
+ ],
+ "files_skipped": [],
+ "run_id": 53079495706,
+ "run_attempt": 1,
+ "run_url": "https://github.com/ANRGUSC/formal-verification/actions/runs/53079495706",
+ "runner_result": "success"
+}
